@@ -1,0 +1,8 @@
+{
+ "source": "race audit 2026-12-19: the line skipped the first pass of gate 7 (round the flag, down through 7, loop west into 8, back through 7)",
+ "vias": [
+  {"after_n": 8, "sheet": [72.71, 31.26], "y": 0.81},
+  {"after_n": 9, "sheet": [64.01, 36.51], "y": 0.81},
+  {"after_n": 9, "sheet": [70.25, 40.77], "y": 0.81}
+ ]
+}

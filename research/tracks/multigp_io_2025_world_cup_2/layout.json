@@ -1,0 +1,290 @@
+{
+ "name": "2025 MultiGP International Open - World Cup 2 track (NM_Grower)",
+ "series": "MultiGP 2025",
+ "organiser": "MultiGP",
+ "year": 2025,
+ "class": "5inch",
+ "source_urls": [
+  "https://www.multigp.com/io25/tracks/wc2/",
+  "https://www.multigp.com/wp-content/uploads/2025/05/IO25-WC_Grower_Line.webp"
+ ],
+ "year_evidence": "IO 2025 track page 'World Cup 2' (designer NM_Grower): qualifying 11-13 June 2025 for the '2025 MultiGP World Cup'; render uploaded 2025/05 as IO25-WC_Grower_Line.",
+ "units": "ft",
+ "field_size": [
+  114.3,
+  112.2
+ ],
+ "laps": 3,
+ "frame": "Origin = bottom-left corner of the white track-boundary rectangle drawn in the render (image px given in each element's notes); +x along the bottom boundary to the image right, +y toward the image top; the boundary is 114.3 x 112.2 ft at the assumed scale. Pixel -> ground by a homography from the 4 boundary corners (perspective of the render removed), then scaled from gate widths. Compass orientation of the real field not published.",
+ "elements": [
+  {
+   "n": null,
+   "type": "launch",
+   "label": "start pads",
+   "x": 29.7,
+   "y": 4.1,
+   "heading_deg": 0,
+   "size": null,
+   "height": null,
+   "notes": "launch run east, left round the flag at px 1172,835, then west to the start gate (px 790,905)"
+  },
+  {
+   "n": 1,
+   "type": "start",
+   "label": "start/finish gate (edge-on)",
+   "x": 49.8,
+   "y": 19.2,
+   "heading_deg": 180,
+   "size": "7x6 (assumed MultiGP standard)",
+   "height": null,
+   "notes": "timing gate inferred (launch run and lap end both pass it heading west) (px 958,770)"
+  },
+  {
+   "n": 2,
+   "type": "gate",
+   "label": "gate W (first pass)",
+   "x": 25.6,
+   "y": 42.2,
+   "heading_deg": 90,
+   "size": "7x6 (assumed MultiGP standard)",
+   "height": null,
+   "notes": "(px 766,579)"
+  },
+  {
+   "n": 3,
+   "type": "gate",
+   "label": "gate NW-right (E of the blue banner square)",
+   "x": 39.0,
+   "y": 79.5,
+   "heading_deg": 90,
+   "size": "7x6 (assumed MultiGP standard)",
+   "height": null,
+   "notes": "top bar px 847-888,277, feet px ~857,296 / 892,296 (plane E-W). The line from the W gate climbs NNE and crosses it at px ~870 heading N (guide dots too), then turns W over its north side to the blue banner square. Was missing"
+  },
+  {
+   "n": 4,
+   "type": "dive",
+   "label": "blue banner square gate, tilted/raised (NW)",
+   "x": 27.6,
+   "y": 81.8,
+   "heading_deg": 225,
+   "size": "banner square gate",
+   "height": null,
+   "notes": "seen as a square from above; line arrives from the NE and leaves SW (px 790,280)"
+  },
+  {
+   "n": 5,
+   "type": "tower",
+   "label": "two raised gates side by side on legs (far NW)",
+   "x": 13.3,
+   "y": 85.4,
+   "heading_deg": 180,
+   "size": "7x6 (assumed MultiGP standard)",
+   "height": null,
+   "notes": "structure spans px 630-740; which opening is flown is unknown (px 685,255)"
+  },
+  {
+   "n": 6,
+   "type": "gate",
+   "label": "small gate W-centre",
+   "x": 22.6,
+   "y": 64.7,
+   "heading_deg": 90,
+   "size": "7x6 (assumed MultiGP standard)",
+   "height": null,
+   "notes": "hairpin back south right after it (px 748,405)"
+  },
+  {
+   "n": 7,
+   "type": "gate",
+   "label": "gate W (second pass)",
+   "x": 25.6,
+   "y": 42.2,
+   "heading_deg": 270,
+   "size": "7x6 (assumed MultiGP standard)",
+   "height": null,
+   "notes": "(px 766,579)"
+  },
+  {
+   "n": 8,
+   "type": "tower",
+   "label": "raised gate on a frame (centre-left)",
+   "x": 53.6,
+   "y": 59.2,
+   "heading_deg": 45,
+   "size": "7x6 (assumed MultiGP standard)",
+   "height": null,
+   "notes": "height unknown (px 985,445)"
+  },
+  {
+   "n": 9,
+   "type": "gate",
+   "label": "edge-on gate centre-north, 1st pass (flown E)",
+   "x": 64.1,
+   "y": 73.3,
+   "heading_deg": 0,
+   "size": "7x6 (assumed MultiGP standard)",
+   "height": null,
+   "notes": "edge-on frame px 1065,300-380 (plane N-S); a dark flag stands on its south upright. 1st pass: the inner loop runs E along px y ~330 through it, then S round the side2. Was a single W pass placed here"
+  },
+  {
+   "n": 10,
+   "type": "side2",
+   "label": "2 gates side by side (centre)",
+   "x": 69.6,
+   "y": 57.8,
+   "heading_deg": 90,
+   "size": "7x6 (assumed MultiGP standard)",
+   "height": null,
+   "notes": "reached after a clockwise spiral; left opening assumed (px 1108,455)",
+   "opening": 0
+  },
+  {
+   "n": 11,
+   "type": "flag",
+   "label": "black flag E-centre (south)",
+   "x": 80.7,
+   "y": 50.0,
+   "heading_deg": null,
+   "size": null,
+   "height": null,
+   "notes": "outer loop runs north on its east side (px 1197,515)",
+   "pass": "left"
+  },
+  {
+   "n": 12,
+   "type": "flag",
+   "label": "black flag E-centre (north)",
+   "x": 80.9,
+   "y": 68.8,
+   "heading_deg": null,
+   "size": null,
+   "height": null,
+   "notes": "(px 1190,372)",
+   "pass": "left"
+  },
+  {
+   "n": 13,
+   "type": "gate",
+   "label": "edge-on gate centre-north, 2nd pass (flown W)",
+   "x": 64.1,
+   "y": 73.3,
+   "heading_deg": 180,
+   "size": "7x6 (assumed MultiGP standard)",
+   "height": null,
+   "notes": "2nd pass: after the counter-clockwise outer loop (N on the east side past the two black flags) the line runs NW along the top diagonal through it at px y ~323 heading W, then N to the top gate"
+  },
+  {
+   "n": 14,
+   "type": "flag",
+   "label": "flag on the south upright of the centre-north gate (gate + flag)",
+   "x": 64.1,
+   "y": 69.8,
+   "heading_deg": null,
+   "size": null,
+   "height": null,
+   "notes": "dark blade px 1068-1088,335-380 leaning out NE from the gate's south end (base px ~1070,378) = MultiGP gate + flag; on the drone's left on the W-bound pass (and right on the E-bound one). Was missing",
+   "pass": "left"
+  },
+  {
+   "n": 15,
+   "type": "gate",
+   "label": "top edge-on gate (N)",
+   "x": 77.3,
+   "y": 109.6,
+   "heading_deg": 0,
+   "size": "7x6 (assumed MultiGP standard)",
+   "height": null,
+   "notes": "(px 1148,90)"
+  },
+  {
+   "n": 16,
+   "type": "flag",
+   "label": "flag NE",
+   "x": 102.3,
+   "y": 93.4,
+   "heading_deg": null,
+   "size": null,
+   "height": null,
+   "notes": "(px 1335,197)",
+   "pass": "right"
+  },
+  {
+   "n": 17,
+   "type": "gate",
+   "label": "raised square frame / cube (E), flown SSE",
+   "x": 104.1,
+   "y": 75.1,
+   "heading_deg": 290,
+   "size": null,
+   "height": null,
+   "notes": "frame px 1320-1405,290-365 (box of gates). The line loops counter-clockwise round its west side and leaves it heading SSE to the E gate; flown-through direction approximate. Type other -> gate (other is not built)"
+  },
+  {
+   "n": 18,
+   "type": "gate",
+   "label": "gate E edge (L-shape in render)",
+   "x": 108.0,
+   "y": 58.2,
+   "heading_deg": 270,
+   "size": "7x6 (assumed MultiGP standard)",
+   "height": null,
+   "notes": "(px 1402,450)"
+  },
+  {
+   "n": 19,
+   "type": "gate",
+   "label": "gate SE",
+   "x": 101.5,
+   "y": 40.4,
+   "heading_deg": 180,
+   "size": "7x6 (assumed MultiGP standard)",
+   "height": null,
+   "notes": "after a loop at px 1270-1340,500-575 (px 1365,590)"
+  },
+  {
+   "n": null,
+   "type": "flag",
+   "label": "launch-run flag",
+   "x": 75.5,
+   "y": 11.6,
+   "heading_deg": null,
+   "size": null,
+   "height": null,
+   "notes": "launch run only (n null): black blade px 1168-1190,822-845, base px ~1172,822; its long shadow reaches px 1205,740 (that shadow is the \"thin object\" noted at px 1185,765)",
+   "pass": "left"
+  }
+ ],
+ "how_positions_were_obtained": "Measured on the official VelociDrone top-down render (racing line + guide dots) published by MultiGP: element ground positions read off zoomed crops (gate leg feet / shadow bases where visible, else the top bar), rectified with a homography from the boundary rectangle corners, aspect ratio taken from the render (camera assumed near-vertical). SCALE ASSUMED: no dimension is printed; the plain grey gates are taken as the MultiGP standard 7 ft wide gate (7x6 ft opening) and the blue banner hurdle as 10 ft. scale from 4 gate/hurdle widths: W estimates [116.9, 121.9, 109.8, 111.7] ft (median 114.3); aspect H/W=0.982",
+ "confidence": "low: scale assumed (7 ft gates), positions +/-3 ft, flight order low-medium in the centre (overlapping loops)",
+ "gaps": [
+  "No dimensions or gate numbers published; scale assumed from 7 ft gate width.",
+  "Timing gate inferred.",
+  "Centre: the centre-north gate is crossed twice (E on the inner loop, W on the outer diagonal); the side2 passes (small loop at px 1085-1105) and the tower direction remain a best reading.",
+  "Cube (E): flown-through direction approximate.",
+  "Red dotted line px 870,540 -> 970,635 not explained, not built; the one from the pads is the launch run."
+ ],
+ "laps_evidence": "LiveFPV results linked from multigp.com/io25/results/: '2025 Io Lipo Fires Bracket Racing' (worldcup2.livefpv.com event 472333, raced on World Cup 2) - every Main Events race 'Length: 3 Laps' (e.g. M1 Race #13 winner 3/1:13.136), although the track page says 'Best to 2 Laps (unless track leader determines otherwise)'. World Cup qualifying = fastest 2 consecutive laps in 2:00.",
+ "audit": {
+  "date": "2026-12-16",
+  "checked_against": [
+   "IO25-WC_Grower_Line.png (enhanced yellow-line crops, work/audit_B/yline.py)",
+   "https://www.multigp.com/io25/tracks/wc2/ (page text)",
+   "https://worldcup2.livefpv.com/results/?p=view_event&id=472333 (race lengths)"
+  ],
+  "changes": [
+   "Added the gate E of the blue banner square (flown N) that was missing.",
+   "Centre-north edge-on gate: flown twice - E on the inner loop (new 1st pass, before the side2) and W on the outer diagonal after the black flags; added the flag on its south upright (gate + flag).",
+   "Cube (E) type other -> gate (heading 290); other is not built.",
+   "The 'thin object at px 1185,765' is the launch flag's shadow - gap removed.",
+   "laps null -> 3 (LiveFPV Lipo Fires bracket)."
+  ],
+  "remaining_doubts": [
+   "side2 openings / passes",
+   "tower direction",
+   "cube pass",
+   "laps 3 (results) vs 2 (page)",
+   "scale +-15 %"
+  ]
+ }
+}

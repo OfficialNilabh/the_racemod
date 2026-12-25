@@ -1,0 +1,5 @@
+editor open: true paused: true
+after Esc 1 (cancels the gate in hand): editor=true drag_empty=true paused=true
+after Esc 2 (leaves the editor): editor=false page=true paused=true menu=true
+after Esc 3 (closes the pause menu): paused=false page=false
+DONE

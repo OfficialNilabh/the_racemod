@@ -1,0 +1,19 @@
+{
+ "from": "owner, line review 2026-12-17",
+ "said": "simple pass through first gate. then a split s on the second gate 3-4 is a helix or a loop (starts under the 3rd gate then over the middle into the 4th gate on the same side as the 3rd. 5th gate top gate then around the 6th gates flag (from the left 180) into the 6th gate then out the left side and over the hurdle going into the next gate then a 180 from the left into the center flag then to the right gate going in the bottom of the 5th gate into the first",
+ "route": [
+  {"n": 1},
+  {"n": 2, "flip": true, "split_s": true},
+  {"n": 4, "loop_over": true},
+  {"n": 5, "split_s": true},
+  {"n": 18, "flip": false},
+  {"n": 8, "mark": "right"},
+  {"n": 7},
+  {"n": 10},
+  {"n": 12},
+  {"n": 13},
+  {"n": 14, "mark": "right"},
+  {"n": 15},
+  {"n": 6, "flip": true}
+ ]
+}

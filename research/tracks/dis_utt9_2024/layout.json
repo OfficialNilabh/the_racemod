@@ -1,0 +1,152 @@
+{
+ "name": "Drones in School Universal Time Trial Track 9 (2024-25 season track 2, November/December 2024)",
+ "series": "Drones in School 2024",
+ "organiser": "Drones in School (MultiGP STEM Alliance)",
+ "year": 2024,
+ "class": "whoop",
+ "source_urls": [
+  "https://www.dronesinschool.com/virtual",
+  "https://irp.cdn-website.com/e4c557cb/files/uploaded/UTT-Track-9.pdf"
+ ],
+ "year_evidence": "PDF title 'Drones in School UTT1_112724-JDD HiRes', created 2024-11-27, modified 2024-12-02; render captioned 'Universal Time Track 9'.",
+ "units": "ft",
+ "field_size": [
+  17,
+  27
+ ],
+ "laps": 3,
+ "frame": "Origin = point where the left lane line meets the free-throw line. +x = to the right along the free-throw line (the right column at x = 11.5 is near the right lane line), +y = towards half court.",
+ "elements": [
+  {
+   "n": null,
+   "type": "launch",
+   "label": "START pad (in the START/FINISH gate)",
+   "x": 13.25,
+   "y": -0.5,
+   "heading_deg": 90,
+   "size": null,
+   "height": null,
+   "notes": ""
+  },
+  {
+   "n": 1,
+   "type": "start",
+   "label": "START/FINISH gate on the free-throw line",
+   "x": 13.25,
+   "y": 0,
+   "heading_deg": 90,
+   "size": "36in wide x 30in high opening (MultiGP STEM Alliance gate)",
+   "height": null,
+   "notes": "its left foot on the right column"
+  },
+  {
+   "n": 2,
+   "type": "flag",
+   "label": "top-right flag, 13' above the free-throw line",
+   "x": 11.5,
+   "y": 13,
+   "heading_deg": null,
+   "size": null,
+   "height": null,
+   "notes": "turn left round it",
+   "pass": "left"
+  },
+  {
+   "n": 3,
+   "type": "double",
+   "label": "double-stack gate on the left column (turned 90 deg), lower opening",
+   "x": 0,
+   "y": 14.75,
+   "heading_deg": 180,
+   "size": "2 x 36in wide x 30in high opening (MultiGP STEM Alliance gate), one gate standing on top of the other",
+   "height": null,
+   "notes": "flown west (heading 180) through the lower opening; 13' arrow ends at its south upright, centre 1.75 ft further",
+   "level": 1
+  },
+  {
+   "n": 4,
+   "type": "double",
+   "label": "double-stack gate, upper opening (corkscrew)",
+   "x": 0,
+   "y": 14.75,
+   "heading_deg": 180,
+   "size": "2 x 36in wide x 30in high opening (MultiGP STEM Alliance gate), one gate standing on top of the other",
+   "height": null,
+   "notes": "loop round the stack's west side and back in front, through the upper opening west again (render close-up)",
+   "level": 2
+  },
+  {
+   "n": 5,
+   "type": "flag",
+   "label": "flag on top of the left gate's west upright (gate + flag)",
+   "x": -3.35,
+   "y": 0.0,
+   "heading_deg": null,
+   "size": null,
+   "height": null,
+   "notes": "drawn standing on the left gate icon's west upright; render: the line (still high after the stack) passes over the gate near this corner heading south, circles the flag CLOCKWISE (south, west, north round the outside of the upright, east behind it) and then flies the gate south. \"right\" keeps the turn going the way the gate is flown",
+   "pass": "right",
+   "orbit": true
+  },
+  {
+   "n": 6,
+   "type": "gate",
+   "label": "left gate on the free-throw line (right foot on the left lane line)",
+   "x": -1.75,
+   "y": 0,
+   "heading_deg": 270,
+   "size": "36in wide x 30in high opening (MultiGP STEM Alliance gate)",
+   "height": null,
+   "notes": ""
+  },
+  {
+   "n": 7,
+   "type": "gate",
+   "label": "bottom-left gate (turned 90 deg), 9'9\" below the free-throw line",
+   "x": 0,
+   "y": -11.5,
+   "heading_deg": 0,
+   "size": "36in wide x 30in high opening (MultiGP STEM Alliance gate)",
+   "height": null,
+   "notes": "9'9\" arrow ends at its upper foot; centre 1.75 ft further"
+  },
+  {
+   "n": 8,
+   "type": "flag",
+   "label": "bottom-right flag, 11'6\" right of the bottom-left gate",
+   "x": 11.5,
+   "y": -9.75,
+   "heading_deg": null,
+   "size": null,
+   "height": null,
+   "notes": "passed on its outer side going back up",
+   "pass": "left"
+  }
+ ],
+ "how_positions_were_obtained": "published distances (13' x 2, 11'6\" x 2, 9'9\" x 2) on the 'Course Setup' page; order/directions from the 3D render (clear arrows), floor homography through 7 elements (residuals up to 3 ft).",
+ "confidence": "medium (positions); order medium",
+ "gaps": [
+  "Gates measured to their feet; centres assumed 1.75 ft from the measured foot.",
+  "Timed run = three laps.",
+  "The flag on the left gate is mounted on the gate's west upright; the real line passes OVER the gate once before circling it (not a pass, the drone is above the top bar).",
+  "Sheet convention used throughout: every gate / flag icon is a front view laid flat on the floor plan; the gate stands on the line of its feet (that is where the dimension arrows end), and a flag icon drawn continuing from the end of a gate icon's top bar stands on top of that gate's upright (MultiGP 'gate + flag')."
+ ],
+ "laps_evidence": "3: the sheet's own 'Rules, Procedures & Regulations' page (diagram_p2.png / PDF page 2), Timing: 'Pilot times are measured by the completion of three laps.' (timed run from a red or blue starting pad to the finish gate)",
+ "audit": {
+  "date": "2026-12-16",
+  "checked_against": [
+   "diagram_p3.png (Course Setup)",
+   "diagram_p4.png (Full Court View)",
+   "diagram_p2.png (rules)"
+  ],
+  "changes": [
+   "Flag at the left gate (racing-line report: route #3): pass left -> RIGHT. Its loop is clockwise in the render; \"left\" made the line turn back north through the gate against its southward heading.",
+   "That flag moved from (-3.5, 1) onto the gate's west upright (-3.35, 0): it is a gate + flag obstacle (icon stands on the gate icon's upright).",
+   "Double stack split into its two passes (level 1, level 2, both heading 180).",
+   "Renumbered n 1..8; laps_evidence added."
+  ],
+  "remaining_doubts": [
+   "Flag at the bottom-right: x on the right column, y = -9.75 at the icon end the arrow touches (+-0.6 ft)."
+  ]
+ }
+}

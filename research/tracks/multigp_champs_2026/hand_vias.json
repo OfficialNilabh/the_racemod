@@ -1,0 +1,53 @@
+{
+ "source": "Main-Sections.png: wide clockwise loop west of gate 27",
+ "vias": [
+  {
+   "after_n": 26,
+   "sheet": [
+    114.0,
+    60.0
+   ],
+   "y": 1.2
+  },
+  {
+   "after_n": 26,
+   "sheet": [
+    91.0,
+    34.0
+   ],
+   "y": 1.2
+  },
+  {
+   "after_n": 26,
+   "sheet": [
+    70.0,
+    31.0
+   ],
+   "y": 1.2
+  },
+  {
+   "after_n": 26,
+   "sheet": [
+    47.0,
+    34.0
+   ],
+   "y": 1.2
+  },
+  {
+   "after_n": 26,
+   "sheet": [
+    45.0,
+    40.0
+   ],
+   "y": 1.2
+  },
+  {
+   "after_n": 26,
+   "sheet": [
+    58.0,
+    42.0
+   ],
+   "y": 1.1
+  }
+ ]
+}

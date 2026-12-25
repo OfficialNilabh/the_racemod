@@ -1,0 +1,254 @@
+{
+ "name": "2024 MultiGP International Open - WREKD All Skills track (AyyyKayyy)",
+ "series": "MultiGP 2024",
+ "organiser": "MultiGP",
+ "year": 2024,
+ "class": "5inch",
+ "source_urls": [
+  "https://www.multigp.com/international-open-2024/tracks/all-skills/",
+  "https://www.multigp.com/wp-content/uploads/2024/05/2024_WREKD_All_Skills.png"
+ ],
+ "year_evidence": "Page 'All Skills Track' under /international-open-2024/tracks/: 'awarded the WREKD All Skills Track at the 2024 MultGP International Open presented by TBS. Anthony AyyyKayyy Knight brings you this years track'; schedule WED JUNE 12 - SAT JUNE 15 (2024 dates); image uploaded 2024/05.",
+ "units": "ft",
+ "field_size": [
+  247,
+  104
+ ],
+ "laps": 3,
+ "frame": "Origin = bottom-left inner corner of the black fence banners in 2024_WREKD_All_Skills.png (image px 338,833), +x = image right (along the long side), +y = image up. Homography from the fence corners (328,200),(1888,148),(1895,830),(338,833) px to a 247 x 104 ft rectangle. SCALE IS ASSUMED (see how_positions_were_obtained).",
+ "elements": [
+  {
+   "n": null,
+   "type": "launch",
+   "label": "launch pads (6)",
+   "x": 6.5,
+   "y": 9.0,
+   "heading_deg": 0,
+   "size": null,
+   "height": null,
+   "notes": "launch line runs E along the bottom fence [image px 375,778]"
+  },
+  {
+   "n": 1,
+   "type": "start",
+   "label": "start/finish gate (bottom)",
+   "x": 136.0,
+   "y": 9.7,
+   "heading_deg": 0,
+   "size": "7x6 (assumed MultiGP standard)",
+   "height": null,
+   "notes": "leg spacing 42 px; plane N-S [image px 1166,770]"
+  },
+  {
+   "n": 2,
+   "type": "flag",
+   "label": "flag A (bottom-right)",
+   "x": 218.5,
+   "y": 19.3,
+   "heading_deg": null,
+   "size": null,
+   "height": null,
+   "notes": "line swings N here [image px 1702,705]",
+   "pass": "left"
+  },
+  {
+   "n": 3,
+   "type": "flag",
+   "label": "tall feather flag on the right side (seen edge-on)",
+   "x": 213.7,
+   "y": 49.0,
+   "heading_deg": null,
+   "size": null,
+   "height": null,
+   "notes": "base px 1668,513; seen edge-on from the camera as a thin dashed line leaning out to px 1855,508, its wide shadow lies at px 1610-1660,515-600 (same shape as flag B's). The northbound line bends round it on its west side. Missing before. stand-alone",
+   "pass": "right"
+  },
+  {
+   "n": 4,
+   "type": "flag",
+   "label": "flag B (right, orbited)",
+   "x": 213.9,
+   "y": 76.5,
+   "heading_deg": null,
+   "size": null,
+   "height": null,
+   "notes": "line comes N on its E side and makes a counter-clockwise orbit over it before heading W [image px 1667,334] [recheck 2026-12-19: render: full loop round this flag]",
+   "pass": "left",
+   "orbit": true
+  },
+  {
+   "n": 5,
+   "type": "double",
+   "label": "tall double gate (top centre), first pass",
+   "x": 161.5,
+   "y": 98.5,
+   "heading_deg": 178,
+   "size": "7x6 x2 stacked (assumed)",
+   "height": null,
+   "notes": "feet px 1322,180-225 (plane north-south; the stack leans out to px 1393,105-170 by perspective); flown W along the top arc"
+  },
+  {
+   "n": 6,
+   "type": "dive",
+   "label": "tilted / dive gate (top centre-left), first pass",
+   "x": 124.7,
+   "y": 84.2,
+   "heading_deg": 269,
+   "size": "7x6 (assumed)",
+   "height": null,
+   "notes": "line runs S along it on the W side of an oval; seen as a long tilted slab [image px 1088,300]"
+  },
+  {
+   "n": 7,
+   "type": "double",
+   "label": "tall double gate, second pass",
+   "x": 161.5,
+   "y": 98.5,
+   "heading_deg": 15,
+   "size": "7x6 x2 stacked (assumed)",
+   "height": null,
+   "notes": "after the teardrop the NE diagonal runs into the arc over the top of the structure and crosses its plane heading about ENE (px 1320-1340,175-185); which level each pass uses is not readable"
+  },
+  {
+   "n": 8,
+   "type": "gate",
+   "label": "lower single gate just south of the double (with tight loop)",
+   "x": 161.8,
+   "y": 85.8,
+   "heading_deg": 180,
+   "size": "7x6 (assumed)",
+   "height": null,
+   "notes": "feet px 1325,262-305, plane north-south (top banner px 1352,237-292); the circle round the double comes back west through it, then a small loop north and the line heads south. Was placed at px 1328,392 where there is no object"
+  },
+  {
+   "n": 9,
+   "type": "gate",
+   "label": "gate G (centre-right)",
+   "x": 162.1,
+   "y": 47.2,
+   "heading_deg": 180,
+   "size": "7x6 (assumed)",
+   "height": null,
+   "notes": "feet px 1330,505-555, plane north-south (top banner px 1355,500-560); the line crosses it heading W at px 1340,543"
+  },
+  {
+   "n": 10,
+   "type": "dive",
+   "label": "tilted / dive gate, second pass",
+   "x": 120.4,
+   "y": 74.5,
+   "heading_deg": 139,
+   "size": "7x6 (assumed)",
+   "height": null,
+   "notes": "long NW diagonal passes its foot [image px 1062,362]"
+  },
+  {
+   "n": 11,
+   "type": "flag",
+   "label": "flag C (top centre)",
+   "x": 82.7,
+   "y": 92.5,
+   "heading_deg": null,
+   "size": null,
+   "height": null,
+   "notes": "line crests over it and turns SW [image px 826,255]",
+   "pass": "left"
+  },
+  {
+   "n": 13,
+   "type": "gate",
+   "label": "gate at the west end of a wide banner structure (left)",
+   "x": 16.7,
+   "y": 67.5,
+   "heading_deg": 150,
+   "size": "7x6 gate + long banner (~27 ft footprint)",
+   "height": null,
+   "notes": "the structure is a gate (grey legs, px 351-402,390-405 leaning out to the upper left) joined to a long dark banner reaching px 525; with the lean removed its ground footprint runs about px 405-580 at y 415-425 (plane E-W). The line comes west along it and turns NW across its west end at about px 400,400. Was placed at px 470,448 (open grass beside the red checkpoint dots). Type/direction uncertain."
+  },
+  {
+   "n": 14,
+   "type": "gate",
+   "label": "top-left gate (after a corner loop)",
+   "x": 15.4,
+   "y": 89.7,
+   "heading_deg": 269,
+   "size": "7x6 (assumed)",
+   "height": null,
+   "notes": "feet px 400,286 and 440,286 (plane E-W), top bar leans out to px 345-390,262; the line loops N-E-S in the corner and comes S through it"
+  },
+  {
+   "n": 12,
+   "type": "flag",
+   "label": "flag L (white feather flag at the east end of the wide gate+banner structure)",
+   "x": 24.4,
+   "y": 73.1,
+   "heading_deg": null,
+   "size": null,
+   "height": null,
+   "notes": "white blade px 395-480,338-385 leaning out up-left; pole base = the end nearest the image centre, px ~475,385. The westbound line runs about 35 px (5-6 ft) south of the base along px y~420 and bends right (NW) round it into the wide gate n13: a clockwise turn, flag inside = right. The later southbound run down px x~410 only passes it 70 px (11 ft) to the east - no turn there. Was n14 'left' (placed on the S run).",
+   "pass": "right"
+  },
+  {
+   "n": 15,
+   "type": "gate",
+   "label": "bottom-left gate (flat bar, plane E-W)",
+   "x": 53.9,
+   "y": 37.6,
+   "heading_deg": 59,
+   "size": "bar about 22 ft long as drawn (possibly side-by-side gates)",
+   "height": null,
+   "notes": "flown NE [image px 655,600]"
+  },
+  {
+   "n": 16,
+   "type": "gate",
+   "label": "bottom-centre gate (flat bar, plane E-W)",
+   "x": 85.9,
+   "y": 37.2,
+   "heading_deg": 269,
+   "size": "bar about 22 ft long as drawn",
+   "height": null,
+   "notes": "flown S, then a loop; white guide dots then return SE to the start gate [image px 850,600]"
+  }
+ ],
+ "how_positions_were_obtained": "Measured on the official VelociDrone render (slightly oblique, no dimensions or numbers printed). Ground points = foot of each object (the end nearest the image centre; tall objects lean outward). SCALE ASSUMPTION: standard MultiGP 7 ft gate (2024 GQ sheets: 2.1 m gates) = leg spacing about 44 px (start gate 42 px, gate G 45 px) -> 6.3 px/ft, giving a fenced area of about 247 x 104 ft; this agrees with the page text 'slightly larger than a GQ' (2024 GQ about 172 x 86 ft). Scale uncertainty about +/-15 percent. Flight order traced along the yellow racing line with a pixel tracer (yellow line = one lap from the launch pads) and checked against the white guide dots.",
+ "confidence": "low-medium: scale assumed (+/-15 percent), positions +/-3 ft; order of the main loop medium; the top-centre double / dive-gate section and the end loop low",
+ "gaps": [
+  "No printed scale or numbering.",
+  "Top-centre section: the line goes W through the tall double gate, round an oval whose W side runs along the tilted (dive) gate, back NE through the double structure, clockwise round its top and down past the lower single gate with a tight loop; which level of the double is used on each pass and whether the lower single gate is flown are not readable.",
+  "The tilted gate at (1088,300) px is read as passed twice (S on the oval, then NW on the long diagonal under/through it) - uncertain.",
+  "Final section: yellow line ends in a loop at the bottom-centre gate; white guide dots continue SE to the start gate.",
+  "Red dotted bars are VelociDrone checkpoints (no object), not transcribed. Flag sides from turn direction.",
+  "The yellow line is drawn at flight height and this camera is only ~84 ft above the field, so the line appears up to ~40 px (6 ft) radially outward of its ground track; flag sides were taken from the turn direction (inside of the bend).",
+  "Wide object at px 350-525,390-405 (n11) is read as a wide gate flown west, but the line runs nearly parallel to it; may be a hurdle or a lying banner."
+ ],
+ "laps_evidence": "LiveFPV timing (intermediatetrack.livefpv.com = 'Intermediate Track at IO', linked from multigp.com/international-open-2024/results/): Hammers Group Race (438234), Lipo Fires Group Race2 (438235) and Burnt Motors Finals (438236) Main Events all 'Length: 3 Laps' (e.g. winner 3/1:06.930); All Skills Fly (438233) was 2:00 timed practice. The track page said '2 Lap Race'.",
+ "audit": {
+  "date": "2026-12-16",
+  "checked_against": [
+   "2024_WREKD_All_Skills.png (zoomed crops + yellow-line mask)",
+   "https://www.multigp.com/international-open-2024/tracks/all-skills/ (page text)",
+   "https://intermediatetrack.livefpv.com/results/?p=view_event&id=438234",
+   "https://intermediatetrack.livefpv.com/results/?p=view_event&id=438235",
+   "https://intermediatetrack.livefpv.com/results/?p=view_event&id=438236",
+   "2024_WREKD_All_Skills.png (yellow-line crop px 300-800 x 180-520, work/audit_B/fu/as24_left.png)"
+  ],
+  "changes": [
+   "Gate 7 moved from px 1328,392 (empty grass) to the real lower gate at px 1325,283: (162.1,68.8) -> (161.8,85.8) ft, heading 269 -> 180 (its frame plane is north-south).",
+   "n12 (wide gate) moved from open grass px 470,448 to the west end of the wide gate+banner structure (ground ~px 430,420), heading 179 -> 150; n13 centred between its feet (x 12.0 -> 15.4).",
+   "Gate G (n9 now) heading 159 -> 180 (frame plane north-south, line crosses it heading W).",
+   "Double gate position from its feet (163.5,96.9) -> (161.5,98.5); second pass heading 44 -> 15 (crossing on the arc over its top).",
+   "Added the tall feather flag on the right side (edge-on, base px 1668,513) as n3, pass right; later n shifted by 1.",
+   "laps null -> 2 (group race format).",
+   "follow-up 2026-12-17: laps 2 -> 3 from the LiveFPV mains (timing overrides the page).",
+   "follow-up 2026-12-17: Flag L moved in the order from after the top-left gate (old n14, left) to before the wide gate (n12 now, right): the line turns right round it on the westbound leg; the southbound run only passes it 11 ft away without turning. Old n12/n13 -> n13/n14."
+  ],
+  "remaining_doubts": [
+   "levels of the two double-gate passes",
+   "whether the dive structure is really passed twice (n6/n10)",
+   "n12 wide object type and direction",
+   "scale +-15 % (7 ft gate = 44 px leg spacing)"
+  ],
+  "follow_up_date": "2026-12-17"
+ }
+}

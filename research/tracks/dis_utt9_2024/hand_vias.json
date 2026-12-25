@@ -1,0 +1,96 @@
+{
+ "source": "render crops c21/c22: corkscrew round the stack's north end; over gate 6 going south, clockwise round the flag, then gate 6 (recheck 2026-12-19)",
+ "vias": [
+  {
+   "after_n": 3,
+   "sheet": [
+    -2.5,
+    15.5
+   ],
+   "y": 1.59
+  },
+  {
+   "after_n": 3,
+   "sheet": [
+    -2.5,
+    18.0
+   ],
+   "y": 1.58
+  },
+  {
+   "after_n": 3,
+   "sheet": [
+    0.0,
+    19.0
+   ],
+   "y": 1.58
+  },
+  {
+   "after_n": 3,
+   "sheet": [
+    2.5,
+    17.5
+   ],
+   "y": 0.58
+  },
+  {
+   "after_n": 3,
+   "sheet": [
+    2.5,
+    15.3
+   ],
+   "y": 0.59
+  },
+  {
+   "after_n": 4,
+   "sheet": [
+    -1.75,
+    4.0
+   ],
+   "y": 1.55
+  },
+  {
+   "after_n": 4,
+   "sheet": [
+    -1.75,
+    -2.5
+   ],
+   "y": 1.5
+  },
+  {
+   "after_n": 4,
+   "sheet": [
+    -3.6,
+    -3.4
+   ],
+   "y": 0.8
+  },
+  {
+   "after_n": 5,
+   "sheet": [
+    -6.3,
+    -1.0
+   ],
+   "y": 0.7
+  },
+  {
+   "after_n": 5,
+   "sheet": [
+    -5.6,
+    2.6
+   ],
+   "y": 0.7
+  },
+  {
+   "after_n": 5,
+   "sheet": [
+    -2.6,
+    3.6
+   ],
+   "y": 0.6
+  }
+ ],
+ "arc_off_n": [
+  5
+ ]
+}

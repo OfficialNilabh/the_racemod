@@ -1,0 +1,398 @@
+{
+ "name": "2023 MultiGP Championship track (SFPV, No Quarter Ranch)",
+ "series": "MultiGP 2023",
+ "organiser": "MultiGP",
+ "year": 2023,
+ "class": "5inch",
+ "source_urls": [
+  "https://www.multigp.com/multigp-championship-2024/track/",
+  "https://www.multigp.com/wp-content/uploads/2023/10/Overhead-shot-map-2.jpg",
+  "https://www.multigp.com/wp-content/uploads/2023/10/Overhead.jpg",
+  "https://www.multigp.com/wp-content/uploads/2023/10/Overhead-shot-map.jpg",
+  "https://www.multigp.com/wp-content/uploads/2023/10/Track.jpg"
+ ],
+ "year_evidence": "Page titled '2023 MULTIGP CHAMPIONSHIP TRACK': 'The 2023 MultiGP Championship track was created by Colby SFPV Curtola ... at the No Quarter Ranch ... the MultiGP Tunnel, and 2 triple gates all illuminated by LED lights'; images uploaded 2023/10.",
+ "units": "ft",
+ "field_size": [
+  197,
+  179
+ ],
+ "laps": 3,
+ "frame": "Top-down VelociDrone render Overhead-shot-map-2.jpg (1158x994). Origin = bottom-left corner of the 'SECTION 1' box (image px 66,965); +x = image right, +y = image up (right-handed top view). x = (px-66)/5.21, y = (965-py)/5.21 ft.",
+ "elements": [
+  {
+   "n": null,
+   "type": "launch",
+   "label": "START pads",
+   "x": 69.5,
+   "y": 7.7,
+   "heading_deg": 135,
+   "size": null,
+   "height": null,
+   "notes": "7 coloured pads drawn at START; image px (428, 925)"
+  },
+  {
+   "n": 1,
+   "type": "gate",
+   "label": "gate 1",
+   "x": 31.1,
+   "y": 31.5,
+   "heading_deg": 180,
+   "size": "7x6 ft MultiGP gate (scale reference)",
+   "height": null,
+   "notes": "flown west after the launch run; image px (228, 801)"
+  },
+  {
+   "n": 2,
+   "type": "gate",
+   "label": "gate 2 (= gate 5, first pass)",
+   "x": 61.8,
+   "y": 51.4,
+   "heading_deg": 0,
+   "size": "7x6 ft MultiGP gate (scale reference)",
+   "height": null,
+   "notes": "same gate as 5; image px (388, 697)"
+  },
+  {
+   "n": 3,
+   "type": "gate",
+   "label": "gate 3 (= gate 30, first pass)",
+   "x": 91.9,
+   "y": 42.6,
+   "heading_deg": 0,
+   "size": "7x6 ft MultiGP gate (scale reference)",
+   "height": null,
+   "notes": "grey gate; same gate as 30; image px (545, 743)"
+  },
+  {
+   "n": 4,
+   "type": "other",
+   "label": "MultiGP Tunnel",
+   "x": 76.2,
+   "y": 69.1,
+   "heading_deg": 180,
+   "size": "tunnel about 27 x 7 ft (140 x 36 px)",
+   "height": null,
+   "notes": "page: \"the MultiGP Tunnel\"; flown through lengthwise, westward; image px (463, 605)"
+  },
+  {
+   "n": 5,
+   "type": "gate",
+   "label": "gate 5 (= gate 2, second pass)",
+   "x": 61.8,
+   "y": 51.4,
+   "heading_deg": 0,
+   "size": "7x6 ft MultiGP gate (scale reference)",
+   "height": null,
+   "notes": "second pass, eastward again after the tunnel loop; image px (388, 697)"
+  },
+  {
+   "n": 6,
+   "type": "gate",
+   "label": "gate 6",
+   "x": 62.4,
+   "y": 100.6,
+   "heading_deg": 180,
+   "size": "7x6 ft MultiGP gate (scale reference)",
+   "height": null,
+   "notes": "counter-clockwise loop 6 -> 7; image px (391, 441)"
+  },
+  {
+   "n": 7,
+   "type": "gate",
+   "label": "gate 7",
+   "x": 63.3,
+   "y": 85.4,
+   "heading_deg": 0,
+   "size": "7x6 ft MultiGP gate (scale reference)",
+   "height": null,
+   "notes": "thin grey gate (plane north-south); image px (396, 520)"
+  },
+  {
+   "n": 8,
+   "type": "gate",
+   "label": "gate 8 (small, diagonal)",
+   "x": 70.1,
+   "y": 110.4,
+   "heading_deg": 135,
+   "size": "7x6 ft MultiGP gate (scale reference)",
+   "height": null,
+   "notes": "drawn short/diagonal; heading north-west into section 2; image px (431, 390)"
+  },
+  {
+   "n": 9,
+   "type": "gate",
+   "label": "gate 9 (diagonal)",
+   "x": 29.0,
+   "y": 120.0,
+   "heading_deg": 162,
+   "size": "7x6 ft MultiGP gate (scale reference)",
+   "height": null,
+   "notes": "diagonal gate at the bottom of section 2; image px (217, 340)"
+  },
+  {
+   "n": 10,
+   "type": "gate",
+   "label": "gate 10",
+   "x": 10.2,
+   "y": 131.7,
+   "heading_deg": 90,
+   "size": "7x6 ft MultiGP gate (scale reference)",
+   "height": null,
+   "notes": "plane east-west, flown north; image px (119, 279)"
+  },
+  {
+   "n": 11,
+   "type": "gate",
+   "label": "gate 11",
+   "x": 43.0,
+   "y": 176.2,
+   "heading_deg": 0,
+   "size": "7x6 ft MultiGP gate (scale reference)",
+   "height": null,
+   "notes": "flown east along the top; image px (290, 47)"
+  },
+  {
+   "n": 12,
+   "type": "flag",
+   "label": "flag 12",
+   "x": 82.1,
+   "y": 173.7,
+   "heading_deg": null,
+   "size": null,
+   "height": null,
+   "notes": "thin radial pole = flag; line passes north of it; image px (494, 60) [recheck 2026-12-19: overhead map: line runs just south of the pole heading east, flag on the left]",
+   "pass": "left"
+  },
+  {
+   "n": 13,
+   "type": "flag",
+   "label": "flag 13",
+   "x": 121.9,
+   "y": 166.0,
+   "heading_deg": null,
+   "size": null,
+   "height": null,
+   "notes": "thin radial pole = flag; inside of the right turn into section 3; image px (701, 100)",
+   "pass": "right"
+  },
+  {
+   "n": 14,
+   "type": "gate",
+   "label": "gate 14 (= 16, first pass)",
+   "x": 156.4,
+   "y": 126.7,
+   "heading_deg": 180,
+   "size": "7x6 ft MultiGP gate (scale reference)",
+   "height": null,
+   "notes": "flown west on the outer loop; image px (881, 305)"
+  },
+  {
+   "n": 15,
+   "type": "other",
+   "label": "triple gate (square frame) in section 3",
+   "x": 142.2,
+   "y": 144.1,
+   "heading_deg": 90,
+   "size": "about 7 x 7 ft square footprint, 4 corner posts",
+   "height": null,
+   "notes": "page: \"2 triple gates\"; the racing line makes a hairpin through/over the square (enters from the south, turns back) - exact way through not readable; image px (807, 214)"
+  },
+  {
+   "n": 16,
+   "type": "gate",
+   "label": "gate 16 (= 14, second pass)",
+   "x": 156.4,
+   "y": 126.7,
+   "heading_deg": 0,
+   "size": "7x6 ft MultiGP gate (scale reference)",
+   "height": null,
+   "notes": "flown east on the inner loop; image px (881, 305)"
+  },
+  {
+   "n": 17,
+   "type": "gate",
+   "label": "gate 17",
+   "x": 167.8,
+   "y": 146.8,
+   "heading_deg": 90,
+   "size": "7x6 ft MultiGP gate (scale reference)",
+   "height": null,
+   "notes": "plane east-west; flown north (inner loop) - the outer loop also crosses near its east end; image px (940, 200)"
+  },
+  {
+   "n": 18,
+   "type": "gate",
+   "label": "gate 18",
+   "x": 130.5,
+   "y": 147.2,
+   "heading_deg": 270,
+   "size": "7x6 ft MultiGP gate (scale reference)",
+   "height": null,
+   "notes": "plane east-west; flown south; image px (746, 198)"
+  },
+  {
+   "n": 19,
+   "type": "gate",
+   "label": "diagonal gate 19 (= 20)",
+   "x": 119.0,
+   "y": 116.1,
+   "heading_deg": 215,
+   "size": "7x6 ft MultiGP gate (scale reference)",
+   "height": null,
+   "notes": "first pass heading south-west; image px (686, 360)"
+  },
+  {
+   "n": 20,
+   "type": "gate",
+   "label": "diagonal gate 20 (= 19)",
+   "x": 119.0,
+   "y": 116.1,
+   "heading_deg": 215,
+   "size": "7x6 ft MultiGP gate (scale reference)",
+   "height": null,
+   "notes": "second pass after a ~14 ft loop west of the gate; direction of the second pass uncertain; image px (686, 360)"
+  },
+  {
+   "n": 21,
+   "type": "gate",
+   "label": "gate 21 (= 23)",
+   "x": 84.6,
+   "y": 133.0,
+   "heading_deg": 90,
+   "size": "7x6 ft MultiGP gate (scale reference)",
+   "height": null,
+   "notes": "plane east-west; flown north toward the triple gate; image px (507, 272)"
+  },
+  {
+   "n": 22,
+   "type": "other",
+   "label": "triple gate (square frame) in section 2/3 border",
+   "x": 86.4,
+   "y": 151.4,
+   "heading_deg": 90,
+   "size": "about 7 x 7 ft square footprint, 4 corner posts",
+   "height": null,
+   "notes": "hairpin through/over the square, back south; image px (516, 176)"
+  },
+  {
+   "n": 23,
+   "type": "gate",
+   "label": "gate 23 (= 21, second pass)",
+   "x": 84.6,
+   "y": 133.0,
+   "heading_deg": 270,
+   "size": "7x6 ft MultiGP gate (scale reference)",
+   "height": null,
+   "notes": "flown south; a second dark bar 18 px south may be its shadow or a second gate; image px (507, 272)"
+  },
+  {
+   "n": 24,
+   "type": "gate",
+   "label": "gate 24 (long diagonal object)",
+   "x": 109.4,
+   "y": 91.0,
+   "heading_deg": 315,
+   "size": "about 12-13 ft long drawn object",
+   "height": null,
+   "notes": "possibly a hurdle or wide gate; flown south-east; image px (636, 491)"
+  },
+  {
+   "n": 25,
+   "type": "gate",
+   "label": "gate 25 (south-east half of a diagonal pair)",
+   "x": 148.0,
+   "y": 85.4,
+   "heading_deg": 45,
+   "size": "7x6 ft MultiGP gate (scale reference)",
+   "height": null,
+   "notes": "two gates in line along a diagonal (25 and 26); image px (837, 520)"
+  },
+  {
+   "n": 26,
+   "type": "gate",
+   "label": "gate 26 (north-west half of the pair)",
+   "x": 141.3,
+   "y": 91.9,
+   "heading_deg": 225,
+   "size": "7x6 ft MultiGP gate (scale reference)",
+   "height": null,
+   "notes": "flown back south-west after a tight loop; image px (802, 486)"
+  },
+  {
+   "n": 27,
+   "type": "gate",
+   "label": "gate 27",
+   "x": 141.7,
+   "y": 58.5,
+   "heading_deg": 0,
+   "size": "7x6 ft MultiGP gate (scale reference)",
+   "height": null,
+   "notes": "thin grey gate, plane north-south; image px (804, 660)"
+  },
+  {
+   "n": 28,
+   "type": "flag",
+   "label": "flag 28",
+   "x": 162.2,
+   "y": 46.1,
+   "heading_deg": null,
+   "size": null,
+   "height": null,
+   "notes": "white feather flag lying in the top view; inside of the right turn; image px (911, 725)",
+   "pass": "right"
+  },
+  {
+   "n": 29,
+   "type": "gate",
+   "label": "gate 29",
+   "x": 150.5,
+   "y": 29.4,
+   "heading_deg": 180,
+   "size": "7x6 ft MultiGP gate (scale reference)",
+   "height": null,
+   "notes": "thin grey gate; image px (850, 812)"
+  },
+  {
+   "n": 30,
+   "type": "gate",
+   "label": "gate 30 (= gate 3, finish pass)",
+   "x": 91.9,
+   "y": 42.6,
+   "heading_deg": 180,
+   "size": "7x6 ft MultiGP gate (scale reference)",
+   "height": null,
+   "notes": "racing line ends here; image px (545, 743)"
+  }
+ ],
+ "how_positions_were_obtained": "measured on the official numbered top view; SCALE ASSUMED: 7 ft MultiGP gate = 36.5 px (mean drawn length of 8 clear gates, spread 33-41 px, i.e. +-12%) -> 5.21 px/ft; the tunnel (27 x 7 ft) and the two square 'triple gates' (7 x 7 ft) come out at plausible sizes. Positions are gate/flag bases (radially leaning poles read at their end nearer the image centre). Order = printed numbers 1-30 (repeated passes are printed as two numbers on the same gate: 2/5, 3/30, 14/16, 19/20, 21/23); direction from the racing line.",
+ "confidence": "low-medium: order high (printed numbers), directions medium, positions about +-3 ft relative and +-12% overall scale",
+ "gaps": [
+  "No dimensions published; scale from the assumed 7 ft gate width.",
+  "What the two 'triple gates' (15, 22) are and how they are flown is not readable from the top view (square 7x7 ft frames; the line hairpins through/over them).",
+  "Elements 12 and 13 read as flags (thin radial poles); 24 is a 12-13 ft long object (hurdle or wide gate?).",
+  "Second-pass directions at 19/20 uncertain; line also crosses near gate 17's east end on the outer loop.",
+  "Lap count 3 is inferred from the 2024-2026 championships (see laps_evidence), not printed for 2023.",
+  "Gates 1 and 2 look like a launch run in the render (orange line), but the line closes the lap through 30 (gate 3 flown west) straight on to gate 1, so 1..30 is one full lap and gate 3 is passed twice per lap (east as 3, west as 30).",
+  "The MultiGP Tunnel (4) and the two triple gates (15, 22) are type other: make_tracks builds them only with other_as_gate."
+ ],
+ "laps_evidence": "Not stated for 2023 itself (the 2023 results page https://www.multigp.com/multigp-champs-2023-results/ gives no lap count). 3 is inferred from the same event in the following years: 2024 recap https://www.multigp.com/2024-multigp-championship-recap/ (read 2026-12-17): Sport TQ \"1:03.390 across three laps\", Pro TQ \"43.836 across three laps\", Redemption semifinal \"completing the three laps ahead of him\"; 2025 report https://www.multigp.com/kings-of-tulsa-multigp-champs-2025/ (read 2026-12-17): Pro final \"Yuki crossing the finish line of the third and final lap\"; and the MultiGP Global Qualifier that fed it is fastest 3 consecutive laps.",
+ "audit": {
+  "date": "2026-12-16",
+  "checked_against": [
+   "Overhead-shot-map-2.jpg (numbered top view, zoomed section 1)",
+   "Track.jpg",
+   "https://www.multigp.com/multigp-champs-2023-results/",
+   "2024-2026 championship reports (laps)"
+  ],
+  "changes": [
+   "laps None -> 3 with laps_evidence",
+   "gaps: lap structure and type-other note"
+  ],
+  "remaining_doubts": [
+   "scale from an assumed 7 ft gate (+-12 %)",
+   "laps 3 not stated for 2023",
+   "second-pass directions at 19/20 and the triple-gate hairpins (15, 22)"
+  ]
+ }
+}

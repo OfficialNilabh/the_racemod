@@ -1,0 +1,65 @@
+"""The race mod as one zip that installs by unpacking it inside the Steam library folder (the folder that holds "steamapps").
+With --vanilla: the Mambo tracks for the game WITHOUT the mod (map, vanilla/zone_races.gd, vanilla/races/) -> dist/The_Zone_Mambo_Races.zip.
+
+  map_kowloon/.venv/Scripts/python.exe tools/make_zip.py [--vanilla] [out.zip]
+
+Takes dist/ (pack, loader, map) and adds override.cfg (the one line that starts the mod) and a short text.
+Then reads the zip back and compares every file with dist/. Plain zip, every file under 4 GB: Windows unpacks it by itself.
+"""
+import hashlib, os, sys, time, zipfile
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__))).replace('\\', '/')
+GAME = 'steamapps/common/The Zone FPV/'
+VANILLA = '--vanilla' in sys.argv; ARGS = [a for a in sys.argv[1:] if a != '--vanilla']
+OUT = ARGS[0] if ARGS else ROOT + '/dist/' + ('The_Zone_Mambo_Races.zip' if VANILLA else 'The_Zone_Race_Mod.zip')
+OVERRIDE = 'config_version=5\r\n\r\n[autoload]\r\n\r\n' + ('ZRaces="*res://mods/zone_races.gd"' if VANILLA else 'ZRaceMod="*res://mods/zracemod_boot.gd"') + '\r\n'
+TEXT = open(ROOT + ('/vanilla/read_me.txt' if VANILLA else '/tools/zip_readme.txt'), encoding='utf8').read().replace('\r\n', '\n').replace('\n', '\r\n')
+
+
+def digest(f):
+    h = hashlib.sha256()
+    for part in iter(lambda: f.read(1 << 20), b''):
+        h.update(part)
+    return h.hexdigest()
+
+
+def main():
+    files = {}
+    for dp, dn, fn in os.walk(ROOT + '/dist/custom_maps/the_racemod'):
+        for f in fn:
+            files[GAME + 'custom_maps/the_racemod/' + os.path.relpath(dp + '/' + f, ROOT + '/dist/custom_maps/the_racemod').replace('\\', '/')] = dp + '/' + f
+    if VANILLA:
+        files.pop(GAME + 'custom_maps/the_racemod/racemod_zones.json')               # only the mod reads it
+        files[GAME + 'mods/zone_races.gd'] = ROOT + '/vanilla/zone_races.gd'
+        for f in os.listdir(ROOT + '/vanilla/races'):
+            files[GAME + 'mods/races/' + f] = ROOT + '/vanilla/races/' + f
+    else:
+        for f in ('thezone_racemod.pck', 'zracemod_boot.gd'):
+            files[GAME + 'mods/' + f] = ROOT + '/dist/mods/' + f
+    texts = {GAME + 'override.cfg': OVERRIDE, GAME + 'mods/' + ('MAMBO RACES' if VANILLA else 'RACE MOD') + ' - READ ME.txt': '\ufeff' + TEXT}
+    if os.path.exists(OUT):
+        os.remove(OUT)
+    with zipfile.ZipFile(OUT, 'w', zipfile.ZIP_DEFLATED, compresslevel=6) as z:
+        for name, text in texts.items():
+            i = zipfile.ZipInfo(name, time.localtime()[:6])
+            i.compress_type = zipfile.ZIP_DEFLATED
+            i.external_attr = 0o644 << 16
+            z.writestr(i, text.encode('utf8'))
+        for name in sorted(files):
+            z.write(files[name], name)
+    bad = 0
+    with zipfile.ZipFile(OUT) as z:
+        assert sorted(z.namelist()) == sorted(list(files) + list(texts))
+        for i in z.infolist():
+            with z.open(i) as f:
+                h = digest(f)
+            if i.filename in files:
+                with open(files[i.filename], 'rb') as g:
+                    same = digest(g) == h
+                bad += not same
+            print('%13d %13d %s %s' % (i.file_size, i.compress_size, 'ok ' if i.filename in texts or same else 'BAD', i.filename))
+    print('%s  %.0f MB  %s' % (OUT, os.path.getsize(OUT) / 1e6, 'all files read back the same' if not bad else '%d FILES DIFFER' % bad))
+    sys.exit(bool(bad))
+
+
+main()

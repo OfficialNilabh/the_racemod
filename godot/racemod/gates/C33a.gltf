@@ -1,0 +1,197 @@
+{
+ "asset": {
+  "generator": "Khronos glTF Blender I/O v5.3.43",
+  "version": "2.0"
+ },
+ "scene": 0,
+ "scenes": [
+  {
+   "name": "Scene",
+   "nodes": [
+    0
+   ]
+  }
+ ],
+ "nodes": [
+  {
+   "mesh": 0,
+   "name": "Mesh"
+  }
+ ],
+ "meshes": [
+  {
+   "name": "C33a",
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2,
+      "TANGENT": 3
+     },
+     "indices": 4,
+     "material": 0
+    }
+   ]
+  }
+ ],
+ "accessors": [
+  {
+   "bufferView": 0,
+   "componentType": 5126,
+   "count": 3204,
+   "max": [
+    1.948199987411499,
+    3.2008073329925537,
+    0.20319999754428864
+   ],
+   "min": [
+    -1.948199987411499,
+    0,
+    -0.20319999754428864
+   ],
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 1,
+   "componentType": 5126,
+   "count": 3204,
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 2,
+   "componentType": 5126,
+   "count": 3204,
+   "type": "VEC2"
+  },
+  {
+   "bufferView": 3,
+   "componentType": 5126,
+   "count": 3204,
+   "type": "VEC4"
+  },
+  {
+   "bufferView": 4,
+   "componentType": 5123,
+   "count": 8136,
+   "type": "SCALAR"
+  }
+ ],
+ "bufferViews": [
+  {
+   "buffer": 0,
+   "byteLength": 38448,
+   "byteOffset": 0,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteLength": 38448,
+   "byteOffset": 38448,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteLength": 25632,
+   "byteOffset": 76896,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteLength": 51264,
+   "byteOffset": 102528,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteLength": 16272,
+   "byteOffset": 153792,
+   "target": 34963
+  }
+ ],
+ "buffers": [
+  {
+   "byteLength": 170064,
+   "uri": "C33a.bin"
+  }
+ ],
+ "images": [
+  {
+   "uri": "C33a_BaseColor.png",
+   "name": "C33a_BaseColor"
+  },
+  {
+   "uri": "C33a_Normal.png",
+   "name": "C33a_Normal"
+  },
+  {
+   "uri": "C33a_ORM.png",
+   "name": "C33a_ORM"
+  },
+  {
+   "uri": "C33a_Emission.png",
+   "name": "C33a_Emission"
+  }
+ ],
+ "samplers": [
+  {
+   "magFilter": 9729,
+   "minFilter": 9987,
+   "wrapS": 10497,
+   "wrapT": 10497
+  }
+ ],
+ "textures": [
+  {
+   "sampler": 0,
+   "source": 0
+  },
+  {
+   "sampler": 0,
+   "source": 1
+  },
+  {
+   "sampler": 0,
+   "source": 2
+  },
+  {
+   "sampler": 0,
+   "source": 3
+  }
+ ],
+ "materials": [
+  {
+   "name": "PBR_C33a",
+   "doubleSided": false,
+   "pbrMetallicRoughness": {
+    "baseColorTexture": {
+     "index": 0
+    },
+    "metallicRoughnessTexture": {
+     "index": 2
+    },
+    "metallicFactor": 1.0,
+    "roughnessFactor": 1.0
+   },
+   "normalTexture": {
+    "index": 1
+   },
+   "emissiveTexture": {
+    "index": 3
+   },
+   "emissiveFactor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "extensions": {
+    "KHR_materials_emissive_strength": {
+     "emissiveStrength": 2.0
+    }
+   }
+  }
+ ],
+ "extensionsUsed": [
+  "KHR_materials_emissive_strength"
+ ]
+}

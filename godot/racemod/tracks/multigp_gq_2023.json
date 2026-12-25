@@ -1,0 +1,340 @@
+{
+	"version": 2,
+	"id": "builtin_multigp_gq_2023",
+	"name": "2023 MultiGP Global Qualifier track (AyyKayyy)",
+	"zone": "field3",
+	"laps": 3,
+	"author": "MultiGP",
+	"series": "MultiGP 2023",
+	"source": "MultiGP 2023. https://www.multigp.com/globalqualifier/gq-track-verification-imperial/; https://www.multigp.com/wp-content/uploads/2023/03/2023-MultiGP-GQ-track-official-diagram-imperial.png",
+	"drone": {
+		"vehicle": "5in_racer"
+	},
+	"items": [
+		{
+			"gate": "ZRS",
+			"pos": [
+				27.4312,
+				0.0,
+				1.0342
+			],
+			"yaw": -3.9,
+			"on": -1
+		},
+		{
+			"gate": "ZRG",
+			"pos": [
+				8.0241,
+				0.0,
+				-10.0645
+			],
+			"yaw": -3.9,
+			"on": -1
+		},
+		{
+			"gate": "ZRG",
+			"pos": [
+				-0.095,
+				0.0,
+				-10.618
+			],
+			"yaw": 176.1,
+			"on": -1
+		},
+		{
+			"gate": "ZRH",
+			"pos": [
+				-11.5967,
+				0.0,
+				-1.443
+			],
+			"yaw": 86.1,
+			"on": -1
+		},
+		{
+			"gate": "ZRG",
+			"pos": [
+				-20.6911,
+				0.0,
+				-13.2439
+			],
+			"yaw": -93.9,
+			"on": -1
+		},
+		{
+			"gate": "ZRG",
+			"pos": [
+				-13.0465,
+				0.0,
+				0.108
+			],
+			"yaw": 176.1,
+			"on": -1
+		},
+		{
+			"gate": "ZRG",
+			"pos": [
+				-2.6671,
+				0.0,
+				13.6583
+			],
+			"yaw": -93.9,
+			"on": -1
+		},
+		{
+			"gate": "ZRG",
+			"pos": [
+				-2.4843,
+				0.0,
+				10.9765
+			],
+			"yaw": 86.1,
+			"on": -1,
+			"beside": 6
+		},
+		{
+			"gate": "ZRG",
+			"pos": [
+				-2.2755,
+				0.0,
+				7.9136
+			],
+			"yaw": 86.1,
+			"on": -1
+		},
+		{
+			"gate": "ZRG",
+			"pos": [
+				8.5714,
+				0.0,
+				10.1365
+			],
+			"yaw": -3.9,
+			"on": -1
+		},
+		{
+			"gate": "ZRG",
+			"pos": [
+				16.6906,
+				0.0,
+				10.69
+			],
+			"yaw": 176.1,
+			"on": -1
+		},
+		{
+			"gate": "ZRXT",
+			"pos": [
+				19.0625,
+				0.0,
+				-9.3119
+			],
+			"yaw": 86.1,
+			"on": -1
+		},
+		{
+			"gate": "ZRXI",
+			"pos": [
+				9.5247,
+				2.474,
+				-9.9622
+			],
+			"yaw": -3.9,
+			"on": 1
+		},
+		{
+			"gate": "ZRX",
+			"pos": [
+				-1.5955,
+				2.474,
+				-10.7203
+			],
+			"yaw": 176.1,
+			"on": 2
+		},
+		{
+			"gate": "ZRXI",
+			"pos": [
+				15.1901,
+				2.474,
+				10.5877
+			],
+			"yaw": 176.1,
+			"on": 10
+		}
+	],
+	"route": [
+		{
+			"item": 0,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 11,
+			"mark": "left"
+		},
+		{
+			"item": 12,
+			"mark": "right"
+		},
+		{
+			"item": 1,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 13,
+			"mark": "left"
+		},
+		{
+			"item": 2,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 3,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 4,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 5,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 6,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 7,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 8,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 14,
+			"mark": "right",
+			"arc": false
+		},
+		{
+			"item": 9,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 10,
+			"opening": 0,
+			"flip": false
+		}
+	],
+	"spawn": {
+		"pos": [
+			27.3983,
+			0.3,
+			16.3073
+		],
+		"yaw": -3.9,
+		"auto": false
+	},
+	"line_shape": [
+		{
+			"after": 3,
+			"pos": [
+				4.4521,
+				1.2,
+				-14.5809
+			]
+		},
+		{
+			"after": 3,
+			"pos": [
+				-0.6949,
+				1.4,
+				-15.2425
+			]
+		},
+		{
+			"after": 3,
+			"pos": [
+				-3.6149,
+				1.6,
+				-12.6952
+			]
+		},
+		{
+			"after": 4,
+			"pos": [
+				0.9949,
+				1.4,
+				-8.7124
+			]
+		},
+		{
+			"after": 4,
+			"pos": [
+				3.6156,
+				1.2,
+				-11.2801
+			]
+		},
+		{
+			"after": 4,
+			"pos": [
+				0.7386,
+				1.1,
+				-13.9219
+			]
+		},
+		{
+			"after": 11,
+			"pos": [
+				12.5343,
+				1.2,
+				1.2455
+			]
+		},
+		{
+			"after": 11,
+			"pos": [
+				20.3726,
+				1.2,
+				7.2726
+			]
+		},
+		{
+			"after": 12,
+			"pos": [
+				19.9373,
+				1.2,
+				13.6577
+			]
+		},
+		{
+			"after": 12,
+			"pos": [
+				14.6448,
+				1.2,
+				15.1312
+			]
+		},
+		{
+			"after": 12,
+			"pos": [
+				10.7769,
+				1.1,
+				13.6447
+			]
+		}
+	],
+	"class": "5inch"
+}

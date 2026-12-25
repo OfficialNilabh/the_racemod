@@ -1,0 +1,35 @@
+{
+ "name": "RaceGOW6 Track1 (designed by Skittles, sponsored by EMAX)",
+ "series": "RaceGOW 2026",
+ "organiser": "IGOW: International Game of Whoop / RaceGOW (FPV Skittles)",
+ "year": 2026,
+ "class": "whoop",
+ "source_urls": [
+  "https://www.racegow.com/tracks",
+  "https://www.youtube.com/watch?v=QsWfGlFoQfQ",
+  "https://www.racegow.com/"
+ ],
+ "year_evidence": "Official track video QsWfGlFoQfQ on the 'IGOW: International Game of WHOOP' YouTube channel, published 2026-09-25; deadline 'Sunday, October 11th'; listed on https://www.racegow.com/tracks.",
+ "units": "ft",
+ "field_size": [
+  4,
+  6
+ ],
+ "room_height": 6,
+ "laps": 3,
+ "frame": "RaceGOW lattice: every pipe is one edge of a cubic grid whose spacing is the gate size (24 in minimum, all gates the same size, whole track scaled with it); at 24 in a track fits a 4 ft x 6 ft rectangle and stands up to 6 ft. No floor coordinates are published.",
+ "elements": [],
+ "files": [
+  "racegow6_track1_photo.jpg",
+  "youtube_QsWfGlFoQfQ_maxres1.jpg",
+  "youtube_QsWfGlFoQfQ_maxres2.jpg",
+  "youtube_QsWfGlFoQfQ_maxres3.jpg"
+ ],
+ "how_positions_were_obtained": "NOT TRANSCRIBED. Only a photo of the real PVC build is published on racegow.com/tracks for season 6 (no animated diagram): racegow6_track1_photo.jpg. youtube_*.jpg = YouTube stills of the official track video (thumbnail + 25/50/75 % frames), logo-only frames dropped.",
+ "confidence": "low (not transcribed; photo of the real build + video stills only, no diagram)",
+ "gaps": [
+  "elements empty: flight sequence and structure not transcribed (separate calibration pipeline).",
+  "No official diagram saved. The flight line is shown only in the video https://www.youtube.com/watch?v=QsWfGlFoQfQ and (seasons 5-6) in the VelociDrone track 'RaceGOW6 Track1'.",
+  "Rules: fastest 3 consecutive laps. RaceGOW6: PVC lattice per 'RaceGOW PVC Info' video (youtu.be/JhuBvq-cU1g); 24 in minimum gate size; pipe count for season 6 not re-checked."
+ ]
+}

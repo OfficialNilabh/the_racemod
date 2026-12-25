@@ -1,0 +1,338 @@
+{
+	"version": 2,
+	"id": "builtin_style_rings_4",
+	"name": "Ring Gates 4 - Hard",
+	"zone": "large",
+	"class": "5inch",
+	"laps": 3,
+	"author": "The Zone race mod",
+	"series": "AI",
+	"style": "rings",
+	"level": 4,
+	"source": "Original track for the race mod: fabric ring gates on poles, the twin ring and the keyhole gate.",
+	"variant": 60,
+	"drone": {
+		"vehicle": "5in_racer"
+	},
+	"items": [
+		{
+			"gate": "C30c",
+			"pos": [
+				12.5064,
+				0.0,
+				26.6382
+			],
+			"yaw": 90.0,
+			"on": -1
+		},
+		{
+			"gate": "C30c",
+			"pos": [
+				8.0064,
+				0.0,
+				26.6382
+			],
+			"yaw": 90.0,
+			"on": -1
+		},
+		{
+			"gate": "C30c",
+			"pos": [
+				3.5064,
+				0.0,
+				26.6382
+			],
+			"yaw": 90.0,
+			"on": -1
+		},
+		{
+			"gate": "C30c",
+			"pos": [
+				-9.8596,
+				0.0,
+				26.6382
+			],
+			"yaw": 90.0,
+			"on": -1
+		},
+		{
+			"gate": "C30c",
+			"pos": [
+				-9.5696,
+				0.0,
+				11.1192
+			],
+			"yaw": -90.0,
+			"on": -1
+		},
+		{
+			"gate": "C30c",
+			"pos": [
+				2.4074,
+				0.0,
+				11.1192
+			],
+			"yaw": -90.0,
+			"on": -1
+		},
+		{
+			"gate": "C19",
+			"pos": [
+				-0.0066,
+				0.0,
+				3.6192
+			],
+			"yaw": 90.0,
+			"on": -1
+		},
+		{
+			"gate": "C30c",
+			"pos": [
+				-14.3966,
+				0.0,
+				3.6192
+			],
+			"yaw": 90.0,
+			"on": -1
+		},
+		{
+			"gate": "C30c",
+			"pos": [
+				-16.2876,
+				0.0,
+				-10.9828
+			],
+			"yaw": -90.0,
+			"on": -1
+		},
+		{
+			"gate": "C30c",
+			"pos": [
+				-5.4676,
+				0.0,
+				-10.9828
+			],
+			"yaw": -90.0,
+			"on": -1
+		},
+		{
+			"gate": "C30c",
+			"pos": [
+				-10.5706,
+				0.0,
+				-18.4828
+			],
+			"yaw": 90.0,
+			"on": -1
+		},
+		{
+			"gate": "C13e",
+			"pos": [
+				-14.3496,
+				0.0,
+				-25.9828
+			],
+			"yaw": 90.0,
+			"on": -1
+		},
+		{
+			"gate": "C13e",
+			"pos": [
+				-7.7496,
+				0.0,
+				-25.9828
+			],
+			"yaw": -90.0,
+			"on": -1
+		},
+		{
+			"gate": "C13e",
+			"pos": [
+				-1.1496,
+				0.0,
+				-25.9828
+			],
+			"yaw": 90.0,
+			"on": -1
+		},
+		{
+			"gate": "C13e",
+			"pos": [
+				5.4504,
+				0.0,
+				-25.9828
+			],
+			"yaw": -90.0,
+			"on": -1
+		},
+		{
+			"gate": "C13e",
+			"pos": [
+				12.0504,
+				0.0,
+				-25.9828
+			],
+			"yaw": 90.0,
+			"on": -1
+		},
+		{
+			"gate": "C30a",
+			"pos": [
+				28.9934,
+				0.0,
+				-6.2828
+			],
+			"yaw": -180.0,
+			"on": -1
+		},
+		{
+			"gate": "C30c",
+			"pos": [
+				28.9934,
+				0.0,
+				8.6172
+			],
+			"yaw": -180.0,
+			"on": -1
+		},
+		{
+			"gate": "C13e",
+			"pos": [
+				-22.9856,
+				0.0,
+				14.4802
+			],
+			"yaw": 135.0,
+			"on": -1
+		},
+		{
+			"gate": "C13e",
+			"pos": [
+				-28.7776,
+				0.0,
+				-7.8528
+			],
+			"yaw": 135.0,
+			"on": -1
+		},
+		{
+			"gate": "C13e",
+			"pos": [
+				25.6054,
+				0.0,
+				-22.5938
+			],
+			"yaw": 45.0,
+			"on": -1
+		}
+	],
+	"route": [
+		{
+			"item": 3,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 18,
+			"mark": "right"
+		},
+		{
+			"item": 4,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 5,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 6,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 7,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 19,
+			"mark": "right"
+		},
+		{
+			"item": 8,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 9,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 10,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 11,
+			"mark": "right"
+		},
+		{
+			"item": 12,
+			"mark": "left"
+		},
+		{
+			"item": 13,
+			"mark": "right"
+		},
+		{
+			"item": 14,
+			"mark": "left"
+		},
+		{
+			"item": 15,
+			"mark": "right"
+		},
+		{
+			"item": 20,
+			"mark": "right",
+			"orbit": true
+		},
+		{
+			"item": 16,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 17,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 0,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 1,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 2,
+			"opening": 0,
+			"flip": false
+		}
+	],
+	"spawn": {
+		"pos": [
+			-1.8596,
+			0.3,
+			26.6382
+		],
+		"yaw": 90.0,
+		"auto": false
+	}
+}

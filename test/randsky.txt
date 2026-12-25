@@ -1,0 +1,4 @@
+load 1: sky sunny_4k.hdr, sky switch on the page: false
+load 2: sky industrial_sunset_4k.hdr, sky switch on the page: false
+load 3: sky industrial_sunset_4k.hdr, sky switch on the page: false
+DONE

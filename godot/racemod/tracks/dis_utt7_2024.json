@@ -1,0 +1,144 @@
+{
+	"version": 2,
+	"id": "builtin_dis_utt7_2024",
+	"name": "Drones in School Universal Time Trial Track 7 - January 2024 virtual race",
+	"zone": "bowls",
+	"laps": 3,
+	"author": "Drones in School (MultiGP STEM Alliance)",
+	"series": "Drones in School 2024",
+	"source": "Drones in School (MultiGP STEM Alliance) 2024. https://www.dronesinschool.com/virtual; https://irp.cdn-website.com/e4c557cb/files/uploaded/UTT-Track-7.pdf",
+	"drone": {
+		"vehicle": "65mm_freestyle"
+	},
+	"items": [
+		{
+			"gate": "ZRP",
+			"pos": [
+				7.1822,
+				0.0,
+				14.6672
+			],
+			"yaw": 54.4,
+			"on": -1
+		},
+		{
+			"gate": "ZRP",
+			"pos": [
+				11.2761,
+				0.0,
+				13.6627
+			],
+			"yaw": 54.4,
+			"on": -1
+		},
+		{
+			"gate": "ZRP",
+			"pos": [
+				5.9563,
+				0.0,
+				18.4753
+			],
+			"yaw": -35.6,
+			"on": -1
+		},
+		{
+			"gate": "ZRP",
+			"pos": [
+				7.1954,
+				0.0,
+				19.3625
+			],
+			"yaw": 144.4,
+			"on": -1
+		},
+		{
+			"gate": "ZRP",
+			"pos": [
+				9.9235,
+				0.0,
+				18.6923
+			],
+			"yaw": -35.6,
+			"on": -1
+		},
+		{
+			"gate": "ZRN",
+			"pos": [
+				11.1321,
+				0.0,
+				15.4339
+			],
+			"yaw": -52.8,
+			"on": -1
+		},
+		{
+			"gate": "ZRN",
+			"pos": [
+				8.0538,
+				0.0,
+				11.3557
+			],
+			"yaw": 54.4,
+			"on": -1
+		},
+		{
+			"gate": "ZRN",
+			"pos": [
+				3.4779,
+				0.0,
+				16.701
+			],
+			"yaw": -173.1,
+			"on": -1
+		}
+	],
+	"route": [
+		{
+			"item": 0,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 5,
+			"mark": "left"
+		},
+		{
+			"item": 1,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 6,
+			"mark": "left"
+		},
+		{
+			"item": 7,
+			"mark": "left"
+		},
+		{
+			"item": 2,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 3,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 4,
+			"opening": 0,
+			"flip": false
+		}
+	],
+	"spawn": {
+		"pos": [
+			10.1565,
+			0.3,
+			16.7966
+		],
+		"yaw": 54.4,
+		"auto": false
+	},
+	"class": "micro"
+}

@@ -1,0 +1,149 @@
+{
+ "name": "Drones in School Universal Time Trial Track 3 - January 2023 virtual race (published Dec 2022)",
+ "series": "Drones in School 2022",
+ "organiser": "Drones in School (MultiGP STEM Alliance)",
+ "year": 2022,
+ "class": "whoop",
+ "source_urls": [
+  "https://www.dronesinschool.com/virtual",
+  "https://irp.cdn-website.com/e4c557cb/files/uploaded/UTT-Track-3.pdf"
+ ],
+ "year_evidence": "PDF title 'Drones in School UTT3_122922-JTE', created 2022-12-29 (2022-23 season).",
+ "units": "ft",
+ "field_size": [
+  42,
+  33
+ ],
+ "laps": 5,
+ "frame": "Origin = centre gate (on the lane centre line, inside the lane about 14 ft from the baseline as drawn - not dimensioned). +x = to the right across the court, +y = towards half court (basket at the page bottom). Court width dims 4'4\" + 14'9\" + 12' + 14'9\" + 4'4\": the x = +-20.75 columns are the 3-point corner lines.",
+ "elements": [
+  {
+   "n": null,
+   "type": "launch",
+   "label": "START pads",
+   "x": -20.75,
+   "y": 27,
+   "heading_deg": 270,
+   "size": null,
+   "height": null,
+   "notes": "12' above the FINISH gate on the left 3-point corner line"
+  },
+  {
+   "n": 1,
+   "type": "start",
+   "label": "FINISH gate (flown first and at the end of every lap)",
+   "x": -20.75,
+   "y": 15,
+   "heading_deg": 270,
+   "size": "36in wide x 30in high opening (MultiGP STEM Alliance gate)",
+   "height": null,
+   "notes": "flown towards the basket"
+  },
+  {
+   "n": 2,
+   "type": "gate",
+   "label": "bottom-left gate, 6' below the centre-gate row",
+   "x": -20.75,
+   "y": -6,
+   "heading_deg": 90,
+   "size": "36in wide x 30in high opening (MultiGP STEM Alliance gate)",
+   "height": null,
+   "notes": "approached from BEHIND: the line runs south past the gate's west upright, U-turns (left) below it and flies it north (drawn arrow at the gate). Heading 90 is the flown direction"
+  },
+  {
+   "n": 3,
+   "type": "gate",
+   "label": "centre gate (turned 90 deg)",
+   "x": 0,
+   "y": 0,
+   "heading_deg": 0,
+   "size": "36in wide x 30in high opening (MultiGP STEM Alliance gate)",
+   "height": null,
+   "notes": "20'9\" from both 3-point corner lines"
+  },
+  {
+   "n": 4,
+   "type": "gate",
+   "label": "right gate, 15' above the centre row on the right 3-point corner line",
+   "x": 20.75,
+   "y": 15,
+   "heading_deg": 90,
+   "size": "36in wide x 30in high opening (MultiGP STEM Alliance gate)",
+   "height": null,
+   "notes": ""
+  },
+  {
+   "n": 5,
+   "type": "gate",
+   "label": "top-right gate (turned 90 deg), 12' above flag 6",
+   "x": 12,
+   "y": 27,
+   "heading_deg": 180,
+   "size": "36in wide x 30in high opening (MultiGP STEM Alliance gate)",
+   "height": null,
+   "notes": "flown leftwards"
+  },
+  {
+   "n": 6,
+   "type": "flag",
+   "label": "right flag on the top row",
+   "x": 12,
+   "y": 15,
+   "heading_deg": null,
+   "size": null,
+   "height": null,
+   "notes": "looped clockwise (out over its half-court side, back below it)",
+   "pass": "right"
+  },
+  {
+   "n": 7,
+   "type": "flag",
+   "label": "middle flag on the lane centre line",
+   "x": 0,
+   "y": 15,
+   "heading_deg": null,
+   "size": null,
+   "height": null,
+   "notes": "passed on its half-court side",
+   "pass": "left"
+  },
+  {
+   "n": 8,
+   "type": "flag",
+   "label": "left flag, 8'9\" right of the FINISH gate",
+   "x": -12,
+   "y": 15,
+   "heading_deg": null,
+   "size": null,
+   "height": null,
+   "notes": "passed on its basket side, then up and round into the FINISH gate",
+   "pass": "right"
+  }
+ ],
+ "how_positions_were_obtained": "published distances (8'9\", 12', 12', 8'9\" along the top row; 15' + 6' and 15' verticals; 20'9\" x 2; 12' to START and to the top-right gate) on the 'Track Measurements' page; order/directions from the suggested flight path drawn on the page (arrows), checked against the 3D render.",
+ "confidence": "medium-high for positions, medium for flag sides",
+ "gaps": [
+  "The rows are not tied to the baseline (the sheet gives no distance from the baseline); the centre row is drawn about 14 ft from it.",
+  "After the top-right gate the drawn line swings left of it and back before circling flag 6; it crosses the gate line a second time only at the gate's edge, so it is read as a single pass (the render shows one pass and a loop round the flag).",
+  "Sheet convention used throughout: every gate / flag icon is a front view laid flat on the floor plan; the gate stands on the line of its feet (that is where the dimension arrows end), and a flag icon drawn continuing from the end of a gate icon's top bar stands on top of that gate's upright (MultiGP 'gate + flag')."
+ ],
+ "laps_evidence": "5: the sheet's own 'Rules, Procedures & Regulations' page (diagram_p2.png / PDF page 2), Timing: 'Pilot times are measured by the completion of five laps.' (timed run from a red or blue starting pad to the finish gate)",
+ "audit": {
+  "date": "2026-12-16",
+  "checked_against": [
+   "diagram_p3.png (Track Measurements with drawn flight path)",
+   "diagram_p4.png (Full Court View)",
+   "diagram_p2.png (rules)"
+  ],
+  "changes": [
+   "No position, order or side changes needed (court width chain 4'4\"+14'9\"+12'+14'9\"+4'4\" = 50 ft, rows 12/15/6 ft, columns 8'9\"/12'/12'/8'9\" all match).",
+   "Gate 2 (approached from behind, U-turn) confirmed against the drawn arrows; note added.",
+   "Top-right gate: the drawing's line crosses its (oversized) icon twice; the render shows the westward pass through the opening and the eastward return round its south end, so it stays ONE pass heading 180.",
+   "laps_evidence added."
+  ],
+  "remaining_doubts": [
+   "Top-right gate: on the drawing alone the eastward return also crosses the gate icon; if it were the flown pass the heading would be 0.",
+   "Rows are not tied to the baseline (origin = centre gate)."
+  ]
+ }
+}

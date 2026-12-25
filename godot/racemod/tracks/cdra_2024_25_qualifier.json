@@ -1,0 +1,236 @@
+{
+	"version": 2,
+	"id": "builtin_cdra_2024_25_qualifier",
+	"name": "CDRA 2024-2025 Qualification Track",
+	"zone": "small",
+	"laps": 3,
+	"author": "MultiGP / Collegiate Drone Racing Association",
+	"series": "CDRA 2025",
+	"source": "MultiGP / Collegiate Drone Racing Association 2025. https://www.multigp.com/cdra/track/ (archived http://web.archive.org/web/20241115034019/https://www.multigp.com/cdra/track/); https://drive.google.com/file/d/1W2O9YOnOv9dZxwMia7oD9g0TfWxYpXIe/view (linked 'Download Build Instructions'; PDF title '2024 CDRA Track Diagram')",
+	"drone": {
+		"vehicle": "5in_racer"
+	},
+	"items": [
+		{
+			"gate": "ZYS",
+			"pos": [
+				-9.6836,
+				0.0,
+				4.8703
+			],
+			"yaw": -90.0,
+			"on": -1
+		},
+		{
+			"gate": "ZYG",
+			"pos": [
+				-9.6836,
+				0.0,
+				-2.1407
+			],
+			"yaw": -90.0,
+			"on": -1
+		},
+		{
+			"gate": "ZYG",
+			"pos": [
+				3.1064,
+				0.0,
+				-1.9877
+			],
+			"yaw": -180.0,
+			"on": -1
+		},
+		{
+			"gate": "ZYG",
+			"pos": [
+				6.1764,
+				0.0,
+				-1.9877
+			],
+			"yaw": 0.0,
+			"on": -1,
+			"beside": 2
+		},
+		{
+			"gate": "ZYG",
+			"pos": [
+				5.7084,
+				0.0,
+				9.8993
+			],
+			"yaw": 0.0,
+			"on": -1
+		},
+		{
+			"gate": "ZYXTI",
+			"pos": [
+				-4.1976,
+				0.0,
+				-8.9987
+			],
+			"yaw": 93.8,
+			"on": -1
+		},
+		{
+			"gate": "ZYXTI",
+			"pos": [
+				7.3844,
+				0.0,
+				9.8993
+			],
+			"yaw": 148.8,
+			"on": -1
+		},
+		{
+			"gate": "ZYXT",
+			"pos": [
+				1.1484,
+				0.0,
+				-1.9877
+			],
+			"yaw": 10.0,
+			"on": -1
+		}
+	],
+	"route": [
+		{
+			"item": 0,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 1,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 5,
+			"mark": "right"
+		},
+		{
+			"item": 2,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 3,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 4,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 6,
+			"mark": "right",
+			"orbit": true
+		},
+		{
+			"item": 7,
+			"mark": "left"
+		}
+	],
+	"spawn": {
+		"pos": [
+			-9.6836,
+			0.3,
+			9.8993
+		],
+		"yaw": 0.0,
+		"auto": false
+	},
+	"line_shape": [
+		{
+			"after": 4,
+			"pos": [
+				7.0804,
+				1.5,
+				-5.0357
+			]
+		},
+		{
+			"after": 4,
+			"pos": [
+				9.5184,
+				1.5,
+				-3.2077
+			]
+		},
+		{
+			"after": 4,
+			"pos": [
+				9.8234,
+				1.3,
+				3.8033
+			]
+		},
+		{
+			"after": 4,
+			"pos": [
+				7.9944,
+				1.2,
+				12.3373
+			]
+		},
+		{
+			"after": 4,
+			"pos": [
+				4.3364,
+				1.1,
+				12.3373
+			]
+		},
+		{
+			"after": 6,
+			"pos": [
+				4.0324,
+				1.6,
+				1.9743
+			]
+		},
+		{
+			"after": 6,
+			"pos": [
+				2.8124,
+				3.7,
+				-1.9877
+			]
+		},
+		{
+			"after": 7,
+			"pos": [
+				-7.2456,
+				1.3,
+				7.4603
+			]
+		},
+		{
+			"after": 7,
+			"pos": [
+				-10.5986,
+				1.2,
+				10.8133
+			]
+		},
+		{
+			"after": 7,
+			"pos": [
+				-12.7316,
+				1.2,
+				8.6803
+			]
+		},
+		{
+			"after": 7,
+			"pos": [
+				-12.4276,
+				1.2,
+				6.2413
+			]
+		}
+	],
+	"class": "micro"
+}

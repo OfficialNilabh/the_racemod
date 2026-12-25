@@ -1,0 +1,320 @@
+{
+ "name": "2024 MultiGP International Open - TBS Main Stage track (Adrone)",
+ "series": "MultiGP 2024",
+ "organiser": "MultiGP",
+ "year": 2024,
+ "class": "5inch",
+ "source_urls": [
+  "https://www.multigp.com/wp-content/uploads/2024/05/2024_TBS_Main_Stage-Line.png",
+  "https://www.multigp.com/international-open-2024/tracks/main-stage/"
+ ],
+ "year_evidence": "File name '2024_TBS_Main_Stage-Line.png' in wp-content/uploads/2024/05 (same naming and upload month as the other IO 2024 renders 2024_WC1_Grower / 2024_WREKD_All_Skills / 2024_Spec_Track); a web search snippet of the 2024 Main Stage page names it 'MultiGP IO 2024 TBS Main Stage by Adrone'. The live main-stage page now shows 2025 text and image, so the page itself is not year evidence.",
+ "units": "ft",
+ "field_size": [
+  146,
+  143
+ ],
+ "laps": 3,
+ "frame": "Origin = bottom-left corner of the white boundary rectangle in 2024_TBS_Main_Stage-Line.png (image px 452,1035), +x = image right, +y = image up. Homography from the rectangle corners (432,78),(1408,78),(1393,1035),(452,1035) px to a 146 x 143 ft rectangle. SCALE IS ASSUMED.",
+ "elements": [
+  {
+   "n": null,
+   "type": "launch",
+   "label": "launch (S edge, outside the boundary)",
+   "x": 11.5,
+   "y": -6.2,
+   "heading_deg": 89,
+   "size": null,
+   "height": null,
+   "notes": "green launch line runs N to the start gate [image px 527,1075]"
+  },
+  {
+   "n": 1,
+   "type": "start",
+   "label": "start/finish gate (left, edge-on, plane E-W)",
+   "x": 9.6,
+   "y": 75.6,
+   "heading_deg": 89,
+   "size": "7x6 (assumed MultiGP standard)",
+   "height": null,
+   "notes": " [image px 505,538]"
+  },
+  {
+   "n": 2,
+   "type": "flag",
+   "label": "top-left flag",
+   "x": 15.9,
+   "y": 127.8,
+   "heading_deg": null,
+   "size": null,
+   "height": null,
+   "notes": "line turns right (N to E) round it [image px 540,183]",
+   "pass": "right"
+  },
+  {
+   "n": 3,
+   "type": "gate",
+   "label": "top-left banner gate / panel",
+   "x": 23.4,
+   "y": 129.4,
+   "heading_deg": 0,
+   "size": "large square checkered banner gate (~12 ft, ground edge px 592,130-215)",
+   "height": null,
+   "notes": "frame plane north-south, leaning out to the upper left; its ground edge is the right side px 590-593,130-215. The line crosses it heading E at px 570,165, then turns S"
+  },
+  {
+   "n": 4,
+   "type": "gate",
+   "label": "left-centre gate (plane E-W)",
+   "x": 33.7,
+   "y": 111.5,
+   "heading_deg": 269,
+   "size": "7x6 (assumed)",
+   "height": null,
+   "notes": "flown S [image px 660,295]"
+  },
+  {
+   "n": 5,
+   "type": "flag",
+   "label": "left-centre flag",
+   "x": 38.0,
+   "y": 91.6,
+   "heading_deg": null,
+   "size": null,
+   "height": null,
+   "notes": "line curves SE past it [image px 690,430]",
+   "pass": "left"
+  },
+  {
+   "n": 6,
+   "type": "ladder",
+   "label": "centre 3-gate stack (plane N-S), first pass",
+   "x": 63.4,
+   "y": 73.5,
+   "heading_deg": 0,
+   "size": "3 x 7x6 stacked (assumed)",
+   "height": null,
+   "notes": "levels drawn side by side at x 832/845/858 px; flown E [image px 858,552]"
+  },
+  {
+   "n": 7,
+   "type": "dive",
+   "label": "TBS square frame (centre-right), hairpin",
+   "x": 89.6,
+   "y": 73.8,
+   "heading_deg": 0,
+   "size": "about 7 x 8 ft square as drawn",
+   "height": 6,
+   "notes": "flat square TBS frame seen as a square from above (px 1008-1052,522-578) with its shadow offset by ~60 px, i.e. a horizontal frame raised about 6 ft; the line runs E into it and comes back W just below = dive through it and return. Height from the shadow offset (approx.)"
+  },
+  {
+   "n": 8,
+   "type": "gate",
+   "label": "centre gate below the stack (edge-on, plane N-S)",
+   "x": 62.1,
+   "y": 56.1,
+   "heading_deg": 0,
+   "size": "7x6 (assumed)",
+   "height": null,
+   "notes": "after a small loop SW of the stack, flown E [image px 850,668]"
+  },
+  {
+   "n": 9,
+   "type": "gate",
+   "label": "centre gate pair (two edge-on bars at x 978 / 1000 px)",
+   "x": 83.5,
+   "y": 56.1,
+   "heading_deg": 350,
+   "size": "7x6 (assumed), two frames",
+   "height": null,
+   "notes": "line passes E between/through them, then SE [image px 990,668]"
+  },
+  {
+   "n": 10,
+   "type": "gate",
+   "label": "bottom-right gate",
+   "x": 122.5,
+   "y": 26.2,
+   "heading_deg": 10,
+   "size": "7x6 (assumed)",
+   "height": null,
+   "notes": "feet px 1243,848-882 (plane N-S, top banner leans out to px 1265,865-920); flown E at px 1240,876, hairpin just E of it"
+  },
+  {
+   "n": 11,
+   "type": "flag",
+   "label": "right flag (lower)",
+   "x": 118.0,
+   "y": 44.0,
+   "heading_deg": null,
+   "size": null,
+   "height": null,
+   "notes": "N run up the right side [image px 1215,748]",
+   "pass": "right"
+  },
+  {
+   "n": 12,
+   "type": "gate",
+   "label": "right gate (edge-on, plane E-W)",
+   "x": 118.5,
+   "y": 72.0,
+   "heading_deg": 91,
+   "size": "7x6 (assumed)",
+   "height": null,
+   "notes": "flown N [image px 1220,562]"
+  },
+  {
+   "n": 13,
+   "type": "flag",
+   "label": "right flag (upper)",
+   "x": 118.3,
+   "y": 101.2,
+   "heading_deg": null,
+   "size": null,
+   "height": null,
+   "notes": " [image px 1220,365]",
+   "pass": "right"
+  },
+  {
+   "n": 14,
+   "type": "gate",
+   "label": "top-right gate with a flag on its west top corner",
+   "x": 115.4,
+   "y": 118.8,
+   "heading_deg": 72,
+   "size": "7x6 (assumed)",
+   "height": null,
+   "notes": "feet px 1182,238 and 1222,252 (top banner px 1200,205-1245,228); flown N"
+  },
+  {
+   "n": 15,
+   "type": "flag",
+   "label": "flag on the west top corner of the top-right gate (MultiGP gate + flag)",
+   "x": 112.4,
+   "y": 119.8,
+   "heading_deg": null,
+   "size": null,
+   "height": null,
+   "notes": "the feather flag base appears exactly at the gate top-left corner (px 1200,205), so it is mounted on the gate (gate + flag obstacle); ground position = the west upright foot px 1182,238. The line orbits the gate+flag counter-clockwise, then heads W [recheck 2026-12-19: render: full loop round this flag]",
+   "pass": "left",
+   "orbit": true
+  },
+  {
+   "n": 16,
+   "type": "gate",
+   "label": "top gate",
+   "x": 93.7,
+   "y": 128.8,
+   "heading_deg": 242,
+   "size": "7x6 (assumed)",
+   "height": null,
+   "notes": "feet px 1040,166 and 1076,186 (top banner px 1045,130-1088,152 leans up); frame normal points SW, the line crosses it heading SW (px 1060,165) into the long SW diagonal. Heading was 161 (WNW) - wrong side of the frame"
+  },
+  {
+   "n": 17,
+   "type": "ladder",
+   "label": "centre-top 3-gate stack (plane N-S), upper level",
+   "x": 62.3,
+   "y": 95.3,
+   "heading_deg": 180,
+   "size": "3 x 7x6 stacked (assumed)",
+   "height": null,
+   "notes": "page: 'a dive from the top of the triple gate to the bottom of the triple gate' (Sharjah feature). The line climbs (drawn line leans out), crosses W through the top level (px 840,272 drawn, shifted out by the height), turns back down on the W side",
+   "level": 3
+  },
+  {
+   "n": 18,
+   "type": "ladder",
+   "label": "centre-top 3-gate stack, lower level",
+   "x": 62.3,
+   "y": 95.3,
+   "heading_deg": 180,
+   "size": "3 x 7x6 stacked (assumed)",
+   "height": null,
+   "notes": "...and comes back E through the bottom level (px 845,357), then turns S [recheck 2026-12-19: top stack crossed westbound both times]",
+   "level": 1
+  },
+  {
+   "n": 19,
+   "type": "ladder",
+   "label": "centre 3-gate stack, second pass",
+   "x": 63.4,
+   "y": 73.5,
+   "heading_deg": 340,
+   "size": "3 x 7x6 stacked (assumed)",
+   "height": null,
+   "notes": "line comes S and crosses it heading ESE (other level assumed) [image px 858,552]"
+  },
+  {
+   "n": 20,
+   "type": "dive",
+   "label": "bottom flat rectangular frame (raised / dive gate?)",
+   "x": 84.2,
+   "y": 33.4,
+   "heading_deg": 265,
+   "size": "about 8 x 5 ft as drawn",
+   "height": 6,
+   "notes": "flat rectangular TBS frame (px 968-1022,800-835) seen from above, shadow offset ~50 px = horizontal frame raised about 5-6 ft; flown S/down through it. Height from the shadow offset (approx.)"
+  },
+  {
+   "n": 21,
+   "type": "gate",
+   "label": "bottom gate (edge-on, plane N-S)",
+   "x": 60.7,
+   "y": 7.7,
+   "heading_deg": 180,
+   "size": "7x6 (assumed)",
+   "height": null,
+   "notes": "flown W [image px 843,985]"
+  },
+  {
+   "n": 22,
+   "type": "gate",
+   "label": "bottom-left gate (diagonal)",
+   "x": 25.8,
+   "y": 32.7,
+   "heading_deg": 125,
+   "size": "7x6 (assumed)",
+   "height": null,
+   "notes": "flown NW, then N to the start gate [image px 615,822]"
+  }
+ ],
+ "how_positions_were_obtained": "Measured on the official near-top-down VelociDrone render (no dimensions, no numbers). Ground points = foot of each object (end nearest the camera nadir near the image centre; tall objects lean outward, stacked gates show their levels side by side in the lean direction). SCALE ASSUMPTION: standard MultiGP 7 ft gate (2024 GQ sheets: 2.1 m) = about 47 px (top gate legs 45 px, top bar 48 px, centre edge-on gates 50-55 px) -> 6.7 px/ft; uncertainty about +/-15 percent. Flight order traced along the yellow racing line with a pixel tracer (5 segments, visually checked).",
+ "confidence": "low-medium: scale assumed (+/-15 percent), positions +/-3 ft; order medium (clean single racing line); which level of the two 3-stack gates is used on each pass is low",
+ "gaps": [
+  "No printed scale or numbering.",
+  "The two 3-gate stacks (centre and centre-top) and the two square 'TBS' frames: levels used and exact pass directions inferred from where the line crosses them; low confidence.",
+  "The square frame at (1030,550) px: line runs into it from the W and returns W just below (hairpin / dive); exact manoeuvre unknown.",
+  "Top-right: line orbits the flag counter-clockwise before heading W (orbit direction from the drawn loop).",
+  "Red dotted bars are VelociDrone checkpoints, blue dotted segments alternate guide lines; neither transcribed. Flag sides from turn direction.",
+  "Camera is only ~60 ft up (feather flags of ~9 ft lean 100 px), so the drawn line sits up to ~50 px outward of its ground track; flag sides follow the turn direction."
+ ],
+ "laps_evidence": "LiveFPV timing (mgp.livefpv.com, linked from multigp.com/international-open-2024/results/): 2024 IO World Cup Finals (438225), Lipo Fires Group Race (438221) and IO 7in Spec Group Race (438224) Main Events all 'Length: 3 Laps' (e.g. winner 3/55.968); Main Stage Fly (438219) was 2:00 timed. Page: group races '2-3 Lap Race', World Cup finals 'Best to X Laps'.",
+ "audit": {
+  "date": "2026-12-16",
+  "checked_against": [
+   "2024_TBS_Main_Stage-Line.png (zoomed crops, yellow-line mask)",
+   "https://www.multigp.com/international-open-2024/tracks/main-stage/ (page text)",
+   "https://mgp.livefpv.com/results/?p=view_event&id=438225",
+   "https://mgp.livefpv.com/results/?p=view_event&id=438221",
+   "https://mgp.livefpv.com/results/?p=view_event&id=438224"
+  ],
+  "changes": [
+   "n15 flag moved onto the top-right gate's west upright (gate + flag obstacle; the flag base sits on the gate corner in the render); n14 centred on its feet, heading 90 -> 72.",
+   "n16 top gate heading 161 -> 242 (frame normal and line both point SW), position from its feet.",
+   "n10 position from its feet (124.8,23.1) -> (122.5,26.2).",
+   "n3 checkered panel: centred on its ground edge, size noted as a large square banner gate.",
+   "n7 and n20 type other -> dive (horizontal raised TBS frames, height ~6 ft from shadow offsets).",
+   "n17/n18 centre-top ladder: levels set (top level 3 westbound, bottom level 1 eastbound) from the page's 'dive from the top of the triple gate to the bottom'.",
+   "laps null -> 3 (see laps_evidence).",
+   "follow-up 2026-12-17: laps 3 confirmed by the LiveFPV mains; evidence replaced."
+  ],
+  "remaining_doubts": [
+   "levels of the centre ladder passes n6/n19",
+   "exact manoeuvre at the dive frames",
+   "lap count not fixed by the organiser",
+   "scale +-15 % (7 ft gate)"
+  ],
+  "follow_up_date": "2026-12-17"
+ }
+}

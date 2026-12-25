@@ -1,0 +1,267 @@
+{
+	"version": 2,
+	"id": "builtin_style_popup_3",
+	"name": "Pop-up Gates 3 - Intermediate",
+	"zone": "takraw",
+	"class": "whoop",
+	"laps": 3,
+	"author": "The Zone race mod",
+	"series": "AI",
+	"style": "popup",
+	"level": 3,
+	"source": "Original track for the race mod: pop-up squares and rounds, stacked pop-ups and whoop cubes; on the basketball court.",
+	"variant": 7,
+	"drone": {
+		"vehicle": "65mm_freestyle"
+	},
+	"items": [
+		{
+			"gate": "ZOP",
+			"pos": [
+				4.7533,
+				0.0,
+				-0.9151
+			],
+			"yaw": 86.1,
+			"on": -1
+		},
+		{
+			"gate": "ZOP",
+			"pos": [
+				4.7533,
+				1.016,
+				-0.9151
+			],
+			"yaw": 86.1,
+			"on": 0
+		},
+		{
+			"gate": "ZOP",
+			"pos": [
+				0.3655,
+				0.0,
+				-1.2142
+			],
+			"yaw": 86.1,
+			"on": -1
+		},
+		{
+			"gate": "A01a",
+			"pos": [
+				-3.9016,
+				0.0,
+				-1.5051
+			],
+			"yaw": 86.1,
+			"on": -1
+		},
+		{
+			"gate": "ZOP",
+			"pos": [
+				-4.4796,
+				0.0,
+				-3.024
+			],
+			"yaw": -93.9,
+			"on": -1
+		},
+		{
+			"gate": "ZOP",
+			"pos": [
+				-0.89,
+				0.0,
+				-2.7792
+			],
+			"yaw": -93.9,
+			"on": -1
+		},
+		{
+			"gate": "ZOP",
+			"pos": [
+				2.6987,
+				0.0,
+				-2.5346
+			],
+			"yaw": -93.9,
+			"on": -1
+		},
+		{
+			"gate": "ZOP",
+			"pos": [
+				2.1076,
+				0.0,
+				-4.0533
+			],
+			"yaw": 86.1,
+			"on": -1
+		},
+		{
+			"gate": "ZOP",
+			"pos": [
+				-2.1734,
+				0.0,
+				-4.3452
+			],
+			"yaw": 86.1,
+			"on": -1
+		},
+		{
+			"gate": "ZOP",
+			"pos": [
+				-2.4806,
+				0.0,
+				-7.0593
+			],
+			"yaw": -93.9,
+			"on": -1
+		},
+		{
+			"gate": "ZOP",
+			"pos": [
+				1.5212,
+				0.0,
+				-6.7865
+			],
+			"yaw": -93.9,
+			"on": -1
+		},
+		{
+			"gate": "A03b",
+			"pos": [
+				5.5219,
+				0.0,
+				-6.5138
+			],
+			"yaw": -93.9,
+			"on": -1
+		},
+		{
+			"gate": "ZONI",
+			"pos": [
+				8.8091,
+				0.0,
+				-1.6409
+			],
+			"yaw": -48.9,
+			"on": -1
+		},
+		{
+			"gate": "ZONI",
+			"pos": [
+				-8.6872,
+				0.0,
+				-2.5711
+			],
+			"yaw": 176.1,
+			"on": -1
+		},
+		{
+			"gate": "ZONI",
+			"pos": [
+				-6.0109,
+				0.0,
+				-5.587
+			],
+			"yaw": -138.9,
+			"on": -1
+		},
+		{
+			"gate": "ZONI",
+			"pos": [
+				9.1396,
+				0.0,
+				-5.343
+			],
+			"yaw": 41.1,
+			"on": -1
+		}
+	],
+	"route": [
+		{
+			"item": 2,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 3,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 13,
+			"mark": "right"
+		},
+		{
+			"item": 4,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 5,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 6,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 7,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 8,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 14,
+			"mark": "right"
+		},
+		{
+			"item": 9,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 10,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 11,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 15,
+			"mark": "right"
+		},
+		{
+			"item": 12,
+			"mark": "right",
+			"orbit": true
+		},
+		{
+			"item": 0,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 1,
+			"opening": 0,
+			"flip": false
+		}
+	],
+	"spawn": {
+		"pos": [
+			1.1636,
+			0.3,
+			-1.1598
+		],
+		"yaw": 86.1,
+		"auto": false
+	}
+}

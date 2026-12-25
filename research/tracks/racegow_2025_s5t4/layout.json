@@ -1,0 +1,59 @@
+{
+ "name": "RaceGOW5 Track4 (designed by inspired by SanderPuh, sponsored by Liftoff Micro Drones)",
+ "series": "RaceGOW 2025",
+ "organiser": "IGOW: International Game of Whoop / RaceGOW (FPV Skittles)",
+ "year": 2025,
+ "class": "whoop",
+ "source_urls": [
+  "https://www.racegow.com/racegow5",
+  "https://www.youtube.com/watch?v=YDY7uOv0V6Y",
+  "https://www.racegow.com/"
+ ],
+ "year_evidence": "Official track video YDY7uOv0V6Y on the 'IGOW: International Game of WHOOP' YouTube channel, published 2025-11-21; deadline 'Sunday December 7th'; listed on https://www.racegow.com/racegow5.",
+ "units": "ft",
+ "field_size": [
+  4,
+  6
+ ],
+ "room_height": 6,
+ "laps": 3,
+ "frame": "RaceGOW lattice: every pipe is one edge of a cubic grid whose spacing is the gate size (24 in minimum, all gates the same size, whole track scaled with it); at 24 in a track fits a 4 ft x 6 ft rectangle and stands up to 6 ft. No floor coordinates are published.",
+ "elements": [],
+ "files": [
+  "diagram.gif",
+  "youtube_YDY7uOv0V6Y_maxres1.jpg",
+  "youtube_YDY7uOv0V6Y_maxres2.jpg",
+  "youtube_YDY7uOv0V6Y_maxres3.jpg"
+ ],
+ "how_positions_were_obtained": "NOT TRANSCRIBED. diagram.gif = the official animated diagram from the season page (downloaded 2026-12-16; the Google Sites image link is time-limited, so it must be fetched straight after loading the page). Fixed camera, white PVC lattice, a green rectangle marks the next opening/plane and a red arrow draws the line. youtube_*.jpg = stills YouTube publishes for the official video (thumbnail + 25/50/75 % frames), logo-only frames dropped.",
+ "confidence": "low (not transcribed; official animated diagram available for the calibration pipeline)",
+ "gaps": [
+  "elements empty: flight sequence and structure not transcribed (separate calibration pipeline).",
+  "Rules: fastest 3 consecutive laps. RaceGOW5 PVC set: 20 pipe sections, 4 elbows, 6 tees, 6 four-way, 2 five-way connectors; 24 in minimum gate size; 'all RaceGOW tracks fit in a 4 ft x 6 ft rectangle', up to 6 ft tall."
+ ],
+ "structure_pipes": {
+  "pipes": [
+   "100-110",
+   "110-120",
+   "101-111",
+   "111-121",
+   "121-131",
+   "110-111",
+   "111-112",
+   "112-113",
+   "103-113",
+   "013-113",
+   "003-013",
+   "120-121",
+   "121-221",
+   "221-222",
+   "212-222",
+   "112-212",
+   "201-211",
+   "211-221",
+   "111-211",
+   "211-212"
+  ],
+  "how": "Read from the diagram still (median frame), camera fit 1.52 px (work/racegow/racegow_2025_s5t4_camera.json); 20 pipes = the RaceGOW 5 set."
+ }
+}

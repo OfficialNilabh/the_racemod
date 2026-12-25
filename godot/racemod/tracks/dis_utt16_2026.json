@@ -1,0 +1,144 @@
+{
+	"version": 2,
+	"id": "builtin_dis_utt16_2026",
+	"name": "Drones in School UTT 16",
+	"zone": "volley",
+	"laps": 3,
+	"author": "Drones in School (MultiGP STEM Alliance)",
+	"series": "Drones in School 2026",
+	"source": "Drones in School (MultiGP STEM Alliance) 2026. https://www.dronesinschool.com/virtual; https://irp.cdn-website.com/e4c557cb/files/uploaded/UTT-Track-16.pdf",
+	"drone": {
+		"vehicle": "65mm_freestyle"
+	},
+	"items": [
+		{
+			"gate": "ZLP",
+			"pos": [
+				-4.1815,
+				0.0,
+				-2.651
+			],
+			"yaw": -93.9,
+			"on": -1
+		},
+		{
+			"gate": "ZLP",
+			"pos": [
+				0.6648,
+				0.0,
+				0.2003
+			],
+			"yaw": 86.1,
+			"on": -1
+		},
+		{
+			"gate": "ZLP",
+			"pos": [
+				-2.6831,
+				0.0,
+				-4.4582
+			],
+			"yaw": -93.9,
+			"on": -1
+		},
+		{
+			"gate": "ZLP",
+			"pos": [
+				-6.497,
+				0.0,
+				-6.78
+			],
+			"yaw": -93.9,
+			"on": -1
+		},
+		{
+			"gate": "ZLP",
+			"pos": [
+				-6.497,
+				1.016,
+				-6.78
+			],
+			"yaw": -93.9,
+			"on": 3
+		},
+		{
+			"gate": "ZLN",
+			"pos": [
+				-2.6036,
+				0.0,
+				-0.0226
+			],
+			"yaw": 86.1,
+			"on": -1
+		},
+		{
+			"gate": "ZLNI",
+			"pos": [
+				-5.873,
+				0.0,
+				-0.2454
+			],
+			"yaw": -155.5,
+			"on": -1
+		},
+		{
+			"gate": "ZLN",
+			"pos": [
+				-7.155,
+				0.0,
+				-3.847
+			],
+			"yaw": -152.3,
+			"on": -1
+		}
+	],
+	"route": [
+		{
+			"item": 0,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 1,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 5,
+			"mark": "left"
+		},
+		{
+			"item": 6,
+			"mark": "right"
+		},
+		{
+			"item": 2,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 3,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 4,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 7,
+			"mark": "left"
+		}
+	],
+	"spawn": {
+		"pos": [
+			-7.2224,
+			0.3,
+			-2.8583
+		],
+		"yaw": -93.9,
+		"auto": false
+	},
+	"class": "micro"
+}

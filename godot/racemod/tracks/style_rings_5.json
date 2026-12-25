@@ -1,0 +1,427 @@
+{
+	"version": 2,
+	"id": "builtin_style_rings_5",
+	"name": "Ring Gates 5 - Advanced",
+	"zone": "field3",
+	"class": "5inch",
+	"laps": 3,
+	"author": "The Zone race mod",
+	"series": "AI",
+	"style": "rings",
+	"level": 5,
+	"source": "Original track for the race mod: fabric ring gates on poles, the twin ring and the keyhole gate.",
+	"variant": 61,
+	"drone": {
+		"vehicle": "5in_racer"
+	},
+	"items": [
+		{
+			"gate": "C30b",
+			"pos": [
+				21.3965,
+				0.0,
+				-14.6726
+			],
+			"yaw": 86.1,
+			"on": -1
+		},
+		{
+			"gate": "C30b",
+			"pos": [
+				17.2063,
+				0.0,
+				-14.9583
+			],
+			"yaw": 86.1,
+			"on": -1
+		},
+		{
+			"gate": "C30b",
+			"pos": [
+				13.016,
+				0.0,
+				-15.2439
+			],
+			"yaw": 86.1,
+			"on": -1
+		},
+		{
+			"gate": "C19",
+			"pos": [
+				4.0967,
+				0.0,
+				-15.852
+			],
+			"yaw": 86.1,
+			"on": -1
+		},
+		{
+			"gate": "C30b",
+			"pos": [
+				-4.8236,
+				0.0,
+				-16.4601
+			],
+			"yaw": 86.1,
+			"on": -1
+		},
+		{
+			"gate": "C30b",
+			"pos": [
+				-13.7439,
+				0.0,
+				-17.0682
+			],
+			"yaw": 86.1,
+			"on": -1
+		},
+		{
+			"gate": "C30b",
+			"pos": [
+				-13.9143,
+				0.0,
+				-9.8632
+			],
+			"yaw": -93.9,
+			"on": -1
+		},
+		{
+			"gate": "C30b",
+			"pos": [
+				-4.6758,
+				0.0,
+				-9.2333
+			],
+			"yaw": -93.9,
+			"on": -1
+		},
+		{
+			"gate": "C19",
+			"pos": [
+				4.5628,
+				0.0,
+				-8.6035
+			],
+			"yaw": -93.9,
+			"on": -1
+		},
+		{
+			"gate": "C30a",
+			"pos": [
+				4.8473,
+				0.0,
+				-1.3674
+			],
+			"yaw": 86.1,
+			"on": -1
+		},
+		{
+			"gate": "C30a",
+			"pos": [
+				-3.6161,
+				0.0,
+				-1.9444
+			],
+			"yaw": 86.1,
+			"on": -1
+		},
+		{
+			"gate": "C30b",
+			"pos": [
+				-12.0805,
+				0.0,
+				-2.5214
+			],
+			"yaw": 86.1,
+			"on": -1
+		},
+		{
+			"gate": "C30b",
+			"pos": [
+				-20.5448,
+				0.0,
+				-3.0985
+			],
+			"yaw": 86.1,
+			"on": -1
+		},
+		{
+			"gate": "C30b",
+			"pos": [
+				-34.4475,
+				0.0,
+				5.5249
+			],
+			"yaw": 176.1,
+			"on": -1
+		},
+		{
+			"gate": "C13e",
+			"pos": [
+				-23.4485,
+				0.0,
+				14.162
+			],
+			"yaw": 86.1,
+			"on": -1
+		},
+		{
+			"gate": "C13e",
+			"pos": [
+				-16.8638,
+				0.0,
+				14.6109
+			],
+			"yaw": -93.9,
+			"on": -1
+		},
+		{
+			"gate": "C13e",
+			"pos": [
+				-10.2791,
+				0.0,
+				15.0598
+			],
+			"yaw": 86.1,
+			"on": -1
+		},
+		{
+			"gate": "C13e",
+			"pos": [
+				-3.6944,
+				0.0,
+				15.5087
+			],
+			"yaw": -93.9,
+			"on": -1
+		},
+		{
+			"gate": "C13e",
+			"pos": [
+				2.8904,
+				0.0,
+				15.9576
+			],
+			"yaw": 86.1,
+			"on": -1
+		},
+		{
+			"gate": "C30b",
+			"pos": [
+				11.3108,
+				0.0,
+				16.5317
+			],
+			"yaw": -93.9,
+			"on": -1
+		},
+		{
+			"gate": "C30b",
+			"pos": [
+				19.7323,
+				0.0,
+				17.1058
+			],
+			"yaw": -93.9,
+			"on": -1
+		},
+		{
+			"gate": "C30b",
+			"pos": [
+				33.7718,
+				0.0,
+				5.8286
+			],
+			"yaw": -3.9,
+			"on": -1
+		},
+		{
+			"gate": "C30b",
+			"pos": [
+				34.2755,
+				0.0,
+				-1.5603
+			],
+			"yaw": -3.9,
+			"on": -1
+		},
+		{
+			"gate": "C13e",
+			"pos": [
+				32.5107,
+				0.0,
+				-11.4743
+			],
+			"yaw": 41.1,
+			"on": -1
+		},
+		{
+			"gate": "C13e",
+			"pos": [
+				-27.4585,
+				0.0,
+				-14.3949
+			],
+			"yaw": 176.1,
+			"on": -1
+		},
+		{
+			"gate": "C13e",
+			"pos": [
+				-32.0167,
+				0.0,
+				-1.9611
+			],
+			"yaw": 131.1,
+			"on": -1
+		},
+		{
+			"gate": "C13e",
+			"pos": [
+				30.6666,
+				0.0,
+				15.3995
+			],
+			"yaw": -48.9,
+			"on": -1
+		}
+	],
+	"route": [
+		{
+			"item": 6,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 7,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 8,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 9,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 10,
+			"opening": 1,
+			"flip": false
+		},
+		{
+			"item": 11,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 12,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 25,
+			"mark": "left"
+		},
+		{
+			"item": 13,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 14,
+			"mark": "right"
+		},
+		{
+			"item": 15,
+			"mark": "left"
+		},
+		{
+			"item": 16,
+			"mark": "right"
+		},
+		{
+			"item": 17,
+			"mark": "left"
+		},
+		{
+			"item": 18,
+			"mark": "right"
+		},
+		{
+			"item": 19,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 20,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 26,
+			"mark": "left",
+			"orbit": true
+		},
+		{
+			"item": 21,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 22,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 23,
+			"mark": "left"
+		},
+		{
+			"item": 0,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 1,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 2,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 3,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 4,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 5,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 24,
+			"mark": "left"
+		}
+	],
+	"spawn": {
+		"pos": [
+			-21.8958,
+			0.3,
+			-10.4073
+		],
+		"yaw": -93.9,
+		"auto": false
+	}
+}

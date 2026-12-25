@@ -1,0 +1,268 @@
+{
+ "name": "2026 MultiGP Global Qualifier track (design by AryFPV)",
+ "series": "MultiGP 2026",
+ "organiser": "MultiGP",
+ "year": 2026,
+ "class": "5inch",
+ "source_urls": [
+  "https://www.multigp.com/globalqualifier/2026-gq-track-verification/",
+  "https://www.multigp.com/wp-content/uploads/2026/03/Ortho_grid_feet.png",
+  "https://www.multigp.com/wp-content/uploads/2026/03/Final-Track.webp",
+  "https://docs.google.com/document/d/14y9BAcIWxDB0Fs7yjUdMAQb_7YRDtuhJ1sHet351UVc/edit?usp=sharing",
+  "https://www.multigp.com/globalqualifier"
+ ],
+ "year_evidence": "Page title '2026 GQ TRACK BUILD INSTRUCTIONS' (page dated 2026-03-23, files under /uploads/2026/03/); render carries the 'GQ 2026 Global Qualifier MultiGP' logo; build doc thanks ARYFPV 'for winning the GQ design contest'.",
+ "units": "ft",
+ "field_size": [
+  150,
+  70
+ ],
+ "laps": 3,
+ "frame": "Origin = the 'zero' rebar of build step 1; +x along the first 150 ft tape (base line), +y perpendicular towards the second 150 ft tape at y = 70. On Ortho_grid_feet.png the origin is the bottom black dot, +x runs up-right, +y up-left (right-handed seen from above). field_size is the 150 x 70 ft construction box; the mown field is larger and its margin is not dimensioned.",
+ "elements": [
+  {
+   "n": null,
+   "type": "launch",
+   "label": "START (not dimensioned)",
+   "x": -12,
+   "y": 3.5,
+   "heading_deg": 0,
+   "size": null,
+   "height": null,
+   "notes": "render shows the start behind the 22 ft gate at the zero end; distance is a guess"
+  },
+  {
+   "n": 1,
+   "type": "start",
+   "label": "gate 0-7 ft on the 22 ft line",
+   "x": 22,
+   "y": 3.5,
+   "heading_deg": 0,
+   "size": "7x6 (max opening 7 ft wide x 6 ft tall, MultiGP standard)",
+   "height": null,
+   "notes": "legs (22,0),(22,7); first gate after START"
+  },
+  {
+   "n": 2,
+   "type": "flag",
+   "label": "gate + flag: flag on the base-line (y=0) upright of the 75 ft base-line gate",
+   "x": 75,
+   "y": 0,
+   "heading_deg": null,
+   "size": null,
+   "height": null,
+   "notes": "one of \"the other 2 gates with a flag\" (page: \"can be built with a cloth flag ... or flag on the gate\"); the ortho drawing stands it at the gate's base-line leg, so it is mounted on that upright. Ribbon: passes outside the base line heading +x, left turn round the flag, back through the gate",
+   "pass": "left"
+  },
+  {
+   "n": 3,
+   "type": "gate",
+   "label": "gate 0-7 ft on the 75 ft line",
+   "x": 75,
+   "y": 3.5,
+   "heading_deg": 180,
+   "size": "7x6 (max opening 7 ft wide x 6 ft tall, MultiGP standard)",
+   "height": null,
+   "notes": "legs (75,0),(75,7). Ribbon: past the flag, 180 left round it, back through the gate, then reverses towards the 130 ft line - exact pass count/direction not decodable from the perspective render"
+  },
+  {
+   "n": 4,
+   "type": "double",
+   "label": "double (two stacked gates) 0-7 ft on the 130 ft line, upper opening",
+   "x": 130,
+   "y": 3.5,
+   "heading_deg": 0,
+   "size": "7x6 (max opening 7 ft wide x 6 ft tall, MultiGP standard)",
+   "height": null,
+   "notes": "legs (130,0),(130,7); the ortho drawing and the render draw two stacked gates here (base-line side). Render: the ribbon rises from the 75 ft gate through the UPPER opening heading +x, loops round behind the stack and comes back through the LOWER opening heading -x",
+   "level": 2
+  },
+  {
+   "n": 5,
+   "type": "double",
+   "label": "double 0-7 ft on the 130 ft line, lower opening (back toward the zero end)",
+   "x": 130,
+   "y": 3.5,
+   "heading_deg": 180,
+   "size": "7x6 (max opening 7 ft wide x 6 ft tall, MultiGP standard)",
+   "height": null,
+   "notes": "legs (130,0),(130,7); the ortho drawing and the render draw two stacked gates here (base-line side). Render: the ribbon rises from the 75 ft gate through the UPPER opening heading +x, loops round behind the stack and comes back through the LOWER opening heading -x",
+   "level": 1
+  },
+  {
+   "n": 6,
+   "type": "gate",
+   "label": "gate 9-16 ft on the 130 ft line",
+   "x": 130,
+   "y": 12.5,
+   "heading_deg": 180,
+   "size": "7x6 (max opening 7 ft wide x 6 ft tall, MultiGP standard)",
+   "height": null,
+   "notes": "legs (130,9),(130,16); ribbon loops through it after the tower; direction is a guess"
+  },
+  {
+   "n": 7,
+   "type": "flag",
+   "label": "corner flag (150,70)",
+   "x": 150,
+   "y": 70,
+   "heading_deg": null,
+   "size": null,
+   "height": null,
+   "notes": "flag spike at the end of the second 150 ft line",
+   "pass": "left"
+  },
+  {
+   "n": 8,
+   "type": "gate",
+   "label": "diagonal gate at the (125,40) end",
+   "x": 122.53,
+   "y": 42.47,
+   "heading_deg": 225,
+   "size": "7x6 (max opening 7 ft wide x 6 ft tall, MultiGP standard)",
+   "height": null,
+   "notes": "legs (125,40),(120.05,44.95); 7 ft in from the end of the 24 ft diagonal tape"
+  },
+  {
+   "n": 9,
+   "type": "gate",
+   "label": "diagonal gate at the (108,57) end",
+   "x": 110.47,
+   "y": 54.53,
+   "heading_deg": 225,
+   "size": "7x6 (max opening 7 ft wide x 6 ft tall, MultiGP standard)",
+   "height": null,
+   "notes": "legs (108,57),(112.95,52.05); the return leg between the two diagonal gates is not decodable (could be flown 45 deg)"
+  },
+  {
+   "n": 10,
+   "type": "gate",
+   "label": "gate 31-38 ft on the 75 ft line",
+   "x": 75,
+   "y": 34.5,
+   "heading_deg": 180,
+   "size": "7x6 (max opening 7 ft wide x 6 ft tall, MultiGP standard)",
+   "height": null,
+   "notes": "legs (75,31),(75,38); first pass"
+  },
+  {
+   "n": 11,
+   "type": "hurdle",
+   "label": "hurdle 2-12 ft from the flag on the 40 ft cross line",
+   "x": 68,
+   "y": 40,
+   "heading_deg": 90,
+   "size": "10 ft wide",
+   "height": null,
+   "notes": "ends (73,40),(63,40); flown over"
+  },
+  {
+   "n": 12,
+   "type": "flag",
+   "label": "stand-alone flag (75,40)",
+   "x": 75,
+   "y": 40,
+   "heading_deg": null,
+   "size": null,
+   "height": null,
+   "notes": "MUST be stand-alone; orbited clockwise seen from above",
+   "pass": "right"
+  },
+  {
+   "n": 13,
+   "type": "gate",
+   "label": "gate 31-38 ft on the 75 ft line (second pass)",
+   "x": 75,
+   "y": 34.5,
+   "heading_deg": 180,
+   "size": "7x6 (max opening 7 ft wide x 6 ft tall, MultiGP standard)",
+   "height": null,
+   "notes": "completing the 360 round the flag"
+  },
+  {
+   "n": 14,
+   "type": "gate",
+   "label": "gate 14-21 ft from the flag on the 40 ft cross line",
+   "x": 57.5,
+   "y": 40,
+   "heading_deg": 90,
+   "size": "7x6 (max opening 7 ft wide x 6 ft tall, MultiGP standard)",
+   "height": null,
+   "notes": "legs (61,40),(54,40)"
+  },
+  {
+   "n": 15,
+   "type": "flag",
+   "label": "flag (22,70)",
+   "x": 22,
+   "y": 70,
+   "heading_deg": null,
+   "size": null,
+   "height": null,
+   "notes": "flag spike at 22 ft on the second 150 ft line",
+   "pass": "left"
+  },
+  {
+   "n": 16,
+   "type": "gate",
+   "label": "gate 0-7 ft on the 20 ft cross line",
+   "x": 3.5,
+   "y": 20,
+   "heading_deg": 270,
+   "size": "7x6 (max opening 7 ft wide x 6 ft tall, MultiGP standard)",
+   "height": null,
+   "notes": "legs (0,20),(7,20); flag on its x=0 (right-hand) upright"
+  },
+  {
+   "n": 17,
+   "type": "flag",
+   "label": "flag on the right-hand (x=0) upright of the (0-7,20) gate",
+   "x": 0,
+   "y": 20,
+   "heading_deg": null,
+   "size": null,
+   "height": null,
+   "notes": "Step 5: \"This gate can be a gate with a flag on top or stand alone flag. Place the flag on the right side of the gate\"; the ortho drawing shows it as the tall x=0 leg (an h-gate), i.e. on the drone's right when flying the gate -y. Mounted on that upright. Render: gate, a 360 loop, gate again; the flag stays on the right",
+   "pass": "right"
+  },
+  {
+   "n": 18,
+   "type": "gate",
+   "label": "gate 0-7 ft on the 20 ft cross line (second pass)",
+   "x": 3.5,
+   "y": 20,
+   "heading_deg": 270,
+   "size": "7x6 (max opening 7 ft wide x 6 ft tall, MultiGP standard)",
+   "height": null,
+   "notes": "then straight on to n1"
+  }
+ ],
+ "how_positions_were_obtained": "published distances between elements (build steps 1-9, checked against the dimensions printed on Ortho_grid_feet.png)",
+ "confidence": "high for positions; medium-low for flight order and directions",
+ "gaps": [
+  "The sheet prints no gate numbers. Order/direction read from the official perspective render (Final-Track.webp, red ribbon); readings at the 75 ft base-line gate + flag, at the double / single gate pair on the 130 ft line (double flown up then back, single gate direction a best reading), between the diagonal gates and at the (0-7,20) gate (loop direction) are medium-low confidence. The launch position is not dimensioned."
+ ],
+ "audit": {
+  "date": "2026-12-16",
+  "checked_against": [
+   "Ortho_grid_feet.png / Ortho_grid_meter.png",
+   "build doc gdoc_14y9...txt (steps 1-9)",
+   "Final-Track.png (perspective render with ribbon, zoomed at the 75 ft gate + flag, the double and the (0-7,20) gate)",
+   "Verification2.png",
+   "Stand-alone-flag.png",
+   "both-good.png",
+   "MultiGP Road to the Championship rule doc (GQ format)"
+  ],
+  "changes": [
+   "(first audit pass, verified here) 75 ft base-line flag mounted on the gate's y=0 upright, pass left (anticlockwise over its far side, then through the gate -x)",
+   "0-7 ft gate on the 130 ft line is a double: upper opening +x, lower opening -x",
+   "flag of the (0-7,20) gate mounted on its x=0 upright (sheet: \"place the flag on the right side\"), pass right",
+   "laps_evidence added"
+  ],
+  "remaining_doubts": [
+   "direction of the single 9-16 gate on the 130 ft line and between the diagonal gates (perspective render only)",
+   "launch position not dimensioned"
+  ]
+ },
+ "laps_evidence": "MultiGP Global Qualifier race format (MultiGP \"Road to the Championship\" rule doc, https://docs.google.com/document/d/1Jpg1UQT6Q4GK58MPrs0SlsK6SriNQCWZdix-k9HiaI8, linked from multigp.com/organizer-resources/rule-book/, read 2026-12-17): \"1.3 Global Qualifier Race Format / 1.3.1 Fastest 3 Consecutive Laps ... Fixed time: 2 min\". The GQ is scored on the fastest 3 consecutive laps (the qualifying rule, not a heads-up race), so laps = 3."
+}

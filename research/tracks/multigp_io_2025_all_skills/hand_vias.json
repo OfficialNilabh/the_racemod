@@ -1,0 +1,37 @@
+{
+ "source": "IO25-All_Skills_Line.png: anticlockwise loop W of gate 2 (S down the west side, E past flag 3, N and E back through gate 2)",
+ "vias": [
+  {
+   "after_n": 2,
+   "sheet": [
+    30.7,
+    61.5
+   ],
+   "y": 0.92
+  },
+  {
+   "after_n": 2,
+   "sheet": [
+    34.3,
+    54.3
+   ],
+   "y": 0.92
+  },
+  {
+   "after_n": 3,
+   "sheet": [
+    50.5,
+    57.0
+   ],
+   "y": 0.92
+  },
+  {
+   "after_n": 3,
+   "sheet": [
+    43.5,
+    67.0
+   ],
+   "y": 0.92
+  }
+ ]
+}

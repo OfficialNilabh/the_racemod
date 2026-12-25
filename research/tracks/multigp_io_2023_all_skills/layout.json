@@ -1,0 +1,233 @@
+{
+ "name": "2023 MultiGP International Open - Five33 All Skills Track (Groovy 2021 GQ design, championship-size gates)",
+ "series": "MultiGP 2023",
+ "organiser": "MultiGP",
+ "year": 2023,
+ "class": "5inch",
+ "source_urls": [
+  "https://www.multigp.com/io23/tracks/all-skills-track/",
+  "https://www.multigp.com/wp-content/uploads/2023/06/All-Skills-Overhead-Shot.png",
+  "https://www.youtube.com/watch?v=VI5RGZEXPYk"
+ ],
+ "year_evidence": "Track page under multigp.com/io23/ titled 'MultiGP IO 2023 Five33 All Skills Track by Groovy', schedule WED JUNE 28 - SAT JULY 1 (IO 2023, 28 June - 2 July 2023); image uploaded 2023/06. Page: 'We brought back ... The Groovy 2021 GQ submission! We modified this track with championship size gates and increased the spacing'.",
+ "units": "ft",
+ "field_size": [
+  253.0,
+  172.0
+ ],
+ "laps": 3,
+ "frame": "Ground plane rectified from the oblique VelociDrone render All-Skills-Overhead-Shot.png (800x483). Origin = near-left (south-west) corner of the black barrier rectangle (centre lines), +x east along the near barrier, +y north (away from the camera). Barrier rectangle comes out 253 x 172 ft.",
+ "elements": [
+  {
+   "n": null,
+   "type": "launch",
+   "label": "launch pads (row of 8 coloured pads)",
+   "x": 202.1,
+   "y": 11.3,
+   "heading_deg": 60,
+   "size": null,
+   "height": null,
+   "notes": "pad row runs from about (199.1,14.1) to (204.9,8.4); render px 617,359 - 655,382"
+  },
+  {
+   "n": 1,
+   "type": "start",
+   "label": "start/finish (dark flat-looking object with a leaning light-grey strip beside it)",
+   "x": 227.4,
+   "y": 46.5,
+   "heading_deg": 90,
+   "size": "7x6",
+   "height": null,
+   "notes": "render px 672-708,249-262; the racing line from the pads passes about 4 ft east of it, through the lower end of the light-grey strip (px 712,250 = ground 235.1,51.6). Which object is the timing gate is not readable (see gaps)."
+  },
+  {
+   "n": 2,
+   "type": "gate",
+   "label": "gate seen edge-on in the long sweeper (was recorded as a pole/flag)",
+   "x": 170.6,
+   "y": 39.1,
+   "heading_deg": 211,
+   "size": "7x6",
+   "height": null,
+   "notes": "render px 470,238-278: grey lower segment (leg) + dark upper segment (top banner), the colours of the MultiGP gates; it stands on a section flown east-west, which this camera (looking north) sees edge-on; the racing line and the guide dots both pass through its foot. Could still be a thin pole (see doubts)."
+  },
+  {
+   "n": 3,
+   "type": "flag",
+   "label": "white feather flag, south-west turn",
+   "x": 98.6,
+   "y": 32.6,
+   "heading_deg": null,
+   "size": null,
+   "height": null,
+   "notes": "pole foot px 181,291; line swings round it clockwise (west, north, then east)",
+   "pass": "right"
+  },
+  {
+   "n": 4,
+   "type": "gate",
+   "label": "gate middle west",
+   "x": 115.6,
+   "y": 56.1,
+   "heading_deg": 355,
+   "size": "7x6",
+   "height": null,
+   "notes": "feet px 264,243 / 272,227; frame plane runs north-south (top banner points at the north vanishing point), flown east"
+  },
+  {
+   "n": 5,
+   "type": "double",
+   "label": "double gate (two stacked), lower opening westbound",
+   "x": 116.5,
+   "y": 75.6,
+   "heading_deg": 180,
+   "size": "7x6 x2",
+   "height": null,
+   "level": 2,
+   "notes": "feet about px 284,197; plane north-south. The lower drawn lane (px y 187) crosses the lower opening going west [recheck 2026-12-19: render: the S-section lines cross at px ~(315,179) - flown the other way round]"
+  },
+  {
+   "n": 6,
+   "type": "gate",
+   "label": "gate at the west end",
+   "x": 55.5,
+   "y": 78.4,
+   "heading_deg": 350,
+   "size": "7x6",
+   "height": null,
+   "notes": "feet px 91,197 / 105,185; flown west on the lower lane, then the line turns 180 deg round the west end [recheck 2026-12-19: render: the S-section lines cross at px ~(315,179) - flown the other way round]"
+  },
+  {
+   "n": 7,
+   "type": "double",
+   "label": "double gate, upper opening eastbound",
+   "x": 116.5,
+   "y": 75.6,
+   "heading_deg": 0,
+   "size": "7x6 x2",
+   "height": null,
+   "level": 1,
+   "notes": "the upper drawn lane (px y 166) crosses between the two top banners = upper opening, going east [recheck 2026-12-19: render: the S-section lines cross at px ~(315,179) - flown the other way round]"
+  },
+  {
+   "n": 8,
+   "type": "flag",
+   "label": "dark feather flag, north-west",
+   "x": 104.4,
+   "y": 114.1,
+   "heading_deg": null,
+   "size": null,
+   "height": null,
+   "notes": "pole foot px 271,140; the line goes west south of it, north round its west side, then east along the north barrier",
+   "pass": "right"
+  },
+  {
+   "n": 9,
+   "type": "double",
+   "label": "north double gate, upper opening (1st pass)",
+   "x": 132.5,
+   "y": 129.4,
+   "heading_deg": 270,
+   "size": "7x6 x2",
+   "height": null,
+   "level": 2,
+   "notes": "feet px 342,122 / 358,122. The line comes along the north barrier and drops through the upper opening heading south (px 345,98)"
+  },
+  {
+   "n": 10,
+   "type": "double",
+   "label": "north double gate, lower opening (2nd pass after the teardrop)",
+   "x": 132.5,
+   "y": 129.4,
+   "heading_deg": 270,
+   "size": "7x6 x2",
+   "height": null,
+   "level": 1,
+   "notes": "after the upper pass the line makes a right-hand teardrop to the west (px 300-345, 92-118) and comes back south through the lower opening (px 346,113)"
+  },
+  {
+   "n": 11,
+   "type": "gate",
+   "label": "single gate north side",
+   "x": 152.2,
+   "y": 130.3,
+   "heading_deg": 270,
+   "size": "7x6",
+   "height": null,
+   "notes": "feet px 392,121 / 409,121; line climbs north-east to the barrier, turns and comes back south through it"
+  },
+  {
+   "n": 12,
+   "type": "gate",
+   "label": "gate north-middle",
+   "x": 184.8,
+   "y": 107.1,
+   "heading_deg": 84,
+   "size": "7x6",
+   "height": null,
+   "notes": "feet px 482,149 / 503,150; flown north"
+  },
+  {
+   "n": 13,
+   "type": "gate",
+   "label": "gate seen edge-on at the top of the north-east arc (missing before)",
+   "x": 219.4,
+   "y": 138.5,
+   "heading_deg": 0,
+   "size": "7x6",
+   "height": null,
+   "notes": "render px 571,112 (foot) to 580,85; grey lower part + dark top like the gates, on the east-west part of the arc; the racing line and the guide dots pass through it. Could be a thin pole instead (see doubts)."
+  },
+  {
+   "n": 14,
+   "type": "gate",
+   "label": "gate north-east (last gate)",
+   "x": 240.8,
+   "y": 110.3,
+   "heading_deg": 263,
+   "size": "7x6",
+   "height": null,
+   "notes": "feet px 643,145 / 662,146; flown south, the drawn line ends after it heading back to the start"
+  }
+ ],
+ "how_positions_were_obtained": "Re-measured 2026-12-16 (audit B) with a new camera solution: north vanishing point from the two side barriers (437,-169 px), vertical vanishing point from the leaning gate legs of 4 gates (385,589 px); principal point (380,420) chosen so that the near and far barriers come out perpendicular to the side barriers and the gate widths measured along x and along y agree (the image is a crop, so the centre is not the principal point); f = 315 px. Foot points were back-projected to the ground. SCALE: mean of 5 gate widths (2 face-on east-west, 1 on the north double, 2 north-south) = 7 ft (championship-size MultiGP gates per the page); individual widths 6.3-7.5 ft. The first transcription used f=714 px / 30 deg tilt with the centre as principal point, which stretched the north-south direction about 25 % (its own gate-6 feet were 9.7 ft apart) and turned gate 4 by 45 deg.",
+ "confidence": "low-medium: positions about +-4 ft near the camera, +-8 ft at the far side (800 px oblique render, 7 ft gate assumption); order medium-high (drawn line readable everywhere except the start object); two edge-on objects interpreted as gates.",
+ "gaps": [
+  "No official dimensions, gate numbers or field size; everything is measured on an 800 px oblique render.",
+  "Start/finish identification uncertain: a dark flat-looking banner with a leaning light-grey strip beside it; the drawn line passes the strip, not through the dark object.",
+  "Two thin objects (n2, n13) are read as gates seen edge-on (colours, position on east-west sections, line and guide dots through their feet); they could be thin poles/flags instead.",
+  "Three long thin light-grey straight lines across the west half (ground traces roughly through the double gate area) are not interpreted (ropes or editor guides) and omitted.",
+  "The north double gate is flown twice (upper, teardrop, lower) - read from the 3D line height in the render.",
+  "Heights not given; doubles assumed standard stacked 7x6 gates.",
+  "Dropped as decoration (not built): a 7x6 gate east of the launch at (234.0, 32.9) ft, feet px 735,288 / 752,312, plane N-S - not on the drawn line (maybe for the Freedom Spec oval race on the same field)."
+ ],
+ "laps_evidence": "LiveFPV timing (intermediatetrack.livefpv.com, events titled '2023 All Skills Track - ...'): Lipo Fires1 (event 409585), Hammers1 (407603) and Over 96ers (409715) Main Events all 'Length: 3 Laps' (e.g. winner 3/48.704). The track page's '2 Lap Race' is not what was run. (Hammers2, 407605, has no races posted.)",
+ "audit": {
+  "date": "2026-12-16",
+  "checked_against": [
+   "All-Skills-Overhead-Shot.png",
+   "https://www.multigp.com/io23/tracks/all-skills-track/ (page text, laps)",
+   "YouTube VI5RGZEXPYk stills (gate style)",
+   "https://intermediatetrack.livefpv.com/results/?p=view_event&id=409585",
+   "https://intermediatetrack.livefpv.com/results/?p=view_event&id=407603",
+   "https://intermediatetrack.livefpv.com/results/?p=view_event&id=409715"
+  ],
+  "changes": [
+   "All positions re-measured with a new camera solution (vertical vanishing point from gate legs): field 253 x 172 ft instead of 255.6 x 215.2 ft (north-south was stretched ~25 %); elements moved 7-14 ft.",
+   "Gate 4 heading 30 -> 355 (frame plane is north-south in the render, flown east).",
+   "Pole/flag n2 (pass unknown) -> gate seen edge-on, heading 211.",
+   "Added the missing edge-on gate at the top of the north-east arc (n13).",
+   "North double gate: now flown twice (upper then lower, both southbound, teardrop between) - was recorded once.",
+   "Mid-west double gate: 'level' set (1 westbound lower lane, 2 eastbound upper lane).",
+   "laps null -> 2 (group race format on the page).",
+   "follow-up 2026-12-17: laps 2 -> 3 from the LiveFPV mains (timing overrides the page).",
+   "follow-up 2026-12-17: removed the unnumbered 'other' gate east of the launch (not flown; position kept in gaps)."
+  ],
+  "remaining_doubts": [
+   "start object identity",
+   "n2 and n13 gate vs pole",
+   "overall scale rests on the 7 ft gate width (5 ft gates would shrink it 29 %)"
+  ],
+  "follow_up_date": "2026-12-17"
+ }
+}

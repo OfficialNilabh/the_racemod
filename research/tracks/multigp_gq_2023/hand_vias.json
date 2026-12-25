@@ -1,0 +1,96 @@
+{
+ "source": "AyyyKyy-Overhead.jpg: anticlockwise round the whole h-gate 5/6; outside the 13/15 h-gate and a loop to the base line into 14",
+ "vias": [
+  {
+   "after_n": 4,
+   "sheet": [
+    96.0,
+    82.0
+   ],
+   "y": 1.2
+  },
+  {
+   "after_n": 4,
+   "sheet": [
+    97.0,
+    99.0
+   ],
+   "y": 1.4
+  },
+  {
+   "after_n": 4,
+   "sheet": [
+    88.0,
+    108.0
+   ],
+   "y": 1.6
+  },
+  {
+   "after_n": 5,
+   "sheet": [
+    76.0,
+    92.0
+   ],
+   "y": 1.4
+  },
+  {
+   "after_n": 5,
+   "sheet": [
+    85.0,
+    84.0
+   ],
+   "y": 1.2
+  },
+  {
+   "after_n": 5,
+   "sheet": [
+    93.0,
+    94.0
+   ],
+   "y": 1.1
+  },
+  {
+   "after_n": 12,
+   "sheet": [
+    46.0,
+    52.0
+   ],
+   "y": 1.2
+  },
+  {
+   "after_n": 12,
+   "sheet": [
+    28.0,
+    25.0
+   ],
+   "y": 1.2
+  },
+  {
+   "after_n": 13,
+   "sheet": [
+    7.0,
+    25.0
+   ],
+   "y": 1.2
+  },
+  {
+   "after_n": 13,
+   "sheet": [
+    1.0,
+    42.0
+   ],
+   "y": 1.2
+  },
+  {
+   "after_n": 13,
+   "sheet": [
+    5.0,
+    55.0
+   ],
+   "y": 1.1
+  }
+ ],
+ "arc_off_n": [
+  13
+ ]
+}

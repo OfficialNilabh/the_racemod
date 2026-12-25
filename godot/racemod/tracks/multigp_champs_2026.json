@@ -1,0 +1,453 @@
+{
+	"version": 2,
+	"id": "builtin_multigp_champs_2026",
+	"name": "MultiGP Championship 2026 - Dallas",
+	"zone": "track",
+	"laps": 3,
+	"author": "MultiGP (designers AyyyKayy and MrE)",
+	"series": "MultiGP 2026",
+	"source": "MultiGP (designers AyyyKayy and MrE) 2026. https://www.multigp.com/2026-multigp-championiship-track/; https://www.multigp.com/wp-content/uploads/2026/09/Main-Sections.png",
+	"drone": {
+		"vehicle": "5in_racer"
+	},
+	"items": [
+		{
+			"gate": "ZKS",
+			"pos": [
+				23.0367,
+				0.0,
+				-2.9279
+			],
+			"yaw": -22.3,
+			"on": -1
+		},
+		{
+			"gate": "ZKG",
+			"pos": [
+				24.9462,
+				0.0,
+				-24.0652
+			],
+			"yaw": 112.7,
+			"on": -1
+		},
+		{
+			"gate": "ZKG",
+			"pos": [
+				17.9704,
+				0.0,
+				-25.467
+			],
+			"yaw": 22.7,
+			"on": -1
+		},
+		{
+			"gate": "ZKD",
+			"pos": [
+				9.0661,
+				0.0,
+				-36.4265
+			],
+			"yaw": 157.7,
+			"on": -1
+		},
+		{
+			"gate": "ZKG",
+			"pos": [
+				7.6498,
+				0.0,
+				-54.0586
+			],
+			"yaw": -127.3,
+			"on": -1
+		},
+		{
+			"gate": "ZKG",
+			"pos": [
+				15.2117,
+				0.0,
+				-25.8667
+			],
+			"yaw": 157.7,
+			"on": -1
+		},
+		{
+			"gate": "ZKG",
+			"pos": [
+				5.8915,
+				0.0,
+				-11.422
+			],
+			"yaw": 157.7,
+			"on": -1
+		},
+		{
+			"gate": "ZKG",
+			"pos": [
+				5.2258,
+				0.0,
+				6.4533
+			],
+			"yaw": 157.7,
+			"on": -1
+		},
+		{
+			"gate": "ZKG",
+			"pos": [
+				2.3864,
+				0.0,
+				5.2888
+			],
+			"yaw": 157.7,
+			"on": -1,
+			"beside": 7
+		},
+		{
+			"gate": "ZKG",
+			"pos": [
+				3.0511,
+				0.0,
+				-12.5869
+			],
+			"yaw": -22.3,
+			"on": -1,
+			"beside": 6
+		},
+		{
+			"gate": "ZKG",
+			"pos": [
+				-19.2737,
+				0.0,
+				-16.5053
+			],
+			"yaw": 157.7,
+			"on": -1
+		},
+		{
+			"gate": "ZKG",
+			"pos": [
+				-16.4342,
+				0.0,
+				-15.3407
+			],
+			"yaw": -22.3,
+			"on": -1,
+			"beside": 10
+		},
+		{
+			"gate": "ZKG",
+			"pos": [
+				-9.7258,
+				0.0,
+				-11.9798
+			],
+			"yaw": 172.7,
+			"on": -1
+		},
+		{
+			"gate": "ZKG",
+			"pos": [
+				-17.4993,
+				0.0,
+				7.1189
+			],
+			"yaw": 157.7,
+			"on": -1
+		},
+		{
+			"gate": "ZKG",
+			"pos": [
+				-14.1157,
+				0.0,
+				6.7405
+			],
+			"yaw": 67.7,
+			"on": -1
+		},
+		{
+			"gate": "ZKM",
+			"pos": [
+				-10.4637,
+				0.0,
+				28.2716
+			],
+			"yaw": 157.7,
+			"on": -1
+		},
+		{
+			"gate": "ZKG",
+			"pos": [
+				-10.4637,
+				2.471,
+				28.2716
+			],
+			"yaw": 157.7,
+			"on": 15
+		},
+		{
+			"gate": "ZKD",
+			"pos": [
+				-16.3554,
+				0.0,
+				25.8553
+			],
+			"yaw": 37.7,
+			"on": -1
+		},
+		{
+			"gate": "ZKM",
+			"pos": [
+				-21.978,
+				0.0,
+				25.3153
+			],
+			"yaw": 177.7,
+			"on": -1
+		},
+		{
+			"gate": "ZKG",
+			"pos": [
+				-21.978,
+				2.471,
+				25.3153
+			],
+			"yaw": 177.7,
+			"on": 18
+		},
+		{
+			"gate": "ZKG",
+			"pos": [
+				-27.0343,
+				0.0,
+				23.2416
+			],
+			"yaw": 157.7,
+			"on": -1
+		},
+		{
+			"gate": "ZKG",
+			"pos": [
+				5.7755,
+				0.0,
+				43.7633
+			],
+			"yaw": -12.3,
+			"on": -1
+		},
+		{
+			"gate": "ZKG",
+			"pos": [
+				11.2627,
+				0.0,
+				25.1871
+			],
+			"yaw": -22.3,
+			"on": -1
+		},
+		{
+			"gate": "ZKXTI",
+			"pos": [
+				-18.7998,
+				0.0,
+				41.1734
+			],
+			"yaw": 67.7,
+			"on": -1
+		},
+		{
+			"gate": "ZKXTI",
+			"pos": [
+				-2.3682,
+				0.0,
+				35.1921
+			],
+			"yaw": 104.7,
+			"on": -1
+		}
+	],
+	"route": [
+		{
+			"item": 0,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 1,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 2,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 3,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 4,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 5,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 6,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 7,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 8,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 9,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 10,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 11,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 12,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 13,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 14,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 15,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 17,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 18,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 16,
+			"opening": 0,
+			"flip": true
+		},
+		{
+			"item": 19,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 20,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 23,
+			"mark": "right"
+		},
+		{
+			"item": 24,
+			"mark": "right"
+		},
+		{
+			"item": 21,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 22,
+			"opening": 0,
+			"flip": false
+		}
+	],
+	"spawn": {
+		"pos": [
+			-7.75,
+			0.3,
+			55.2058
+		],
+		"yaw": -22.3,
+		"auto": false
+	},
+	"line_shape": [
+		{
+			"after": 22,
+			"pos": [
+				4.4751,
+				1.2,
+				32.8875
+			]
+		},
+		{
+			"after": 22,
+			"pos": [
+				9.139,
+				1.2,
+				42.3877
+			]
+		},
+		{
+			"after": 22,
+			"pos": [
+				7.5617,
+				1.2,
+				48.6582
+			]
+		},
+		{
+			"after": 22,
+			"pos": [
+				4.0505,
+				1.2,
+				54.7948
+			]
+		},
+		{
+			"after": 22,
+			"pos": [
+				2.1259,
+				1.2,
+				54.6648
+			]
+		},
+		{
+			"after": 22,
+			"pos": [
+				3.0772,
+				1.1,
+				50.764
+			]
+		}
+	],
+	"class": "5inch"
+}

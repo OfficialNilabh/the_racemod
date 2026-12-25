@@ -1,0 +1,21 @@
+{
+ "source": "official diagram (2022 GQ imperial + validationV2): from the NW, past the west side of flag 8, straight down through 9",
+ "vias": [
+  {
+   "after_n": 7,
+   "sheet": [
+    66.0,
+    175.0
+   ],
+   "y": 1.2
+  },
+  {
+   "after_n": 7,
+   "sheet": [
+    81.5,
+    181.0
+   ],
+   "y": 1.1
+  }
+ ]
+}

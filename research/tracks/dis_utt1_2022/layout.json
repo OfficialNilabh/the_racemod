@@ -1,0 +1,153 @@
+{
+ "name": "Drones in School Universal Time Trial Track 1 - 2022 virtual race",
+ "series": "Drones in School 2022",
+ "organiser": "Drones in School (MultiGP STEM Alliance)",
+ "year": 2022,
+ "class": "whoop",
+ "source_urls": [
+  "https://www.dronesinschool.com/virtual",
+  "https://irp.cdn-website.com/e4c557cb/files/uploaded/UTT-Track-1.pdf"
+ ],
+ "year_evidence": "PDF title 'Drones in School UTT1 FINAL-sml', created 2022-02-02; the archived virtual-race page (web.archive.org snapshot of dronesinschool.com/virtual-races-utt.html, 2022-06-25) asks teams to 'set up the UTT track in your gymnasium to compete in the March Virtual Race' (deadline 31 March 2022).",
+ "units": "ft",
+ "field_size": [
+  34,
+  18
+ ],
+ "laps": 5,
+ "frame": "Origin = floor point on the lane centre line under the front face of the backboard (the dotted 'hoop line' of the sheet; the printed chain 6' + 4' + 5' from that line to the free-throw line equals the real 15 ft backboard-to-FT-line distance). +y points from the basket towards half court; +x points to the RIGHT of someone standing under the basket looking towards half court (= to the LEFT on the PDF page, which is drawn with the basket at the top). Lane lines at x = +-6.",
+ "elements": [
+  {
+   "n": null,
+   "type": "launch",
+   "label": "START pads (red and blue)",
+   "x": 18,
+   "y": 0,
+   "heading_deg": 180,
+   "size": null,
+   "height": null,
+   "notes": "1 ft left (on the sheet) of the START sign, which stands 11 ft from the left lane line on the hoop line (x = 17); pads about 1 ft apart along y"
+  },
+  {
+   "n": 1,
+   "type": "gate",
+   "label": "gate on the left lane line at the hoop line",
+   "x": 6,
+   "y": 0,
+   "heading_deg": 180,
+   "size": "36in wide x 30in high opening (MultiGP STEM Alliance gate)",
+   "height": null,
+   "notes": "plane along the lane line; 11 ft from the START sign"
+  },
+  {
+   "n": 2,
+   "type": "gate",
+   "label": "gate on the right lane line at the hoop line",
+   "x": -6,
+   "y": 0,
+   "heading_deg": 180,
+   "size": "36in wide x 30in high opening (MultiGP STEM Alliance gate)",
+   "height": null,
+   "notes": "same orientation as gate 1, straight line from it across the lane"
+  },
+  {
+   "n": 3,
+   "type": "flag",
+   "label": "right flag, 7 ft outside the right lane line, 6 ft from the hoop line",
+   "x": -13,
+   "y": 6,
+   "heading_deg": null,
+   "size": null,
+   "height": null,
+   "notes": "turn round it (out on the basket side, back on the half-court side)",
+   "pass": "right"
+  },
+  {
+   "n": 4,
+   "type": "gate",
+   "label": "right-lane-line pair, upper (basket-side) gate",
+   "x": -6,
+   "y": 10,
+   "heading_deg": 180,
+   "size": "36in wide x 30in high opening (MultiGP STEM Alliance gate)",
+   "height": null,
+   "notes": "two gates side by side on the right lane line (centres 5 ft apart, 4 ft below the flag line). Approached from INSIDE the lane: after flag 3 the line comes back across the lane line between gate 2 and this gate, makes a hairpin inside the lane (render p4: the hairpin lies between the two lane lines) and flies out through this gate"
+  },
+  {
+   "n": 5,
+   "type": "gate",
+   "label": "right-lane-line pair, lower gate (centred on the free-throw line)",
+   "x": -6,
+   "y": 15,
+   "heading_deg": 0,
+   "size": "36in wide x 30in high opening (MultiGP STEM Alliance gate)",
+   "height": null,
+   "notes": "U-turn (right-hand) outside the lane, back in through this gate. Gates 4 and 5 facing opposite ways 5 ft (1.5 m) apart IS the real course: render p4 and p1 show out through the upper gate, loop, in through the lower"
+  },
+  {
+   "n": 6,
+   "type": "flag",
+   "label": "flag on the left lane line, 3 ft above the free-throw line",
+   "x": 6,
+   "y": 12,
+   "heading_deg": null,
+   "size": null,
+   "height": null,
+   "notes": "passed on its basket side",
+   "pass": "left"
+  },
+  {
+   "n": 7,
+   "type": "flag",
+   "label": "left flag, 11 ft further left",
+   "x": 17,
+   "y": 12,
+   "heading_deg": null,
+   "size": null,
+   "height": null,
+   "notes": "turn round it towards the baseline",
+   "pass": "right"
+  },
+  {
+   "n": 8,
+   "type": "gate",
+   "label": "FINISH gate",
+   "x": 20,
+   "y": -2,
+   "heading_deg": 270,
+   "size": "36in wide x 30in high opening (MultiGP STEM Alliance gate)",
+   "height": null,
+   "notes": "2 ft from the hoop line towards the baseline, centred on the left 3-point corner line (x not dimensioned: read from the drawing, +-1 ft); flown towards the baseline; ends every lap (the line then turns right to gate 1)"
+  }
+ ],
+ "how_positions_were_obtained": "published distances (dimension arrows on the 'Track Measurements' page) tied to basketball-court lines (lane 12 ft wide); FINISH gate x read from the drawing; order and directions from the 3D 'Full Court View' render (path + arrows).",
+ "confidence": "medium (positions from printed distances; flight order/directions from the render, clear except the pair, see gaps)",
+ "gaps": [
+  "The sheet does not draw the path ('the flight path does not need to be defined'); order and directions come from the render.",
+  "Right-lane-line pair: the render shows the line going out through the upper gate and back in through the lower one after a U-turn; the second crossing is close to the gate's foot in the render (medium confidence).",
+  "Printed chain 6' + 4' + 5' from the hoop line to the free-throw line is 15 ft: consistent with the backboard plane (used as origin), not with the rim centre (13.75 ft).",
+  "FINISH gate x position is not dimensioned; START sign also measured 3'9\" from the 3-point line, which disagrees by about 1 ft with the 11' from the lane line (used 11').",
+  "Timed run = five laps (rules page of this sheet), from a starting pad to the finish gate.",
+  "Flag icons lie flat; the dimension arrows end at the icon end nearest the lane, which is used as the pole (flag 3 could be up to 2.5 ft further out if the far end were the pole)."
+ ],
+ "laps_evidence": "5: the sheet's own 'Rules, Procedures & Regulations' page (diagram_p2.png / PDF page 2), Timing: 'Pilot times are measured by the completion of five laps.' (timed run from a red or blue starting pad to the finish gate)",
+ "audit": {
+  "date": "2026-12-16",
+  "checked_against": [
+   "diagram_p3.png (Track Measurements)",
+   "diagram_p4.png (Full Court View render)",
+   "diagram_p1.png (renders)",
+   "diagram_p2.png (rules)"
+  ],
+  "changes": [
+   "No position, order or side changes needed: every element re-measured against the printed chain (6+4+5 ft, 7, 11, 3, 2 ft) and the render.",
+   "Confirmed the reversal at gates 4/5 is the real course (out through the upper gate, U-turn, in through the lower) and that gate 4 is entered after a hairpin inside the lane; written into the notes.",
+   "Flag sides re-checked: flag 3 right (clockwise round it, render shadow loop), flag 6 left / flag 7 right (slalom, then round flag 7 to the FINISH gate).",
+   "laps_evidence added."
+  ],
+  "remaining_doubts": [
+   "Flag 6 side (left) is the slalom reading; the render line passes almost over its pole.",
+   "FINISH gate x (20) is not dimensioned (+-1 ft, centred on the 3-point corner line)."
+  ]
+ }
+}

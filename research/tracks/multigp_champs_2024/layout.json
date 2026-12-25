@@ -1,0 +1,373 @@
+{
+ "name": "2024 MultiGP Championship track (Hyper, No Quarter Ranch)",
+ "series": "MultiGP 2024",
+ "organiser": "MultiGP",
+ "year": 2024,
+ "class": "5inch",
+ "source_urls": [
+  "https://www.multigp.com/multigp-championship-2024/2024-multigp-championship-track/",
+  "https://www.multigp.com/wp-content/uploads/2024/09/Overhead.jpg",
+  "https://www.multigp.com/wp-content/uploads/2024/09/Overhead-Track-MultiGP-Champs-2024-1.jpg",
+  "https://www.multigp.com/wp-content/uploads/2024/09/Green-sections.jpg"
+ ],
+ "year_evidence": "Page '2024 MULTIGP CHAMPIONSHIP TRACK ... designed by the legendary Mason Hyper Lively ... divided into four vibrant, color-coded sections'; render badge '2024 DRONE RACING CHAMPIONSHIP - OFFICIAL TRACK by Hyper'; uploaded 2024/09.",
+ "units": "ft",
+ "field_size": [
+  165,
+  180
+ ],
+ "laps": 3,
+ "frame": "Ground plane reconstructed from the oblique render Overhead.jpg (2300x1198). Camera model: principal point (1150,599), focal 1200 px, pitch 39 deg down, height 66 ft, no roll/yaw (edges of the section boxes run parallel to the image x axis). x = lateral (image right), y = depth away from the camera (image up), then shifted by (+80,-35) ft so all values are positive. Right-handed top view.",
+ "elements": [
+  {
+   "n": null,
+   "type": "launch",
+   "label": "launch pads (7 coloured pads)",
+   "x": 5.9,
+   "y": 60.2,
+   "heading_deg": null,
+   "size": null,
+   "height": null,
+   "notes": "start section"
+  },
+  {
+   "n": null,
+   "type": "flag",
+   "label": "flag 1 (black), launch run-up only",
+   "x": 23.4,
+   "y": 30.9,
+   "heading_deg": null,
+   "size": null,
+   "height": null,
+   "notes": "launch run-up only (sheet number 1): the line from the pads swings south-west, passes south of the flag heading east (anticlockwise, pass left) and joins the lap line before gate 2. The lap line from 26 goes straight to gate 2 and ends just short of it (Overhead.jpg), so the flag is not part of the lap",
+   "pass": "left"
+  },
+  {
+   "n": 1,
+   "type": "start",
+   "label": "gate 2 = start/finish gate (FINISH)",
+   "x": 31.8,
+   "y": 88.5,
+   "heading_deg": 90,
+   "size": "7x6 ft (scale reference)",
+   "height": null,
+   "notes": "heading read from the render (audit): front-facing start gate, line through it heading north. sheet number 2"
+  },
+  {
+   "n": 2,
+   "type": "flag",
+   "label": "flag 3",
+   "x": 40.4,
+   "y": 136.6,
+   "heading_deg": null,
+   "size": null,
+   "height": null,
+   "notes": "pass side from the turn direction (approximate). sheet number 3. audit: pass right confirmed - the line passes behind (north of) the banner heading east after turning right out of gate 2",
+   "pass": "right"
+  },
+  {
+   "n": 3,
+   "type": "flag",
+   "label": "flag 4",
+   "x": 64.4,
+   "y": 140.6,
+   "heading_deg": null,
+   "size": null,
+   "height": null,
+   "notes": "pass side read from the render (audit): the line passes SOUTH of the flag heading east (it is drawn over the banner), loops anticlockwise and comes down through gate 5 heading south-east. Was right (computed). sheet number 4",
+   "pass": "left"
+  },
+  {
+   "n": 4,
+   "type": "gate",
+   "label": "gate 5",
+   "x": 71.1,
+   "y": 130.6,
+   "heading_deg": 280,
+   "size": "7x6 ft (scale reference)",
+   "height": null,
+   "notes": "heading read from the render (audit): front-facing gate; the line is hidden by its top bar, then crosses in front of the east leg: flown south (slightly east). sheet number 5"
+  },
+  {
+   "n": 5,
+   "type": "double",
+   "label": "double gate, upper (6)",
+   "x": 94.6,
+   "y": 136.6,
+   "heading_deg": 80,
+   "size": "7x6 ft (scale reference)",
+   "height": null,
+   "notes": "heading read from the render (audit): front-facing double; the line climbs through the upper opening towards the raised frame 7. sheet number 6",
+   "level": 2
+  },
+  {
+   "n": 6,
+   "type": "dive",
+   "label": "raised horizontal frame on 4 legs (7)",
+   "x": 111.3,
+   "y": 160.0,
+   "heading_deg": 0,
+   "size": "7x6 ft (scale reference)",
+   "height": null,
+   "notes": "heading = direction from the previous to the next element (approximate). sheet number 7"
+  },
+  {
+   "n": 7,
+   "type": "double",
+   "label": "double gate, lower (8)",
+   "x": 94.6,
+   "y": 136.6,
+   "heading_deg": 277,
+   "size": "7x6 ft (scale reference)",
+   "height": null,
+   "notes": "heading = direction from the previous to the next element (approximate). sheet number 8. level 1 (lower) added in the audit",
+   "level": 1
+  },
+  {
+   "n": 8,
+   "type": "double",
+   "label": "leaning double, lower (9)",
+   "x": 117.1,
+   "y": 112.6,
+   "heading_deg": 340,
+   "size": "7x6 ft (scale reference)",
+   "height": null,
+   "notes": "heading read from the render (audit): frame seen almost edge-on (plane north-south); the line goes through the lower opening heading east. sheet number 9",
+   "level": 1
+  },
+  {
+   "n": 9,
+   "type": "double",
+   "label": "leaning double, upper (10)",
+   "x": 117.1,
+   "y": 112.6,
+   "heading_deg": 340,
+   "size": "7x6 ft (scale reference)",
+   "height": null,
+   "notes": "heading read from the render (audit): same frame; the line loops and goes through the upper opening heading east. sheet number 10",
+   "level": 2
+  },
+  {
+   "n": 10,
+   "type": "other",
+   "label": "cube with banners (11)",
+   "x": 139.2,
+   "y": 94.4,
+   "heading_deg": 313,
+   "size": null,
+   "height": null,
+   "notes": "heading = direction from the previous to the next element (approximate). sheet number 11"
+  },
+  {
+   "n": 11,
+   "type": "gate",
+   "label": "gate 12",
+   "x": 144.0,
+   "y": 83.6,
+   "heading_deg": 250,
+   "size": "7x6 ft (scale reference)",
+   "height": null,
+   "notes": "heading read from the render (audit): line comes round the cube and through the gate towards the camera (south-south-west). sheet number 12"
+  },
+  {
+   "n": 12,
+   "type": "flag",
+   "label": "flag 13 (black)",
+   "x": 122.1,
+   "y": 84.0,
+   "heading_deg": null,
+   "size": null,
+   "height": null,
+   "notes": "pass side read from the render (audit): the line runs west SOUTH of the flag base and bends gently right towards the ladder (flag on the right). Was left (computed). sheet number 13",
+   "pass": "right"
+  },
+  {
+   "n": 13,
+   "type": "ladder",
+   "label": "red 3-gate ladder, top (14)",
+   "x": 89.2,
+   "y": 69.7,
+   "heading_deg": 180,
+   "size": "7x6 ft (scale reference)",
+   "height": null,
+   "notes": "heading read from the render (audit): red ladder seen edge-on; enters from the flag-13 side through the top opening heading west; the racing line wraps round the red tower three times (14 top, 15 middle, 16 bottom). sheet number 14",
+   "level": 3
+  },
+  {
+   "n": 14,
+   "type": "ladder",
+   "label": "red ladder, middle (15)",
+   "x": 89.2,
+   "y": 69.7,
+   "heading_deg": 180,
+   "size": "7x6 ft (scale reference)",
+   "height": null,
+   "notes": "heading read from the render (audit): after a hairpin on the west side and a hook east of the ladder, back through the middle opening heading west; the racing line wraps round the red tower three times (14 top, 15 middle, 16 bottom). sheet number 15",
+   "level": 2
+  },
+  {
+   "n": 15,
+   "type": "ladder",
+   "label": "red ladder, bottom (16)",
+   "x": 89.2,
+   "y": 69.7,
+   "heading_deg": 0,
+   "size": "7x6 ft (scale reference)",
+   "height": null,
+   "notes": "heading read from the render (audit): after a second hairpin on the west side, through the bottom opening heading east towards 17; the racing line wraps round the red tower three times (14 top, 15 middle, 16 bottom). sheet number 16",
+   "level": 1
+  },
+  {
+   "n": 16,
+   "type": "other",
+   "label": "two flat/tilted panels side by side (17)",
+   "x": 120.8,
+   "y": 46.5,
+   "heading_deg": 308,
+   "size": null,
+   "height": null,
+   "notes": "heading = direction from the previous to the next element (approximate). sheet number 17"
+  },
+  {
+   "n": 17,
+   "type": "double",
+   "label": "tall gate 18 = upper opening of the 18/20 stack",
+   "x": 118.0,
+   "y": 22.3,
+   "heading_deg": 270,
+   "size": "upper opening of a double-height frame",
+   "height": null,
+   "notes": "audit follow-up: NOT a dive - an upright gate (Blue-Section.jpg; it only looked tilted in Overhead.jpg because vertical edges lean towards the image nadir on that side of the oblique view). The four blue gates stand in one east-west row facing south, about 2 ft apart: 21 | 20 with the tall 18 just behind it | 19. 18 is a gate about twice the normal height (with support struts) standing directly behind the standard gate 20, so the pair works as a double: 18 = the opening above 20's top bar. The line comes down from the 17 banners and passes through it heading south at about 9 ft (camera model). sheet number 18",
+   "level": 2
+  },
+  {
+   "n": 18,
+   "type": "gate",
+   "label": "gate 19",
+   "x": 127.3,
+   "y": 22.8,
+   "heading_deg": 270,
+   "size": "7x6 ft (scale reference)",
+   "height": null,
+   "notes": "audit follow-up: NOT a dive - an upright gate (Blue-Section.jpg; it only looked tilted in Overhead.jpg because vertical edges lean towards the image nadir on that side of the oblique view). The four blue gates stand in one east-west row facing south, about 2 ft apart: 21 | 20 with the tall 18 just behind it | 19. After 18 the line runs south-east past the east end of this gate, loops ANTICLOCKWISE round that end (back north behind the gate, then west) and drops through it heading south. sheet number 19"
+  },
+  {
+   "n": 19,
+   "type": "double",
+   "label": "gate 20 = lower opening of the 18/20 stack",
+   "x": 118.0,
+   "y": 22.3,
+   "heading_deg": 90,
+   "size": "7x6 ft (scale reference)",
+   "height": null,
+   "notes": "audit follow-up: NOT a dive - an upright gate (Blue-Section.jpg; it only looked tilted in Overhead.jpg because vertical edges lean towards the image nadir on that side of the oblique view). The four blue gates stand in one east-west row facing south, about 2 ft apart: 21 | 20 with the tall 18 just behind it | 19. Standard gate standing in front of the tall gate 18 (feet within ~2 ft). After gate 19 the line turns right (west) south of the row and goes through this lower opening heading north (north-west). sheet number 20",
+   "level": 1
+  },
+  {
+   "n": 20,
+   "type": "gate",
+   "label": "gate 21",
+   "x": 108.8,
+   "y": 22.2,
+   "heading_deg": 90,
+   "size": "7x6 ft (scale reference)",
+   "height": null,
+   "notes": "audit follow-up: NOT a dive - an upright gate (Blue-Section.jpg; it only looked tilted in Overhead.jpg because vertical edges lean towards the image nadir on that side of the oblique view). The four blue gates stand in one east-west row facing south, about 2 ft apart: 21 | 20 with the tall 18 just behind it | 19. Flown once, heading north towards flag 22. Before it the line makes a tight vertical-looking loop: from the 20 exit (north side) it goes up and over this gate's top bar southwards (loop top ~10 ft above the gate in the camera model), comes down on the south side and turns back north through the opening (over-under). A flat line has to get back to the south side round the west end or through the 2 ft gap, not through the opening southwards. sheet number 21"
+  },
+  {
+   "n": 21,
+   "type": "flag",
+   "label": "flag 22",
+   "x": 99.0,
+   "y": 47.9,
+   "heading_deg": null,
+   "size": null,
+   "height": null,
+   "notes": "pass side from the turn direction (approximate). sheet number 22. audit: pass left confirmed - the line goes up the east side, behind (north of) the banner heading west and back down the west side",
+   "pass": "left"
+  },
+  {
+   "n": 22,
+   "type": "tower",
+   "label": "raised gate on A-frame stand (23)",
+   "x": 85.3,
+   "y": 7.4,
+   "heading_deg": 270,
+   "size": "7x6 ft (scale reference)",
+   "height": null,
+   "notes": "heading read from the render (audit): front-facing raised gate; the line drops through it towards the camera (south); opening raised on an A-frame stand (Green-sections.jpg). sheet number 23"
+  },
+  {
+   "n": 23,
+   "type": "gate",
+   "label": "gate 24",
+   "x": 69.1,
+   "y": 9.2,
+   "heading_deg": 90,
+   "size": "7x6 ft (scale reference)",
+   "height": null,
+   "notes": "heading read from the render (audit): front-facing gate; after the loop south of it the line climbs north through the opening. sheet number 24"
+  },
+  {
+   "n": 24,
+   "type": "other",
+   "label": "box gate with banner (25)",
+   "x": 58.2,
+   "y": 10.3,
+   "heading_deg": 137,
+   "size": null,
+   "height": null,
+   "notes": "heading = direction from the previous to the next element (approximate). sheet number 25"
+  },
+  {
+   "n": 25,
+   "type": "gate",
+   "label": "gate 26",
+   "x": 53.4,
+   "y": 23.9,
+   "heading_deg": 109,
+   "size": "7x6 ft (scale reference)",
+   "height": null,
+   "notes": "heading = direction from the previous to the next element (approximate). sheet number 26"
+  }
+ ],
+ "how_positions_were_obtained": "measured on the official oblique render, SCALE ASSUMED: camera fitted so that three front-facing gates (2, 5, 24) are 7 ft wide (they come out 7.1, 6.4, 7.05 ft) and the gates' height/width ratio at two depths gives the tilt (horizon at image y -380 from gate widths, consistent). Element bases were read by eye (tall objects: foot of the stand). Order = printed numbers 1-26 (2 = FINISH gate in Green-sections.jpg); headings are the direction from the previous to the next element, not read from the line.",
+ "confidence": "low: order high (printed numbers), positions about +-5-10 ft (oblique view, bases estimated), overall scale +-15%, headings approximate",
+ "gaps": [
+  "No dimensions published; scale from the assumed 7 ft gate width and a fitted camera.",
+  "Element types of 7 (raised frame), 11/25 (box/cube gates) and 17 (two upright banner panels the line flies over) read from the render only; heights unknown. The blue gates 18-21 were re-read from Blue-Section.jpg (see the follow-up).",
+  "Gate 26 and the double 6/8 positions are uncertain by up to ~10 ft (occlusion).",
+  "n = printed number - 1: printed flag 1 is a launch run-up flag (n null, notes say run-up), so the start/finish gate (printed 2) is n 1.",
+  "Removed a white flag beside the 17 panels (was unnumbered, x 112.4 y 48.6): the line does not go round it, decoration only.",
+  "Headings re-read from the render for the start gate and printed 5, 6/8, 9/10, 12, 14-16, 18-21, 23, 24, and all flag sides checked. Printed 7, 11, 17, 25 and 26 keep headings computed from their neighbours.",
+  "Printed flag 4 + gate 5: the line goes round the flag anticlockwise and then turns right through gate 5 heading south: the flag is passed on the left, the gate leaves it on the right.",
+  "Blue section (printed 18-21): one east-west row of four upright gates about 2 ft apart, no dive frames. 18 (tall) and 20 (standard, in front of it) are modelled as one double; the line goes 18 south (upper), anticlockwise round the east end of 19 and 19 south, west and 20 north (lower), over the top of 21 southwards and back through 21 north."
+ ],
+ "laps_evidence": "2024 recap https://www.multigp.com/2024-multigp-championship-recap/ (read 2026-12-17): Sport TQ \"1:03.390 across three laps\", Pro TQ \"43.836 across three laps\", Redemption semifinal \"completing the three laps ahead of him\". Qualifying = fastest 3 consecutive laps; the bracket races are 3 laps.",
+ "audit": {
+  "date": "2026-12-16",
+  "checked_against": [
+   "Overhead.jpg (oblique render, zoomed per section)",
+   "Overhead-Track-MultiGP-Champs-2024-1.jpg",
+   "Green-sections.jpg",
+   "2024 recap https://www.multigp.com/2024-multigp-championship-recap/",
+   "Blue-Section.jpg (official section render, https://www.multigp.com/wp-content/uploads/2024/09/Blue-Section.jpg, camera south-east of the row looking north-west) + Overhead.jpg feet measured with the layout camera model (work/audit_A/cam24.py)"
+  ],
+  "changes": [
+   "printed flag 1 -> launch run-up (n null, pass left); all n shifted by -1",
+   "removed the decoration flag beside 17 (unnumbered, not rounded)",
+   "flag 4 pass right -> left (line passes south of it, anticlockwise loop) - resolves the coordinator conflict route #3 vs gate #4 only partly: gate 5 is now heading 280 (was 352, computed), flown south after the loop",
+   "flag 13 pass left -> right",
+   "headings re-read: start 81->90, gate 5 352->280, double 6 36->80 (level 2), double 8 level 1, doubles 9/10 313/321->340 (levels 1/2), gate 12 211->250, ladder 14/15/16 203/0/324->180/180/0 with levels 3/2/1 (14 top first; without levels the build flew the bottom first), tower 23 232->270, gate 24 174->90",
+   "laps None -> 3 with evidence",
+   "follow-up 2026-12-17 (coordinator: build could not fly n17-20): the four \"tilted gate\" dives are upright gates in a row (Blue-Section.jpg). n17 (sheet 18) + n19 (sheet 20) -> one double at (118.0, 22.3): 18 = level 2 heading 270, 20 = level 1 heading 90; n18 (sheet 19) gate (131.7, 23.9) -> (127.3, 22.8) heading 215 -> 270; n20 (sheet 21) gate (111.8, 22.9) -> (108.8, 22.2) heading 133 -> 90"
+  ],
+  "remaining_doubts": [
+   "oblique render: positions +-5-10 ft, scale +-15 %",
+   "flag 4 is only ~3.7 m from gate 5: the anticlockwise orbit and the southward gate pass need a tight right turn after the loop; the coordinator's builder may still report it",
+   "cube 11 and panels 17 are type other (not built)",
+   "box 25 and gate 26 headings not traced",
+   "blue row: 18 stands ~2-4 ft behind 20 in reality (modelled as one double); the loop before 21 reads as over the top bar - cannot be flown flat; gate centres +-2 ft"
+  ]
+ }
+}

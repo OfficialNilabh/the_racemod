@@ -1,0 +1,54 @@
+{
+ "name": "RaceGOW5 Track1 (designed by Skittles, sponsored by EMAX)",
+ "series": "RaceGOW 2025",
+ "organiser": "IGOW: International Game of Whoop / RaceGOW (FPV Skittles)",
+ "year": 2025,
+ "class": "whoop",
+ "source_urls": [
+  "https://www.racegow.com/racegow5",
+  "https://www.youtube.com/watch?v=JxsYLneMV_E",
+  "https://www.racegow.com/"
+ ],
+ "year_evidence": "Official track video JxsYLneMV_E on the 'IGOW: International Game of WHOOP' YouTube channel, published 2025-10-10; deadline 'Sunday October 26th'; listed on https://www.racegow.com/racegow5.",
+ "units": "ft",
+ "field_size": [
+  4,
+  6
+ ],
+ "room_height": 6,
+ "laps": 3,
+ "frame": "RaceGOW lattice: every pipe is one edge of a cubic grid whose spacing is the gate size (24 in minimum, all gates the same size, whole track scaled with it); at 24 in a track fits a 4 ft x 6 ft rectangle and stands up to 6 ft. No floor coordinates are published.",
+ "elements": [],
+ "files": [
+  "diagram.gif",
+  "youtube_JxsYLneMV_E_maxres1.jpg",
+  "youtube_JxsYLneMV_E_maxres2.jpg",
+  "youtube_JxsYLneMV_E_maxres3.jpg"
+ ],
+ "how_positions_were_obtained": "NOT TRANSCRIBED. diagram.gif = the official animated diagram from the season page (downloaded 2026-12-16; the Google Sites image link is time-limited, so it must be fetched straight after loading the page). Fixed camera, white PVC lattice, a green rectangle marks the next opening/plane and a red arrow draws the line. youtube_*.jpg = stills YouTube publishes for the official video (thumbnail + 25/50/75 % frames), logo-only frames dropped.",
+ "confidence": "low (not transcribed; official animated diagram available for the calibration pipeline)",
+ "gaps": [
+  "elements empty: flight sequence and structure not transcribed (separate calibration pipeline).",
+  "Rules: fastest 3 consecutive laps. RaceGOW5 PVC set: 20 pipe sections, 4 elbows, 6 tees, 6 four-way, 2 five-way connectors; 24 in minimum gate size; 'all RaceGOW tracks fit in a 4 ft x 6 ft rectangle', up to 6 ft tall."
+ ],
+ "structure_pipes": {
+  "pipes": [
+   "100-200",
+   "000-001",
+   "100-110",
+   "110-120",
+   "200-210",
+   "210-220",
+   "201-211",
+   "211-221",
+   "000-010",
+   "001-011",
+   "002-012",
+   "010-110",
+   "210-211",
+   "011-012",
+   "220-221"
+  ],
+  "how": "Read from the diagram still (median frame) and confirmed by a camera fit at 1.83 px (work/racegow/racegow_2025_s5t1_camera.json); rg_structure.py finds exactly these 15 edges >= 0.85 white cover."
+ }
+}

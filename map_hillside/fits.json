@@ -1,0 +1,5516 @@
+[
+[
+"builtin_a2rl_2025_abudhabi_grand_challenge",
+"5inch",
+"large",
+{
+"field": {
+"s": 0.75,
+"clear": 2.4,
+"turn": 330,
+"x": -10.8,
+"z": -2.8
+},
+"basketball": {
+"s": 0.8,
+"clear": 1.81,
+"turn": 345.5,
+"x": 20.8,
+"z": -55.4
+},
+"skate": null,
+"volley": {
+"s": 0.65,
+"clear": 1.2,
+"turn": 32.5,
+"x": 2.0,
+"z": 63.2
+},
+"deck": null,
+"climb": {
+"s": 0.5,
+"clear": 1.08,
+"turn": 289.2,
+"x": 73.6,
+"z": 29.0
+}
+}
+],
+[
+"builtin_cdra_2024_25_qualifier",
+"micro",
+"medium",
+{
+"field": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 345,
+"x": 5.2,
+"z": 6.4
+},
+"basketball": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 345.5,
+"x": 30.4,
+"z": -67.2
+},
+"skate": {
+"s": 0.65,
+"clear": 0.85,
+"turn": 45.5,
+"x": -29.8,
+"z": -71.6
+},
+"volley": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 2.5,
+"x": 12.4,
+"z": 62.2
+},
+"deck": null,
+"climb": {
+"s": 0.65,
+"clear": 0.72,
+"turn": 19.2,
+"x": 71.0,
+"z": 32.8
+}
+}
+],
+[
+"builtin_cdra_qualifier_2025_27",
+"micro",
+"medium",
+{
+"field": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 345,
+"x": 2.6,
+"z": 22.4
+},
+"basketball": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 345.5,
+"x": 24.6,
+"z": -50.4
+},
+"skate": {
+"s": 0.55,
+"clear": 1.23,
+"turn": 45.5,
+"x": -21.8,
+"z": -70.8
+},
+"volley": {
+"s": 1.0,
+"clear": 2.73,
+"turn": 77.5,
+"x": 9.0,
+"z": 66.4
+},
+"deck": null,
+"climb": {
+"s": 0.65,
+"clear": 0.72,
+"turn": 304.2,
+"x": 64.4,
+"z": 39.4
+}
+}
+],
+[
+"builtin_dis_utt11_2025",
+"micro",
+"medium",
+{
+"field": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 345,
+"x": 11.6,
+"z": 17.4
+},
+"basketball": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 345.5,
+"x": 44.0,
+"z": -69.4
+},
+"skate": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 345.5,
+"x": -32.6,
+"z": -70.6
+},
+"volley": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 347.5,
+"x": 20.8,
+"z": 67.6
+},
+"deck": {
+"s": 1.0,
+"clear": 2.2,
+"turn": 345.5,
+"x": 36.6,
+"z": 29.8
+},
+"climb": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 289.2,
+"x": 72.2,
+"z": 25.2
+}
+}
+],
+[
+"builtin_dis_utt15_2026",
+"micro",
+"medium",
+{
+"field": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 345,
+"x": 24.8,
+"z": -2.2
+},
+"basketball": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 345.5,
+"x": 57.0,
+"z": -94.6
+},
+"skate": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 345.5,
+"x": -19.6,
+"z": -90.2
+},
+"volley": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 347.5,
+"x": 33.4,
+"z": 48.4
+},
+"deck": {
+"s": 1.0,
+"clear": 1.57,
+"turn": 0.5,
+"x": 47.4,
+"z": 7.2
+},
+"climb": {
+"s": 1.0,
+"clear": 2.79,
+"turn": 289.2,
+"x": 95.8,
+"z": 25.2
+}
+}
+],
+[
+"builtin_dis_utt16_2026",
+"micro",
+"medium",
+{
+"field": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 345,
+"x": 26.8,
+"z": -3.4
+},
+"basketball": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 345.5,
+"x": 61.8,
+"z": -73.2
+},
+"skate": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 345.5,
+"x": -19.2,
+"z": -90.0
+},
+"volley": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 347.5,
+"x": 35.2,
+"z": 44.0
+},
+"deck": {
+"s": 1.0,
+"clear": 1.7,
+"turn": 225.5,
+"x": 45.8,
+"z": 52.2
+},
+"climb": {
+"s": 1.0,
+"clear": 2.92,
+"turn": 169.2,
+"x": 58.6,
+"z": 44.6
+}
+}
+],
+[
+"builtin_dis_utt1_2022",
+"micro",
+"medium",
+{
+"field": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 345,
+"x": 11.2,
+"z": 15.8
+},
+"basketball": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 345.5,
+"x": 45.6,
+"z": -69.0
+},
+"skate": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 345.5,
+"x": -33.4,
+"z": -72.2
+},
+"volley": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 347.5,
+"x": 20.4,
+"z": 65.4
+},
+"deck": {
+"s": 1.0,
+"clear": 2.2,
+"turn": 0.5,
+"x": 34.8,
+"z": 29.2
+},
+"climb": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 319.2,
+"x": 72.2,
+"z": 24.4
+}
+}
+],
+[
+"builtin_dis_utt2_2022",
+"micro",
+"medium",
+{
+"field": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 345,
+"x": 6.8,
+"z": 16.0
+},
+"basketball": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 345.5,
+"x": 39.6,
+"z": -75.2
+},
+"skate": {
+"s": 1.0,
+"clear": 2.4,
+"turn": 345.5,
+"x": -49.4,
+"z": -49.6
+},
+"volley": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 287.5,
+"x": -15.0,
+"z": 69.2
+},
+"deck": {
+"s": 1.0,
+"clear": 0.75,
+"turn": 75.5,
+"x": 31.6,
+"z": 26.4
+},
+"climb": {
+"s": 1.0,
+"clear": 2.89,
+"turn": 94.2,
+"x": 71.8,
+"z": 21.0
+}
+}
+],
+[
+"builtin_dis_utt3_2022",
+"micro",
+"medium",
+{
+"field": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 345,
+"x": 8.6,
+"z": 15.8
+},
+"basketball": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 345.5,
+"x": 41.0,
+"z": -55.4
+},
+"skate": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 330.5,
+"x": -47.4,
+"z": -48.4
+},
+"volley": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 287.5,
+"x": -12.2,
+"z": 71.2
+},
+"deck": {
+"s": 0.9,
+"clear": 0.8,
+"turn": 345.5,
+"x": 35.6,
+"z": 30.4
+},
+"climb": {
+"s": 1.0,
+"clear": 2.54,
+"turn": 79.2,
+"x": 74.2,
+"z": 30.6
+}
+}
+],
+[
+"builtin_dis_utt4_2023",
+"micro",
+"medium",
+{
+"field": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 345,
+"x": 10.2,
+"z": 14.6
+},
+"basketball": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 345.5,
+"x": 43.8,
+"z": -71.6
+},
+"skate": {
+"s": 1.0,
+"clear": 2.0,
+"turn": 75.5,
+"x": -32.8,
+"z": -75.0
+},
+"volley": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 347.5,
+"x": -12.4,
+"z": 70.8
+},
+"deck": {
+"s": 0.85,
+"clear": 0.72,
+"turn": 225.5,
+"x": 37.4,
+"z": -23.6
+},
+"climb": {
+"s": 1.0,
+"clear": 1.88,
+"turn": 109.2,
+"x": 70.2,
+"z": 15.6
+}
+}
+],
+[
+"builtin_dis_utt7_2024",
+"micro",
+"medium",
+{
+"field": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 345,
+"x": 11.4,
+"z": 17.2
+},
+"basketball": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 345.5,
+"x": 43.8,
+"z": -55.6
+},
+"skate": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 345.5,
+"x": -32.4,
+"z": -70.0
+},
+"volley": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 347.5,
+"x": 21.0,
+"z": 68.4
+},
+"deck": {
+"s": 1.0,
+"clear": 1.2,
+"turn": 0.5,
+"x": 34.8,
+"z": 29.6
+},
+"climb": {
+"s": 1.0,
+"clear": 2.9,
+"turn": 289.2,
+"x": 72.2,
+"z": 23.6
+}
+}
+],
+[
+"builtin_dis_utt8_2024",
+"micro",
+"medium",
+{
+"field": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 345,
+"x": 11.2,
+"z": 15.8
+},
+"basketball": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 345.5,
+"x": 44.8,
+"z": -55.0
+},
+"skate": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 345.5,
+"x": -33.4,
+"z": -75.8
+},
+"volley": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 347.5,
+"x": 20.6,
+"z": 69.6
+},
+"deck": {
+"s": 1.0,
+"clear": 1.52,
+"turn": 135.5,
+"x": 36.6,
+"z": 31.0
+},
+"climb": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 79.2,
+"x": 71.6,
+"z": 25.0
+}
+}
+],
+[
+"builtin_dis_utt9_2024",
+"micro",
+"medium",
+{
+"field": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 345,
+"x": 13.0,
+"z": 6.0
+},
+"basketball": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 345.5,
+"x": 44.6,
+"z": -54.0
+},
+"skate": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 345.5,
+"x": -32.4,
+"z": -70.8
+},
+"volley": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 347.5,
+"x": 22.2,
+"z": 68.8
+},
+"deck": {
+"s": 1.0,
+"clear": 1.84,
+"turn": 270.5,
+"x": 40.0,
+"z": -23.2
+},
+"climb": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 19.2,
+"x": 73.0,
+"z": 25.2
+}
+}
+],
+[
+"builtin_fai_twg_2025_chengdu",
+"5inch",
+"large",
+{
+"field": {
+"s": 0.6,
+"clear": 1.0,
+"turn": 0,
+"x": -10.6,
+"z": -4.6
+},
+"basketball": {
+"s": 0.6,
+"clear": 1.4,
+"turn": 180.5,
+"x": 24.6,
+"z": -64.4
+},
+"skate": null,
+"volley": {
+"s": 0.35,
+"clear": 1.33,
+"turn": 182.5,
+"x": 1.8,
+"z": 65.8
+},
+"deck": null,
+"climb": null
+}
+],
+[
+"builtin_fai_wdrc_2019_xiangshan",
+"5inch",
+"large",
+{
+"field": {
+"s": 0.5,
+"clear": 2.8,
+"turn": 45,
+"x": -9.8,
+"z": 1.8
+},
+"basketball": {
+"s": 0.4,
+"clear": 2.54,
+"turn": 210.5,
+"x": 18.4,
+"z": -66.4
+},
+"skate": null,
+"volley": null,
+"deck": null,
+"climb": null
+}
+],
+[
+"builtin_fai_wdrc_2023_namwon",
+"5inch",
+"large",
+{
+"field": {
+"s": 0.45,
+"clear": 3.0,
+"turn": 180,
+"x": -9.0,
+"z": 3.4
+},
+"basketball": {
+"s": 0.45,
+"clear": 1.02,
+"turn": 0.5,
+"x": 21.2,
+"z": -63.2
+},
+"skate": null,
+"volley": null,
+"deck": null,
+"climb": null
+}
+],
+[
+"builtin_fai_wdrc_2024_hangzhou",
+"5inch",
+"large",
+{
+"field": {
+"s": 0.45,
+"clear": 3.0,
+"turn": 210,
+"x": -11.8,
+"z": 2.6
+},
+"basketball": {
+"s": 0.35,
+"clear": 1.47,
+"turn": 210.5,
+"x": 26.6,
+"z": -63.6
+},
+"skate": null,
+"volley": null,
+"deck": null,
+"climb": null
+}
+],
+[
+"builtin_jdl_2022_r2_misato",
+"5inch",
+"large",
+{
+"field": {
+"s": 0.55,
+"clear": 2.56,
+"turn": 105,
+"x": -13.4,
+"z": -3.4
+},
+"basketball": {
+"s": 0.45,
+"clear": 1.6,
+"turn": 105.5,
+"x": 17.4,
+"z": -66.2
+},
+"skate": null,
+"volley": null,
+"deck": null,
+"climb": null
+}
+],
+[
+"builtin_jdl_2023_r5_ttc_fuchu",
+"5inch",
+"large",
+{
+"field": {
+"s": 0.75,
+"clear": 1.4,
+"turn": 30,
+"x": -6.6,
+"z": 2.0
+},
+"basketball": {
+"s": 0.8,
+"clear": 1.2,
+"turn": 0.5,
+"x": 21.8,
+"z": -63.6
+},
+"skate": null,
+"volley": {
+"s": 0.45,
+"clear": 1.2,
+"turn": 2.5,
+"x": -5.2,
+"z": 69.8
+},
+"deck": null,
+"climb": null
+}
+],
+[
+"builtin_jdl_2024_r1_kitahama",
+"5inch",
+"large",
+{
+"field": {
+"s": 0.65,
+"clear": 1.46,
+"turn": 180,
+"x": -12.6,
+"z": -0.6
+},
+"basketball": {
+"s": 0.5,
+"clear": 1.79,
+"turn": 0.5,
+"x": 19.6,
+"z": -63.0
+},
+"skate": null,
+"volley": null,
+"deck": null,
+"climb": null
+}
+],
+[
+"builtin_jdl_2024_r2_misato",
+"5inch",
+"large",
+{
+"field": {
+"s": 0.55,
+"clear": 2.2,
+"turn": 0,
+"x": -11.8,
+"z": -0.2
+},
+"basketball": {
+"s": 0.45,
+"clear": 1.6,
+"turn": 0.5,
+"x": 13.8,
+"z": -63.8
+},
+"skate": null,
+"volley": {
+"s": 0.35,
+"clear": 1.0,
+"turn": 2.5,
+"x": 12.6,
+"z": 62.0
+},
+"deck": null,
+"climb": null
+}
+],
+[
+"builtin_jdl_2024_r6_kaizuka",
+"5inch",
+"large",
+{
+"field": {
+"s": 0.6,
+"clear": 1.2,
+"turn": 90,
+"x": -12.4,
+"z": -1.6
+},
+"basketball": {
+"s": 0.45,
+"clear": 1.89,
+"turn": 90.5,
+"x": 33.0,
+"z": -65.2
+},
+"skate": null,
+"volley": {
+"s": 0.35,
+"clear": 1.89,
+"turn": 272.5,
+"x": -6.8,
+"z": 65.2
+},
+"deck": null,
+"climb": null
+}
+],
+[
+"builtin_jdl_2025_r1_kitahama",
+"5inch",
+"large",
+{
+"field": {
+"s": 0.65,
+"clear": 1.6,
+"turn": 0,
+"x": -11.4,
+"z": 1.2
+},
+"basketball": {
+"s": 0.5,
+"clear": 2.15,
+"turn": 180.5,
+"x": 23.0,
+"z": -64.8
+},
+"skate": null,
+"volley": {
+"s": 0.4,
+"clear": 1.2,
+"turn": 2.5,
+"x": 7.0,
+"z": 63.8
+},
+"deck": null,
+"climb": null
+}
+],
+[
+"builtin_jdl_2025_r2_misato",
+"5inch",
+"large",
+{
+"field": {
+"s": 0.55,
+"clear": 1.17,
+"turn": 165,
+"x": -13.4,
+"z": -0.8
+},
+"basketball": {
+"s": 0.4,
+"clear": 2.2,
+"turn": 165.5,
+"x": 9.0,
+"z": -64.0
+},
+"skate": null,
+"volley": null,
+"deck": null,
+"climb": null
+}
+],
+[
+"builtin_jdl_2025_r5_kamogata",
+"5inch",
+"large",
+{
+"field": {
+"s": 0.8,
+"clear": 1.22,
+"turn": 30,
+"x": -7.6,
+"z": 2.4
+},
+"basketball": {
+"s": 0.85,
+"clear": 1.4,
+"turn": 0.5,
+"x": 19.2,
+"z": -61.2
+},
+"skate": null,
+"volley": {
+"s": 0.4,
+"clear": 1.54,
+"turn": 2.5,
+"x": -8.4,
+"z": 61.0
+},
+"deck": null,
+"climb": null
+}
+],
+[
+"builtin_jdl_2026_r5_mitsuyama",
+"5inch",
+"large",
+{
+"field": {
+"s": 0.75,
+"clear": 1.81,
+"turn": 330,
+"x": -11.6,
+"z": 0.0
+},
+"basketball": {
+"s": 0.65,
+"clear": 1.4,
+"turn": 285.5,
+"x": 16.6,
+"z": -63.2
+},
+"skate": null,
+"volley": {
+"s": 0.5,
+"clear": 0.92,
+"turn": 122.5,
+"x": -0.4,
+"z": 63.6
+},
+"deck": null,
+"climb": null
+}
+],
+[
+"builtin_jdl_2026_r7_kaizuka",
+"5inch",
+"large",
+{
+"field": {
+"s": 0.5,
+"clear": 2.4,
+"turn": 0,
+"x": -11.2,
+"z": -1.2
+},
+"basketball": {
+"s": 0.4,
+"clear": 1.54,
+"turn": 195.5,
+"x": 15.0,
+"z": -65.4
+},
+"skate": null,
+"volley": null,
+"deck": null,
+"climb": null
+}
+],
+[
+"builtin_multigp_champs_2023",
+"5inch",
+"large",
+{
+"field": {
+"s": 0.85,
+"clear": 2.16,
+"turn": 270,
+"x": -13.8,
+"z": -0.8
+},
+"basketball": {
+"s": 0.7,
+"clear": 1.54,
+"turn": 90.5,
+"x": 30.2,
+"z": -63.2
+},
+"skate": null,
+"volley": {
+"s": 0.45,
+"clear": 1.18,
+"turn": 2.5,
+"x": -8.4,
+"z": 66.0
+},
+"deck": null,
+"climb": null
+}
+],
+[
+"builtin_multigp_champs_2024",
+"5inch",
+"large",
+{
+"field": {
+"s": 1.0,
+"clear": 2.91,
+"turn": 105,
+"x": -9.8,
+"z": 1.8
+},
+"basketball": {
+"s": 0.85,
+"clear": 1.4,
+"turn": 105.5,
+"x": 22.2,
+"z": -61.6
+},
+"skate": null,
+"volley": {
+"s": 0.65,
+"clear": 1.02,
+"turn": 107.5,
+"x": 6.0,
+"z": 64.4
+},
+"deck": null,
+"climb": null
+}
+],
+[
+"builtin_multigp_champs_2025",
+"5inch",
+"large",
+{
+"field": {
+"s": 0.55,
+"clear": 2.6,
+"turn": 330,
+"x": -10.0,
+"z": -2.8
+},
+"basketball": {
+"s": 0.6,
+"clear": 1.44,
+"turn": 0.5,
+"x": 19.2,
+"z": -65.2
+},
+"skate": null,
+"volley": {
+"s": 0.4,
+"clear": 1.18,
+"turn": 212.5,
+"x": 4.2,
+"z": 64.0
+},
+"deck": null,
+"climb": null
+}
+],
+[
+"builtin_multigp_champs_2026",
+"5inch",
+"large",
+{
+"field": {
+"s": 0.55,
+"clear": 1.6,
+"turn": 120,
+"x": -13.4,
+"z": 0.4
+},
+"basketball": {
+"s": 0.55,
+"clear": 1.72,
+"turn": 0.5,
+"x": 21.2,
+"z": -67.2
+},
+"skate": null,
+"volley": {
+"s": 0.35,
+"clear": 0.94,
+"turn": 317.5,
+"x": -2.4,
+"z": 63.4
+},
+"deck": null,
+"climb": null
+}
+],
+[
+"builtin_multigp_gq_2022",
+"5inch",
+"large",
+{
+"field": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 330,
+"x": -8.6,
+"z": 3.4
+},
+"basketball": {
+"s": 1.0,
+"clear": 2.48,
+"turn": 90.5,
+"x": 24.2,
+"z": -66.0
+},
+"skate": {
+"s": 0.4,
+"clear": 1.41,
+"turn": 105.5,
+"x": -27.6,
+"z": -73.6
+},
+"volley": {
+"s": 0.85,
+"clear": 1.61,
+"turn": 272.5,
+"x": -0.2,
+"z": 62.2
+},
+"deck": null,
+"climb": {
+"s": 0.4,
+"clear": 1.34,
+"turn": 199.2,
+"x": 71.2,
+"z": 19.8
+}
+}
+],
+[
+"builtin_multigp_gq_2023",
+"5inch",
+"large",
+{
+"field": {
+"s": 0.95,
+"clear": 3.0,
+"turn": 255,
+"x": -11.6,
+"z": 0.0
+},
+"basketball": {
+"s": 1.0,
+"clear": 1.72,
+"turn": 90.5,
+"x": 25.4,
+"z": -60.2
+},
+"skate": null,
+"volley": {
+"s": 0.8,
+"clear": 1.02,
+"turn": 272.5,
+"x": -1.6,
+"z": 64.0
+},
+"deck": null,
+"climb": null
+}
+],
+[
+"builtin_multigp_gq_2024_spring",
+"5inch",
+"large",
+{
+"field": {
+"s": 1.0,
+"clear": 2.67,
+"turn": 165,
+"x": -8.4,
+"z": -0.8
+},
+"basketball": {
+"s": 1.0,
+"clear": 2.01,
+"turn": 195.5,
+"x": 19.6,
+"z": -66.4
+},
+"skate": null,
+"volley": {
+"s": 0.85,
+"clear": 1.54,
+"turn": 2.5,
+"x": 4.2,
+"z": 64.4
+},
+"deck": null,
+"climb": null
+}
+],
+[
+"builtin_multigp_gq_2025_spring",
+"5inch",
+"large",
+{
+"field": {
+"s": 0.95,
+"clear": 2.81,
+"turn": 180,
+"x": -11.2,
+"z": -8.2
+},
+"basketball": {
+"s": 1.0,
+"clear": 2.14,
+"turn": 0.5,
+"x": 24.2,
+"z": -61.2
+},
+"skate": null,
+"volley": {
+"s": 0.85,
+"clear": 1.04,
+"turn": 2.5,
+"x": 5.2,
+"z": 65.0
+},
+"deck": null,
+"climb": null
+}
+],
+[
+"builtin_multigp_gq_2025_summer",
+"5inch",
+"large",
+{
+"field": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 345,
+"x": -7.0,
+"z": 6.4
+},
+"basketball": {
+"s": 1.0,
+"clear": 2.72,
+"turn": 0.5,
+"x": 18.4,
+"z": -63.8
+},
+"skate": null,
+"volley": {
+"s": 1.0,
+"clear": 1.4,
+"turn": 167.5,
+"x": 0.6,
+"z": 64.6
+},
+"deck": null,
+"climb": {
+"s": 0.35,
+"clear": 1.23,
+"turn": 274.2,
+"x": 71.0,
+"z": 18.6
+}
+}
+],
+[
+"builtin_multigp_gq_2026",
+"5inch",
+"large",
+{
+"field": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 195,
+"x": -5.4,
+"z": 1.8
+},
+"basketball": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 180.5,
+"x": 21.2,
+"z": -61.8
+},
+"skate": null,
+"volley": {
+"s": 0.85,
+"clear": 1.6,
+"turn": 182.5,
+"x": 0.8,
+"z": 63.2
+},
+"deck": null,
+"climb": null
+}
+],
+[
+"builtin_multigp_io_2023_all_skills",
+"5inch",
+"large",
+{
+"field": {
+"s": 0.95,
+"clear": 2.4,
+"turn": 195,
+"x": -11.2,
+"z": -3.6
+},
+"basketball": {
+"s": 0.9,
+"clear": 1.0,
+"turn": 180.5,
+"x": 16.8,
+"z": -64.6
+},
+"skate": null,
+"volley": {
+"s": 0.65,
+"clear": 1.31,
+"turn": 182.5,
+"x": -1.8,
+"z": 63.0
+},
+"deck": null,
+"climb": null
+}
+],
+[
+"builtin_multigp_io_2024_allskills",
+"5inch",
+"large",
+{
+"field": {
+"s": 0.8,
+"clear": 1.0,
+"turn": 330,
+"x": -9.4,
+"z": 0.2
+},
+"basketball": {
+"s": 0.85,
+"clear": 1.6,
+"turn": 0.5,
+"x": 21.0,
+"z": -69.0
+},
+"skate": null,
+"volley": {
+"s": 0.6,
+"clear": 1.61,
+"turn": 182.5,
+"x": -0.2,
+"z": 59.2
+},
+"deck": null,
+"climb": null
+}
+],
+[
+"builtin_multigp_io_2024_main_stage",
+"5inch",
+"large",
+{
+"field": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 345,
+"x": -4.2,
+"z": 4.2
+},
+"basketball": {
+"s": 0.9,
+"clear": 1.6,
+"turn": 270.5,
+"x": 16.2,
+"z": -65.6
+},
+"skate": null,
+"volley": {
+"s": 0.7,
+"clear": 1.02,
+"turn": 272.5,
+"x": 1.6,
+"z": 62.6
+},
+"deck": null,
+"climb": null
+}
+],
+[
+"builtin_multigp_io_2024_spec",
+"5inch",
+"large",
+{
+"field": {
+"s": 0.55,
+"clear": 2.41,
+"turn": 285,
+"x": -16.8,
+"z": 0.0
+},
+"basketball": {
+"s": 0.45,
+"clear": 1.85,
+"turn": 285.5,
+"x": 12.6,
+"z": -63.6
+},
+"skate": null,
+"volley": {
+"s": 0.35,
+"clear": 1.3,
+"turn": 287.5,
+"x": -9.4,
+"z": 64.0
+},
+"deck": null,
+"climb": null
+}
+],
+[
+"builtin_multigp_io_2024_wc1",
+"5inch",
+"large",
+{
+"field": {
+"s": 0.95,
+"clear": 1.8,
+"turn": 0,
+"x": -10.4,
+"z": 1.8
+},
+"basketball": {
+"s": 0.75,
+"clear": 1.6,
+"turn": 0.5,
+"x": 15.4,
+"z": -63.0
+},
+"skate": null,
+"volley": {
+"s": 0.55,
+"clear": 1.73,
+"turn": 182.5,
+"x": 10.6,
+"z": 62.2
+},
+"deck": null,
+"climb": null
+}
+],
+[
+"builtin_multigp_io_2025_all_skills",
+"5inch",
+"large",
+{
+"field": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 210,
+"x": -8.0,
+"z": 0.0
+},
+"basketball": {
+"s": 1.0,
+"clear": 2.8,
+"turn": 180.5,
+"x": 16.8,
+"z": -60.8
+},
+"skate": null,
+"volley": {
+"s": 0.9,
+"clear": 1.36,
+"turn": 197.5,
+"x": 0.0,
+"z": 64.2
+},
+"deck": null,
+"climb": {
+"s": 0.45,
+"clear": 1.0,
+"turn": 109.2,
+"x": 70.2,
+"z": 20.2
+}
+}
+],
+[
+"builtin_multigp_io_2025_main_stage",
+"5inch",
+"large",
+{
+"field": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 345,
+"x": -0.6,
+"z": 1.4
+},
+"basketball": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 300.5,
+"x": 19.0,
+"z": -65.2
+},
+"skate": null,
+"volley": {
+"s": 0.85,
+"clear": 1.17,
+"turn": 287.5,
+"x": -6.2,
+"z": 63.2
+},
+"deck": null,
+"climb": null
+}
+],
+[
+"builtin_multigp_io_2025_spec",
+"5inch",
+"large",
+{
+"field": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 345,
+"x": -5.2,
+"z": 0.8
+},
+"basketball": {
+"s": 1.0,
+"clear": 2.0,
+"turn": 180.5,
+"x": 25.4,
+"z": -65.2
+},
+"skate": null,
+"volley": {
+"s": 0.75,
+"clear": 1.0,
+"turn": 2.5,
+"x": -4.4,
+"z": 62.2
+},
+"deck": null,
+"climb": null
+}
+],
+[
+"builtin_multigp_io_2025_world_cup_1",
+"5inch",
+"large",
+{
+"field": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 345,
+"x": -5.0,
+"z": 1.2
+},
+"basketball": {
+"s": 1.0,
+"clear": 1.23,
+"turn": 105.5,
+"x": 22.6,
+"z": -64.4
+},
+"skate": null,
+"volley": {
+"s": 0.7,
+"clear": 1.08,
+"turn": 2.5,
+"x": 11.2,
+"z": 62.6
+},
+"deck": null,
+"climb": null
+}
+],
+[
+"builtin_multigp_io_2025_world_cup_2",
+"5inch",
+"large",
+{
+"field": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 345,
+"x": -0.4,
+"z": 4.2
+},
+"basketball": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 285.5,
+"x": 20.4,
+"z": -61.6
+},
+"skate": {
+"s": 0.4,
+"clear": 1.36,
+"turn": 150.5,
+"x": -32.2,
+"z": -74.6
+},
+"volley": {
+"s": 0.95,
+"clear": 0.94,
+"turn": 302.5,
+"x": -1.2,
+"z": 63.8
+},
+"deck": null,
+"climb": {
+"s": 0.35,
+"clear": 1.1,
+"turn": 34.2,
+"x": 72.6,
+"z": 23.2
+}
+}
+],
+[
+"builtin_multigp_io_2026_all_skills",
+"micro",
+"medium",
+{
+"field": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 315,
+"x": -1.8,
+"z": -0.4
+},
+"basketball": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 255.5,
+"x": 23.4,
+"z": -59.6
+},
+"skate": {
+"s": 0.35,
+"clear": 1.89,
+"turn": 180.5,
+"x": -30.8,
+"z": -72.2
+},
+"volley": {
+"s": 1.0,
+"clear": 1.47,
+"turn": 92.5,
+"x": 2.6,
+"z": 61.6
+},
+"deck": null,
+"climb": {
+"s": 0.5,
+"clear": 1.28,
+"turn": 199.2,
+"x": 71.4,
+"z": 22.2
+}
+}
+],
+[
+"builtin_multigp_io_2026_main_stage",
+"5inch",
+"large",
+{
+"field": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 345,
+"x": -0.2,
+"z": 1.0
+},
+"basketball": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 195.5,
+"x": 18.2,
+"z": -66.4
+},
+"skate": null,
+"volley": {
+"s": 0.85,
+"clear": 1.7,
+"turn": 17.5,
+"x": -7.6,
+"z": 65.4
+},
+"deck": null,
+"climb": null
+}
+],
+[
+"builtin_multigp_io_2026_tiny_trainer",
+"micro",
+"medium",
+{
+"field": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 345,
+"x": 11.4,
+"z": 7.6
+},
+"basketball": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 345.5,
+"x": 40.2,
+"z": -61.6
+},
+"skate": {
+"s": 0.65,
+"clear": 1.28,
+"turn": 180.5,
+"x": -20.0,
+"z": -63.8
+},
+"volley": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 47.5,
+"x": -6.6,
+"z": 63.8
+},
+"deck": {
+"s": 0.55,
+"clear": 0.75,
+"turn": 75.5,
+"x": 35.0,
+"z": 28.0
+},
+"climb": {
+"s": 0.85,
+"clear": 0.75,
+"turn": 184.2,
+"x": 70.6,
+"z": 29.6
+}
+}
+],
+[
+"builtin_racegow_2025_s5t1",
+"whoop",
+"small",
+{
+"field": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 345,
+"x": 15.4,
+"z": 19.4
+},
+"basketball": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 345.5,
+"x": 52.2,
+"z": -49.0
+},
+"skate": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 345.5,
+"x": -14.8,
+"z": -49.0
+},
+"volley": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 347.5,
+"x": 25.0,
+"z": 67.0
+},
+"deck": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 345.5,
+"x": 46.0,
+"z": -9.8
+},
+"climb": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 364.2,
+"x": 86.0,
+"z": 52.2
+},
+"hall": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 328.7,
+"x": 67.8,
+"z": 72.4
+}
+}
+],
+[
+"builtin_racegow_2025_s5t2",
+"whoop",
+"small",
+{
+"field": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 345,
+"x": 15.8,
+"z": 18.4
+},
+"basketball": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 345.5,
+"x": 51.0,
+"z": -49.2
+},
+"skate": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 345.5,
+"x": -16.4,
+"z": -50.0
+},
+"volley": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 347.5,
+"x": 25.4,
+"z": 66.8
+},
+"deck": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 345.5,
+"x": 46.4,
+"z": -10.8
+},
+"climb": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 364.2,
+"x": 86.6,
+"z": 51.4
+},
+"hall": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 328.7,
+"x": 67.6,
+"z": 75.0
+}
+}
+],
+[
+"builtin_racegow_2025_s5t3",
+"whoop",
+"small",
+{
+"field": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 345,
+"x": 15.4,
+"z": 18.4
+},
+"basketball": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 345.5,
+"x": 51.4,
+"z": -49.2
+},
+"skate": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 345.5,
+"x": -16.8,
+"z": -50.0
+},
+"volley": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 347.5,
+"x": 24.6,
+"z": 66.4
+},
+"deck": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 345.5,
+"x": 45.6,
+"z": -10.8
+},
+"climb": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 364.2,
+"x": 85.6,
+"z": 51.8
+},
+"hall": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 328.7,
+"x": 67.0,
+"z": 73.6
+}
+}
+],
+[
+"builtin_racegow_2025_s5t4",
+"whoop",
+"small",
+{
+"field": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 345,
+"x": 15.4,
+"z": 18.4
+},
+"basketball": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 345.5,
+"x": 52.2,
+"z": -50.0
+},
+"skate": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 345.5,
+"x": -16.4,
+"z": -50.4
+},
+"volley": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 347.5,
+"x": 25.0,
+"z": 66.8
+},
+"deck": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 345.5,
+"x": 46.0,
+"z": -11.6
+},
+"climb": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 364.2,
+"x": 86.0,
+"z": 48.0
+},
+"hall": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 328.7,
+"x": 67.2,
+"z": 73.4
+}
+}
+],
+[
+"builtin_racegow_2025_s5t5",
+"whoop",
+"small",
+{
+"field": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 345,
+"x": 14.6,
+"z": 19.0
+},
+"basketball": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 345.5,
+"x": 51.4,
+"z": -49.4
+},
+"skate": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 345.5,
+"x": -16.8,
+"z": -50.2
+},
+"volley": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 347.5,
+"x": 24.2,
+"z": 67.0
+},
+"deck": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 345.5,
+"x": 45.6,
+"z": -11.0
+},
+"climb": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 364.2,
+"x": 85.6,
+"z": 48.0
+},
+"hall": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 328.7,
+"x": 67.0,
+"z": 72.8
+}
+}
+],
+[
+"builtin_racegow_2025_s5t6",
+"whoop",
+"small",
+{
+"field": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 345,
+"x": 15.0,
+"z": 18.0
+},
+"basketball": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 345.5,
+"x": 52.2,
+"z": -50.0
+},
+"skate": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 345.5,
+"x": -17.2,
+"z": -50.8
+},
+"volley": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 347.5,
+"x": 24.6,
+"z": 67.6
+},
+"deck": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 345.5,
+"x": 45.6,
+"z": -11.6
+},
+"climb": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 364.2,
+"x": 86.2,
+"z": 47.8
+},
+"hall": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 328.7,
+"x": 67.4,
+"z": 72.8
+}
+}
+],
+[
+"builtin_racegow_2026_s5t7",
+"whoop",
+"small",
+{
+"field": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 345,
+"x": 15.2,
+"z": 18.0
+},
+"basketball": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 345.5,
+"x": 52.0,
+"z": -50.0
+},
+"skate": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 345.5,
+"x": -17.4,
+"z": -50.8
+},
+"volley": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 347.5,
+"x": 24.8,
+"z": 66.4
+},
+"deck": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 345.5,
+"x": 45.4,
+"z": -11.6
+},
+"climb": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 364.2,
+"x": 85.4,
+"z": 53.0
+},
+"hall": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 328.7,
+"x": 67.6,
+"z": 72.4
+}
+}
+],
+[
+"builtin_racegow_2026_s5t8",
+"whoop",
+"small",
+{
+"field": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 345,
+"x": 15.4,
+"z": 18.2
+},
+"basketball": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 345.5,
+"x": 50.2,
+"z": -59.0
+},
+"skate": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 345.5,
+"x": -16.8,
+"z": -50.6
+},
+"volley": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 347.5,
+"x": 25.0,
+"z": 66.6
+},
+"deck": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 345.5,
+"x": 46.0,
+"z": -23.8
+},
+"climb": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 364.2,
+"x": 86.2,
+"z": 51.0
+},
+"hall": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 328.7,
+"x": 67.8,
+"z": 73.2
+}
+}
+],
+[
+"builtin_racegow_2026_s6t1",
+"whoop",
+"small",
+{
+"field": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 345,
+"x": 15.2,
+"z": 18.6
+},
+"basketball": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 345.5,
+"x": 52.0,
+"z": -49.8
+},
+"skate": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 345.5,
+"x": -17.0,
+"z": -50.2
+},
+"volley": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 347.5,
+"x": 24.4,
+"z": 67.8
+},
+"deck": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 345.5,
+"x": 45.4,
+"z": -11.4
+},
+"climb": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 364.2,
+"x": 86.2,
+"z": 47.4
+},
+"hall": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 328.7,
+"x": 67.2,
+"z": 72.8
+}
+}
+],
+[
+"builtin_racegow_2026_s6t2",
+"whoop",
+"small",
+{
+"field": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 345,
+"x": 16.0,
+"z": 4.2
+},
+"basketball": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 345.5,
+"x": 52.8,
+"z": -50.2
+},
+"skate": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 345.5,
+"x": -16.2,
+"z": -50.6
+},
+"volley": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 347.5,
+"x": 25.2,
+"z": 66.6
+},
+"deck": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 345.5,
+"x": 46.2,
+"z": -11.4
+},
+"climb": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 364.2,
+"x": 86.2,
+"z": 51.4
+},
+"hall": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 328.7,
+"x": 68.0,
+"z": 72.4
+}
+}
+],
+[
+"builtin_racegow_2026_s6t3",
+"whoop",
+"small",
+{
+"field": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 345,
+"x": 15.2,
+"z": 18.0
+},
+"basketball": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 345.5,
+"x": 49.2,
+"z": -58.8
+},
+"skate": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 345.5,
+"x": -17.0,
+"z": -50.8
+},
+"volley": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 347.5,
+"x": 24.6,
+"z": 67.2
+},
+"deck": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 345.5,
+"x": 45.4,
+"z": -11.6
+},
+"climb": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 364.2,
+"x": 85.8,
+"z": 48.8
+},
+"hall": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 328.7,
+"x": 67.0,
+"z": 73.2
+}
+}
+],
+[
+"builtin_racegow_2026_s6t4",
+"whoop",
+"small",
+{
+"field": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 345,
+"x": 15.0,
+"z": 18.2
+},
+"basketball": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 345.5,
+"x": 49.4,
+"z": -57.8
+},
+"skate": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 345.5,
+"x": -17.2,
+"z": -50.6
+},
+"volley": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 347.5,
+"x": 24.6,
+"z": 68.2
+},
+"deck": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 345.5,
+"x": 45.6,
+"z": -11.4
+},
+"climb": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 364.2,
+"x": 86.6,
+"z": 47.8
+},
+"hall": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 328.7,
+"x": 67.2,
+"z": 73.0
+}
+}
+],
+[
+"builtin_racegow_2026_s6t5",
+"whoop",
+"small",
+{
+"field": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 345,
+"x": 15.0,
+"z": 18.6
+},
+"basketball": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 345.5,
+"x": 51.8,
+"z": -49.8
+},
+"skate": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 345.5,
+"x": -16.8,
+"z": -50.2
+},
+"volley": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 347.5,
+"x": 24.6,
+"z": 67.0
+},
+"deck": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 345.5,
+"x": 45.6,
+"z": -11.4
+},
+"climb": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 364.2,
+"x": 86.0,
+"z": 47.4
+},
+"hall": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 328.7,
+"x": 67.6,
+"z": 72.4
+}
+}
+],
+[
+"builtin_racegow_2026_s6t6",
+"whoop",
+"small",
+{
+"field": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 345,
+"x": 15.4,
+"z": 18.2
+},
+"basketball": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 345.5,
+"x": 52.2,
+"z": -49.8
+},
+"skate": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 345.5,
+"x": -16.8,
+"z": -50.6
+},
+"volley": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 347.5,
+"x": 25.0,
+"z": 67.4
+},
+"deck": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 345.5,
+"x": 46.0,
+"z": -11.4
+},
+"climb": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 364.2,
+"x": 86.6,
+"z": 47.6
+},
+"hall": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 328.7,
+"x": 67.6,
+"z": 73.0
+}
+}
+],
+[
+"builtin_style_arches_1",
+"5inch",
+"large",
+{
+"field": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 345,
+"x": 25.2,
+"z": 5.6
+},
+"basketball": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 180.5,
+"x": -6.6,
+"z": -53.6
+},
+"skate": {
+"s": 0.4,
+"clear": 0.92,
+"turn": 345.5,
+"x": -17.2,
+"z": -74.4
+},
+"volley": {
+"s": 0.95,
+"clear": 1.04,
+"turn": 347.5,
+"x": 34.4,
+"z": 61.8
+},
+"deck": null,
+"climb": {
+"s": 0.4,
+"clear": 1.47,
+"turn": 94.2,
+"x": 67.2,
+"z": 9.0
+}
+}
+],
+[
+"builtin_style_arches_2",
+"5inch",
+"large",
+{
+"field": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 180,
+"x": -9.8,
+"z": 7.8
+},
+"basketball": {
+"s": 0.95,
+"clear": 1.4,
+"turn": 180.5,
+"x": 14.8,
+"z": -57.8
+},
+"skate": null,
+"volley": {
+"s": 0.7,
+"clear": 1.0,
+"turn": 2.5,
+"x": -2.4,
+"z": 59.2
+},
+"deck": null,
+"climb": null
+}
+],
+[
+"builtin_style_arches_3",
+"5inch",
+"large",
+{
+"field": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 345,
+"x": 24.4,
+"z": 1.6
+},
+"basketball": {
+"s": 1.0,
+"clear": 1.8,
+"turn": 0.5,
+"x": 58.4,
+"z": -72.6
+},
+"skate": null,
+"volley": {
+"s": 0.6,
+"clear": 1.66,
+"turn": 17.5,
+"x": 20.4,
+"z": 51.6
+},
+"deck": null,
+"climb": null
+}
+],
+[
+"builtin_style_arches_4",
+"5inch",
+"large",
+{
+"field": {
+"s": 0.8,
+"clear": 3.0,
+"turn": 0,
+"x": 0.4,
+"z": 7.4
+},
+"basketball": {
+"s": 0.8,
+"clear": 1.4,
+"turn": 0.5,
+"x": 27.6,
+"z": -59.6
+},
+"skate": null,
+"volley": {
+"s": 0.6,
+"clear": 1.2,
+"turn": 182.5,
+"x": -3.4,
+"z": 60.6
+},
+"deck": null,
+"climb": null
+}
+],
+[
+"builtin_style_arches_5",
+"5inch",
+"large",
+{
+"field": {
+"s": 0.8,
+"clear": 1.9,
+"turn": 0,
+"x": 13.0,
+"z": -8.0
+},
+"basketball": {
+"s": 0.8,
+"clear": 1.2,
+"turn": 0.5,
+"x": 41.0,
+"z": -68.4
+},
+"skate": null,
+"volley": {
+"s": 0.35,
+"clear": 1.0,
+"turn": 182.5,
+"x": -5.0,
+"z": 59.8
+},
+"deck": null,
+"climb": null
+}
+],
+[
+"builtin_style_dive_1",
+"5inch",
+"large",
+{
+"field": {
+"s": 0.95,
+"clear": 2.0,
+"turn": 0,
+"x": -32.2,
+"z": -14.6
+},
+"basketball": {
+"s": 0.75,
+"clear": 2.01,
+"turn": 270.5,
+"x": 43.2,
+"z": -77.6
+},
+"skate": null,
+"volley": {
+"s": 0.6,
+"clear": 1.04,
+"turn": 182.5,
+"x": 16.8,
+"z": 71.0
+},
+"deck": null,
+"climb": null
+}
+],
+[
+"builtin_style_dive_2",
+"5inch",
+"large",
+{
+"field": {
+"s": 1.0,
+"clear": 2.41,
+"turn": 180,
+"x": 22.0,
+"z": -9.4
+},
+"basketball": {
+"s": 0.8,
+"clear": 2.0,
+"turn": 75.5,
+"x": 19.0,
+"z": -35.6
+},
+"skate": null,
+"volley": {
+"s": 0.6,
+"clear": 1.66,
+"turn": 2.5,
+"x": -8.8,
+"z": 69.4
+},
+"deck": null,
+"climb": null
+}
+],
+[
+"builtin_style_dive_3",
+"5inch",
+"large",
+{
+"field": {
+"s": 0.95,
+"clear": 2.8,
+"turn": 0,
+"x": -1.0,
+"z": -3.2
+},
+"basketball": {
+"s": 0.85,
+"clear": 1.2,
+"turn": 0.5,
+"x": 21.4,
+"z": -66.0
+},
+"skate": null,
+"volley": {
+"s": 0.55,
+"clear": 1.79,
+"turn": 2.5,
+"x": 4.0,
+"z": 61.4
+},
+"deck": null,
+"climb": null
+}
+],
+[
+"builtin_style_dive_4",
+"5inch",
+"large",
+{
+"field": {
+"s": 0.8,
+"clear": 3.0,
+"turn": 345,
+"x": 3.6,
+"z": 5.0
+},
+"basketball": {
+"s": 0.9,
+"clear": 1.65,
+"turn": 180.5,
+"x": 8.2,
+"z": -64.0
+},
+"skate": null,
+"volley": {
+"s": 0.7,
+"clear": 1.47,
+"turn": 2.5,
+"x": 12.2,
+"z": 62.2
+},
+"deck": null,
+"climb": null
+}
+],
+[
+"builtin_style_dive_5",
+"5inch",
+"large",
+{
+"field": {
+"s": 0.75,
+"clear": 1.4,
+"turn": 180,
+"x": 2.2,
+"z": 3.2
+},
+"basketball": {
+"s": 0.6,
+"clear": 1.08,
+"turn": 0.5,
+"x": 12.2,
+"z": -66.0
+},
+"skate": null,
+"volley": {
+"s": 0.4,
+"clear": 1.52,
+"turn": 2.5,
+"x": -14.0,
+"z": 62.6
+},
+"deck": null,
+"climb": null
+}
+],
+[
+"builtin_style_diy_1",
+"micro",
+"medium",
+{
+"field": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 345,
+"x": 3.2,
+"z": 20.4
+},
+"basketball": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 345.5,
+"x": 30.4,
+"z": -51.6
+},
+"skate": {
+"s": 0.6,
+"clear": 1.0,
+"turn": 285.5,
+"x": -36.6,
+"z": -70.0
+},
+"volley": {
+"s": 1.0,
+"clear": 2.21,
+"turn": 2.5,
+"x": -4.2,
+"z": 77.4
+},
+"deck": {
+"s": 0.35,
+"clear": 0.8,
+"turn": 90.5,
+"x": 36.8,
+"z": 28.6
+},
+"climb": {
+"s": 0.55,
+"clear": 1.17,
+"turn": 19.2,
+"x": 74.0,
+"z": 22.8
+}
+}
+],
+[
+"builtin_style_diy_2",
+"micro",
+"medium",
+{
+"field": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 345,
+"x": 3.2,
+"z": 23.2
+},
+"basketball": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 345.5,
+"x": 19.0,
+"z": -62.0
+},
+"skate": {
+"s": 0.85,
+"clear": 1.34,
+"turn": 180.5,
+"x": -29.6,
+"z": -81.6
+},
+"volley": {
+"s": 1.0,
+"clear": 2.83,
+"turn": 197.5,
+"x": -15.4,
+"z": 51.2
+},
+"deck": {
+"s": 0.6,
+"clear": 1.15,
+"turn": 0.5,
+"x": 36.8,
+"z": 35.6
+},
+"climb": {
+"s": 0.9,
+"clear": 0.92,
+"turn": 289.2,
+"x": 63.0,
+"z": 23.6
+}
+}
+],
+[
+"builtin_style_diy_3",
+"micro",
+"medium",
+{
+"field": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 345,
+"x": -3.0,
+"z": 20.0
+},
+"basketball": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 345.5,
+"x": 31.0,
+"z": -48.6
+},
+"skate": {
+"s": 0.6,
+"clear": 1.0,
+"turn": 120.5,
+"x": -22.0,
+"z": -77.8
+},
+"volley": {
+"s": 1.0,
+"clear": 1.71,
+"turn": 2.5,
+"x": -9.2,
+"z": 77.0
+},
+"deck": null,
+"climb": {
+"s": 0.6,
+"clear": 0.72,
+"turn": 259.2,
+"x": 65.6,
+"z": 34.8
+}
+}
+],
+[
+"builtin_style_diy_4",
+"micro",
+"medium",
+{
+"field": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 345,
+"x": -3.6,
+"z": 16.8
+},
+"basketball": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 285.5,
+"x": 7.8,
+"z": -67.4
+},
+"skate": {
+"s": 0.5,
+"clear": 0.94,
+"turn": 105.5,
+"x": -23.0,
+"z": -73.6
+},
+"volley": {
+"s": 1.0,
+"clear": 1.84,
+"turn": 92.5,
+"x": 15.0,
+"z": 67.6
+},
+"deck": null,
+"climb": {
+"s": 0.55,
+"clear": 0.8,
+"turn": 34.2,
+"x": 72.4,
+"z": 23.8
+}
+}
+],
+[
+"builtin_style_diy_5",
+"micro",
+"medium",
+{
+"field": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 345,
+"x": -4.4,
+"z": 17.6
+},
+"basketball": {
+"s": 1.0,
+"clear": 2.6,
+"turn": 75.5,
+"x": 31.8,
+"z": -59.6
+},
+"skate": {
+"s": 0.4,
+"clear": 0.87,
+"turn": 180.5,
+"x": -33.0,
+"z": -79.2
+},
+"volley": {
+"s": 0.95,
+"clear": 1.18,
+"turn": 272.5,
+"x": -8.6,
+"z": 63.0
+},
+"deck": null,
+"climb": {
+"s": 0.35,
+"clear": 1.18,
+"turn": 289.2,
+"x": 67.6,
+"z": 25.2
+}
+}
+],
+[
+"builtin_style_inflatable_1",
+"5inch",
+"large",
+{
+"field": {
+"s": 1.0,
+"clear": 1.08,
+"turn": 0,
+"x": -32.0,
+"z": -15.0
+},
+"basketball": {
+"s": 0.8,
+"clear": 1.2,
+"turn": 0.5,
+"x": 8.6,
+"z": -75.4
+},
+"skate": null,
+"volley": {
+"s": 0.55,
+"clear": 2.15,
+"turn": 2.5,
+"x": -18.4,
+"z": 57.6
+},
+"deck": null,
+"climb": null
+}
+],
+[
+"builtin_style_inflatable_2",
+"5inch",
+"large",
+{
+"field": {
+"s": 0.95,
+"clear": 3.0,
+"turn": 195,
+"x": 27.6,
+"z": -23.4
+},
+"basketball": {
+"s": 1.0,
+"clear": 1.13,
+"turn": 180.5,
+"x": 63.4,
+"z": -77.0
+},
+"skate": null,
+"volley": {
+"s": 0.7,
+"clear": 1.66,
+"turn": 182.5,
+"x": 30.6,
+"z": 53.0
+},
+"deck": null,
+"climb": null
+}
+],
+[
+"builtin_style_inflatable_3",
+"5inch",
+"large",
+{
+"field": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 180,
+"x": 44.4,
+"z": 4.6
+},
+"basketball": {
+"s": 0.95,
+"clear": 1.08,
+"turn": 180.5,
+"x": 77.8,
+"z": -61.2
+},
+"skate": null,
+"volley": {
+"s": 0.6,
+"clear": 1.23,
+"turn": 347.5,
+"x": -22.4,
+"z": 54.4
+},
+"deck": null,
+"climb": null
+}
+],
+[
+"builtin_style_inflatable_4",
+"5inch",
+"large",
+{
+"field": {
+"s": 0.8,
+"clear": 1.4,
+"turn": 180,
+"x": 19.0,
+"z": 5.8
+},
+"basketball": {
+"s": 0.65,
+"clear": 1.0,
+"turn": 0.5,
+"x": 0.6,
+"z": -68.2
+},
+"skate": null,
+"volley": {
+"s": 0.45,
+"clear": 1.46,
+"turn": 182.5,
+"x": 22.8,
+"z": 65.2
+},
+"deck": null,
+"climb": null
+}
+],
+[
+"builtin_style_inflatable_5",
+"5inch",
+"large",
+{
+"field": {
+"s": 0.65,
+"clear": 1.8,
+"turn": 0,
+"x": 8.2,
+"z": 1.0
+},
+"basketball": {
+"s": 0.5,
+"clear": 2.16,
+"turn": 180.5,
+"x": 7.2,
+"z": -64.4
+},
+"skate": null,
+"volley": {
+"s": 0.4,
+"clear": 1.28,
+"turn": 92.5,
+"x": 12.2,
+"z": 50.0
+},
+"deck": null,
+"climb": null
+}
+],
+[
+"builtin_style_led_1",
+"whoop",
+"small",
+{
+"field": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 345,
+"x": 13.8,
+"z": 19.0
+},
+"basketball": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 345.5,
+"x": 50.6,
+"z": -49.0
+},
+"skate": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 345.5,
+"x": -16.8,
+"z": -49.4
+},
+"volley": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 347.5,
+"x": 23.4,
+"z": 67.4
+},
+"deck": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 345.5,
+"x": 44.4,
+"z": -10.2
+},
+"climb": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 364.2,
+"x": 84.6,
+"z": 53.6
+},
+"hall": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 328.7,
+"x": 65.8,
+"z": 73.4
+}
+}
+],
+[
+"builtin_style_led_2",
+"whoop",
+"small",
+{
+"field": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 345,
+"x": 13.8,
+"z": 18.2
+},
+"basketball": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 345.5,
+"x": 48.2,
+"z": -67.8
+},
+"skate": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 345.5,
+"x": -19.6,
+"z": -68.6
+},
+"volley": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 347.5,
+"x": 23.4,
+"z": 67.0
+},
+"deck": {
+"s": 1.0,
+"clear": 2.8,
+"turn": 0.5,
+"x": 42.4,
+"z": -11.2
+},
+"climb": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 364.2,
+"x": 76.2,
+"z": 35.6
+},
+"hall": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 328.7,
+"x": 65.6,
+"z": 73.6
+}
+}
+],
+[
+"builtin_style_led_3",
+"whoop",
+"small",
+{
+"field": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 345,
+"x": 14.0,
+"z": 17.4
+},
+"basketball": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 345.5,
+"x": 48.0,
+"z": -67.8
+},
+"skate": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 345.5,
+"x": -19.4,
+"z": -53.0
+},
+"volley": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 347.5,
+"x": 23.2,
+"z": 65.8
+},
+"deck": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 270.5,
+"x": 44.2,
+"z": -23.6
+},
+"climb": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 364.2,
+"x": 76.2,
+"z": 36.0
+},
+"hall": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 328.7,
+"x": 65.6,
+"z": 73.4
+}
+}
+],
+[
+"builtin_style_led_4",
+"whoop",
+"small",
+{
+"field": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 345,
+"x": 13.8,
+"z": 18.0
+},
+"basketball": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 345.5,
+"x": 48.2,
+"z": -68.0
+},
+"skate": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 345.5,
+"x": -19.2,
+"z": -68.4
+},
+"volley": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 347.5,
+"x": 23.4,
+"z": 68.0
+},
+"deck": {
+"s": 1.0,
+"clear": 2.61,
+"turn": 0.5,
+"x": 39.8,
+"z": -11.2
+},
+"climb": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 364.2,
+"x": 76.0,
+"z": 35.6
+},
+"hall": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 328.7,
+"x": 65.4,
+"z": 73.6
+}
+}
+],
+[
+"builtin_style_led_5",
+"whoop",
+"small",
+{
+"field": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 345,
+"x": 13.8,
+"z": 17.2
+},
+"basketball": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 345.5,
+"x": 48.2,
+"z": -68.0
+},
+"skate": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 345.5,
+"x": -19.6,
+"z": -69.6
+},
+"volley": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 347.5,
+"x": 23.2,
+"z": 66.0
+},
+"deck": {
+"s": 1.0,
+"clear": 2.79,
+"turn": 0.5,
+"x": 31.6,
+"z": 29.8
+},
+"climb": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 364.2,
+"x": 76.0,
+"z": 35.4
+},
+"hall": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 328.7,
+"x": 65.4,
+"z": 73.6
+}
+}
+],
+[
+"builtin_style_mck_1",
+"5inch",
+"medium",
+{
+"field": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 345,
+"x": -5.6,
+"z": 15.2
+},
+"basketball": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 270.5,
+"x": 10.4,
+"z": -64.4
+},
+"skate": {
+"s": 0.35,
+"clear": 1.08,
+"turn": 0.5,
+"x": -33.2,
+"z": -68.6
+},
+"volley": {
+"s": 0.9,
+"clear": 1.57,
+"turn": 272.5,
+"x": -7.8,
+"z": 63.2
+},
+"deck": null,
+"climb": {
+"s": 0.4,
+"clear": 0.98,
+"turn": 184.2,
+"x": 71.6,
+"z": 25.4
+}
+}
+],
+[
+"builtin_style_mck_2",
+"5inch",
+"medium",
+{
+"field": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 345,
+"x": -0.8,
+"z": 18.0
+},
+"basketball": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 300.5,
+"x": 13.4,
+"z": -51.2
+},
+"skate": {
+"s": 0.4,
+"clear": 1.28,
+"turn": 195.5,
+"x": -35.4,
+"z": -78.4
+},
+"volley": {
+"s": 1.0,
+"clear": 1.61,
+"turn": 107.5,
+"x": 17.8,
+"z": 54.0
+},
+"deck": null,
+"climb": {
+"s": 0.45,
+"clear": 1.13,
+"turn": 214.2,
+"x": 65.0,
+"z": 12.8
+}
+}
+],
+[
+"builtin_style_mck_3",
+"5inch",
+"medium",
+{
+"field": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 345,
+"x": -5.2,
+"z": 16.8
+},
+"basketball": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 285.5,
+"x": 10.4,
+"z": -61.6
+},
+"skate": {
+"s": 0.4,
+"clear": 1.13,
+"turn": 180.5,
+"x": -31.8,
+"z": -79.6
+},
+"volley": {
+"s": 0.95,
+"clear": 1.6,
+"turn": 92.5,
+"x": 5.6,
+"z": 66.8
+},
+"deck": null,
+"climb": {
+"s": 0.5,
+"clear": 0.92,
+"turn": 199.2,
+"x": 70.8,
+"z": 25.2
+}
+}
+],
+[
+"builtin_style_mck_4",
+"5inch",
+"medium",
+{
+"field": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 345,
+"x": -2.6,
+"z": 17.8
+},
+"basketball": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 180.5,
+"x": 20.4,
+"z": -77.0
+},
+"skate": {
+"s": 0.35,
+"clear": 2.24,
+"turn": 15.5,
+"x": -31.6,
+"z": -68.8
+},
+"volley": {
+"s": 0.9,
+"clear": 1.33,
+"turn": 272.5,
+"x": -5.6,
+"z": 65.2
+},
+"deck": null,
+"climb": {
+"s": 0.35,
+"clear": 1.6,
+"turn": 289.2,
+"x": 66.0,
+"z": 18.4
+}
+}
+],
+[
+"builtin_style_mck_5",
+"5inch",
+"medium",
+{
+"field": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 345,
+"x": -3.8,
+"z": 16.0
+},
+"basketball": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 285.5,
+"x": 8.8,
+"z": -57.8
+},
+"skate": {
+"s": 0.35,
+"clear": 2.13,
+"turn": 105.5,
+"x": -28.6,
+"z": -74.6
+},
+"volley": {
+"s": 0.9,
+"clear": 1.08,
+"turn": 107.5,
+"x": 14.2,
+"z": 58.0
+},
+"deck": null,
+"climb": null
+}
+],
+[
+"builtin_style_micro_1",
+"micro",
+"medium",
+{
+"field": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 345,
+"x": -3.4,
+"z": 21.4
+},
+"basketball": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 345.5,
+"x": 8.2,
+"z": -51.8
+},
+"skate": {
+"s": 0.6,
+"clear": 0.82,
+"turn": 75.5,
+"x": -20.4,
+"z": -67.6
+},
+"volley": {
+"s": 1.0,
+"clear": 2.16,
+"turn": 17.5,
+"x": -2.8,
+"z": 79.8
+},
+"deck": {
+"s": 0.35,
+"clear": 0.87,
+"turn": 45.5,
+"x": 39.8,
+"z": 33.6
+},
+"climb": {
+"s": 0.55,
+"clear": 1.4,
+"turn": 274.2,
+"x": 62.6,
+"z": 16.6
+}
+}
+],
+[
+"builtin_style_micro_2",
+"micro",
+"medium",
+{
+"field": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 345,
+"x": 0.0,
+"z": 26.0
+},
+"basketball": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 345.5,
+"x": 34.4,
+"z": -48.8
+},
+"skate": {
+"s": 0.7,
+"clear": 1.02,
+"turn": 165.5,
+"x": -28.6,
+"z": -85.4
+},
+"volley": {
+"s": 1.0,
+"clear": 2.04,
+"turn": 92.5,
+"x": 8.4,
+"z": 62.0
+},
+"deck": {
+"s": 0.45,
+"clear": 1.0,
+"turn": 0.5,
+"x": 34.6,
+"z": 36.4
+},
+"climb": {
+"s": 0.75,
+"clear": 0.89,
+"turn": 109.2,
+"x": 81.8,
+"z": 15.4
+}
+}
+],
+[
+"builtin_style_micro_3",
+"micro",
+"medium",
+{
+"field": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 345,
+"x": -0.4,
+"z": 18.0
+},
+"basketball": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 240.5,
+"x": 9.6,
+"z": -69.2
+},
+"skate": {
+"s": 0.45,
+"clear": 1.1,
+"turn": 90.5,
+"x": -27.2,
+"z": -74.2
+},
+"volley": {
+"s": 1.0,
+"clear": 1.8,
+"turn": 92.5,
+"x": 16.8,
+"z": 61.8
+},
+"deck": null,
+"climb": {
+"s": 0.5,
+"clear": 0.72,
+"turn": 19.2,
+"x": 72.6,
+"z": 22.6
+}
+}
+],
+[
+"builtin_style_micro_4",
+"micro",
+"medium",
+{
+"field": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 345,
+"x": 3.4,
+"z": 16.6
+},
+"basketball": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 240.5,
+"x": 20.6,
+"z": -64.0
+},
+"skate": {
+"s": 0.4,
+"clear": 1.57,
+"turn": 15.5,
+"x": -31.2,
+"z": -68.8
+},
+"volley": {
+"s": 1.0,
+"clear": 1.0,
+"turn": 77.5,
+"x": 12.0,
+"z": 62.4
+},
+"deck": null,
+"climb": {
+"s": 0.45,
+"clear": 0.8,
+"turn": 94.2,
+"x": 77.4,
+"z": 31.8
+}
+}
+],
+[
+"builtin_style_micro_5",
+"micro",
+"medium",
+{
+"field": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 345,
+"x": 5.2,
+"z": 29.4
+},
+"basketball": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 345.5,
+"x": 16.2,
+"z": -42.0
+},
+"skate": {
+"s": 0.95,
+"clear": 0.8,
+"turn": 180.5,
+"x": -30.8,
+"z": -89.6
+},
+"volley": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 92.5,
+"x": 2.6,
+"z": 60.4
+},
+"deck": {
+"s": 0.65,
+"clear": 1.0,
+"turn": 180.5,
+"x": 38.4,
+"z": -22.4
+},
+"climb": {
+"s": 0.9,
+"clear": 0.92,
+"turn": 304.2,
+"x": 60.4,
+"z": 33.6
+}
+}
+],
+[
+"builtin_style_panel_1",
+"5inch",
+"large",
+{
+"field": {
+"s": 0.95,
+"clear": 1.6,
+"turn": 0,
+"x": 6.4,
+"z": 8.8
+},
+"basketball": {
+"s": 0.75,
+"clear": 1.8,
+"turn": 0.5,
+"x": 36.2,
+"z": -57.2
+},
+"skate": null,
+"volley": {
+"s": 0.55,
+"clear": 1.4,
+"turn": 2.5,
+"x": 14.2,
+"z": 67.8
+},
+"deck": null,
+"climb": null
+}
+],
+[
+"builtin_style_panel_2",
+"5inch",
+"large",
+{
+"field": {
+"s": 1.0,
+"clear": 1.2,
+"turn": 90,
+"x": -21.6,
+"z": 30.6
+},
+"basketball": {
+"s": 0.8,
+"clear": 1.2,
+"turn": 90.5,
+"x": 21.4,
+"z": -39.2
+},
+"skate": null,
+"volley": {
+"s": 0.6,
+"clear": 1.08,
+"turn": 92.5,
+"x": -3.6,
+"z": 82.0
+},
+"deck": null,
+"climb": null
+}
+],
+[
+"builtin_style_panel_3",
+"5inch",
+"large",
+{
+"field": {
+"s": 0.95,
+"clear": 1.0,
+"turn": 0,
+"x": -29.8,
+"z": -3.8
+},
+"basketball": {
+"s": 0.75,
+"clear": 1.28,
+"turn": 180.5,
+"x": 27.8,
+"z": -60.4
+},
+"skate": null,
+"volley": {
+"s": 0.55,
+"clear": 1.33,
+"turn": 182.5,
+"x": 22.0,
+"z": 64.4
+},
+"deck": null,
+"climb": null
+}
+],
+[
+"builtin_style_panel_4",
+"5inch",
+"large",
+{
+"field": {
+"s": 0.85,
+"clear": 1.4,
+"turn": 195,
+"x": 30.0,
+"z": -11.2
+},
+"basketball": {
+"s": 0.95,
+"clear": 1.17,
+"turn": 180.5,
+"x": 67.0,
+"z": -57.6
+},
+"skate": null,
+"volley": {
+"s": 0.65,
+"clear": 1.17,
+"turn": 2.5,
+"x": -25.8,
+"z": 59.6
+},
+"deck": null,
+"climb": null
+}
+],
+[
+"builtin_style_panel_5",
+"5inch",
+"large",
+{
+"field": {
+"s": 0.7,
+"clear": 2.81,
+"turn": 0,
+"x": 0.4,
+"z": -4.4
+},
+"basketball": {
+"s": 0.6,
+"clear": 1.0,
+"turn": 0.5,
+"x": 23.4,
+"z": -67.6
+},
+"skate": null,
+"volley": {
+"s": 0.4,
+"clear": 1.4,
+"turn": 182.5,
+"x": -12.4,
+"z": 65.8
+},
+"deck": null,
+"climb": null
+}
+],
+[
+"builtin_style_popup_1",
+"whoop",
+"medium",
+{
+"field": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 345,
+"x": 12.8,
+"z": -6.6
+},
+"basketball": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 345.5,
+"x": 47.0,
+"z": -93.0
+},
+"skate": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 345.5,
+"x": -45.6,
+"z": -73.0
+},
+"volley": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 347.5,
+"x": 19.8,
+"z": 29.8
+},
+"deck": {
+"s": 1.0,
+"clear": 2.6,
+"turn": 180.5,
+"x": 42.2,
+"z": 0.2
+},
+"climb": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 289.2,
+"x": 94.2,
+"z": 15.6
+},
+"hall": {
+"s": 1.0,
+"clear": 2.76,
+"turn": -16.3,
+"x": 65.8,
+"z": 48.8
+}
+}
+],
+[
+"builtin_style_popup_2",
+"whoop",
+"medium",
+{
+"field": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 345,
+"x": 13.2,
+"z": -4.2
+},
+"basketball": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 345.5,
+"x": 45.4,
+"z": -89.4
+},
+"skate": {
+"s": 1.0,
+"clear": 0.63,
+"turn": 15.5,
+"x": -36.6,
+"z": -97.0
+},
+"volley": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 302.5,
+"x": 5.2,
+"z": 61.0
+},
+"deck": {
+"s": 1.0,
+"clear": 0.4,
+"turn": 180.5,
+"x": 33.0,
+"z": 50.2
+},
+"climb": {
+"s": 1.0,
+"clear": 1.57,
+"turn": 124.2,
+"x": 53.4,
+"z": 32.2
+},
+"hall": {
+"s": 1.0,
+"clear": 0.8,
+"turn": 13.7,
+"x": 59.6,
+"z": 55.4
+}
+}
+],
+[
+"builtin_style_popup_3",
+"whoop",
+"medium",
+{
+"field": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 345,
+"x": 11.6,
+"z": -5.0
+},
+"basketball": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 345.5,
+"x": 44.6,
+"z": -91.4
+},
+"skate": {
+"s": 1.0,
+"clear": 2.21,
+"turn": 0.5,
+"x": -49.4,
+"z": -69.6
+},
+"volley": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 302.5,
+"x": 36.4,
+"z": 47.6
+},
+"deck": {
+"s": 1.0,
+"clear": 1.4,
+"turn": 180.5,
+"x": 38.2,
+"z": 51.0
+},
+"climb": {
+"s": 1.0,
+"clear": 2.36,
+"turn": 289.2,
+"x": 93.2,
+"z": 20.8
+},
+"hall": {
+"s": 1.0,
+"clear": 0.63,
+"turn": 13.7,
+"x": 55.6,
+"z": 53.6
+}
+}
+],
+[
+"builtin_style_popup_4",
+"whoop",
+"medium",
+{
+"field": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 345,
+"x": 11.8,
+"z": -7.0
+},
+"basketball": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 345.5,
+"x": 46.0,
+"z": -93.6
+},
+"skate": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 180.5,
+"x": -47.0,
+"z": -25.0
+},
+"volley": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 302.5,
+"x": 38.8,
+"z": 46.4
+},
+"deck": {
+"s": 1.0,
+"clear": 1.02,
+"turn": 0.5,
+"x": 39.6,
+"z": -14.8
+},
+"climb": {
+"s": 1.0,
+"clear": 2.97,
+"turn": 289.2,
+"x": 96.4,
+"z": 21.6
+},
+"hall": {
+"s": 1.0,
+"clear": 0.56,
+"turn": 13.7,
+"x": 56.2,
+"z": 51.4
+}
+}
+],
+[
+"builtin_style_popup_5",
+"whoop",
+"medium",
+{
+"field": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 345,
+"x": 11.8,
+"z": -7.4
+},
+"basketball": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 345.5,
+"x": 44.0,
+"z": -93.8
+},
+"skate": {
+"s": 1.0,
+"clear": 2.6,
+"turn": 0.5,
+"x": -50.6,
+"z": -72.2
+},
+"volley": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 302.5,
+"x": 38.2,
+"z": 46.4
+},
+"deck": {
+"s": 1.0,
+"clear": 1.4,
+"turn": 180.5,
+"x": 39.0,
+"z": 52.4
+},
+"climb": {
+"s": 1.0,
+"clear": 2.48,
+"turn": 289.2,
+"x": 95.6,
+"z": 19.8
+},
+"hall": {
+"s": 1.0,
+"clear": 1.02,
+"turn": 298.7,
+"x": 81.8,
+"z": 62.0
+}
+}
+],
+[
+"builtin_style_raceset_1",
+"5inch",
+"large",
+{
+"field": {
+"s": 1.0,
+"clear": 2.2,
+"turn": 90,
+"x": -6.4,
+"z": -57.2
+},
+"basketball": {
+"s": 0.85,
+"clear": 1.0,
+"turn": 90.5,
+"x": 32.4,
+"z": -112.4
+},
+"skate": null,
+"volley": {
+"s": 0.6,
+"clear": 1.52,
+"turn": 272.5,
+"x": 0.6,
+"z": 98.6
+},
+"deck": null,
+"climb": null
+}
+],
+[
+"builtin_style_raceset_2",
+"5inch",
+"large",
+{
+"field": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 345,
+"x": 22.4,
+"z": 24.0
+},
+"basketball": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 345.5,
+"x": 45.6,
+"z": -44.0
+},
+"skate": null,
+"volley": {
+"s": 0.8,
+"clear": 1.51,
+"turn": 197.5,
+"x": -26.8,
+"z": 62.6
+},
+"deck": null,
+"climb": {
+"s": 0.4,
+"clear": 1.08,
+"turn": 109.2,
+"x": 69.8,
+"z": 5.2
+}
+}
+],
+[
+"builtin_style_raceset_3",
+"5inch",
+"large",
+{
+"field": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 345,
+"x": 25.0,
+"z": 12.8
+},
+"basketball": {
+"s": 1.0,
+"clear": 1.41,
+"turn": 0.5,
+"x": 49.0,
+"z": -62.0
+},
+"skate": null,
+"volley": {
+"s": 0.65,
+"clear": 1.61,
+"turn": 77.5,
+"x": 17.4,
+"z": 42.6
+},
+"deck": null,
+"climb": null
+}
+],
+[
+"builtin_style_raceset_4",
+"5inch",
+"large",
+{
+"field": {
+"s": 0.75,
+"clear": 1.8,
+"turn": 0,
+"x": -10.6,
+"z": -3.0
+},
+"basketball": {
+"s": 0.6,
+"clear": 1.6,
+"turn": 180.5,
+"x": 18.6,
+"z": -61.4
+},
+"skate": null,
+"volley": {
+"s": 0.45,
+"clear": 1.17,
+"turn": 2.5,
+"x": 6.4,
+"z": 61.6
+},
+"deck": null,
+"climb": null
+}
+],
+[
+"builtin_style_raceset_5",
+"5inch",
+"large",
+{
+"field": {
+"s": 0.8,
+"clear": 1.26,
+"turn": 0,
+"x": -33.2,
+"z": 5.4
+},
+"basketball": {
+"s": 0.65,
+"clear": 1.0,
+"turn": 180.5,
+"x": 45.0,
+"z": -68.2
+},
+"skate": null,
+"volley": {
+"s": 0.4,
+"clear": 1.28,
+"turn": 47.5,
+"x": -5.6,
+"z": 70.2
+},
+"deck": null,
+"climb": null
+}
+],
+[
+"builtin_style_rings_1",
+"5inch",
+"large",
+{
+"field": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 270,
+"x": -25.0,
+"z": -14.0
+},
+"basketball": {
+"s": 0.85,
+"clear": 1.6,
+"turn": 90.5,
+"x": 28.6,
+"z": -52.2
+},
+"skate": null,
+"volley": {
+"s": 0.65,
+"clear": 1.17,
+"turn": 272.5,
+"x": -8.2,
+"z": 55.2
+},
+"deck": null,
+"climb": null
+}
+],
+[
+"builtin_style_rings_2",
+"5inch",
+"large",
+{
+"field": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 180,
+"x": 45.6,
+"z": 17.2
+},
+"basketball": {
+"s": 0.9,
+"clear": 1.8,
+"turn": 180.5,
+"x": 71.2,
+"z": -49.8
+},
+"skate": null,
+"volley": {
+"s": 0.65,
+"clear": 1.15,
+"turn": 182.5,
+"x": 43.4,
+"z": 72.2
+},
+"deck": null,
+"climb": null
+}
+],
+[
+"builtin_style_rings_3",
+"5inch",
+"large",
+{
+"field": {
+"s": 0.95,
+"clear": 1.34,
+"turn": 180,
+"x": 26.2,
+"z": -11.8
+},
+"basketball": {
+"s": 0.75,
+"clear": 1.56,
+"turn": 180.5,
+"x": 53.0,
+"z": -73.0
+},
+"skate": null,
+"volley": {
+"s": 0.55,
+"clear": 1.96,
+"turn": 182.5,
+"x": 31.6,
+"z": 54.8
+},
+"deck": null,
+"climb": null
+}
+],
+[
+"builtin_style_rings_4",
+"5inch",
+"large",
+{
+"field": {
+"s": 0.8,
+"clear": 1.4,
+"turn": 0,
+"x": -31.6,
+"z": 3.4
+},
+"basketball": {
+"s": 0.65,
+"clear": 1.2,
+"turn": 0.5,
+"x": 4.0,
+"z": -60.8
+},
+"skate": null,
+"volley": {
+"s": 0.45,
+"clear": 1.08,
+"turn": 137.5,
+"x": 11.0,
+"z": 69.2
+},
+"deck": null,
+"climb": null
+}
+],
+[
+"builtin_style_rings_5",
+"5inch",
+"large",
+{
+"field": {
+"s": 0.75,
+"clear": 2.2,
+"turn": 15,
+"x": 20.8,
+"z": -3.2
+},
+"basketball": {
+"s": 0.9,
+"clear": 1.2,
+"turn": 0.5,
+"x": 57.6,
+"z": -55.8
+},
+"skate": null,
+"volley": {
+"s": 0.7,
+"clear": 1.47,
+"turn": 2.5,
+"x": 30.6,
+"z": 69.2
+},
+"deck": null,
+"climb": null
+}
+],
+[
+"builtin_style_sprint_1",
+"5inch",
+"large",
+{
+"field": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 345,
+"x": -17.2,
+"z": -15.6
+},
+"basketball": {
+"s": 0.9,
+"clear": 1.8,
+"turn": 315.5,
+"x": 25.6,
+"z": -79.8
+},
+"skate": null,
+"volley": {
+"s": 0.7,
+"clear": 1.67,
+"turn": 122.5,
+"x": -0.8,
+"z": 74.6
+},
+"deck": null,
+"climb": {
+"s": 0.35,
+"clear": 1.0,
+"turn": 49.2,
+"x": 64.4,
+"z": 17.8
+}
+}
+],
+[
+"builtin_style_sprint_2",
+"5inch",
+"large",
+{
+"field": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 345,
+"x": -30.0,
+"z": 6.4
+},
+"basketball": {
+"s": 1.0,
+"clear": 2.75,
+"turn": 0.5,
+"x": 3.4,
+"z": -55.6
+},
+"skate": null,
+"volley": {
+"s": 0.9,
+"clear": 1.43,
+"turn": 182.5,
+"x": 19.6,
+"z": 54.0
+},
+"deck": null,
+"climb": {
+"s": 0.4,
+"clear": 1.0,
+"turn": 289.2,
+"x": 64.4,
+"z": 11.2
+}
+}
+],
+[
+"builtin_style_sprint_3",
+"5inch",
+"large",
+{
+"field": {
+"s": 0.9,
+"clear": 2.0,
+"turn": 165,
+"x": 21.8,
+"z": 1.4
+},
+"basketball": {
+"s": 0.9,
+"clear": 1.0,
+"turn": 180.5,
+"x": 54.8,
+"z": -70.8
+},
+"skate": null,
+"volley": {
+"s": 0.7,
+"clear": 1.8,
+"turn": 182.5,
+"x": 30.6,
+"z": 56.4
+},
+"deck": null,
+"climb": null
+}
+],
+[
+"builtin_style_sprint_4",
+"5inch",
+"large",
+{
+"field": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 345,
+"x": -13.4,
+"z": -3.0
+},
+"basketball": {
+"s": 1.0,
+"clear": 2.13,
+"turn": 0.5,
+"x": 11.8,
+"z": -70.8
+},
+"skate": null,
+"volley": {
+"s": 0.8,
+"clear": 1.04,
+"turn": 2.5,
+"x": -3.4,
+"z": 57.8
+},
+"deck": null,
+"climb": {
+"s": 0.35,
+"clear": 1.08,
+"turn": 289.2,
+"x": 72.4,
+"z": 18.8
+}
+}
+],
+[
+"builtin_style_sprint_5",
+"5inch",
+"large",
+{
+"field": {
+"s": 0.7,
+"clear": 1.84,
+"turn": 0,
+"x": 13.8,
+"z": -2.6
+},
+"basketball": {
+"s": 0.55,
+"clear": 1.6,
+"turn": 0.5,
+"x": 37.6,
+"z": -65.8
+},
+"skate": null,
+"volley": {
+"s": 0.35,
+"clear": 1.44,
+"turn": 272.5,
+"x": -2.6,
+"z": 75.8
+},
+"deck": null,
+"climb": null
+}
+],
+[
+"builtin_style_towers_1",
+"5inch",
+"large",
+{
+"field": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 345,
+"x": 16.0,
+"z": 17.4
+},
+"basketball": {
+"s": 1.0,
+"clear": 2.81,
+"turn": 0.5,
+"x": 43.0,
+"z": -55.0
+},
+"skate": null,
+"volley": {
+"s": 0.85,
+"clear": 1.34,
+"turn": 197.5,
+"x": -21.6,
+"z": 64.0
+},
+"deck": null,
+"climb": {
+"s": 0.35,
+"clear": 1.15,
+"turn": 109.2,
+"x": 70.2,
+"z": 9.4
+}
+}
+],
+[
+"builtin_style_towers_2",
+"5inch",
+"large",
+{
+"field": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 240,
+"x": 11.0,
+"z": -47.4
+},
+"basketball": {
+"s": 0.9,
+"clear": 1.81,
+"turn": 180.5,
+"x": 67.2,
+"z": -72.8
+},
+"skate": null,
+"volley": {
+"s": 0.7,
+"clear": 1.54,
+"turn": 347.5,
+"x": -25.2,
+"z": 63.2
+},
+"deck": null,
+"climb": null
+}
+],
+[
+"builtin_style_towers_3",
+"5inch",
+"large",
+{
+"field": {
+"s": 0.9,
+"clear": 1.41,
+"turn": 180,
+"x": 19.8,
+"z": 1.6
+},
+"basketball": {
+"s": 0.7,
+"clear": 1.8,
+"turn": 180.5,
+"x": 37.2,
+"z": -62.2
+},
+"skate": null,
+"volley": {
+"s": 0.55,
+"clear": 1.0,
+"turn": 2.5,
+"x": -7.2,
+"z": 62.6
+},
+"deck": null,
+"climb": null
+}
+],
+[
+"builtin_style_towers_4",
+"5inch",
+"large",
+{
+"field": {
+"s": 0.7,
+"clear": 1.89,
+"turn": 0,
+"x": 8.6,
+"z": 2.0
+},
+"basketball": {
+"s": 0.55,
+"clear": 1.8,
+"turn": 180.5,
+"x": 2.8,
+"z": -65.4
+},
+"skate": null,
+"volley": {
+"s": 0.4,
+"clear": 1.22,
+"turn": 92.5,
+"x": 14.4,
+"z": 54.2
+},
+"deck": null,
+"climb": null
+}
+],
+[
+"builtin_style_towers_5",
+"5inch",
+"large",
+{
+"field": {
+"s": 0.8,
+"clear": 3.0,
+"turn": 195,
+"x": -27.0,
+"z": 5.8
+},
+"basketball": {
+"s": 0.85,
+"clear": 1.34,
+"turn": 0.5,
+"x": 43.2,
+"z": -65.6
+},
+"skate": null,
+"volley": {
+"s": 0.55,
+"clear": 1.46,
+"turn": 197.5,
+"x": -12.6,
+"z": 67.6
+},
+"deck": null,
+"climb": null
+}
+],
+[
+"builtin_style_truss_1",
+"5inch",
+"large",
+{
+"field": {
+"s": 1.0,
+"clear": 2.13,
+"turn": 270,
+"x": -12.8,
+"z": 18.8
+},
+"basketball": {
+"s": 0.8,
+"clear": 1.52,
+"turn": 90.5,
+"x": 21.4,
+"z": -78.8
+},
+"skate": null,
+"volley": {
+"s": 0.6,
+"clear": 1.72,
+"turn": 92.5,
+"x": 9.4,
+"z": 52.4
+},
+"deck": null,
+"climb": null
+}
+],
+[
+"builtin_style_truss_2",
+"5inch",
+"large",
+{
+"field": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 180,
+"x": 19.0,
+"z": 11.6
+},
+"basketball": {
+"s": 0.95,
+"clear": 1.0,
+"turn": 0.5,
+"x": 2.4,
+"z": -73.6
+},
+"skate": null,
+"volley": {
+"s": 0.7,
+"clear": 1.8,
+"turn": 182.5,
+"x": 24.4,
+"z": 69.2
+},
+"deck": null,
+"climb": null
+}
+],
+[
+"builtin_style_truss_3",
+"5inch",
+"large",
+{
+"field": {
+"s": 1.0,
+"clear": 1.22,
+"turn": 15,
+"x": 20.8,
+"z": -19.4
+},
+"basketball": {
+"s": 1.0,
+"clear": 2.16,
+"turn": 0.5,
+"x": 57.4,
+"z": -74.4
+},
+"skate": null,
+"volley": {
+"s": 0.75,
+"clear": 0.92,
+"turn": 2.5,
+"x": 26.4,
+"z": 55.0
+},
+"deck": null,
+"climb": null
+}
+],
+[
+"builtin_style_truss_4",
+"5inch",
+"large",
+{
+"field": {
+"s": 0.7,
+"clear": 2.09,
+"turn": 0,
+"x": 16.8,
+"z": -1.6
+},
+"basketball": {
+"s": 0.55,
+"clear": 1.93,
+"turn": 0.5,
+"x": 54.4,
+"z": -65.0
+},
+"skate": null,
+"volley": {
+"s": 0.4,
+"clear": 1.46,
+"turn": 2.5,
+"x": 23.4,
+"z": 61.2
+},
+"deck": null,
+"climb": null
+}
+],
+[
+"builtin_style_truss_5",
+"5inch",
+"large",
+{
+"field": {
+"s": 0.8,
+"clear": 3.0,
+"turn": 180,
+"x": -14.2,
+"z": 1.6
+},
+"basketball": {
+"s": 0.85,
+"clear": 1.2,
+"turn": 0.5,
+"x": 28.0,
+"z": -60.4
+},
+"skate": null,
+"volley": {
+"s": 0.6,
+"clear": 1.22,
+"turn": 2.5,
+"x": 2.2,
+"z": 66.6
+},
+"deck": null,
+"climb": null
+}
+],
+[
+"builtin_style_whoop_1",
+"whoop",
+"small",
+{
+"field": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 345,
+"x": 14.4,
+"z": 17.6
+},
+"basketball": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 345.5,
+"x": 48.4,
+"z": -59.2
+},
+"skate": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 345.5,
+"x": -18.2,
+"z": -52.4
+},
+"volley": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 347.5,
+"x": 23.8,
+"z": 66.4
+},
+"deck": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 300.5,
+"x": 44.6,
+"z": -24.0
+},
+"climb": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 364.2,
+"x": 84.8,
+"z": 52.0
+},
+"hall": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 328.7,
+"x": 66.0,
+"z": 73.4
+}
+}
+],
+[
+"builtin_style_whoop_2",
+"whoop",
+"small",
+{
+"field": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 345,
+"x": 14.4,
+"z": 17.8
+},
+"basketball": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 345.5,
+"x": 48.4,
+"z": -67.8
+},
+"skate": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 345.5,
+"x": -19.0,
+"z": -54.2
+},
+"volley": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 347.5,
+"x": 23.4,
+"z": 67.0
+},
+"deck": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 180.5,
+"x": 44.4,
+"z": -23.4
+},
+"climb": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 364.2,
+"x": 76.8,
+"z": 35.2
+},
+"hall": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 328.7,
+"x": 66.0,
+"z": 73.6
+}
+}
+],
+[
+"builtin_style_whoop_3",
+"whoop",
+"small",
+{
+"field": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 345,
+"x": 14.8,
+"z": 17.4
+},
+"basketball": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 345.5,
+"x": 48.8,
+"z": -67.8
+},
+"skate": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 345.5,
+"x": -18.6,
+"z": -53.8
+},
+"volley": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 347.5,
+"x": 24.0,
+"z": 65.4
+},
+"deck": {
+"s": 1.0,
+"clear": 2.86,
+"turn": 0.5,
+"x": 32.8,
+"z": 29.8
+},
+"climb": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 364.2,
+"x": 77.2,
+"z": 35.6
+},
+"hall": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 328.7,
+"x": 66.4,
+"z": 74.4
+}
+}
+],
+[
+"builtin_style_whoop_4",
+"whoop",
+"small",
+{
+"field": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 345,
+"x": 13.8,
+"z": 17.8
+},
+"basketball": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 345.5,
+"x": 47.8,
+"z": -68.2
+},
+"skate": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 345.5,
+"x": -19.6,
+"z": -68.2
+},
+"volley": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 347.5,
+"x": 23.2,
+"z": 67.0
+},
+"deck": {
+"s": 1.0,
+"clear": 2.79,
+"turn": 0.5,
+"x": 40.6,
+"z": -23.4
+},
+"climb": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 364.2,
+"x": 76.0,
+"z": 35.4
+},
+"hall": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 328.7,
+"x": 65.4,
+"z": 73.8
+}
+}
+],
+[
+"builtin_style_whoop_5",
+"whoop",
+"small",
+{
+"field": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 345,
+"x": 13.6,
+"z": 17.8
+},
+"basketball": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 345.5,
+"x": 48.0,
+"z": -67.8
+},
+"skate": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 345.5,
+"x": -19.8,
+"z": -67.0
+},
+"volley": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 347.5,
+"x": 23.2,
+"z": 66.2
+},
+"deck": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 270.5,
+"x": 44.2,
+"z": -23.8
+},
+"climb": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 364.2,
+"x": 76.2,
+"z": 35.8
+},
+"hall": {
+"s": 1.0,
+"clear": 3.0,
+"turn": 328.7,
+"x": 65.6,
+"z": 73.2
+}
+}
+]
+]

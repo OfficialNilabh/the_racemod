@@ -1,0 +1,278 @@
+{
+	"version": 2,
+	"id": "builtin_style_diy_1",
+	"name": "DIY Gates 1 - Beginner",
+	"zone": "tennis1",
+	"class": "micro",
+	"laps": 3,
+	"author": "The Zone race mod",
+	"series": "AI",
+	"style": "diy",
+	"level": 1,
+	"source": "Original track for the race mod: home-made gates: PVC frames and cubes, pool noodle arches, hula hoops; on the tennis courts.",
+	"variant": 180,
+	"drone": {
+		"vehicle": "2.5in_freestyle"
+	},
+	"items": [
+		{
+			"gate": "D02a",
+			"pos": [
+				-14.3633,
+				0.0,
+				-0.784
+			],
+			"yaw": -0.3,
+			"on": -1
+		},
+		{
+			"gate": "D01",
+			"pos": [
+				-14.3419,
+				0.0,
+				-4.86
+			],
+			"yaw": -0.3,
+			"on": -1
+		},
+		{
+			"gate": "D02a",
+			"pos": [
+				-14.3206,
+				0.0,
+				-8.9369
+			],
+			"yaw": -0.3,
+			"on": -1
+		},
+		{
+			"gate": "D02a",
+			"pos": [
+				-4.3437,
+				0.0,
+				-8.5037
+			],
+			"yaw": 179.7,
+			"on": -1
+		},
+		{
+			"gate": "D02a",
+			"pos": [
+				1.0912,
+				0.0,
+				-1.0181
+			],
+			"yaw": -90.3,
+			"on": -1
+		},
+		{
+			"gate": "D02a",
+			"pos": [
+				5.5466,
+				0.0,
+				-7.0199
+			],
+			"yaw": -0.3,
+			"on": -1
+		},
+		{
+			"gate": "D02a",
+			"pos": [
+				9.7445,
+				0.0,
+				-6.5919
+			],
+			"yaw": 179.7,
+			"on": -1
+		},
+		{
+			"gate": "D02a",
+			"pos": [
+				9.721,
+				0.0,
+				-2.112
+			],
+			"yaw": 179.7,
+			"on": -1
+		},
+		{
+			"gate": "A13",
+			"pos": [
+				2.5059,
+				0.0,
+				5.3304
+			],
+			"yaw": 89.7,
+			"on": -1
+		},
+		{
+			"gate": "A13",
+			"pos": [
+				-0.794,
+				0.0,
+				5.3131
+			],
+			"yaw": -90.3,
+			"on": -1
+		},
+		{
+			"gate": "A13",
+			"pos": [
+				-4.094,
+				0.0,
+				5.2958
+			],
+			"yaw": 89.7,
+			"on": -1
+		},
+		{
+			"gate": "D02a",
+			"pos": [
+				-8.2699,
+				0.0,
+				5.2739
+			],
+			"yaw": 89.7,
+			"on": -1
+		},
+		{
+			"gate": "A13",
+			"pos": [
+				-12.876,
+				0.0,
+				-14.5904
+			],
+			"yaw": 134.7,
+			"on": -1
+		},
+		{
+			"gate": "A13",
+			"pos": [
+				-5.8035,
+				0.0,
+				-14.4774
+			],
+			"yaw": 44.7,
+			"on": -1
+		},
+		{
+			"gate": "A13",
+			"pos": [
+				-3.282,
+				0.0,
+				-2.136
+			],
+			"yaw": -135.3,
+			"on": -1
+		},
+		{
+			"gate": "A13",
+			"pos": [
+				7.6829,
+				0.0,
+				-13.9338
+			],
+			"yaw": 179.7,
+			"on": -1
+		},
+		{
+			"gate": "A13",
+			"pos": [
+				8.2544,
+				0.0,
+				3.9254
+			],
+			"yaw": -45.3,
+			"on": -1
+		}
+	],
+	"route": [
+		{
+			"item": 11,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 0,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 1,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 2,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 12,
+			"mark": "right"
+		},
+		{
+			"item": 13,
+			"mark": "right",
+			"orbit": true
+		},
+		{
+			"item": 3,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 14,
+			"mark": "left"
+		},
+		{
+			"item": 4,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 5,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 15,
+			"mark": "right"
+		},
+		{
+			"item": 6,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 7,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 16,
+			"mark": "right"
+		},
+		{
+			"item": 8,
+			"mark": "left"
+		},
+		{
+			"item": 9,
+			"mark": "right"
+		},
+		{
+			"item": 10,
+			"mark": "left"
+		}
+	],
+	"spawn": {
+		"pos": [
+			-5.27,
+			0.3,
+			5.2896
+		],
+		"yaw": 89.7,
+		"auto": false
+	}
+}

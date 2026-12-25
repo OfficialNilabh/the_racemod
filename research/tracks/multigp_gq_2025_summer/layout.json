@@ -1,0 +1,260 @@
+{
+ "name": "2025 MultiGP Global Qualifier - Summer track 'Sagittarius'",
+ "series": "MultiGP 2025",
+ "organiser": "MultiGP",
+ "year": 2025,
+ "class": "5inch",
+ "source_urls": [
+  "https://www.multigp.com/globalqualifier/2025-summer-gq-verification/",
+  "https://www.multigp.com/wp-content/uploads/2025/06/Summer-GQ-Instructions-feet.pdf",
+  "https://www.multigp.com/wp-content/uploads/2025/06/Sagitarius-Overhead.png",
+  "https://www.multigp.com/wp-content/uploads/2025/05/SagittariusLine.webp",
+  "https://www.multigp.com/io25/tracks/gq/"
+ ],
+ "year_evidence": "Page title '2025 SUMMER GQ TRACK BUILD INSTRUCTIONS' (page dated 2025-06-06, files under /uploads/2025/06/); MultiGP season page: summer season 21 June - 25 August 2025.",
+ "units": "ft",
+ "field_size": [
+  175.5,
+  90.4
+ ],
+ "laps": 3,
+ "frame": "As printed on Sagitarius-Overhead.png: origin = bottom-left corner of the green field, +x right, +y up. The build 'zero' stake is the bottom-right corner (175.5, 0); x = 175.5 - (distance from zero along the base line), y = perpendicular offset. All offsets are exact published numbers; only the constant 175.5 (field width) and the 90.4 field height were measured from the image (7.38 px/ft from the printed 55 ft dimension).",
+ "elements": [
+  {
+   "n": null,
+   "type": "launch",
+   "label": "launch pads (not dimensioned)",
+   "x": 178.5,
+   "y": 87,
+   "heading_deg": 180,
+   "size": null,
+   "height": null,
+   "notes": "render only: pads beyond the zero-stake end, in line with the start gate"
+  },
+  {
+   "n": 1,
+   "type": "start",
+   "label": "gate 83-90 ft on the 55 ft line",
+   "x": 120.5,
+   "y": 86.5,
+   "heading_deg": 180,
+   "size": "7x6 (max opening 7 ft wide x 6 ft tall, MultiGP standard)",
+   "height": null,
+   "notes": "legs (120.5,83),(120.5,90); first gate after launch, taken as start/finish"
+  },
+  {
+   "n": 2,
+   "type": "flag",
+   "label": "gate + flag obstacle: flag on the 60 ft corner of the 125 ft line gate (sheet: flag spike at 62 ft)",
+   "x": 50.5,
+   "y": 60,
+   "heading_deg": null,
+   "size": null,
+   "height": null,
+   "notes": "one of the 3 gate + flag obstacles (page: \"may be built with the flag on the corner of the gate OR with the flag 2ft (0.6m) to the side\"; Step 4 spike at 62 ft = the side option). Mounted on the 60 ft upright. Render: line passes outside the upper leg with the flag on its left, turns left and comes back through the gate heading +x",
+   "pass": "left"
+  },
+  {
+   "n": 3,
+   "type": "gate",
+   "label": "gate 53-60 ft on the 125 ft line",
+   "x": 50.5,
+   "y": 56.5,
+   "heading_deg": 0,
+   "size": "7x6 (max opening 7 ft wide x 6 ft tall, MultiGP standard)",
+   "height": null,
+   "notes": "legs (50.5,53),(50.5,60); first pass"
+  },
+  {
+   "n": 4,
+   "type": "gate",
+   "label": "gate 53-60 ft on the 85 ft line",
+   "x": 90.5,
+   "y": 56.5,
+   "heading_deg": 0,
+   "size": "7x6 (max opening 7 ft wide x 6 ft tall, MultiGP standard)",
+   "height": null,
+   "notes": "legs (90.5,53),(90.5,60)"
+  },
+  {
+   "n": 5,
+   "type": "gate",
+   "label": "gate 30-37 ft on the 85 ft line",
+   "x": 90.5,
+   "y": 33.5,
+   "heading_deg": 180,
+   "size": "7x6 (max opening 7 ft wide x 6 ft tall, MultiGP standard)",
+   "height": null,
+   "notes": "legs (90.5,30),(90.5,37); racing line then makes a tight left-hand loop round the outer end of this gate"
+  },
+  {
+   "n": 6,
+   "type": "flag",
+   "label": "stand-alone flag at 39 ft on the 85 ft line (Step 5)",
+   "x": 90.5,
+   "y": 39,
+   "heading_deg": null,
+   "size": null,
+   "height": null,
+   "notes": "Step 5: \"This MUST be a stand alone flag here. You CAN NOT mount the flag on either the hurdle OR the Gate\" (page: the only stand-alone flag). Render: after gate 30-37 (-x) the line makes a continuous left turn, comes back on the +x side of the 85 ft line heading +y with this flag on its left, and goes over the hurdle heading -x. 2 ft from the gate leg and the hurdle end. Audit: the left (anticlockwise) loop starts at gate 5 and goes round the whole gate (south of it, back north on its +x side): pass = left is right for the flag and flows into the hurdle (-x), but a line that only hugs the flag would cut back through gate 5 - it must go round gate 5's 30 ft end",
+   "pass": "left"
+  },
+  {
+   "n": 7,
+   "type": "hurdle",
+   "label": "hurdle 41-51 ft on the 85 ft line",
+   "x": 90.5,
+   "y": 46,
+   "heading_deg": 180,
+   "size": "10 ft wide",
+   "height": null,
+   "notes": "ends (90.5,41),(90.5,51); flown over"
+  },
+  {
+   "n": 8,
+   "type": "gate",
+   "label": "gate 53-60 ft on the 125 ft line (second pass)",
+   "x": 50.5,
+   "y": 56.5,
+   "heading_deg": 180,
+   "size": "7x6 (max opening 7 ft wide x 6 ft tall, MultiGP standard)",
+   "height": null,
+   "notes": "same gate as n3, opposite direction"
+  },
+  {
+   "n": 9,
+   "type": "flag",
+   "label": "far flag (51 ft / 36.8 ft from the 125 ft line gate legs)",
+   "x": 19.5,
+   "y": 40.5,
+   "heading_deg": null,
+   "size": null,
+   "height": null,
+   "notes": "position printed as 156 / 40.5 on the overhead",
+   "pass": "left"
+  },
+  {
+   "n": 10,
+   "type": "double",
+   "label": "double gate 9-16 ft on the 125 ft line, first pass",
+   "x": 50.5,
+   "y": 12.5,
+   "heading_deg": 0,
+   "size": "7x6 (max opening 7 ft wide x 6 ft tall, MultiGP standard), two stacked",
+   "height": null,
+   "notes": "legs (50.5,9),(50.5,16). Step 4 and Step 6 images draw a DOUBLE (two stacked gates) here, not a single gate. Render: through it heading +x, left-hand loop, through it again heading +x = one pass per level (which level first not readable)",
+   "level": 1
+  },
+  {
+   "n": 11,
+   "type": "double",
+   "label": "double gate 9-16 ft on the 125 ft line, second pass (other level)",
+   "x": 50.5,
+   "y": 12.5,
+   "heading_deg": 0,
+   "size": "7x6 (max opening 7 ft wide x 6 ft tall, MultiGP standard), two stacked",
+   "height": null,
+   "notes": "legs (50.5,9),(50.5,16). Step 4 and Step 6 images draw a DOUBLE (two stacked gates) here, not a single gate. Render: through it heading +x, left-hand loop, through it again heading +x = one pass per level (which level first not readable)",
+   "level": 2
+  },
+  {
+   "n": 12,
+   "type": "gate",
+   "label": "gate 0-7 ft on the 125 ft line",
+   "x": 50.5,
+   "y": 3.5,
+   "heading_deg": 0,
+   "size": "7x6 (max opening 7 ft wide x 6 ft tall, MultiGP standard)",
+   "height": null,
+   "notes": "legs (50.5,0),(50.5,7); flown +x after the double (render: small loop at this gate, read as a vertical move over the top before the pass; only the +x pass is listed)"
+  },
+  {
+   "n": 13,
+   "type": "gate",
+   "label": "gate 0-7 ft on the 55 ft line",
+   "x": 120.5,
+   "y": 3.5,
+   "heading_deg": 0,
+   "size": "7x6 (max opening 7 ft wide x 6 ft tall, MultiGP standard)",
+   "height": null,
+   "notes": "legs (120.5,0),(120.5,7)"
+  },
+  {
+   "n": 14,
+   "type": "flag",
+   "label": "gate + flag obstacle: flag on the 7 ft corner of the 55 ft line gate (sheet: flag at 9 ft)",
+   "x": 120.5,
+   "y": 7,
+   "heading_deg": null,
+   "size": null,
+   "height": null,
+   "notes": "Step 2: \"Place a flag at 9ft. This flag can be free standing, or mounted on the gate your choice\". Mounted on the 7 ft upright. Render: full left-hand 360 round it after the gate",
+   "pass": "left"
+  },
+  {
+   "n": 15,
+   "type": "gate",
+   "label": "gate 0-7 ft on the 40 ft cross line",
+   "x": 172.0,
+   "y": 40,
+   "heading_deg": 90,
+   "size": "7x6 (max opening 7 ft wide x 6 ft tall, MultiGP standard)",
+   "height": null,
+   "notes": "legs (175.5,40),(168.5,40)"
+  },
+  {
+   "n": 16,
+   "type": "flag",
+   "label": "gate + flag obstacle: flag on the 16 ft corner of the 9-16 ft cross-line gate (sheet: flag at 18 ft)",
+   "x": 159.5,
+   "y": 40,
+   "heading_deg": null,
+   "size": null,
+   "height": null,
+   "notes": "Step 3: \"Place a flag at 18ft, OR mounted on the gate your choice\". Mounted on the 16 ft upright of the second cross-line gate. Render: first gate heading +y, left-hand loop round this flag, second gate heading +y",
+   "pass": "left"
+  },
+  {
+   "n": 17,
+   "type": "gate",
+   "label": "gate 9-16 ft on the 40 ft cross line",
+   "x": 163.0,
+   "y": 40,
+   "heading_deg": 90,
+   "size": "7x6 (max opening 7 ft wide x 6 ft tall, MultiGP standard)",
+   "height": null,
+   "notes": "legs (166.5,40),(159.5,40)"
+  }
+ ],
+ "how_positions_were_obtained": "published distances between elements (build steps 1-6 + dimensioned overhead); field outline measured from the diagram: 55 ft printed dimension = 406 px -> 7.38 px/ft",
+ "confidence": "high for positions; medium-low for flight order and directions",
+ "gaps": [
+  "Order/direction read from the IO25 SagittariusLine VelociDrone render (published May 2025, before the final June sheet; element positions differ by up to ~10-15 ft, so it was used for topology only). Uncertain: the second pass through the 125 ft line 53-60 gate (n8, opposite direction), the small loop at the 0-7 gate on the 125 ft line (n12, read as a move over the top), which level of the double is flown first, flag sides (from the render line). Launch pads not dimensioned (render only).",
+  "The flag after gate 5 is reached by an anticlockwise loop round the whole of gate 5 (see its note).",
+  "Gate + flag flags (sheet: spikes 2 ft to the side) are mounted on the gate corners (both options legal per the page)."
+ ],
+ "audit": {
+  "date": "2026-12-16",
+  "checked_against": [
+   "Summer-GQ-Instructions-feet.pdf / build_ft_p1-7.png",
+   "Sagitarius-Overhead.png (dimensions)",
+   "2025-GQ-Sagitarius-Overhead-M.png",
+   "SagittariusLine.png (render, topology only)",
+   "Flag-Rule.png",
+   "MultiGP Road to the Championship rule doc (GQ format)"
+  ],
+  "changes": [
+   "(first audit pass, verified here) gate 9-16 on the 125 ft line is a double, flown twice (+x, one pass per level)",
+   "the stand-alone flag at 39 ft on the 85 ft line put in the order (pass left) between gate 5 and the hurdle",
+   "three gate + flag flags moved onto the gate corners",
+   "laps_evidence added"
+  ],
+  "remaining_doubts": [
+   "the render predates the final sheet (positions off up to 10-15 ft); topology only",
+   "second pass through the 53-60 gate on the 125 ft line (n8) and the small loop at the 0-7 gate (n12)",
+   "which double level first",
+   "launch pads not dimensioned"
+  ]
+ },
+ "laps_evidence": "MultiGP Global Qualifier race format (MultiGP \"Road to the Championship\" rule doc, https://docs.google.com/document/d/1Jpg1UQT6Q4GK58MPrs0SlsK6SriNQCWZdix-k9HiaI8, linked from multigp.com/organizer-resources/rule-book/, read 2026-12-17): \"1.3 Global Qualifier Race Format / 1.3.1 Fastest 3 Consecutive Laps ... Fixed time: 2 min\". The GQ is scored on the fastest 3 consecutive laps (the qualifying rule, not a heads-up race), so laps = 3."
+}

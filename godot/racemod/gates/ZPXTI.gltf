@@ -1,0 +1,173 @@
+{
+ "asset": {
+  "generator": "Khronos glTF Blender I/O v5.3.43",
+  "version": "2.0"
+ },
+ "scene": 0,
+ "scenes": [
+  {
+   "name": "Scene",
+   "nodes": [
+    0
+   ]
+  }
+ ],
+ "nodes": [
+  {
+   "mesh": 0,
+   "name": "Mesh"
+  }
+ ],
+ "meshes": [
+  {
+   "name": "ZPXTI",
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2,
+      "TANGENT": 3
+     },
+     "indices": 4,
+     "material": 0
+    }
+   ]
+  }
+ ],
+ "accessors": [
+  {
+   "bufferView": 0,
+   "componentType": 5126,
+   "count": 1046,
+   "max": [
+    0.834923267364502,
+    5.048292636871338,
+    0.022714171558618546
+   ],
+   "min": [
+    -0.04250531643629074,
+    -0.0641053169965744,
+    -0.022714177146553993
+   ],
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 1,
+   "componentType": 5126,
+   "count": 1046,
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 2,
+   "componentType": 5126,
+   "count": 1046,
+   "type": "VEC2"
+  },
+  {
+   "bufferView": 3,
+   "componentType": 5126,
+   "count": 1046,
+   "type": "VEC4"
+  },
+  {
+   "bufferView": 4,
+   "componentType": 5123,
+   "count": 3846,
+   "type": "SCALAR"
+  }
+ ],
+ "bufferViews": [
+  {
+   "buffer": 0,
+   "byteLength": 12552,
+   "byteOffset": 0,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteLength": 12552,
+   "byteOffset": 12552,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteLength": 8368,
+   "byteOffset": 25104,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteLength": 16736,
+   "byteOffset": 33472,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteLength": 7692,
+   "byteOffset": 50208,
+   "target": 34963
+  }
+ ],
+ "buffers": [
+  {
+   "byteLength": 57900,
+   "uri": "ZPXTI.bin"
+  }
+ ],
+ "images": [
+  {
+   "uri": "ZPXTI_BaseColor.png",
+   "name": "ZPXTI_BaseColor"
+  },
+  {
+   "uri": "ZPXT_Normal.png",
+   "name": "ZPXT_Normal"
+  },
+  {
+   "uri": "ZPXT_ORM.png",
+   "name": "ZPXT_ORM"
+  }
+ ],
+ "samplers": [
+  {
+   "magFilter": 9729,
+   "minFilter": 9987,
+   "wrapS": 10497,
+   "wrapT": 10497
+  }
+ ],
+ "textures": [
+  {
+   "sampler": 0,
+   "source": 0
+  },
+  {
+   "sampler": 0,
+   "source": 1
+  },
+  {
+   "sampler": 0,
+   "source": 2
+  }
+ ],
+ "materials": [
+  {
+   "name": "PBR_ZPXTI",
+   "doubleSided": false,
+   "pbrMetallicRoughness": {
+    "baseColorTexture": {
+     "index": 0
+    },
+    "metallicRoughnessTexture": {
+     "index": 2
+    },
+    "metallicFactor": 1.0,
+    "roughnessFactor": 1.0
+   },
+   "normalTexture": {
+    "index": 1
+   }
+  }
+ ]
+}

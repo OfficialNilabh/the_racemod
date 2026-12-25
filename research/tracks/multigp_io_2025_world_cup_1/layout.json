@@ -1,0 +1,345 @@
+{
+ "name": "2025 MultiGP International Open - World Cup 1 track (Adrone)",
+ "series": "MultiGP 2025",
+ "organiser": "MultiGP",
+ "year": 2025,
+ "class": "5inch",
+ "source_urls": [
+  "https://www.multigp.com/io25/tracks/wc1/",
+  "https://www.multigp.com/wp-content/uploads/2025/05/IO25-Adrone_WC_Line.webp"
+ ],
+ "year_evidence": "IO 2025 track page 'World Cup 1' (sponsor Adrone): qualifying Wed 11 - Fri 13 June 2025 for the '2025 MultiGP World Cup'; render file uploaded 2025/05 as IO25-Adrone_WC_Line.",
+ "units": "ft",
+ "field_size": [
+  138.0,
+  136.6
+ ],
+ "laps": 3,
+ "frame": "Origin = bottom-left corner of the white track-boundary rectangle drawn in the render (image px given in each element's notes); +x along the bottom boundary to the image right, +y toward the image top; the boundary is 138.0 x 136.6 ft at the assumed scale. Pixel -> ground by a homography from the 4 boundary corners (perspective of the render removed), then scaled from gate widths. Compass orientation of the real field not published.",
+ "elements": [
+  {
+   "n": null,
+   "type": "launch",
+   "label": "start pads (chevron block)",
+   "x": 32.9,
+   "y": 6.1,
+   "heading_deg": 0,
+   "size": null,
+   "height": null,
+   "notes": "launch run: east, left round the flag at px 1122,850, then west to the start gate (px 752,900)"
+  },
+  {
+   "n": 1,
+   "type": "start",
+   "label": "start/finish gate (edge-on in render)",
+   "x": 55.1,
+   "y": 23.9,
+   "heading_deg": 180,
+   "size": "7x6 (assumed MultiGP standard)",
+   "height": null,
+   "notes": "lap timing assumed here: the launch run and the lap-closing line both pass it heading west (px 908,768)"
+  },
+  {
+   "n": 2,
+   "type": "flag",
+   "label": "flag SW",
+   "x": 10.7,
+   "y": 30.8,
+   "heading_deg": null,
+   "size": null,
+   "height": null,
+   "notes": "(px 600,722)",
+   "pass": "right"
+  },
+  {
+   "n": 3,
+   "type": "flag",
+   "label": "flag W",
+   "x": 25.5,
+   "y": 45.1,
+   "heading_deg": null,
+   "size": null,
+   "height": null,
+   "notes": "(px 705,620)",
+   "pass": "left"
+  },
+  {
+   "n": 4,
+   "type": "flag",
+   "label": "flag at the west end of the 2-gate row",
+   "x": 21.2,
+   "y": 73.0,
+   "heading_deg": null,
+   "size": null,
+   "height": null,
+   "notes": "(px 680,430)",
+   "pass": "right"
+  },
+  {
+   "n": 5,
+   "type": "gate",
+   "label": "gate A of the 2-gate row",
+   "x": 32.0,
+   "y": 71.4,
+   "heading_deg": 270,
+   "size": "7x6 (assumed MultiGP standard)",
+   "height": null,
+   "notes": "yellow line makes a small loop here (down through A and back up) - may be flown twice (px 752,440)"
+  },
+  {
+   "n": 6,
+   "type": "gate",
+   "label": "gate B of the 2-gate row",
+   "x": 43.3,
+   "y": 71.6,
+   "heading_deg": 270,
+   "size": "7x6 (assumed MultiGP standard)",
+   "height": null,
+   "notes": "(px 828,438)"
+  },
+  {
+   "n": 7,
+   "type": "flag",
+   "label": "flag E of the tower",
+   "x": 76.9,
+   "y": 70.3,
+   "heading_deg": null,
+   "size": null,
+   "height": null,
+   "notes": "small blade px 1050-1070,425-447; base = lower-left end px ~1053,445 (was px 1062,430). Inside the counter-clockwise loop E of the tower: left",
+   "pass": "left"
+  },
+  {
+   "n": 8,
+   "type": "flag",
+   "label": "flag NE of the tower",
+   "x": 74.8,
+   "y": 85.6,
+   "heading_deg": null,
+   "size": null,
+   "height": null,
+   "notes": "small blade px 1035-1048,320-345; base px ~1037,344 (was px 1040,330). Inside the counter-clockwise loop: left",
+   "pass": "left"
+  },
+  {
+   "n": 9,
+   "type": "gate",
+   "label": "bottom gate of the 3-gate column (NW)",
+   "x": 33.0,
+   "y": 106.5,
+   "heading_deg": 180,
+   "size": "7x6 (assumed MultiGP standard)",
+   "height": null,
+   "notes": "column of 3 gates in a line along y; the line circles round this gate, exact pass uncertain (px 762,212). The three gates stand in one N-S line (plane N-S); the bottom and top gates each carry a flag on their south upright"
+  },
+  {
+   "n": 10,
+   "type": "flag",
+   "label": "flag on the south upright of the bottom column gate (gate + flag)",
+   "x": 33.0,
+   "y": 103.0,
+   "heading_deg": null,
+   "size": null,
+   "height": null,
+   "notes": "dark blade px 735-765,200-240 leaning out NW from the bottom gate's south end (base px ~762,239) = MultiGP gate + flag. After the W pass the line circles counter-clockwise round the south end of this gate (lower yellow circle px 722-805,182-265): flag on the left. Was missing [recheck 2026-12-19: render: full anticlockwise lower loop round it]",
+   "pass": "left",
+   "orbit": true
+  },
+  {
+   "n": 11,
+   "type": "gate",
+   "label": "top gate of the 3-gate column",
+   "x": 32.8,
+   "y": 126.1,
+   "heading_deg": 0,
+   "size": "7x6 (assumed MultiGP standard)",
+   "height": null,
+   "notes": "(px 762,90)"
+  },
+  {
+   "n": 12,
+   "type": "flag",
+   "label": "flag on the south upright of the top column gate (gate + flag)",
+   "x": 32.8,
+   "y": 122.6,
+   "heading_deg": null,
+   "size": null,
+   "height": null,
+   "notes": "dark blade px 740-765,75-120 leaning out NW from the top gate's south end (base px ~764,119) = MultiGP gate + flag; the drone flying E through the top gate keeps it on the right. Was missing",
+   "pass": "right"
+  },
+  {
+   "n": 13,
+   "type": "gate",
+   "label": "gate N (edge-on)",
+   "x": 78.1,
+   "y": 126.6,
+   "heading_deg": 0,
+   "size": "7x6 (assumed MultiGP standard)",
+   "height": null,
+   "notes": "(px 1053,85)"
+  },
+  {
+   "n": 14,
+   "type": "gate",
+   "label": "gate with flag, centre-right",
+   "x": 105.6,
+   "y": 90.0,
+   "heading_deg": 270,
+   "size": "7x6 (assumed MultiGP standard)",
+   "height": null,
+   "notes": "circled anticlockwise first (enter from east), then through heading north - direction uncertain (px 1235,298). Centred on its feet px 1220,315 / 1258,313 (was the bar px 1235,298); a white feather flag stands on its west upright [recheck 2026-12-19: NE block was read in reverse: X-crossing at render px ~(1141,128) (was n18)]"
+  },
+  {
+   "n": 15,
+   "type": "flag",
+   "label": "flag on the west upright of the centre-right gate (gate + flag)",
+   "x": 102.1,
+   "y": 90.0,
+   "heading_deg": null,
+   "size": null,
+   "height": null,
+   "notes": "white feather px 1212-1255,270-302 leaning out NE from the gate's west end (base px ~1215,305) = MultiGP gate + flag. The line circles the gate+flag counter-clockwise before flying N through the gate: left. Was missing [recheck 2026-12-19: NE block was read in reverse: X-crossing at render px ~(1141,128) (was n17)]",
+   "pass": "right"
+  },
+  {
+   "n": 16,
+   "type": "gate",
+   "label": "gate E",
+   "x": 124.3,
+   "y": 73.6,
+   "heading_deg": 90,
+   "size": "7x6 (assumed MultiGP standard)",
+   "height": null,
+   "notes": "U-turn after it, back north on its east side (px 1368,420) [recheck 2026-12-19: NE block was read in reverse: X-crossing at render px ~(1141,128) (was n16)]"
+  },
+  {
+   "n": 17,
+   "type": "hurdle",
+   "label": "blue banner hurdle (NE)",
+   "x": 122.4,
+   "y": 115.8,
+   "heading_deg": 90,
+   "size": "5x10 ft MultiGP hurdle",
+   "height": null,
+   "notes": "flown over (px 1340,150) [recheck 2026-12-19: NE block was read in reverse: X-crossing at render px ~(1141,128) (was n15)]"
+  },
+  {
+   "n": 18,
+   "type": "flag",
+   "label": "flag on the west end of the NE hurdle (gate + flag)",
+   "x": 118.0,
+   "y": 115.8,
+   "heading_deg": null,
+   "size": null,
+   "height": null,
+   "notes": "white feather px 1315-1345,100-138 leaning out NE; base px ~1316,138, about 0.6 m from the hurdle banner's west upright (px 1312,150) - taken as mounted on it (was 4 ft N). The line passes E of it heading SE/S into the hurdle: right [recheck 2026-12-19: NE block was read in reverse: X-crossing at render px ~(1141,128) (was n14)]",
+   "pass": "left"
+  },
+  {
+   "n": 19,
+   "type": "gate",
+   "label": "diamond gate (square gate rotated 45 deg)",
+   "x": 88.2,
+   "y": 115.7,
+   "heading_deg": 225,
+   "size": "7x6 (assumed MultiGP standard)",
+   "height": null,
+   "notes": "flown south-west on the highlighted line (px 1120,152). Type other -> gate (it is flown through; other is not built); the real frame is a square gate turned 45 deg (diamond)"
+  },
+  {
+   "n": 20,
+   "type": "tower",
+   "label": "raised gate on an A-frame tower (centre)",
+   "x": 64.5,
+   "y": 71.1,
+   "heading_deg": 270,
+   "size": "7x6 (assumed MultiGP standard)",
+   "height": null,
+   "notes": "height not measurable (px 970,440)"
+  },
+  {
+   "n": 21,
+   "type": "dive",
+   "label": "big blue banner square gate (tilted/raised)",
+   "x": 98.0,
+   "y": 46.5,
+   "heading_deg": 345,
+   "size": "large banner square gate (about 10 ft)",
+   "height": null,
+   "notes": "seen as a square from above, so it is lying/tilted; flown through heading ESE (px 1200,605)"
+  },
+  {
+   "n": 22,
+   "type": "flag",
+   "label": "flag SE",
+   "x": 111.6,
+   "y": 32.8,
+   "heading_deg": null,
+   "size": null,
+   "height": null,
+   "notes": "(px 1297,700)",
+   "pass": "right"
+  },
+  {
+   "n": null,
+   "type": "flag",
+   "label": "launch-run flag",
+   "x": 85.5,
+   "y": 12.2,
+   "heading_deg": null,
+   "size": null,
+   "height": null,
+   "notes": "only on the launch run (the lap returns along the top of it); kept left (px 1122,850)",
+   "pass": "left"
+  },
+  {
+   "n": null,
+   "type": "gate",
+   "label": "middle gate of the 3-gate column",
+   "x": 32.9,
+   "y": 116.4,
+   "heading_deg": 0,
+   "size": "7x6 (assumed MultiGP standard)",
+   "height": null,
+   "notes": "not clearly flown on the line (may be part of the circle) (px 762,150)"
+  }
+ ],
+ "how_positions_were_obtained": "Measured on the official VelociDrone top-down render (racing line + guide dots) published by MultiGP: element ground positions read off zoomed crops (gate leg feet / shadow bases where visible, else the top bar), rectified with a homography from the boundary rectangle corners, aspect ratio taken from the render (camera assumed near-vertical). SCALE ASSUMED: no dimension is printed; the plain grey gates are taken as the MultiGP standard 7 ft wide gate (7x6 ft opening) and the blue banner hurdle as 10 ft. scale from 3 gate/hurdle widths: W estimates [138.0, 144.0, 123.4] ft (median 138.0); aspect H/W=0.990",
+ "confidence": "low: scale assumed (7 ft gates), positions +/-3 ft, order medium-low (read from the white guide dots + yellow racing line; several loops)",
+ "gaps": [
+  "No dimensions or gate numbers published; scale from assumed 7 ft gate width (hurdle gives about 10 % smaller field).",
+  "Flight order read from the guide dots/racing line; loops at the 2-gate row (n5), the 3-gate column (n9-10) and the gate at n15 are not fully decoded.",
+  "Which element is the timing gate is inferred.",
+  "Heights of the tower and the tilted big gate unknown.",
+  "NW gate column: the two yellow circles round the bottom and top gate+flag obstacles are not fully decoded; one W pass (bottom) and one E pass (top) kept, the middle gate is not flown.",
+  "Tower (n20): on the way from the 2-gate row the line also makes a narrow loop over/through the tower (px 950-988,372-470); only the later S pass is in the order.",
+  "NE section: the thin and thick (higher) line pieces between the N gate, the hurdle, the E gate, the centre-right gate and the diamond cross each other; the order n12-n19 is the earlier reading, kept.",
+  "The final World Cup was flown on the Main Stage track (2025 IO World Cup Top 64 results), not on this one.",
+  "Red dotted lines (px 1185,60->1270,155; 890,185->893,320; 880,475->958,595) not explained, not built; the one from the pads is the launch run."
+ ],
+ "laps_evidence": "LiveFPV results linked from multigp.com/io25/results/: '2025 Io Almost World Cup' (worldcup.livefpv.com event 472282, the finals raced on World Cup 1) - every Main Events race 'Length: 3 Laps' (e.g. M1 Race #15 winner 3/56.700). Track page: Almost World Cup finals 'Heads up racing to 3 laps'; World Cup qualifying = fastest 2 consecutive laps in 2:00.",
+ "audit": {
+  "date": "2026-12-16",
+  "checked_against": [
+   "IO25-Adrone_WC_Line.png (enhanced yellow-line crops, work/audit_B/yline.py)",
+   "https://www.multigp.com/io25/tracks/wc1/ (page text)",
+   "https://worldcup.livefpv.com/results/?p=view_event&id=472282 (race lengths)"
+  ],
+  "changes": [
+   "Added the flags standing on the south uprights of the bottom and top gates of the NW column (gate + flag): bottom left (circled counter-clockwise), top right.",
+   "Hurdle flag moved onto the hurdle's west upright (gate + flag, was 4 ft N).",
+   "Added the flag on the west upright of the centre-right gate (gate + flag, circled counter-clockwise: left); gate centred on its feet.",
+   "Flags E/NE of the tower moved to their pole bases (2-3 ft).",
+   "laps null -> 3 (LiveFPV Almost World Cup).",
+   "Diamond gate type other -> gate (flown through; other is not built)."
+  ],
+  "remaining_doubts": [
+   "NW column loops",
+   "first pass at the tower",
+   "NE section order",
+   "big blue gate tilt/height",
+   "scale +-15 %"
+  ]
+ }
+}

@@ -1,0 +1,374 @@
+{
+ "name": "2026 MultiGP Championship track (Dallas)",
+ "series": "MultiGP 2026",
+ "organiser": "MultiGP (designers AyyyKayy and MrE)",
+ "year": 2026,
+ "class": "5inch",
+ "source_urls": [
+  "https://www.multigp.com/2026-multigp-championiship-track/",
+  "https://www.multigp.com/wp-content/uploads/2026/09/Main-Sections.png",
+  "https://www.multigp.com/wp-content/uploads/2026/09/Main-Sections-2.jpg"
+ ],
+ "year_evidence": "Page '2026 MultiGP Championiship Track' (dated 2026-09-29): 'The 2026 MultiGP Championship Track is built to test the best pilots in the world'; files under /uploads/2026/09/.",
+ "units": "ft",
+ "field_size": [
+  405,
+  222.6
+ ],
+ "laps": 3,
+ "frame": "Origin = bottom-left corner of the published map image (2191 x 1204 px), +x right, +y up. x = px/5.41, y = (1204 - py)/5.41.",
+ "elements": [
+  {
+   "n": null,
+   "type": "launch",
+   "label": "START pads",
+   "x": 31.05,
+   "y": 69.32,
+   "heading_deg": 0,
+   "size": null,
+   "height": null,
+   "notes": "start grid at the west end"
+  },
+  {
+   "n": 1,
+   "type": "start",
+   "label": "1 START/FINISH GATE",
+   "x": 245.84,
+   "y": 48.24,
+   "heading_deg": 0,
+   "size": null,
+   "height": null,
+   "notes": "end of the 100 ft Army speed trap"
+  },
+  {
+   "n": 2,
+   "type": "gate",
+   "label": "2",
+   "x": 312.38,
+   "y": 68.76,
+   "heading_deg": 135,
+   "size": null,
+   "height": null,
+   "notes": ""
+  },
+  {
+   "n": 3,
+   "type": "gate",
+   "label": "3",
+   "x": 307.95,
+   "y": 91.68,
+   "heading_deg": 45,
+   "size": null,
+   "height": null,
+   "notes": "shares a structure with 8 (two gates at right angles)"
+  },
+  {
+   "n": 4,
+   "type": "dive",
+   "label": "4",
+   "x": 330.13,
+   "y": 132.35,
+   "heading_deg": 180,
+   "size": null,
+   "height": null,
+   "notes": "tall tower (drawn lying down by perspective); 4-5-6 are three numbered passes of it: approach over the top"
+  },
+  {
+   "n": 5,
+   "type": "dive",
+   "label": "5",
+   "x": 330.13,
+   "y": 132.35,
+   "heading_deg": null,
+   "size": null,
+   "height": null,
+   "notes": "descent through the tower (arrow points down)"
+  },
+  {
+   "n": 6,
+   "type": "gate",
+   "label": "6",
+   "x": 330.13,
+   "y": 132.35,
+   "heading_deg": 90,
+   "size": null,
+   "height": null,
+   "notes": "exit through the checkered cube at the tower base"
+  },
+  {
+   "n": 7,
+   "type": "gate",
+   "label": "7",
+   "x": 381.89,
+   "y": 158.6,
+   "heading_deg": 255,
+   "size": null,
+   "height": null,
+   "notes": ""
+  },
+  {
+   "n": 8,
+   "type": "gate",
+   "label": "8",
+   "x": 305.73,
+   "y": 100.55,
+   "heading_deg": 180,
+   "size": null,
+   "height": null,
+   "notes": ""
+  },
+  {
+   "n": 9,
+   "type": "gate",
+   "label": "9",
+   "x": 250.28,
+   "y": 113.12,
+   "heading_deg": 180,
+   "size": null,
+   "height": null,
+   "notes": "same structure as 13 (two gates/levels)"
+  },
+  {
+   "n": 10,
+   "type": "gate",
+   "label": "10",
+   "x": 195.19,
+   "y": 92.24,
+   "heading_deg": 180,
+   "size": null,
+   "height": null,
+   "notes": "southern of two in-line gates"
+  },
+  {
+   "n": 11,
+   "type": "other",
+   "label": "11",
+   "x": 200.55,
+   "y": 111.65,
+   "heading_deg": 0,
+   "size": null,
+   "height": null,
+   "notes": "arrow on the return loop above the 10/12 gates (no separate obstacle visible)"
+  },
+  {
+   "n": 12,
+   "type": "gate",
+   "label": "12",
+   "x": 195.19,
+   "y": 99.08,
+   "heading_deg": 180,
+   "size": null,
+   "height": null,
+   "notes": "northern of the two in-line gates"
+  },
+  {
+   "n": 13,
+   "type": "gate",
+   "label": "13",
+   "x": 250.28,
+   "y": 118.67,
+   "heading_deg": 0,
+   "size": null,
+   "height": null,
+   "notes": "same structure as 9"
+  },
+  {
+   "n": 14,
+   "type": "gate",
+   "label": "14",
+   "x": 234.38,
+   "y": 191.13,
+   "heading_deg": 180,
+   "size": null,
+   "height": null,
+   "notes": "same structure as 15"
+  },
+  {
+   "n": 15,
+   "type": "gate",
+   "label": "15",
+   "x": 234.38,
+   "y": 185.95,
+   "heading_deg": 0,
+   "size": null,
+   "height": null,
+   "notes": ""
+  },
+  {
+   "n": 16,
+   "type": "gate",
+   "label": "16",
+   "x": 232.53,
+   "y": 158.96,
+   "heading_deg": 195,
+   "size": null,
+   "height": null,
+   "notes": ""
+  },
+  {
+   "n": 17,
+   "type": "gate",
+   "label": "17",
+   "x": 164.88,
+   "y": 158.78,
+   "heading_deg": 180,
+   "size": null,
+   "height": null,
+   "notes": "L-shaped pair with 18"
+  },
+  {
+   "n": 18,
+   "type": "gate",
+   "label": "18",
+   "x": 170.24,
+   "y": 148.98,
+   "heading_deg": 90,
+   "size": null,
+   "height": null,
+   "notes": ""
+  },
+  {
+   "n": 19,
+   "type": "double",
+   "label": "19",
+   "x": 109.43,
+   "y": 111.09,
+   "heading_deg": 180,
+   "size": null,
+   "height": null,
+   "notes": "box-like double gate, also flown as 22"
+  },
+  {
+   "n": 20,
+   "type": "dive",
+   "label": "20",
+   "x": 109.43,
+   "y": 131.98,
+   "heading_deg": 60,
+   "size": null,
+   "height": null,
+   "notes": "tall blue/white structure between the two doubles; type uncertain (dive gate or tower)"
+  },
+  {
+   "n": 21,
+   "type": "double",
+   "label": "21",
+   "x": 104.07,
+   "y": 149.72,
+   "heading_deg": 200,
+   "size": null,
+   "height": null,
+   "notes": "box-like double gate, also flown as 23"
+  },
+  {
+   "n": 22,
+   "type": "double",
+   "label": "22",
+   "x": 109.43,
+   "y": 111.09,
+   "heading_deg": 0,
+   "size": null,
+   "height": null,
+   "notes": ""
+  },
+  {
+   "n": 23,
+   "type": "double",
+   "label": "23",
+   "x": 104.07,
+   "y": 149.72,
+   "heading_deg": 135,
+   "size": null,
+   "height": null,
+   "notes": ""
+  },
+  {
+   "n": 24,
+   "type": "gate",
+   "label": "24",
+   "x": 104.07,
+   "y": 167.65,
+   "heading_deg": 180,
+   "size": null,
+   "height": null,
+   "notes": ""
+  },
+  {
+   "n": 25,
+   "type": "flag",
+   "label": "25",
+   "x": 59.89,
+   "y": 120.33,
+   "heading_deg": null,
+   "size": null,
+   "height": null,
+   "notes": "audit: the photo flag leans away from the image centre, so its base is its EAST end (x 59.9 y 120.3, as placed). The line comes south from 24, bends left and runs south-east just NORTH-EAST of the base: flag on the right, pass right (was null)",
+   "pass": "right"
+  },
+  {
+   "n": 26,
+   "type": "flag",
+   "label": "26",
+   "x": 98.5,
+   "y": 77.9,
+   "heading_deg": null,
+   "size": null,
+   "height": null,
+   "notes": "flag inside the big right-hand loop before 27. audit: moved from the middle of the leaning flag (93.9, 74.1) to its base, the end nearer the image centre (px 533,782). pass right confirmed: the line passes it heading south with the flag on the west, then loops clockwise to 27",
+   "pass": "right"
+  },
+  {
+   "n": 27,
+   "type": "gate",
+   "label": "27",
+   "x": 82.62,
+   "y": 42.51,
+   "heading_deg": 10,
+   "size": null,
+   "height": null,
+   "notes": "cube gate, start of the final straight"
+  },
+  {
+   "n": 28,
+   "type": "gate",
+   "label": "28 SPEED TRAP",
+   "x": 145.84,
+   "y": 48.98,
+   "heading_deg": 0,
+   "size": null,
+   "height": null,
+   "notes": "banner gate; 100 ft before gate 1"
+  }
+ ],
+ "how_positions_were_obtained": "measured from the diagram: scale reference = the '100-foot, gate-to-gate Army Speed Trap' between element 28 (x=789 px) and gate 1 (x=1330 px) -> 541 px = 100 ft -> 5.41 px/ft",
+ "confidence": "medium",
+ "gaps": [
+  "The map is an oblique-ish aerial render, so tall objects are displaced; positions are good to about +/-3 ft, headings (from the drawn racing line and arrows) to about +/-25 deg.",
+  "Gate sizes are not printed.",
+  "Elements that share a structure (3/8, 9/13, 10/12, 14/15, 19/22, 21/23, 4/5/6) are listed once per numbered pass; whether pairs are side-by-side or stacked is not stated.",
+  "Element 11 has no visible obstacle.",
+  "Page text says '16 gates, 02 dive gates' which supports 4-6 and 20 being the dive gates.",
+  "Element 11 is type other with no obstacle: it is not built (the turn arrow only).",
+  "Leaning photo objects: flag positions are their bases (the end nearer the image centre)."
+ ],
+ "laps_evidence": "2026 report https://www.multigp.com/the-king-is-back-mck-wins-the-multigp-championship/ (read 2026-12-17): qualifying \"three-consecutive-lap time of 33.18 seconds\", table column \"3-lap time\". Qualifying = fastest 3 consecutive laps. (The same report gives a fastest single lap of 16.247 s, which does not fit a 33.18 s 3-lap time; the lap rule itself is clear.)",
+ "audit": {
+  "date": "2026-12-16",
+  "checked_against": [
+   "Main-Sections.png (numbered aerial with arrows)",
+   "Main-Sections-2.jpg",
+   "gdoc.txt (pilot guide, no lap count)",
+   "2026 report https://www.multigp.com/the-king-is-back-mck-wins-the-multigp-championship/"
+  ],
+  "changes": [
+   "flag 25 pass null -> right",
+   "flag 26 moved to its base (+4.6, +3.8 ft)",
+   "laps None -> 3 with evidence"
+  ],
+  "remaining_doubts": [
+   "3-lap time 33.18 s vs fastest lap 16.247 s in the report do not fit together",
+   "stacked/side-by-side pairs (3/8, 9/13, 10/12, 14/15, 19/22, 21/23) not stated",
+   "headings +-25 deg; element 11 not built"
+  ]
+ }
+}

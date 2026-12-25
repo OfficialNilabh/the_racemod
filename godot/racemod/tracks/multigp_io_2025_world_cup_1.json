@@ -1,0 +1,374 @@
+{
+	"version": 2,
+	"id": "builtin_multigp_io_2025_world_cup_1",
+	"name": "2025 MultiGP International Open - World Cup 1 track (Adrone)",
+	"zone": "small",
+	"laps": 3,
+	"author": "MultiGP",
+	"series": "MultiGP 2025",
+	"source": "MultiGP 2025. https://www.multigp.com/io25/tracks/wc1/; https://www.multigp.com/wp-content/uploads/2025/05/IO25-Adrone_WC_Line.webp",
+	"drone": {
+		"vehicle": "5in_racer"
+	},
+	"items": [
+		{
+			"gate": "ZNS",
+			"pos": [
+				21.1894,
+				0.0,
+				6.4303
+			],
+			"yaw": -180.0,
+			"on": -1
+		},
+		{
+			"gate": "ZNG",
+			"pos": [
+				6.7114,
+				0.0,
+				13.4703
+			],
+			"yaw": -90.0,
+			"on": -1
+		},
+		{
+			"gate": "ZNG",
+			"pos": [
+				6.6504,
+				0.0,
+				10.0263
+			],
+			"yaw": -90.0,
+			"on": -1
+		},
+		{
+			"gate": "ZNG",
+			"pos": [
+				-3.9876,
+				0.0,
+				13.1663
+			],
+			"yaw": -180.0,
+			"on": -1
+		},
+		{
+			"gate": "ZNG",
+			"pos": [
+				-9.9616,
+				0.0,
+				13.2273
+			],
+			"yaw": 0.0,
+			"on": -1
+		},
+		{
+			"gate": "ZNG",
+			"pos": [
+				-10.1136,
+				0.0,
+				-0.5807
+			],
+			"yaw": 0.0,
+			"on": -1
+		},
+		{
+			"gate": "ZNG",
+			"pos": [
+				1.0414,
+				0.0,
+				-8.9627
+			],
+			"yaw": -90.0,
+			"on": -1
+		},
+		{
+			"gate": "ZNG",
+			"pos": [
+				6.0404,
+				0.0,
+				-14.6627
+			],
+			"yaw": 90.0,
+			"on": -1
+		},
+		{
+			"gate": "ZNH",
+			"pos": [
+				-6.8216,
+				0.0,
+				-14.0837
+			],
+			"yaw": 90.0,
+			"on": -1
+		},
+		{
+			"gate": "ZNG",
+			"pos": [
+				-6.7916,
+				0.0,
+				-3.6587
+			],
+			"yaw": -135.0,
+			"on": -1
+		},
+		{
+			"gate": "ZNM",
+			"pos": [
+				6.8024,
+				0.0,
+				3.5643
+			],
+			"yaw": -90.0,
+			"on": -1
+		},
+		{
+			"gate": "ZNG",
+			"pos": [
+				6.8024,
+				2.471,
+				3.5643
+			],
+			"yaw": -90.0,
+			"on": 10
+		},
+		{
+			"gate": "ZND",
+			"pos": [
+				14.3004,
+				0.0,
+				-6.6457
+			],
+			"yaw": -15.0,
+			"on": -1
+		},
+		{
+			"gate": "ZNXTI",
+			"pos": [
+				19.0864,
+				0.0,
+				19.9633
+			],
+			"yaw": -72.4,
+			"on": -1
+		},
+		{
+			"gate": "ZNXT",
+			"pos": [
+				14.7274,
+				0.0,
+				15.4523
+			],
+			"yaw": 90.0,
+			"on": -1
+		},
+		{
+			"gate": "ZNXTI",
+			"pos": [
+				6.2234,
+				0.0,
+				16.7623
+			],
+			"yaw": -134.8,
+			"on": -1
+		},
+		{
+			"gate": "ZNXT",
+			"pos": [
+				7.0464,
+				0.0,
+				-0.2147
+			],
+			"yaw": 90.0,
+			"on": -1
+		},
+		{
+			"gate": "ZNXT",
+			"pos": [
+				2.3834,
+				0.0,
+				0.4253
+			],
+			"yaw": 90.0,
+			"on": -1
+		},
+		{
+			"gate": "ZNX",
+			"pos": [
+				-2.4836,
+				2.474,
+				13.1663
+			],
+			"yaw": 0.0,
+			"on": 3
+		},
+		{
+			"gate": "ZNXI",
+			"pos": [
+				-8.4576,
+				2.474,
+				13.2273
+			],
+			"yaw": 0.0,
+			"on": 4
+		},
+		{
+			"gate": "ZNXI",
+			"pos": [
+				1.0414,
+				2.474,
+				-7.4587
+			],
+			"yaw": -90.0,
+			"on": 6
+		},
+		{
+			"gate": "ZNXT",
+			"pos": [
+				-6.8216,
+				0.0,
+				-11.7417
+			],
+			"yaw": -179.9,
+			"on": -1
+		},
+		{
+			"gate": "ZNXTI",
+			"pos": [
+				18.4764,
+				0.0,
+				-10.7917
+			],
+			"yaw": 90.0,
+			"on": -1
+		},
+		{
+			"gate": "ZNXT",
+			"pos": [
+				24.7554,
+				0.0,
+				-2.8357
+			],
+			"yaw": 90.0,
+			"on": -1
+		}
+	],
+	"route": [
+		{
+			"item": 0,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 13,
+			"mark": "right"
+		},
+		{
+			"item": 14,
+			"mark": "left"
+		},
+		{
+			"item": 15,
+			"mark": "right"
+		},
+		{
+			"item": 1,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 2,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 16,
+			"mark": "left"
+		},
+		{
+			"item": 17,
+			"mark": "left"
+		},
+		{
+			"item": 3,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 18,
+			"mark": "left",
+			"orbit": true
+		},
+		{
+			"item": 4,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 19,
+			"mark": "right"
+		},
+		{
+			"item": 5,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 6,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 20,
+			"mark": "right"
+		},
+		{
+			"item": 7,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 8,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 21,
+			"mark": "left"
+		},
+		{
+			"item": 9,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 11,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 12,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 22,
+			"mark": "right"
+		}
+	],
+	"run_up": [
+		{
+			"item": 23,
+			"mark": "left"
+		}
+	],
+	"spawn": {
+		"pos": [
+			26.6144,
+			0.3,
+			13.1963
+		],
+		"yaw": 0.0,
+		"auto": false
+	},
+	"class": "5inch"
+}

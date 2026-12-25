@@ -1,0 +1,251 @@
+{
+ "name": "2022 MultiGP Global Qualifier track (AyyKayyy)",
+ "series": "MultiGP 2022",
+ "organiser": "MultiGP",
+ "year": 2022,
+ "class": "5inch",
+ "source_urls": [
+  "https://www.multigp.com/2022-multigp-series-global-qualifier-track-diagram-2/",
+  "https://www.multigp.com/wp-content/uploads/2022/03/2022-MultiGP-GQ-track-official-diagram-imperial-1.png",
+  "https://www.multigp.com/wp-content/uploads/2022/03/2022-MultiGP-GQ-track-official-diagram-metric-1.png",
+  "https://www.multigp.com/wp-content/uploads/2022/04/2022-MultiGP-GQ-track-validationV2.png",
+  "https://www.multigp.com/wp-content/uploads/2022/03/ayyy_kayyy_wordpress.jpg",
+  "https://www.multigp.com/2022-qualifier-track-dimensions-worksheet-meters/"
+ ],
+ "year_evidence": "Diagram titled '2022 SEASON GLOBAL QUALIFIER TRACK', '(c)2022 MultiGP - 2022 Season - Global Qualifier Track', uploaded 2022/03; page 'We are happy to announce the track diagram for the 2022 MultiGP Global Qualifier Track designed by AyyKayyy'.",
+ "units": "ft",
+ "field_size": [
+  100,
+  200
+ ],
+ "laps": 3,
+ "frame": "Origin = the printed 'LAUNCH (0,0)' point. +y = along the long side, the axis of the printed 24/64/100/140/164 ft dimensions (away from the launch); +x = across, the axis of the 16/24/46/50/72/79/86 ft dimensions. Seen from above, x right / y up (right-handed). In the isometric diagram +y points to the upper left and +x to the upper right. Gate x/y = opening centre (staked left leg + 2.5 ft along the gate line).",
+ "elements": [
+  {
+   "n": null,
+   "type": "launch",
+   "label": "launch (0,0)",
+   "x": 0,
+   "y": 0,
+   "heading_deg": 90,
+   "size": null,
+   "height": null,
+   "notes": "printed origin 'LAUNCH (0,0)'"
+  },
+  {
+   "n": 1,
+   "type": "start",
+   "label": "timing gate",
+   "x": 2.5,
+   "y": 64,
+   "heading_deg": 90,
+   "size": "5x5 (MultiGP 5 ft x 5 ft gate)",
+   "height": null,
+   "notes": "left leg staked at (0,64): on the 64 ft line, on the base line; badge arrow points along +y"
+  },
+  {
+   "n": 2,
+   "type": "flag",
+   "label": "flag (16,140)",
+   "x": 16,
+   "y": 140,
+   "heading_deg": null,
+   "size": null,
+   "height": null,
+   "notes": "on the 140 ft line, 16 ft from the base line (left-side 16 ft dimension); turned round clockwise. 8 ft west of gate 6's staked leg, so well clear of it. From the timing gate (+y) the line passes west/north of it and turns right (clockwise) back south to the double",
+   "pass": "right"
+  },
+  {
+   "n": 3,
+   "type": "double",
+   "label": "double gate, first pass",
+   "x": 26.5,
+   "y": 100,
+   "heading_deg": 270,
+   "size": "5x5 (MultiGP 5 ft x 5 ft gate), two stacked",
+   "height": null,
+   "notes": "left leg staked at (24,100). Flown back toward the launch end. Level not printed: badge 3 sits by the upper half, so upper assumed"
+  },
+  {
+   "n": 4,
+   "type": "gate",
+   "label": "gate beside the double",
+   "x": 34.5,
+   "y": 100,
+   "heading_deg": 270,
+   "size": "5x5 (MultiGP 5 ft x 5 ft gate)",
+   "height": null,
+   "notes": "staked (32,100): 8 ft leg-to-leg from the double, 1 ft gap. Same direction as 3, so the pilot loops back round between 3 and 4 (VelociDrone line confirms the loop)"
+  },
+  {
+   "n": 5,
+   "type": "double",
+   "label": "double gate, second pass",
+   "x": 26.5,
+   "y": 100,
+   "heading_deg": 90,
+   "size": "5x5 (MultiGP 5 ft x 5 ft gate), two stacked",
+   "height": null,
+   "notes": "other level (lower assumed), flown away from the launch end after a hairpin"
+  },
+  {
+   "n": 6,
+   "type": "gate",
+   "label": "gate (24,140)",
+   "x": 26.5,
+   "y": 140,
+   "heading_deg": 90,
+   "size": "5x5 (MultiGP 5 ft x 5 ft gate)",
+   "height": null,
+   "notes": "staked (24,140); flag 2 stands 8 ft to its base-line side"
+  },
+  {
+   "n": 7,
+   "type": "flag",
+   "label": "flag (50,164)",
+   "x": 50,
+   "y": 164,
+   "heading_deg": null,
+   "size": null,
+   "height": null,
+   "notes": "on the 164 ft line, 50 ft out (left-side 50 ft dimension). On the way from gate 6 (+y) to gate 9 the line passes north of it and bends right towards gate 9: flag on the right",
+   "pass": "right"
+  },
+  {
+   "n": 8,
+   "type": "flag",
+   "label": "flag behind gate 9",
+   "x": 86,
+   "y": 166,
+   "heading_deg": null,
+   "size": null,
+   "height": null,
+   "notes": "stand-alone flag 2 ft behind (north of) gate 9's right (x~84-86) upright: the 86 ft dimension ends at the pole and the inset shows it 2 ft behind that leg; the 5x10 hurdle wall runs south from the same leg. Gate 9 is flown -y (badge), so the line comes past the flag on its west side and turns south into the gate: the flag stays on the drone's LEFT (was right before the audit, which wrapped the line back through gate 9 the wrong way)",
+   "pass": "left"
+  },
+  {
+   "n": 9,
+   "type": "gate",
+   "label": "gate (79,164)",
+   "x": 81.5,
+   "y": 164,
+   "heading_deg": 270,
+   "size": "5x5 (MultiGP 5 ft x 5 ft gate)",
+   "height": null,
+   "notes": "staked on the 164 ft line at 79 ft (left-side 79 ft dimension)"
+  },
+  {
+   "n": null,
+   "type": "hurdle",
+   "label": "5x10 ft hurdle beside gate 9",
+   "x": 87,
+   "y": 160.5,
+   "heading_deg": null,
+   "size": "5 ft x 10 ft",
+   "height": null,
+   "notes": "not numbered; drawn standing on edge along the y axis from gate 9's outer leg (86-87,166) to (87,156), i.e. parallel to the flight line after gate 9 - acts as a wall/marker, not flown through. Requirements list '1 5'x10' hurdle'"
+  },
+  {
+   "n": 10,
+   "type": "gate",
+   "label": "gate (80,100)",
+   "x": 82.5,
+   "y": 100,
+   "heading_deg": 270,
+   "size": "5x5 (MultiGP 5 ft x 5 ft gate)",
+   "height": null,
+   "notes": "staked at (80,100): straight run from gate 9"
+  },
+  {
+   "n": 11,
+   "type": "gate",
+   "label": "gate (72,100)",
+   "x": 74.5,
+   "y": 100,
+   "heading_deg": 270,
+   "size": "5x5 (MultiGP 5 ft x 5 ft gate)",
+   "height": null,
+   "notes": "staked at (72,100) (right-side 72 ft dimension), 1 ft gap from gate 10; same direction as 10, so a loop between them"
+  },
+  {
+   "n": 12,
+   "type": "flag",
+   "label": "flag next to gate 13",
+   "x": 86,
+   "y": 66,
+   "heading_deg": null,
+   "size": null,
+   "height": null,
+   "notes": "stand-alone flag 2 ft north of gate 13's x=86 (west) upright (2 ft dimension on the sheet; 86 ft dimension runs through both). Gate 13 is flown -y (badge), so from gate 11 the line passes north of the flag heading east and turns right (south) into the gate: the flag stays on the drone's RIGHT (was left before the audit)",
+   "pass": "right"
+  },
+  {
+   "n": 13,
+   "type": "gate",
+   "label": "gate (86,64)",
+   "x": 88.5,
+   "y": 64,
+   "heading_deg": 270,
+   "size": "5x5 (MultiGP 5 ft x 5 ft gate)",
+   "height": null,
+   "notes": "staked at (86,64) (right-side 86 ft dimension)"
+  },
+  {
+   "n": 14,
+   "type": "gate",
+   "label": "gate (46,24)",
+   "x": 46,
+   "y": 21.5,
+   "heading_deg": 180,
+   "size": "5x5 (MultiGP 5 ft x 5 ft gate)",
+   "height": null,
+   "notes": "legs on the 46 ft line at y=24 and y=~17.6; gate plane along y, flown toward the base line (badge arrow)"
+  },
+  {
+   "n": 15,
+   "type": "flag",
+   "label": "flag (46,26)",
+   "x": 46,
+   "y": 26,
+   "heading_deg": null,
+   "size": null,
+   "height": null,
+   "notes": "stand-alone flag 2 ft beyond gate 14's y=24 (north) upright (2 ft dimension). After gate 14 (-x) the line turns right (north) round it back to the timing gate, so the flag stays on the right",
+   "pass": "right"
+  }
+ ],
+ "how_positions_were_obtained": "published distances: every element sits on a dimensioned line (y = 24/64/100/140/164 ft, x = 16/24/46/50/72/79/86 ft) of the official isometric diagram; an affine map fitted to the dimension arrows (10.1 px/ft along y, 7.7 px/ft along x) put each drawn leg within about 1.5 ft of a printed line, then the printed value was used. Leg-to-leg spacings (8 ft for side-by-side gates) and 2 ft flag offsets from the sheet notes. Flight order = printed numbers 1-15; direction from the arrow-shaped number badges, checked against the official VelociDrone render with the racing line (ayyy_kayyy_wordpress.jpg).",
+ "confidence": "high for positions (to about 1 ft) and order; medium for directions at the double gate (which level first) and the orbit sides of the flags",
+ "gaps": [
+  "Which level of the double is flown at 3 and 5 is not printed (badge positions suggest upper first).",
+  "Flag 8 position read from the zoomed inset only (2 ft from gate 9), not dimensioned.",
+  "The 5x10 hurdle is not numbered; its role (wall beside the line after gate 9) is read from the drawing.",
+  "Gates are the 5x5 ft size in 2022 (requirements box: 8 x 5'x5' gates + 1 double).",
+  "Flag pass sides follow from the badge directions of the gates next to them (flags have no direction badge).",
+  "The 5x10 hurdle stands on edge as a wall south of gate 9 (between the exit lane and the approach); it is not numbered, not flown, and has n = null, so the game does not build it.",
+  "The sheet draws the 5x5 gates about 7 ft leg to leg (8 ft between staked legs with a 1 ft offset); the layout keeps the staked leg + 2.5 ft as the opening centre of a real 5x5 gate."
+ ],
+ "laps_evidence": "MultiGP Global Qualifier race format (MultiGP \"Road to the Championship\" rule doc, https://docs.google.com/document/d/1Jpg1UQT6Q4GK58MPrs0SlsK6SriNQCWZdix-k9HiaI8, linked from multigp.com/organizer-resources/rule-book/): \"1.3.1 Fastest 3 Consecutive Laps ... Fixed time: 2 min\". The GQ is scored on the fastest 3 consecutive laps every season, so laps = 3 (the qualifying rule, not a heads-up race).",
+ "audit": {
+  "date": "2026-12-16",
+  "checked_against": [
+   "2022-MultiGP-GQ-track-official-diagram-imperial-1.png (dimensions, badges, inset)",
+   "2022-MultiGP-GQ-track-official-diagram-metric-1.png",
+   "2022-MultiGP-GQ-track-validationV2.png",
+   "Artboard-1.png (flags standalone or on top of the gate)",
+   "ayyy_kayyy_wordpress.jpg (early render)",
+   "MultiGP Road to the Championship rule doc (GQ format)"
+  ],
+  "changes": [
+   "flag 8 (before gate 9) pass right -> left",
+   "flag 12 (before gate 13) pass left -> right",
+   "stand-alone written in the notes of the three 2 ft flags (8, 12, 15)",
+   "laps_evidence added"
+  ],
+  "remaining_doubts": [
+   "which level of the double is flown first",
+   "the early VelociDrone render (wordpress jpg) is an older layout and was not used for positions",
+   "hurdle wall not built in game (not flown)"
+  ]
+ }
+}

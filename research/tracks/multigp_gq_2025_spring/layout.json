@@ -1,0 +1,283 @@
+{
+ "name": "2025 MultiGP Global Qualifier - Spring track 'Ursa'",
+ "series": "MultiGP 2025",
+ "organiser": "MultiGP",
+ "year": 2025,
+ "class": "5inch",
+ "source_urls": [
+  "https://www.multigp.com/globalqualifier/2025-spring-gq-verification/",
+  "https://www.multigp.com/wp-content/uploads/2025/03/Ursa_survey_ft.txt",
+  "https://www.multigp.com/wp-content/uploads/2025/03/Ursa-Build-Instructions-ft.pdf",
+  "https://www.multigp.com/wp-content/uploads/2025/03/2025-Ursa-Top-View-Ft.png",
+  "https://www.multigp.com/wp-content/uploads/2025/02/Ursa.webp"
+ ],
+ "year_evidence": "Page title '2025 SPRING GQ TRACK BUILD INSTRUCTIONS' (page dated 2025-03-18); build PDF opens 'as we set up the 2025 Spring GQ'; MultiGP season page: spring season 28 March - 16 June 2025.",
+ "units": "ft",
+ "field_size": [
+  200,
+  100
+ ],
+ "laps": 3,
+ "frame": "As printed on 2025-Ursa-Top-View-Ft.png: origin = bottom-left corner of the 200 x 100 ft field, +x to the right, +y up. The build 'zero' stake is the bottom-right corner (200,0) and the 170 ft base line runs along y=0 to the left. x = 200 - (distance along base line), y = perpendicular offset. Survey file columns are point,northing,easting,z,code; northing-(-2130.665994) = distance along base line, easting-12163.669828 = offset.",
+ "elements": [
+  {
+   "n": null,
+   "type": "launch",
+   "label": "launch pads (not surveyed)",
+   "x": 188,
+   "y": 6,
+   "heading_deg": 90,
+   "size": null,
+   "height": null,
+   "notes": "approximate, read from the VelociDrone top-view render only"
+  },
+  {
+   "n": 1,
+   "type": "start",
+   "label": "start gate (survey pts 6-7)",
+   "x": 196.5,
+   "y": 45,
+   "heading_deg": 90,
+   "size": "7x6 (max opening 7 ft wide x 6 ft tall, MultiGP standard)",
+   "height": null,
+   "notes": "legs at (200,45) and (193,45); timing gate"
+  },
+  {
+   "n": 2,
+   "type": "gate",
+   "label": "gate, 75-82 ft on the 50 ft line (pts 14-15)",
+   "x": 150,
+   "y": 78.5,
+   "heading_deg": 180,
+   "size": "7x6 (max opening 7 ft wide x 6 ft tall, MultiGP standard)",
+   "height": null,
+   "notes": "legs (150,75),(150,82); its flag (pt 13) is mounted on the 75 ft corner. Render: flown -x, then a power loop back over the top"
+  },
+  {
+   "n": 3,
+   "type": "flag",
+   "label": "gate + flag obstacle 1: flag on the 75 ft corner of gate 2 (survey pt 13 = the 2 ft side option)",
+   "x": 150,
+   "y": 75,
+   "heading_deg": null,
+   "size": null,
+   "height": null,
+   "notes": "Page: \"The 2025 Spring GQ requires 2 of these obstacles [gate + flag]. These may be built with the flag on the corner of the gate OR with the flag 2ft (0.6m) to the side\". Built here on the gate's 75 ft upright (survey pt 13 is the 2 ft side option at y=73). Render: through gate 2 heading -x, power loop back over the gate (+x), right-hand turn with this flag on the right, then gate 4. Audit: in the render the line goes through gate 2 heading -x, a power loop brings it back OVER the gate heading +x, and it turns right round this flag (render rotated 180 deg, so the turn sense is unchanged). A flat racing line cannot copy the power loop: it must go over gate 2, not back through it",
+   "pass": "right"
+  },
+  {
+   "n": 4,
+   "type": "gate",
+   "label": "gate 47-54 ft on the 50 ft line (pts 11-12)",
+   "x": 150,
+   "y": 50.5,
+   "heading_deg": 180,
+   "size": "7x6 (max opening 7 ft wide x 6 ft tall, MultiGP standard)",
+   "height": null,
+   "notes": "legs (150,47),(150,54)"
+  },
+  {
+   "n": 5,
+   "type": "gate",
+   "label": "gate 38-45 ft on the 50 ft line (pts 9-10)",
+   "x": 150,
+   "y": 41.5,
+   "heading_deg": 180,
+   "size": "7x6 (max opening 7 ft wide x 6 ft tall, MultiGP standard)",
+   "height": null,
+   "notes": "legs (150,38),(150,45). Racing line shows a reversal (cusp) here: the line crosses back over this gate heading 0 deg and then comes through heading 180 (looks like an over-then-under / split-S). Number of passes uncertain."
+  },
+  {
+   "n": 6,
+   "type": "double",
+   "label": "double gate 28-35 ft on the 105 ft line (pts 16-17)",
+   "x": 95,
+   "y": 31.5,
+   "heading_deg": 180,
+   "size": "7x6 (max opening 7 ft wide x 6 ft tall, MultiGP standard)",
+   "height": null,
+   "notes": "build sheet calls it 'the double gate' (two stacked). First pass heading -x; which level is flown first is not readable (lower assumed)",
+   "level": 1
+  },
+  {
+   "n": 7,
+   "type": "gate",
+   "label": "gate 60-67 ft on the 105 ft line (pts 19-20)",
+   "x": 95,
+   "y": 63.5,
+   "heading_deg": 0,
+   "size": "7x6 (max opening 7 ft wide x 6 ft tall, MultiGP standard)",
+   "height": null,
+   "notes": "first pass; racing line and guide dots suggest gate -> 360 around flag -> gate again"
+  },
+  {
+   "n": 8,
+   "type": "flag",
+   "label": "gate + flag obstacle 2: flag on the 60 ft corner of the 60-67 ft gate (survey pt 18 = the 2 ft side option)",
+   "x": 95,
+   "y": 60,
+   "heading_deg": null,
+   "size": null,
+   "height": null,
+   "notes": "gate + flag obstacle (page: flag on the gate corner OR 2 ft to the side; pt 18 at y=58 is the side option). Mounted on the 60 ft upright. Render: through the gate +x, clockwise orbit round this flag, through the gate +x again",
+   "pass": "right"
+  },
+  {
+   "n": 9,
+   "type": "gate",
+   "label": "gate 60-67 ft on the 105 ft line (second pass)",
+   "x": 95,
+   "y": 63.5,
+   "heading_deg": 0,
+   "size": "7x6 (max opening 7 ft wide x 6 ft tall, MultiGP standard)",
+   "height": null,
+   "notes": "second pass uncertain (could be a single pass)"
+  },
+  {
+   "n": 10,
+   "type": "hurdle",
+   "label": "hurdle 91.5-101.5 ft on the 101.5 ft diagonal (pts 29-30)",
+   "x": 33.2,
+   "y": 74.16,
+   "heading_deg": 219.8,
+   "size": "10 ft wide",
+   "height": null,
+   "notes": "ends (36.4,70.32),(30,78); flown OVER, crossing perpendicular"
+  },
+  {
+   "n": 11,
+   "type": "flag",
+   "label": "stand-alone flag at 89.5 ft on the diagonal (pt 28)",
+   "x": 37.68,
+   "y": 68.78,
+   "heading_deg": null,
+   "size": null,
+   "height": null,
+   "notes": "must be stand-alone, 2 ft from the hurdle end",
+   "pass": "left"
+  },
+  {
+   "n": 12,
+   "type": "gate",
+   "label": "angled gate (pts 26-27)",
+   "x": 45.88,
+   "y": 53.48,
+   "heading_deg": 309.8,
+   "size": "7x6 (max opening 7 ft wide x 6 ft tall, MultiGP standard)",
+   "height": null,
+   "notes": "legs (43.19,51.24),(48.57,55.72); gate plane perpendicular to the 101.5 ft diagonal"
+  },
+  {
+   "n": 13,
+   "type": "gate",
+   "label": "gate A, 0-7 ft on the 170 ft line (pts 21-22), first pass",
+   "x": 30,
+   "y": 3.5,
+   "heading_deg": 180,
+   "size": "7x6 (max opening 7 ft wide x 6 ft tall, MultiGP standard)",
+   "height": null,
+   "notes": "legs (30,0),(30,7); first pass heading -x (render line hugs the 0 ft leg; there is no room outside it - the 0 ft leg stands on the base line)"
+  },
+  {
+   "n": 14,
+   "type": "flag",
+   "label": "stand-alone flag between the two 170 ft line gates (pt 23)",
+   "x": 30,
+   "y": 9,
+   "heading_deg": null,
+   "size": null,
+   "height": null,
+   "notes": "MUST be a stand-alone flag (page: gate-flag-gate obstacle \"MUST be built with stand alone flags with appropriate separation\"), 2 ft from each gate. First turn: hairpin from gate A (0-7, -x) to gate B (11-18, +x) with the flag on the right",
+   "pass": "right"
+  },
+  {
+   "n": 15,
+   "type": "gate",
+   "label": "gate 11-18 ft on the 170 ft line (pts 24-25)",
+   "x": 30,
+   "y": 14.5,
+   "heading_deg": 0,
+   "size": "7x6 (max opening 7 ft wide x 6 ft tall, MultiGP standard)",
+   "height": null,
+   "notes": "legs (30,11),(30,18); flown +x after the hairpin round flag 9. Render: right after it a cusp in the line = a power loop back OVER gate B (heading -x at height), then a left-hand hairpin round the same flag and gate A again heading +x, then on to the double"
+  },
+  {
+   "n": 16,
+   "type": "flag",
+   "label": "stand-alone flag between the two 170 ft line gates (pt 23), second turn",
+   "x": 30,
+   "y": 9,
+   "heading_deg": null,
+   "size": null,
+   "height": null,
+   "notes": "MUST be a stand-alone flag (page). Second turn round it: after the power loop back over gate B the line turns left round this flag into gate A heading +x (render). Same flag as the first turn. Audit: the hairpin from gate B (11-18) back to gate A is anticlockwise (render), after a power loop back over gate B - a flat line has to go over gate B, not through it backwards",
+   "pass": "left"
+  },
+  {
+   "n": 17,
+   "type": "gate",
+   "label": "gate A, 0-7 ft on the 170 ft line, second pass",
+   "x": 30,
+   "y": 3.5,
+   "heading_deg": 0,
+   "size": "7x6 (max opening 7 ft wide x 6 ft tall, MultiGP standard)",
+   "height": null,
+   "notes": "second pass heading +x: the render line crosses the gate band between both legs heading toward the double after the power loop over gate B"
+  },
+  {
+   "n": 18,
+   "type": "double",
+   "label": "double gate 28-35 ft on the 105 ft line (second pass)",
+   "x": 95,
+   "y": 31.5,
+   "heading_deg": 0,
+   "size": "7x6 (max opening 7 ft wide x 6 ft tall, MultiGP standard)",
+   "height": null,
+   "notes": "second pass heading +x through the other level (the render line ends just before it, heading +x)",
+   "level": 2
+  },
+  {
+   "n": 19,
+   "type": "flag",
+   "label": "corner flag (pt 8)",
+   "x": 165,
+   "y": 10,
+   "heading_deg": null,
+   "size": null,
+   "height": null,
+   "notes": "35 ft along the base line, 10 ft out; side inferred from the left-hand turn back to the start gate",
+   "pass": "left"
+  }
+ ],
+ "how_positions_were_obtained": "published coordinates (official survey CSV Ursa_survey_ft.txt, cross-checked against the dimensioned top view and the build steps)",
+ "confidence": "high for positions; medium for flight order and directions",
+ "gaps": [
+  "Flight order/direction is not printed on the sheet; it is read from the official VelociDrone top-view render (Ursa.webp, racing line + guide dots). The render shows vertical moves (cusps in the top-view line): over gate 5 heading +x then a split-S through it heading -x; through gate 2 heading -x then a power loop back over it; through gate B (11-18) then a power loop back over it. Over-the-top passes are not gate passes and are not listed. Uncertain: whether the 60-67 gate is flown twice round its flag (n7-9), the second turn round the middle flag before gate A (n16-17), which level of the double is flown first, flag sides (from the render line). Launch pad position approximate.",
+  "Survey points 13 and 18 are the \"flag 2 ft to the side\" build option; the layout uses the allowed \"flag on the gate corner\" option (page: either is legal).",
+  "Two vertical moves (power loops over gate 2 and over gate B) precede flags 3 and 16; their pass sides are correct for the source but reverse against the gate flown just before them in a flat line."
+ ],
+ "audit": {
+  "date": "2026-12-16",
+  "checked_against": [
+   "Ursa_survey_ft.txt (every point recomputed)",
+   "2025-Ursa-Top-View-Ft.png",
+   "build_ft_p1-7.png",
+   "Ursa.png / Ursa.webp (VelociDrone render with racing line, zoomed)",
+   "Gate_and_flag2.png",
+   "Stand-alone-flag.png",
+   "MultiGP Road to the Championship rule doc (GQ format)"
+  ],
+  "changes": [
+   "(first audit pass, verified here) gate + flag flags moved from the 2 ft side points onto the gate corners",
+   "order rebuilt from the render: gate A flown twice with the middle flag turned twice (right, then left after the power loop over gate B), double flown twice (-x then +x), the 60-67 gate flown twice round its flag",
+   "laps_evidence added"
+  ],
+  "remaining_doubts": [
+   "whether the 60-67 gate is flown twice (first line crossing grazes its 67 ft upright)",
+   "which double level is flown first",
+   "launch pads not surveyed",
+   "power loops (n2->n3 and n15->n16) cannot be flown flat"
+  ]
+ },
+ "laps_evidence": "MultiGP Global Qualifier race format (MultiGP \"Road to the Championship\" rule doc, https://docs.google.com/document/d/1Jpg1UQT6Q4GK58MPrs0SlsK6SriNQCWZdix-k9HiaI8, linked from multigp.com/organizer-resources/rule-book/, read 2026-12-17): \"1.3 Global Qualifier Race Format / 1.3.1 Fastest 3 Consecutive Laps ... Fixed time: 2 min\". The GQ is scored on the fastest 3 consecutive laps (the qualifying rule, not a heads-up race), so laps = 3."
+}

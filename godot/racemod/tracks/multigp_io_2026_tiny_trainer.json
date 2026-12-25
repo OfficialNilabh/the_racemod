@@ -1,0 +1,267 @@
+{
+	"version": 2,
+	"id": "builtin_multigp_io_2026_tiny_trainer",
+	"name": "2026 MultiGP International Open - Tiny Trainer track (LedBoy)",
+	"zone": "basket",
+	"laps": 2,
+	"author": "MultiGP",
+	"series": "MultiGP 2026",
+	"source": "MultiGP 2026. https://www.multigp.com/io26/tracks/; https://www.multigp.com/wp-content/uploads/2026/05/2026_IO_TT-1.webp",
+	"drone": {
+		"vehicle": "2.5in_freestyle"
+	},
+	"items": [
+		{
+			"gate": "ZLQ",
+			"pos": [
+				8.9057,
+				0.0,
+				-0.4155
+			],
+			"yaw": 158.1,
+			"on": -1
+		},
+		{
+			"gate": "ZLQ",
+			"pos": [
+				6.9053,
+				0.0,
+				-1.2197
+			],
+			"yaw": 158.1,
+			"on": -1,
+			"beside": 0
+		},
+		{
+			"gate": "ZLQ",
+			"pos": [
+				6.9399,
+				0.0,
+				4.6088
+			],
+			"yaw": 158.1,
+			"on": -1
+		},
+		{
+			"gate": "ZLQ",
+			"pos": [
+				1.9279,
+				0.0,
+				6.0439
+			],
+			"yaw": -21.9,
+			"on": -1
+		},
+		{
+			"gate": "ZLQ",
+			"pos": [
+				-8.6748,
+				0.0,
+				1.4476
+			],
+			"yaw": 68.1,
+			"on": -1
+		},
+		{
+			"gate": "ZLQ",
+			"pos": [
+				-7.9595,
+				0.0,
+				-0.332
+			],
+			"yaw": -111.9,
+			"on": -1,
+			"beside": 4
+		},
+		{
+			"gate": "ZLQ",
+			"pos": [
+				-7.1557,
+				0.0,
+				-2.3315
+			],
+			"yaw": -111.9,
+			"on": -1
+		},
+		{
+			"gate": "ZLQ",
+			"pos": [
+				-9.4742,
+				0.0,
+				-5.307
+			],
+			"yaw": -111.9,
+			"on": -1
+		},
+		{
+			"gate": "ZLQ",
+			"pos": [
+				-11.5575,
+				0.0,
+				-5.1917
+			],
+			"yaw": -21.9,
+			"on": -1
+		},
+		{
+			"gate": "ZLQ",
+			"pos": [
+				-15.5765,
+				0.0,
+				-1.6502
+			],
+			"yaw": -111.9,
+			"on": -1
+		},
+		{
+			"gate": "ZLQ",
+			"pos": [
+				2.188,
+				0.0,
+				-3.5095
+			],
+			"yaw": 158.1,
+			"on": -1
+		},
+		{
+			"gate": "ZLNI",
+			"pos": [
+				2.8993,
+				1.842,
+				6.4345
+			],
+			"yaw": -21.9,
+			"on": 3
+		},
+		{
+			"gate": "ZLN",
+			"pos": [
+				-9.0836,
+				1.842,
+				-6.2785
+			],
+			"yaw": 68.1,
+			"on": 7
+		},
+		{
+			"gate": "ZLNI",
+			"pos": [
+				4.5743,
+				0.0,
+				1.2598
+			],
+			"yaw": 68.1,
+			"on": -1
+		}
+	],
+	"route": [
+		{
+			"item": 0,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 2,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 11,
+			"mark": "right"
+		},
+		{
+			"item": 3,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 4,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 5,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 6,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 12,
+			"mark": "left"
+		},
+		{
+			"item": 7,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 8,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 7,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 9,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 4,
+			"opening": 0,
+			"flip": true
+		},
+		{
+			"item": 10,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 13,
+			"mark": "right"
+		}
+	],
+	"spawn": {
+		"pos": [
+			10.3829,
+			0.3,
+			-6.3261
+		],
+		"yaw": 158.1,
+		"auto": false
+	},
+	"line_shape": [
+		{
+			"after": 7,
+			"pos": [
+				-10.4938,
+				0.81,
+				-6.6179
+			]
+		},
+		{
+			"after": 8,
+			"pos": [
+				-8.6318,
+				0.81,
+				-4.145
+			]
+		},
+		{
+			"after": 8,
+			"pos": [
+				-10.8796,
+				0.81,
+				-3.6474
+			]
+		}
+	],
+	"class": "micro"
+}

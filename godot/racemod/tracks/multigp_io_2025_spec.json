@@ -1,0 +1,288 @@
+{
+	"version": 2,
+	"id": "builtin_multigp_io_2025_spec",
+	"name": "2025 MultiGP International Open - Spec track (NM_Grower)",
+	"zone": "small",
+	"laps": 4,
+	"author": "MultiGP",
+	"series": "MultiGP 2025",
+	"source": "MultiGP 2025. https://www.multigp.com/io25/tracks/spec/; https://www.multigp.com/wp-content/uploads/2025/05/IO25-Spec_Line.webp",
+	"drone": {
+		"vehicle": "5in_racer"
+	},
+	"items": [
+		{
+			"gate": "ZRS",
+			"pos": [
+				-8.8986,
+				0.0,
+				2.1103
+			],
+			"yaw": 0.0,
+			"on": -1
+		},
+		{
+			"gate": "ZRG",
+			"pos": [
+				15.5464,
+				0.0,
+				-0.4497
+			],
+			"yaw": 90.0,
+			"on": -1
+		},
+		{
+			"gate": "ZRG",
+			"pos": [
+				4.2994,
+				0.0,
+				4.5103
+			],
+			"yaw": 90.0,
+			"on": -1
+		},
+		{
+			"gate": "ZRG",
+			"pos": [
+				4.2994,
+				0.0,
+				1.4403
+			],
+			"yaw": 90.0,
+			"on": -1,
+			"beside": 2
+		},
+		{
+			"gate": "ZRG",
+			"pos": [
+				4.2994,
+				0.0,
+				-1.6297
+			],
+			"yaw": 90.0,
+			"on": -1,
+			"beside": 2
+		},
+		{
+			"gate": "ZRM",
+			"pos": [
+				4.3914,
+				0.0,
+				7.1093
+			],
+			"yaw": 90.0,
+			"on": -1
+		},
+		{
+			"gate": "ZRG",
+			"pos": [
+				4.3914,
+				2.471,
+				7.1093
+			],
+			"yaw": 90.0,
+			"on": 5
+		},
+		{
+			"gate": "ZRG",
+			"pos": [
+				0.4894,
+				0.0,
+				7.1093
+			],
+			"yaw": 90.0,
+			"on": -1
+		},
+		{
+			"gate": "ZRG",
+			"pos": [
+				21.7644,
+				0.0,
+				14.0593
+			],
+			"yaw": -180.0,
+			"on": -1
+		},
+		{
+			"gate": "ZRG",
+			"pos": [
+				1.6784,
+				0.0,
+				20.4293
+			],
+			"yaw": 76.0,
+			"on": -1
+		},
+		{
+			"gate": "ZRH",
+			"pos": [
+				-5.6066,
+				0.0,
+				16.6493
+			],
+			"yaw": -90.0,
+			"on": -1
+		},
+		{
+			"gate": "ZRG",
+			"pos": [
+				-4.0216,
+				0.0,
+				15.2783
+			],
+			"yaw": 45.0,
+			"on": -1
+		},
+		{
+			"gate": "ZRXTI",
+			"pos": [
+				-4.4176,
+				0.0,
+				-10.4467
+			],
+			"yaw": 120.1,
+			"on": -1
+		},
+		{
+			"gate": "ZRXT",
+			"pos": [
+				8.0484,
+				0.0,
+				-8.2217
+			],
+			"yaw": -90.0,
+			"on": -1
+		},
+		{
+			"gate": "ZRXTI",
+			"pos": [
+				21.2774,
+				0.0,
+				-10.7827
+			],
+			"yaw": 36.0,
+			"on": -1
+		},
+		{
+			"gate": "ZRXTI",
+			"pos": [
+				16.1864,
+				0.0,
+				8.9683
+			],
+			"yaw": 65.4,
+			"on": -1
+		},
+		{
+			"gate": "ZRXTI",
+			"pos": [
+				16.6444,
+				0.0,
+				24.4833
+			],
+			"yaw": -90.0,
+			"on": -1
+		},
+		{
+			"gate": "ZRXTI",
+			"pos": [
+				-8.0756,
+				0.0,
+				22.9283
+			],
+			"yaw": -90.0,
+			"on": -1
+		}
+	],
+	"route": [
+		{
+			"item": 0,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 12,
+			"mark": "right"
+		},
+		{
+			"item": 13,
+			"mark": "left"
+		},
+		{
+			"item": 14,
+			"mark": "right"
+		},
+		{
+			"item": 1,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 4,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 2,
+			"opening": 0,
+			"flip": true
+		},
+		{
+			"item": 6,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 7,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 15,
+			"mark": "right"
+		},
+		{
+			"item": 8,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 16,
+			"mark": "right"
+		},
+		{
+			"item": 9,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 17,
+			"mark": "right"
+		},
+		{
+			"item": 10,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 9,
+			"opening": 0,
+			"flip": true
+		},
+		{
+			"item": 11,
+			"opening": 0,
+			"flip": false
+		}
+	],
+	"spawn": {
+		"pos": [
+			-9.2636,
+			0.3,
+			20.3373
+		],
+		"yaw": 0.0,
+		"auto": false
+	},
+	"class": "5inch"
+}

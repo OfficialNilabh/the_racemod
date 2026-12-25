@@ -1,0 +1,697 @@
+{
+	"version": 2,
+	"id": "builtin_fai_wdrc_2019_xiangshan",
+	"name": "2019 FAI World Drone Racing Championship Grand Final track (Xiangshan, Ningbo)",
+	"zone": "track",
+	"laps": 3,
+	"author": "FAI / Aero Sports Federation of China (ASFC), hosted by the People's Government of Xiangshan (2019 FAI World Drone Racing Championship Grand Final, Blossom Sports Field, Banbian Mountain, Xiangshan)",
+	"series": "FAI 2019",
+	"source": "FAI / Aero Sports Federation of China (ASFC), hosted by the People's Government of Xiangshan (2019 FAI World Drone Racing Championship Grand Final, Blossom Sports Field, Banbian Mountain, Xiangshan) 2019. https://faidroneworld2019.enavigator.org/documents; https://faidroneworld2019.enavigator.org/event/download-file?filename=1846f167445bbf12ed069845816a94d8.pdf",
+	"drone": {
+		"vehicle": "5in_racer"
+	},
+	"items": [
+		{
+			"gate": "ZPS",
+			"pos": [
+				25.6781,
+				0.0,
+				-18.0486
+			],
+			"yaw": 104.7,
+			"on": -1
+		},
+		{
+			"gate": "C02",
+			"pos": [
+				11.9841,
+				0.0,
+				-11.858
+			],
+			"yaw": 126.7,
+			"on": -1
+		},
+		{
+			"gate": "C02",
+			"pos": [
+				-9.7651,
+				0.0,
+				12.3746
+			],
+			"yaw": 126.7,
+			"on": -1
+		},
+		{
+			"gate": "C02",
+			"pos": [
+				-26.8291,
+				0.0,
+				-28.0031
+			],
+			"yaw": -42.3,
+			"on": -1
+		},
+		{
+			"gate": "C02S",
+			"pos": [
+				-18.931,
+				0.0,
+				-34.5201
+			],
+			"yaw": -54.3,
+			"on": -1
+		},
+		{
+			"gate": "C02",
+			"pos": [
+				-18.931,
+				2.471,
+				-34.5201
+			],
+			"yaw": -54.3,
+			"on": 4
+		},
+		{
+			"gate": "C02",
+			"pos": [
+				-9.6482,
+				0.0,
+				-39.0043
+			],
+			"yaw": -61.3,
+			"on": -1
+		},
+		{
+			"gate": "C02",
+			"pos": [
+				-7.5804,
+				0.0,
+				39.7285
+			],
+			"yaw": 110.7,
+			"on": -1
+		},
+		{
+			"gate": "C02",
+			"pos": [
+				-0.0917,
+				0.0,
+				1.0766
+			],
+			"yaw": -40.3,
+			"on": -1
+		},
+		{
+			"gate": "C02",
+			"pos": [
+				38.6689,
+				0.0,
+				-7.7967
+			],
+			"yaw": -166.3,
+			"on": -1
+		},
+		{
+			"gate": "C02",
+			"pos": [
+				39.3606,
+				0.0,
+				1.7971
+			],
+			"yaw": 173.7,
+			"on": -1
+		},
+		{
+			"gate": "C02",
+			"pos": [
+				37.9712,
+				0.0,
+				11.6723
+			],
+			"yaw": 170.7,
+			"on": -1
+		},
+		{
+			"gate": "C02",
+			"pos": [
+				16.2869,
+				0.0,
+				46.088
+			],
+			"yaw": -32.3,
+			"on": -1
+		},
+		{
+			"gate": "C02",
+			"pos": [
+				21.1278,
+				0.0,
+				22.9306
+			],
+			"yaw": 10.7,
+			"on": -1
+		},
+		{
+			"gate": "C02",
+			"pos": [
+				23.9737,
+				0.0,
+				-32.1474
+			],
+			"yaw": -129.3,
+			"on": -1
+		},
+		{
+			"gate": "ZPXTI",
+			"pos": [
+				-30.4443,
+				0.0,
+				18.3997
+			],
+			"yaw": -113.5,
+			"on": -1
+		},
+		{
+			"gate": "ZPXTI",
+			"pos": [
+				-38.0385,
+				0.0,
+				3.2809
+			],
+			"yaw": -166.2,
+			"on": -1
+		},
+		{
+			"gate": "ZPXT",
+			"pos": [
+				-38.1273,
+				0.0,
+				-1.8535
+			],
+			"yaw": -2.8,
+			"on": -1
+		},
+		{
+			"gate": "ZPXTI",
+			"pos": [
+				-37.5223,
+				0.0,
+				-7.0817
+			],
+			"yaw": 137.8,
+			"on": -1
+		},
+		{
+			"gate": "ZPXT",
+			"pos": [
+				-36.1835,
+				0.0,
+				-12.1064
+			],
+			"yaw": -17.9,
+			"on": -1
+		},
+		{
+			"gate": "ZPXTI",
+			"pos": [
+				-34.3224,
+				0.0,
+				-16.9999
+			],
+			"yaw": -171.6,
+			"on": -1
+		},
+		{
+			"gate": "ZPXT",
+			"pos": [
+				-0.7751,
+				0.0,
+				-43.534
+			],
+			"yaw": -46.3,
+			"on": -1
+		},
+		{
+			"gate": "ZPXT",
+			"pos": [
+				3.9543,
+				0.0,
+				-51.8426
+			],
+			"yaw": 97.7,
+			"on": -1
+		},
+		{
+			"gate": "ZPXT",
+			"pos": [
+				-5.3531,
+				0.0,
+				-53.5106
+			],
+			"yaw": 97.7,
+			"on": -1
+		},
+		{
+			"gate": "ZPXT",
+			"pos": [
+				-17.1437,
+				0.0,
+				-22.0471
+			],
+			"yaw": -164.8,
+			"on": -1
+		},
+		{
+			"gate": "ZPXTI",
+			"pos": [
+				-22.3236,
+				0.0,
+				-21.5486
+			],
+			"yaw": 20.4,
+			"on": -1
+		},
+		{
+			"gate": "ZPXTI",
+			"pos": [
+				-21.6082,
+				0.0,
+				-17.0035
+			],
+			"yaw": 15.7,
+			"on": -1
+		},
+		{
+			"gate": "ZPXT",
+			"pos": [
+				-16.4953,
+				0.0,
+				-17.9975
+			],
+			"yaw": -163.8,
+			"on": -1
+		},
+		{
+			"gate": "ZPXT",
+			"pos": [
+				-15.4504,
+				0.0,
+				-14.0015
+			],
+			"yaw": -164.6,
+			"on": -1
+		},
+		{
+			"gate": "ZPXTI",
+			"pos": [
+				-20.4964,
+				0.0,
+				-12.5119
+			],
+			"yaw": -2.0,
+			"on": -1
+		},
+		{
+			"gate": "ZPXT",
+			"pos": [
+				-14.1217,
+				0.0,
+				-10.1447
+			],
+			"yaw": -164.7,
+			"on": -1
+		},
+		{
+			"gate": "ZPXTI",
+			"pos": [
+				-18.9024,
+				0.0,
+				-8.1865
+			],
+			"yaw": 4.2,
+			"on": -1
+		},
+		{
+			"gate": "ZPXT",
+			"pos": [
+				-12.3243,
+				0.0,
+				-6.5532
+			],
+			"yaw": -171.8,
+			"on": -1
+		},
+		{
+			"gate": "ZPXTI",
+			"pos": [
+				-16.813,
+				0.0,
+				-3.9281
+			],
+			"yaw": 15.2,
+			"on": -1
+		},
+		{
+			"gate": "ZPXTI",
+			"pos": [
+				-24.5515,
+				0.0,
+				24.6666
+			],
+			"yaw": -179.5,
+			"on": -1
+		},
+		{
+			"gate": "ZPXTI",
+			"pos": [
+				32.5296,
+				0.0,
+				-15.1404
+			],
+			"yaw": 97.7,
+			"on": -1
+		},
+		{
+			"gate": "ZPXT",
+			"pos": [
+				2.287,
+				0.0,
+				44.0454
+			],
+			"yaw": 154.4,
+			"on": -1
+		},
+		{
+			"gate": "ZPXT",
+			"pos": [
+				-2.5415,
+				0.0,
+				52.3674
+			],
+			"yaw": -155.0,
+			"on": -1
+		},
+		{
+			"gate": "ZPXT",
+			"pos": [
+				6.9641,
+				0.0,
+				54.0085
+			],
+			"yaw": -74.7,
+			"on": -1
+		},
+		{
+			"gate": "ZPXTI",
+			"pos": [
+				10.2334,
+				0.0,
+				-36.7478
+			],
+			"yaw": 97.7,
+			"on": -1
+		}
+	],
+	"route": [
+		{
+			"item": 0,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 1,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 2,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 15,
+			"mark": "right"
+		},
+		{
+			"item": 16,
+			"mark": "right"
+		},
+		{
+			"item": 17,
+			"mark": "left"
+		},
+		{
+			"item": 18,
+			"mark": "right"
+		},
+		{
+			"item": 19,
+			"mark": "left"
+		},
+		{
+			"item": 20,
+			"mark": "right"
+		},
+		{
+			"item": 3,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 5,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 6,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 21,
+			"mark": "left"
+		},
+		{
+			"item": 22,
+			"mark": "left"
+		},
+		{
+			"item": 23,
+			"mark": "left"
+		},
+		{
+			"item": 24,
+			"mark": "left",
+			"arc": false
+		},
+		{
+			"item": 25,
+			"mark": "right",
+			"arc": false
+		},
+		{
+			"item": 26,
+			"mark": "right",
+			"arc": false
+		},
+		{
+			"item": 27,
+			"mark": "left",
+			"arc": false
+		},
+		{
+			"item": 28,
+			"mark": "left",
+			"arc": false
+		},
+		{
+			"item": 29,
+			"mark": "right",
+			"arc": false
+		},
+		{
+			"item": 30,
+			"mark": "left",
+			"arc": false
+		},
+		{
+			"item": 31,
+			"mark": "right",
+			"arc": false
+		},
+		{
+			"item": 32,
+			"mark": "left",
+			"arc": false
+		},
+		{
+			"item": 33,
+			"mark": "right",
+			"arc": false
+		},
+		{
+			"item": 7,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 34,
+			"mark": "right"
+		},
+		{
+			"item": 8,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 35,
+			"mark": "right"
+		},
+		{
+			"item": 9,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 10,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 11,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 36,
+			"mark": "left"
+		},
+		{
+			"item": 37,
+			"mark": "left"
+		},
+		{
+			"item": 38,
+			"mark": "left"
+		},
+		{
+			"item": 12,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 13,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 39,
+			"mark": "right"
+		},
+		{
+			"item": 14,
+			"opening": 0,
+			"flip": false
+		}
+	],
+	"spawn": {
+		"pos": [
+			47.2439,
+			0.3,
+			-23.4872
+		],
+		"yaw": 104.7,
+		"auto": false
+	},
+	"line_shape": [
+		{
+			"after": 14,
+			"pos": [
+				-20.7196,
+				0.0,
+				-26.1046
+			]
+		},
+		{
+			"after": 15,
+			"pos": [
+				-19.5355,
+				0.0,
+				-21.8247
+			]
+		},
+		{
+			"after": 16,
+			"pos": [
+				-18.9434,
+				0.0,
+				-19.6847
+			]
+		},
+		{
+			"after": 17,
+			"pos": [
+				-18.3513,
+				0.0,
+				-17.5447
+			]
+		},
+		{
+			"after": 18,
+			"pos": [
+				-17.7995,
+				0.0,
+				-15.702
+			]
+		},
+		{
+			"after": 19,
+			"pos": [
+				-17.1806,
+				0.0,
+				-13.3639
+			]
+		},
+		{
+			"after": 20,
+			"pos": [
+				-16.6153,
+				0.0,
+				-11.4221
+			]
+		},
+		{
+			"after": 21,
+			"pos": [
+				-16.0099,
+				0.0,
+				-9.183
+			]
+		},
+		{
+			"after": 22,
+			"pos": [
+				-15.458,
+				0.0,
+				-7.3404
+			]
+		},
+		{
+			"after": 23,
+			"pos": [
+				-14.866,
+				0.0,
+				-5.2004
+			]
+		},
+		{
+			"after": 24,
+			"pos": [
+				-14.0006,
+				0.15,
+				-1.7856
+			]
+		}
+	],
+	"class": "5inch"
+}

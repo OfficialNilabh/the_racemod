@@ -1,0 +1,173 @@
+{
+ "asset": {
+  "generator": "Khronos glTF Blender I/O v5.3.43",
+  "version": "2.0"
+ },
+ "scene": 0,
+ "scenes": [
+  {
+   "name": "Scene",
+   "nodes": [
+    0
+   ]
+  }
+ ],
+ "nodes": [
+  {
+   "mesh": 0,
+   "name": "Mesh"
+  }
+ ],
+ "meshes": [
+  {
+   "name": "C07",
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2,
+      "TANGENT": 3
+     },
+     "indices": 4,
+     "material": 0
+    }
+   ]
+  }
+ ],
+ "accessors": [
+  {
+   "bufferView": 0,
+   "componentType": 5126,
+   "count": 3588,
+   "max": [
+    1.5249319076538086,
+    4.615889072418213,
+    1.4537231922149658
+   ],
+   "min": [
+    -1.5249320268630981,
+    0,
+    -1.4537233114242554
+   ],
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 1,
+   "componentType": 5126,
+   "count": 3588,
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 2,
+   "componentType": 5126,
+   "count": 3588,
+   "type": "VEC2"
+  },
+  {
+   "bufferView": 3,
+   "componentType": 5126,
+   "count": 3588,
+   "type": "VEC4"
+  },
+  {
+   "bufferView": 4,
+   "componentType": 5123,
+   "count": 11544,
+   "type": "SCALAR"
+  }
+ ],
+ "bufferViews": [
+  {
+   "buffer": 0,
+   "byteLength": 43056,
+   "byteOffset": 0,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteLength": 43056,
+   "byteOffset": 43056,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteLength": 28704,
+   "byteOffset": 86112,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteLength": 57408,
+   "byteOffset": 114816,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteLength": 23088,
+   "byteOffset": 172224,
+   "target": 34963
+  }
+ ],
+ "buffers": [
+  {
+   "byteLength": 195312,
+   "uri": "C07.bin"
+  }
+ ],
+ "images": [
+  {
+   "uri": "C07_BaseColor.png",
+   "name": "C07_BaseColor"
+  },
+  {
+   "uri": "C07_Normal.png",
+   "name": "C07_Normal"
+  },
+  {
+   "uri": "C07_ORM.png",
+   "name": "C07_ORM"
+  }
+ ],
+ "samplers": [
+  {
+   "magFilter": 9729,
+   "minFilter": 9987,
+   "wrapS": 10497,
+   "wrapT": 10497
+  }
+ ],
+ "textures": [
+  {
+   "sampler": 0,
+   "source": 0
+  },
+  {
+   "sampler": 0,
+   "source": 1
+  },
+  {
+   "sampler": 0,
+   "source": 2
+  }
+ ],
+ "materials": [
+  {
+   "name": "PBR_C07",
+   "doubleSided": true,
+   "pbrMetallicRoughness": {
+    "baseColorTexture": {
+     "index": 0
+    },
+    "metallicRoughnessTexture": {
+     "index": 2
+    },
+    "metallicFactor": 1.0,
+    "roughnessFactor": 1.0
+   },
+   "normalTexture": {
+    "index": 1
+   }
+  }
+ ]
+}

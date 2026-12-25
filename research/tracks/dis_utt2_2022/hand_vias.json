@@ -1,0 +1,48 @@
+{
+ "source": "render p3/p4: after the centre gate south, anticlockwise round the flag on its east upright (recheck 2026-12-19)",
+ "vias": [
+  {
+   "after_n": 6,
+   "sheet": [
+    21.0,
+    8.6
+   ],
+   "y": 0.37
+  },
+  {
+   "after_n": 6,
+   "sheet": [
+    23.6,
+    8.8
+   ],
+   "y": 0.32
+  },
+  {
+   "after_n": 7,
+   "sheet": [
+    25.6,
+    12.2
+   ],
+   "y": 0.22
+  },
+  {
+   "after_n": 7,
+   "sheet": [
+    23.8,
+    15.2
+   ],
+   "y": 0.15
+  },
+  {
+   "after_n": 7,
+   "sheet": [
+    20.0,
+    15.4
+   ],
+   "y": 0.57
+  }
+ ],
+ "arc_off_n": [
+  7
+ ]
+}

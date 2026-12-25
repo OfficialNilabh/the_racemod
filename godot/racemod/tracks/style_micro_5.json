@@ -1,0 +1,350 @@
+{
+	"version": 2,
+	"id": "builtin_style_micro_5",
+	"name": "Micro Gates 5 - Advanced",
+	"zone": "medium",
+	"class": "micro",
+	"laps": 3,
+	"author": "The Zone race mod",
+	"series": "AI",
+	"style": "micro",
+	"level": 5,
+	"source": "Original track for the race mod: 40 x 48 in micro gates of one colour set, micro arch and hoop, mini flags; on the tennis courts.",
+	"variant": 71,
+	"drone": {
+		"vehicle": "2.5in_freestyle"
+	},
+	"items": [
+		{
+			"gate": "ZYBS",
+			"pos": [
+				-3.6453,
+				0.0,
+				-5.5886
+			],
+			"yaw": -93.9,
+			"on": -1
+		},
+		{
+			"gate": "B03",
+			"pos": [
+				0.535,
+				0.0,
+				-5.3036
+			],
+			"yaw": -93.9,
+			"on": -1
+		},
+		{
+			"gate": "ZYB",
+			"pos": [
+				4.7153,
+				0.0,
+				-5.0187
+			],
+			"yaw": -93.9,
+			"on": -1
+		},
+		{
+			"gate": "ZYB",
+			"pos": [
+				6.5112,
+				0.0,
+				-4.8962
+			],
+			"yaw": -93.9,
+			"on": -1
+		},
+		{
+			"gate": "ZYB",
+			"pos": [
+				8.307,
+				0.0,
+				-4.7738
+			],
+			"yaw": -93.9,
+			"on": -1
+		},
+		{
+			"gate": "B03",
+			"pos": [
+				8.4273,
+				0.0,
+				-1.1573
+			],
+			"yaw": 86.1,
+			"on": -1
+		},
+		{
+			"gate": "ZYB",
+			"pos": [
+				4.6122,
+				0.0,
+				-1.4173
+			],
+			"yaw": 86.1,
+			"on": -1
+		},
+		{
+			"gate": "ZYB",
+			"pos": [
+				0.798,
+				0.0,
+				-1.6774
+			],
+			"yaw": 86.1,
+			"on": -1
+		},
+		{
+			"gate": "B02",
+			"pos": [
+				0.2469,
+				0.0,
+				1.8934
+			],
+			"yaw": -93.9,
+			"on": -1
+		},
+		{
+			"gate": "ZYB",
+			"pos": [
+				3.7557,
+				0.0,
+				2.1326
+			],
+			"yaw": -93.9,
+			"on": -1
+		},
+		{
+			"gate": "ZYB",
+			"pos": [
+				7.2646,
+				0.0,
+				2.3718
+			],
+			"yaw": -93.9,
+			"on": -1
+		},
+		{
+			"gate": "ZYB",
+			"pos": [
+				10.8259,
+				0.0,
+				1.8408
+			],
+			"yaw": -93.9,
+			"on": -1
+		},
+		{
+			"gate": "ZYB",
+			"pos": [
+				10.7209,
+				0.0,
+				3.3813
+			],
+			"yaw": -93.9,
+			"on": -1,
+			"beside": 11
+		},
+		{
+			"gate": "ZYNI",
+			"pos": [
+				10.8947,
+				0.0,
+				6.2277
+			],
+			"yaw": -93.9,
+			"on": -1
+		},
+		{
+			"gate": "ZYN",
+			"pos": [
+				7.6024,
+				0.0,
+				6.0032
+			],
+			"yaw": 86.1,
+			"on": -1
+		},
+		{
+			"gate": "ZYNI",
+			"pos": [
+				4.31,
+				0.0,
+				5.7788
+			],
+			"yaw": -93.9,
+			"on": -1
+		},
+		{
+			"gate": "ZYN",
+			"pos": [
+				1.0177,
+				0.0,
+				5.5543
+			],
+			"yaw": 86.1,
+			"on": -1
+		},
+		{
+			"gate": "ZYNI",
+			"pos": [
+				-2.2747,
+				0.0,
+				5.3299
+			],
+			"yaw": -93.9,
+			"on": -1
+		},
+		{
+			"gate": "ZYB",
+			"pos": [
+				-5.4174,
+				0.0,
+				5.1156
+			],
+			"yaw": 86.1,
+			"on": -1
+		},
+		{
+			"gate": "ZYB",
+			"pos": [
+				-11.1859,
+				0.0,
+				-0.6902
+			],
+			"yaw": -3.9,
+			"on": -1
+		},
+		{
+			"gate": "ZYNI",
+			"pos": [
+				-9.8146,
+				0.0,
+				-4.9267
+			],
+			"yaw": 131.1,
+			"on": -1
+		},
+		{
+			"gate": "ZYNI",
+			"pos": [
+				-10.4022,
+				0.0,
+				3.6933
+			],
+			"yaw": -138.9,
+			"on": -1
+		}
+	],
+	"route": [
+		{
+			"item": 0,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 1,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 2,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 3,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 4,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 5,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 6,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 7,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 8,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 9,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 10,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 11,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 13,
+			"mark": "right"
+		},
+		{
+			"item": 14,
+			"mark": "left"
+		},
+		{
+			"item": 15,
+			"mark": "right"
+		},
+		{
+			"item": 16,
+			"mark": "left"
+		},
+		{
+			"item": 17,
+			"mark": "right"
+		},
+		{
+			"item": 18,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 21,
+			"mark": "right",
+			"orbit": true
+		},
+		{
+			"item": 19,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 20,
+			"mark": "right"
+		}
+	],
+	"spawn": {
+		"pos": [
+			-6.6383,
+			0.3,
+			-5.7927
+		],
+		"yaw": -93.9,
+		"auto": false
+	}
+}

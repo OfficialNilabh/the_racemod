@@ -1,0 +1,17 @@
+large    Football pitch         yaw    0.0 half  50.9  32.9 floor 16.625 camera clear 1.1 board {'pos': [40.025, 22.39, -62.129], 'yaw': 0.0, 'width': 11.0, 'post': True}
+medium   Futsal court           yaw   -3.9 half  20.0  11.5 floor 16.225 camera clear 1.2 board {'pos': [-29.161, 22.105, 105.662], 'yaw': -3.9, 'width': 4.5, 'post': True}
+small    Pearl Hall             yaw    0.0 half  28.6  28.6 floor 17.730 camera clear 1.4 board {'pos': [-156.535, 24.33, -0.573], 'yaw': -180.0, 'width': 8.0, 'post': False}
+track    Running track          yaw   67.7 half  84.2  42.1 floor 7.325 camera clear 1.3 board {'pos': [215.629, 12.89, -69.295], 'yaw': -112.3, 'width': 11.0, 'post': True}
+field3   South pitch            yaw   -3.9 half  50.1  27.1 floor 16.625 camera clear 1.1 board {'pos': [-3.323, 22.39, 14.823], 'yaw': -3.9, 'width': 11.0, 'post': True}
+tennis1  Tennis courts          yaw   89.7 half  36.5  17.2 floor 26.525 camera clear 0.2 board {'pos': [-216.895, 32.541, -18.704], 'yaw': -0.3, 'width': 8.1, 'post': True}
+tennis2  Upper tennis courts    yaw   89.6 half  30.8  16.9 floor 35.725 camera clear 0.3 board {'pos': [-241.737, 41.178, 17.104], 'yaw': -90.4, 'width': 6.8, 'post': True}
+basket   Basketball courts      yaw   -6.9 half  32.0   9.5 floor 15.925 camera clear -0.5 board {'pos': [-144.794, 21.761, 106.743], 'yaw': 83.1, 'width': 7.1, 'post': True}
+rink     Roller rink            yaw  -83.4 half  22.6  10.4 floor 10.825 camera clear 1.3 board {'pos': [109.641, 14.591, 29.513], 'yaw': -83.4, 'width': 4.8, 'post': True}
+volley   Volleyball courts      yaw   -3.9 half  15.5  12.0 floor 16.225 camera clear 1.2 board {'pos': [-5.985, 20.005, 106.065], 'yaw': -3.9, 'width': 4.5, 'post': True}
+three    3x3 courts             yaw   -3.9 half  13.0   9.5 floor 16.225 camera clear 1.2 board {'pos': [-15.92, 20.005, 75.809], 'yaw': -3.9, 'width': 4.5, 'post': True}
+pickle   Pickleball courts      yaw   86.1 half  13.7   9.2 floor 16.225 camera clear 1.2 board {'pos': [8.902, 20.005, 120.028], 'yaw': 86.1, 'width': 4.5, 'post': True}
+takraw   Sepak takraw courts    yaw   -3.9 half  10.5  10.6 floor 16.225 camera clear 1.2 board {'pos': [12.648, 20.005, 77.78], 'yaw': -3.9, 'width': 4.5, 'post': True}
+bowls    Skate bowls            yaw   54.4 half  25.4  25.4 floor 15.905 camera clear 1.4 board {'pos': [-79.115, 19.923, 74.547], 'yaw': -125.6, 'width': 5.9, 'post': True}
+climb    Climbing arena         yaw   -9.9 half  20.5  10.5 floor 13.000 camera clear -2.2 board {'pos': [-70.166, 16.667, -97.838], 'yaw': 170.1, 'width': 5.1, 'post': True}
+padel    Padel courts           yaw   89.7 half  12.8  11.5 floor 30.525 camera clear -9.0 board {'pos': [-253.661, 35.03, -26.114], 'yaw': -90.3, 'width': 4.5, 'post': True}
+tables   Table tennis pavilion  yaw  -79.9 half  18.0   7.2 floor 4.725 camera clear 1.0 board {'pos': [176.157, 8.23, 89.949], 'yaw': -79.9, 'width': 4.5, 'post': True}

@@ -1,0 +1,494 @@
+{
+ "name": "RaceGOW5 Track3 (sponsored by Minifigs.me, designed by the Lego Dans)",
+ "series": "RaceGOW 2025",
+ "organiser": "IGOW: International Game of Whoop / RaceGOW (Skittles FPV)",
+ "year": 2025,
+ "class": "whoop",
+ "source_urls": [
+  "https://www.racegow.com/racegow5",
+  "https://www.youtube.com/watch?v=mQlbXr_nI0o",
+  "https://www.racegow.com/"
+ ],
+ "year_evidence": "Official track video on the 'IGOW: International Game of WHOOP' channel published 2025-11-07; its description gives the submission deadline 'Sunday November 23rd'. RaceGOW5 ran Track1 (10 Oct 2025) to Track8 (16 Jan 2026), one track every two weeks.",
+ "units": "ft",
+ "field_size": [
+  4,
+  6
+ ],
+ "room_height": 6,
+ "laps": 3,
+ "frame": "Elements: floor coordinates in ft, origin at the structure corner lattice node (0,0,3); +x = lattice x (across, 0..4 ft), +y = towards lattice z = 0 (y = (3 - z) x 2 ft, 0..6 ft), heights up from the floor; heading_deg counter-clockwise from +x. Lattice: every pipe is one edge of a cubic grid whose spacing is the builder's gate size (minimum 24 in centre to centre; all gates the same size, whole track scaled with it). At 24 in 'all RaceGOW tracks fit in a 4 ft x 6 ft rectangle' (2 x 3 cells) and stand up to 3 cells (6 ft) high. The game builds this track from work/racegow/racegow_2025_s5t3_planes.json (same planes, lattice units).",
+ "elements": [
+  {
+   "n": 1,
+   "type": "start",
+   "label": "Start/Finish gate (x=0 face, back left)",
+   "x": 0.0,
+   "y": 3.0,
+   "heading_deg": 0,
+   "size": "2x2",
+   "height": 0.0,
+   "notes": "lattice plane x=0, y 0..1, z 1..2; flown +x; direction read clearly from the diagram. Organiser's build caption names this 3-section gate 'Start/Finish'. The arc comes over the top from the right, drops behind the gate and goes straight on through it and across to gate 2 (f5-f16).",
+   "pass": null
+  },
+  {
+   "n": 2,
+   "type": "gate",
+   "label": "Fallen Ladder, middle opening (under the long bar, z 1..2)",
+   "x": 4.0,
+   "y": 3.0,
+   "heading_deg": 0,
+   "size": "2x2",
+   "height": 0.0,
+   "notes": "lattice plane x=2, y 0..1, z 1..2; flown +x; direction read clearly from the diagram. Arrow runs from the start gate through this opening; the bar hides the arrow (f25), so the line passes under it and out to the front.",
+   "pass": null
+  },
+  {
+   "n": 3,
+   "type": "other",
+   "label": "over the long bar (back in)",
+   "x": 4.0,
+   "y": 2.0,
+   "heading_deg": 180,
+   "size": "8x2",
+   "height": 2.0,
+   "notes": "lattice plane x=2, y 1..2, z 0..4; flown -x; direction read clearly from the diagram. Arrow curls up outside the front after gate 2 and its arrowhead points back in over the bar (f25-f29).",
+   "pass": null
+  },
+  {
+   "n": 4,
+   "type": "gate",
+   "label": "Fallen Ladder, end opening (under the long bar, z 2..3)",
+   "x": 4.0,
+   "y": 1.0,
+   "heading_deg": 0,
+   "size": "2x2",
+   "height": 0.0,
+   "notes": "lattice plane x=2, y 0..1, z 2..3; flown +x; direction read clearly from the diagram. After coming back over the bar the arrowhead dives down through this opening towards the camera (f31-f36): power loop round the bar.",
+   "pass": null
+  },
+  {
+   "n": 5,
+   "type": "other",
+   "label": "over the long bar / round its end (back in)",
+   "x": 4.0,
+   "y": -1.0,
+   "heading_deg": 180,
+   "size": "2x2",
+   "height": 0.0,
+   "notes": "lattice plane x=2, y 1..2, z 0..4; flown -x; direction read from the diagram with some doubt. Arrow loops out round the 203/213 end (the highlight runs one cell past the bar end) and comes back inside to run along the bar to gate 6. [recheck 2026-12-19: round the far side of end post 203-213: lattice plane x=2, y 0..1, z 3..4, flown -x]",
+   "pass": null
+  },
+  {
+   "n": 6,
+   "type": "gate",
+   "label": "attached gate beside the double stack (z=0 face)",
+   "x": 3.0,
+   "y": 6.0,
+   "heading_deg": 90,
+   "size": "2x2",
+   "height": 0.0,
+   "notes": "lattice plane z=0, x 1..2, y 0..1; flown -z; direction read clearly from the diagram. Long straight along the inside of the bar from the z=3 end to this gate (f49-f57).",
+   "pass": null
+  },
+  {
+   "n": 7,
+   "type": "other",
+   "label": "round the left of the tall post (to the front)",
+   "x": -1.0,
+   "y": 6.0,
+   "heading_deg": 270,
+   "size": "2x6",
+   "height": 0.0,
+   "notes": "lattice plane z=0, x -1..0, y 0..3; flown +z; direction read clearly from the diagram. Rising line is hidden by the 110-120 post and the 020-120 bar (behind the structure, f70-f74), passes left of the post and then runs in FRONT of the post (f82-f84).",
+   "pass": null
+  },
+  {
+   "n": 8,
+   "type": "other",
+   "label": "over the upper double-stack gate (to the back)",
+   "x": 2.0,
+   "y": 6.0,
+   "heading_deg": 90,
+   "size": "4x2",
+   "height": 4.0,
+   "notes": "lattice plane z=0, x 0..2, y 2..3; flown -z; direction read clearly from the diagram. Arrow is in front of the post at the top-left (f84) and behind the 110-120 post when it comes back (f92). The real highlight is the z=0 plane x 0..2, y 1..3 minus the upper gate (L-shape); the rect keeps the part above the gate where the arrow goes.",
+   "pass": null
+  },
+  {
+   "n": 9,
+   "type": "double",
+   "label": "Double Stack, upper gate",
+   "x": 1.0,
+   "y": 6.0,
+   "heading_deg": 270,
+   "size": "2x2",
+   "height": 2.0,
+   "notes": "lattice plane z=0, x 0..1, y 1..2; flown +z; direction read from the diagram with some doubt. Comes from behind (arrow hidden by the 110-120 post, f91) and is flown through towards the front; the drawn spline itself runs slightly behind the gate frame (hidden by the post at f95), so the direction rests on the alternation of the z=0 crossings 6..12, which the confirmed passes 6, 7, 8, 11, 12 fix.",
+   "pass": null,
+   "level": 2
+  },
+  {
+   "n": 10,
+   "type": "other",
+   "label": "round the left of the tall post (to the back)",
+   "x": -1.0,
+   "y": 6.0,
+   "heading_deg": 90,
+   "size": "2x6",
+   "height": 0.0,
+   "notes": "lattice plane z=0, x -1..0, y 0..3; flown -z; direction read from the diagram with some doubt. Horizontal loop round the post at gate height (f96-f105) then down to gate 6 from behind; alternation of the z=0 crossings (spline drawn behind the post, as at pass 9).",
+   "pass": null
+  },
+  {
+   "n": 11,
+   "type": "gate",
+   "label": "attached gate again, other way",
+   "x": 3.0,
+   "y": 6.0,
+   "heading_deg": 270,
+   "size": "2x2",
+   "height": 0.0,
+   "notes": "lattice plane z=0, x 1..2, y 0..1; flown +z; direction read clearly from the diagram. Arrow descends into the gate and turns left in FRONT of the 100-110 post (lower branch of the loop, f116-f120).",
+   "pass": null
+  },
+  {
+   "n": 12,
+   "type": "double",
+   "label": "Double Stack, lower opening",
+   "x": 1.0,
+   "y": 6.0,
+   "heading_deg": 90,
+   "size": "2x2",
+   "height": 0.0,
+   "notes": "lattice plane z=0, x 0..1, y 0..1; flown -z; direction read clearly from the diagram. Loop round the 100-110 post: front branch goes left, through the lower opening, back branch (higher on screen, behind) goes right (f120-f128).",
+   "pass": null,
+   "level": 1
+  },
+  {
+   "n": 13,
+   "type": "gate",
+   "label": "Fallen Ladder, first opening (z 0..1), flown inwards",
+   "x": 4.0,
+   "y": 5.0,
+   "heading_deg": 180,
+   "size": "2x2",
+   "height": 0.0,
+   "notes": "lattice plane x=2, y 0..1, z 0..1; flown -x; direction read from the diagram with some doubt. After the lower opening the line runs behind, past the 210 corner, loops outside on the right and enters this opening going left/in (f128-f138); the auto reading +x took the outside loop.",
+   "pass": null
+  },
+  {
+   "n": 14,
+   "type": "gate",
+   "label": "Fallen Ladder, end opening again, flown outwards",
+   "x": 4.0,
+   "y": 1.0,
+   "heading_deg": 0,
+   "size": "2x2",
+   "height": 0.0,
+   "notes": "lattice plane x=2, y 0..1, z 2..3; flown +x; direction read from the diagram with some doubt. Runs along the inside of the bar and the arrowhead dives down through the opening (f149-f151), then curls outside at the front (f153).",
+   "pass": null
+  },
+  {
+   "n": 15,
+   "type": "other",
+   "label": "over the long bar (back in), then up and over to the start gate",
+   "x": 4.0,
+   "y": 3.0,
+   "heading_deg": 180,
+   "size": "6x2",
+   "height": 2.0,
+   "notes": "lattice plane x=2, y 1..2, z 0..3; flown -x; direction read from the diagram with some doubt. From outside the front the arrow loops up over the bar (f157-f164) and carries on over the top to drop behind the start gate (pass 1).",
+   "pass": null
+  }
+ ],
+ "structure_pipes": {
+  "cell_ft": 2,
+  "format": "'abc-def' = pipe from lattice node (a,b,c) to (d,e,f); a across 0..2, b up 0..3 (0 = floor), c along the long bar 0..3",
+  "pipes": [
+   "210-211",
+   "211-212",
+   "212-213",
+   "200-210",
+   "201-211",
+   "202-212",
+   "203-213",
+   "110-210",
+   "010-110",
+   "100-110",
+   "110-120",
+   "000-010",
+   "010-020",
+   "020-030",
+   "020-120",
+   "000-001",
+   "001-011",
+   "011-012",
+   "002-012"
+  ],
+  "note": "Read by eye from the still picture (median of diagram.gif) on 2026-12-15, then checked by fitting the diagram camera to it (tools/rg_calib.py). 19 pipes found."
+ },
+ "highlighted_passes_detected": [
+  {
+   "i": 1,
+   "frames": [
+    0,
+    11
+   ],
+   "highlight_bbox_px": [
+    302,
+    419,
+    410,
+    571
+   ]
+  },
+  {
+   "i": 2,
+   "frames": [
+    12,
+    20
+   ],
+   "highlight_bbox_px": [
+    554,
+    552,
+    663,
+    749
+   ]
+  },
+  {
+   "i": 3,
+   "frames": [
+    21,
+    27
+   ],
+   "highlight_bbox_px": [
+    58,
+    302,
+    799,
+    1012
+   ]
+  },
+  {
+   "i": 4,
+   "frames": [
+    28,
+    34
+   ],
+   "highlight_bbox_px": [
+    368,
+    648,
+    511,
+    877
+   ]
+  },
+  {
+   "i": 5,
+   "frames": [
+    35,
+    40
+   ],
+   "highlight_bbox_px": [
+    57,
+    302,
+    799,
+    1011
+   ]
+  },
+  {
+   "i": 6,
+   "frames": [
+    41,
+    57
+   ],
+   "highlight_bbox_px": [
+    648,
+    424,
+    763,
+    579
+   ]
+  },
+  {
+   "i": 7,
+   "frames": [
+    58,
+    72
+   ],
+   "highlight_bbox_px": [
+    436,
+    32,
+    519,
+    465
+   ]
+  },
+  {
+   "i": 8,
+   "frames": [
+    73,
+    84
+   ],
+   "highlight_bbox_px": [
+    544,
+    47,
+    829,
+    421
+   ]
+  },
+  {
+   "i": 9,
+   "frames": [
+    85,
+    93
+   ],
+   "highlight_bbox_px": [
+    542,
+    226,
+    637,
+    379
+   ]
+  },
+  {
+   "i": 10,
+   "frames": [
+    94,
+    101
+   ],
+   "highlight_bbox_px": [
+    436,
+    32,
+    537,
+    465
+   ]
+  },
+  {
+   "i": 11,
+   "frames": [
+    102,
+    114
+   ],
+   "highlight_bbox_px": [
+    649,
+    423,
+    763,
+    579
+   ]
+  },
+  {
+   "i": 12,
+   "frames": [
+    115,
+    119
+   ],
+   "highlight_bbox_px": [
+    540,
+    376,
+    625,
+    499
+   ]
+  },
+  {
+   "i": 13,
+   "frames": [
+    120,
+    121
+   ],
+   "highlight_bbox_px": [
+    541,
+    376,
+    625,
+    488
+   ]
+  },
+  {
+   "i": 14,
+   "frames": [
+    122,
+    138
+   ],
+   "highlight_bbox_px": [
+    678,
+    485,
+    773,
+    655
+   ]
+  },
+  {
+   "i": 15,
+   "frames": [
+    139,
+    150
+   ],
+   "highlight_bbox_px": [
+    368,
+    648,
+    511,
+    877
+   ]
+  },
+  {
+   "i": 16,
+   "frames": [
+    151,
+    151
+   ],
+   "highlight_bbox_px": [
+    368,
+    648,
+    511,
+    877
+   ]
+  },
+  {
+   "i": 17,
+   "frames": [
+    152,
+    162
+   ],
+   "highlight_bbox_px": [
+    340,
+    302,
+    805,
+    697
+   ]
+  },
+  {
+   "i": 18,
+   "frames": [
+    163,
+    167
+   ],
+   "highlight_bbox_px": [
+    302,
+    419,
+    410,
+    571
+   ]
+  }
+ ],
+ "how_positions_were_obtained": "Official animated diagram (diagram.gif, fixed camera): the green rectangle marks the next plane to fly, the red arrow draws the line. Camera fitted to the pipe structure (tools/rg_calib.py), each green highlight matched to a lattice rectangle (tools/rg_planes.py), then every plane and its direction checked by eye on 2026-12-17 (audit E): frame strips around each highlight switch, the arrowheads, which pipes hide the arrow (depth), and the rule that consecutive crossings of the same lattice plane must alternate unless the line visibly goes round the outside. One element per plane in flight order; virtual planes (fly over a bar / round a post) are type \"other\".",
+ "confidence": "medium-high: all 19 pipes and 15 planes match the official diagram and the build captions; 9 directions confirmed by arrowheads or by pipes hiding the arrow, 6 rest on arrowheads plus the alternation rule.",
+ "gaps": [
+  "Pass 8 highlight is L-shaped (over or right of the upper gate); rect covers the over-the-top part only.",
+  "Passes 9, 10 direction from the alternation rule (spline drawn just behind the gate frame)."
+ ],
+ "laps_evidence": "RaceGOW rules: pilots fly the track and submit a video of their best 3 consecutive laps (racegow.com home page, 'How to Participate', Step 3). Track video mQlbXr_nI0o: submission deadline 23 Nov 2025, official Velocidrone leaderboard 'RaceGOW5 Track3'.",
+ "audit": {
+  "date": "2026-12-16",
+  "checked_against": [
+   "diagram.gif (all 168 frames)",
+   "key_frames.png",
+   "track video mQlbXr_nI0o storyboard (build captions at 40-58 s)",
+   "racegow.com home page (laps)"
+  ],
+  "changes": [
+   "Flight sequence transcribed into elements (15 passes per lap, n=1 = the organiser's Start/Finish gate).",
+   "Game plane file work/racegow/racegow_2025_s5t3_planes.json: flight direction reversed on 10 of 15 planes (passes 1, 3, 4, 7, 9, 10, 11, 12, 13, 14); no rectangle moved; the 3 planes the builder counted 'either way' are now one-way.",
+   "Structure checked against the build captions in the track video (Double Stack + Attached Gate 8 sections, Fallen Ladder 7, Spacer 1, Start/Finish 3 = 19): all 19 pipes present, none stray; the track uses 19 of the 20 kit sections."
+  ],
+  "remaining_doubts": [
+   "Pass 8: the organiser's highlight is L-shaped (over OR right of the upper gate); the game rect only covers the part above the gate where the arrow goes.",
+   "Passes 9 and 10: the drawn spline runs just behind the double-stack frame, so their direction comes from the alternation of the z=0 crossings, not from the picture alone.",
+   "Passes 13-15 read from arrowheads only (no pipe occlusion).",
+   "Virtual planes (over the bar, round the post) are sized from the green highlight; the real course has no pipe there."
+  ]
+ }
+}

@@ -1,0 +1,341 @@
+{
+	"version": 2,
+	"id": "builtin_style_sprint_3",
+	"name": "Sprint Gates 3 - Intermediate",
+	"zone": "track",
+	"class": "5inch",
+	"laps": 3,
+	"author": "The Zone race mod",
+	"series": "AI",
+	"style": "sprint",
+	"level": 3,
+	"source": "Original track for the race mod: MultiGP 5 x 5 ft pipe-and-banner gates of one colour set, their stack modules, hurdle and launch gate.",
+	"variant": 7,
+	"drone": {
+		"vehicle": "5in_racer"
+	},
+	"items": [
+		{
+			"gate": "ZWQ",
+			"pos": [
+				-21.2913,
+				0.0,
+				6.3873
+			],
+			"yaw": 67.7,
+			"on": -1
+		},
+		{
+			"gate": "ZWQ",
+			"pos": [
+				-20.4736,
+				0.0,
+				4.3935
+			],
+			"yaw": 67.7,
+			"on": -1,
+			"beside": 0
+		},
+		{
+			"gate": "ZWQ",
+			"pos": [
+				-19.6555,
+				0.0,
+				2.3987
+			],
+			"yaw": 67.7,
+			"on": -1,
+			"beside": 0
+		},
+		{
+			"gate": "ZWQ",
+			"pos": [
+				-14.924,
+				0.0,
+				-9.1377
+			],
+			"yaw": -22.3,
+			"on": -1
+		},
+		{
+			"gate": "ZWH",
+			"pos": [
+				-7.6953,
+				0.0,
+				-6.2076
+			],
+			"yaw": 157.7,
+			"on": -1
+		},
+		{
+			"gate": "ZWQ",
+			"pos": [
+				-1.3901,
+				0.0,
+				-1.0255
+			],
+			"yaw": -22.3,
+			"on": -1
+		},
+		{
+			"gate": "ZWQ",
+			"pos": [
+				1.6201,
+				0.0,
+				-8.3652
+			],
+			"yaw": -22.3,
+			"on": -1
+		},
+		{
+			"gate": "ZWQM",
+			"pos": [
+				5.0861,
+				0.0,
+				-16.816
+			],
+			"yaw": -22.3,
+			"on": -1
+		},
+		{
+			"gate": "ZWQ",
+			"pos": [
+				5.0861,
+				1.838,
+				-16.816
+			],
+			"yaw": -22.3,
+			"on": 7
+		},
+		{
+			"gate": "ZWQ",
+			"pos": [
+				17.8741,
+				0.0,
+				-24.8159
+			],
+			"yaw": -112.3,
+			"on": -1
+		},
+		{
+			"gate": "ZWQS",
+			"pos": [
+				21.9605,
+				0.0,
+				-7.1716
+			],
+			"yaw": 157.7,
+			"on": -1
+		},
+		{
+			"gate": "ZWFT",
+			"pos": [
+				18.1762,
+				0.0,
+				2.0555
+			],
+			"yaw": 157.7,
+			"on": -1
+		},
+		{
+			"gate": "ZWFTI",
+			"pos": [
+				15.6718,
+				0.0,
+				8.1619
+			],
+			"yaw": -22.3,
+			"on": -1
+		},
+		{
+			"gate": "ZWFT",
+			"pos": [
+				13.1674,
+				0.0,
+				14.2683
+			],
+			"yaw": 157.7,
+			"on": -1
+		},
+		{
+			"gate": "ZWFTI",
+			"pos": [
+				10.663,
+				0.0,
+				20.3746
+			],
+			"yaw": -22.3,
+			"on": -1
+		},
+		{
+			"gate": "ZWQM",
+			"pos": [
+				-8.0659,
+				0.0,
+				28.6606
+			],
+			"yaw": 67.7,
+			"on": -1
+		},
+		{
+			"gate": "ZWQ",
+			"pos": [
+				-8.0659,
+				1.838,
+				28.6606
+			],
+			"yaw": 67.7,
+			"on": 15
+		},
+		{
+			"gate": "ZWQ",
+			"pos": [
+				-16.7481,
+				0.0,
+				25.0997
+			],
+			"yaw": 67.7,
+			"on": -1
+		},
+		{
+			"gate": "ZWFTI",
+			"pos": [
+				-5.6508,
+				0.0,
+				-21.4703
+			],
+			"yaw": 65.4,
+			"on": -1
+		},
+		{
+			"gate": "ZWFTI",
+			"pos": [
+				24.8342,
+				0.0,
+				-19.6969
+			],
+			"yaw": 22.7,
+			"on": -1
+		},
+		{
+			"gate": "ZWFTI",
+			"pos": [
+				3.508,
+				0.0,
+				30.3411
+			],
+			"yaw": -67.3,
+			"on": -1
+		}
+	],
+	"route": [
+		{
+			"item": 10,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 11,
+			"mark": "left"
+		},
+		{
+			"item": 12,
+			"mark": "right"
+		},
+		{
+			"item": 13,
+			"mark": "left"
+		},
+		{
+			"item": 14,
+			"mark": "right"
+		},
+		{
+			"item": 20,
+			"mark": "right",
+			"orbit": true
+		},
+		{
+			"item": 16,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 15,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 17,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 0,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 1,
+			"opening": 0,
+			"flip": true
+		},
+		{
+			"item": 2,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 3,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 18,
+			"mark": "right"
+		},
+		{
+			"item": 4,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 5,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 6,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 7,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 8,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 9,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 19,
+			"mark": "right"
+		}
+	],
+	"spawn": {
+		"pos": [
+			24.9962,
+			0.3,
+			-14.5733
+		],
+		"yaw": 157.7,
+		"auto": false
+	}
+}

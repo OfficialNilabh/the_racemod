@@ -1,0 +1,56 @@
+{
+ "source": "render p1/p4: anticlockwise round flag 4, straight back through gate 3 east, no power loop (recheck 2026-12-19)",
+ "vias": [
+  {
+   "after_n": 3,
+   "sheet": [
+    2.0,
+    31.6
+   ],
+   "y": 0.57
+  },
+  {
+   "after_n": 3,
+   "sheet": [
+    2.0,
+    33.6
+   ],
+   "y": 0.57
+  },
+  {
+   "after_n": 3,
+   "sheet": [
+    0.0,
+    34.8
+   ],
+   "y": 0.57
+  },
+  {
+   "after_n": 4,
+   "sheet": [
+    -2.0,
+    34.0
+   ],
+   "y": 0.57
+  },
+  {
+   "after_n": 4,
+   "sheet": [
+    -2.4,
+    32.3
+   ],
+   "y": 0.57
+  },
+  {
+   "after_n": 4,
+   "sheet": [
+    -1.0,
+    31.1
+   ],
+   "y": 0.58
+  }
+ ],
+ "arc_off_n": [
+  4
+ ]
+}

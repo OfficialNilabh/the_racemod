@@ -1,0 +1,279 @@
+{
+	"version": 2,
+	"id": "builtin_style_arches_2",
+	"name": "Arch Gates 2 - Easy",
+	"zone": "field3",
+	"class": "5inch",
+	"laps": 3,
+	"author": "The Zone race mod",
+	"series": "AI",
+	"style": "arches",
+	"level": 2,
+	"source": "Original track for the race mod: rod arch gates of one make per track, arch lanes and the arch tunnel.",
+	"variant": 180,
+	"drone": {
+		"vehicle": "5in_racer"
+	},
+	"items": [
+		{
+			"gate": "C20a",
+			"pos": [
+				13.6375,
+				0.0,
+				-16.7742
+			],
+			"yaw": 86.1,
+			"on": -1
+		},
+		{
+			"gate": "C13a",
+			"pos": [
+				4.5117,
+				0.0,
+				-17.3963
+			],
+			"yaw": -93.9,
+			"on": -1
+		},
+		{
+			"gate": "C13a",
+			"pos": [
+				-2.073,
+				0.0,
+				-17.8452
+			],
+			"yaw": 86.1,
+			"on": -1
+		},
+		{
+			"gate": "C13a",
+			"pos": [
+				-8.6577,
+				0.0,
+				-18.2941
+			],
+			"yaw": -93.9,
+			"on": -1
+		},
+		{
+			"gate": "C12",
+			"pos": [
+				-8.6639,
+				0.0,
+				-10.1758
+			],
+			"yaw": -93.9,
+			"on": -1
+		},
+		{
+			"gate": "C20a",
+			"pos": [
+				1.0056,
+				0.0,
+				-9.5166
+			],
+			"yaw": -93.9,
+			"on": -1
+		},
+		{
+			"gate": "C20a",
+			"pos": [
+				14.7451,
+				0.0,
+				2.0156
+			],
+			"yaw": 176.1,
+			"on": -1
+		},
+		{
+			"gate": "C20a",
+			"pos": [
+				-0.4776,
+				0.0,
+				9.8885
+			],
+			"yaw": 86.1,
+			"on": -1
+		},
+		{
+			"gate": "C20a",
+			"pos": [
+				-1.1263,
+				0.0,
+				17.9631
+			],
+			"yaw": -93.9,
+			"on": -1
+		},
+		{
+			"gate": "C20a",
+			"pos": [
+				3.0639,
+				0.0,
+				18.2487
+			],
+			"yaw": -93.9,
+			"on": -1
+		},
+		{
+			"gate": "C20a",
+			"pos": [
+				7.2542,
+				0.0,
+				18.5344
+			],
+			"yaw": -93.9,
+			"on": -1
+		},
+		{
+			"gate": "C20a",
+			"pos": [
+				24.406,
+				0.0,
+				5.6241
+			],
+			"yaw": -3.9,
+			"on": -1
+		},
+		{
+			"gate": "C20a",
+			"pos": [
+				25.035,
+				0.0,
+				-3.6015
+			],
+			"yaw": -3.9,
+			"on": -1
+		},
+		{
+			"gate": "C13a",
+			"pos": [
+				-22.6085,
+				0.0,
+				-15.1858
+			],
+			"yaw": 173.2,
+			"on": -1
+		},
+		{
+			"gate": "C13b",
+			"pos": [
+				13.209,
+				0.0,
+				-6.5637
+			],
+			"yaw": 41.1,
+			"on": -1
+		},
+		{
+			"gate": "C13a",
+			"pos": [
+				-16.8068,
+				0.0,
+				12.8347
+			],
+			"yaw": 175.8,
+			"on": -1
+		},
+		{
+			"gate": "C13b",
+			"pos": [
+				20.8373,
+				0.0,
+				16.6429
+			],
+			"yaw": -48.9,
+			"on": -1
+		}
+	],
+	"route": [
+		{
+			"item": 0,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 1,
+			"mark": "right"
+		},
+		{
+			"item": 2,
+			"mark": "left"
+		},
+		{
+			"item": 3,
+			"mark": "right"
+		},
+		{
+			"item": 13,
+			"mark": "left"
+		},
+		{
+			"item": 4,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 5,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 14,
+			"mark": "right"
+		},
+		{
+			"item": 6,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 7,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 15,
+			"mark": "left"
+		},
+		{
+			"item": 8,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 9,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 10,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 16,
+			"mark": "left",
+			"orbit": true
+		},
+		{
+			"item": 11,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 12,
+			"opening": 0,
+			"flip": false
+		}
+	],
+	"spawn": {
+		"pos": [
+			21.619,
+			0.3,
+			-16.2301
+		],
+		"yaw": 86.1,
+		"auto": false
+	}
+}

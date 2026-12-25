@@ -1,0 +1,321 @@
+{
+	"version": 2,
+	"id": "builtin_style_rings_2",
+	"name": "Ring Gates 2 - Easy",
+	"zone": "track",
+	"class": "5inch",
+	"laps": 3,
+	"author": "The Zone race mod",
+	"series": "AI",
+	"style": "rings",
+	"level": 2,
+	"source": "Original track for the race mod: fabric ring gates on poles, the twin ring and the keyhole gate.",
+	"variant": 120,
+	"drone": {
+		"vehicle": "5in_racer"
+	},
+	"items": [
+		{
+			"gate": "C30c",
+			"pos": [
+				20.2638,
+				0.0,
+				-2.8632
+			],
+			"yaw": 157.7,
+			"on": -1
+		},
+		{
+			"gate": "C30c",
+			"pos": [
+				17.0111,
+				0.0,
+				5.0677
+			],
+			"yaw": 157.7,
+			"on": -1
+		},
+		{
+			"gate": "C30a",
+			"pos": [
+				13.758,
+				0.0,
+				12.9995
+			],
+			"yaw": 157.7,
+			"on": -1
+		},
+		{
+			"gate": "C30c",
+			"pos": [
+				-0.3335,
+				0.0,
+				8.3972
+			],
+			"yaw": -22.3,
+			"on": -1
+		},
+		{
+			"gate": "C30c",
+			"pos": [
+				-7.5394,
+				0.0,
+				4.6204
+			],
+			"yaw": 157.7,
+			"on": -1
+		},
+		{
+			"gate": "C30c",
+			"pos": [
+				-10.0908,
+				0.0,
+				10.8415
+			],
+			"yaw": 157.7,
+			"on": -1
+		},
+		{
+			"gate": "C13e",
+			"pos": [
+				-21.4329,
+				0.0,
+				3.9838
+			],
+			"yaw": -22.3,
+			"on": -1
+		},
+		{
+			"gate": "C13e",
+			"pos": [
+				-18.9285,
+				0.0,
+				-2.1226
+			],
+			"yaw": 157.7,
+			"on": -1
+		},
+		{
+			"gate": "C13e",
+			"pos": [
+				-16.4241,
+				0.0,
+				-8.229
+			],
+			"yaw": -22.3,
+			"on": -1
+		},
+		{
+			"gate": "C30c",
+			"pos": [
+				-13.0981,
+				0.0,
+				-16.3384
+			],
+			"yaw": -22.3,
+			"on": -1
+		},
+		{
+			"gate": "C30c",
+			"pos": [
+				2.5919,
+				0.0,
+				-24.565
+			],
+			"yaw": -112.3,
+			"on": -1
+		},
+		{
+			"gate": "C30c",
+			"pos": [
+				8.6937,
+				0.0,
+				-22.0625
+			],
+			"yaw": -112.3,
+			"on": -1
+		},
+		{
+			"gate": "C19",
+			"pos": [
+				14.7955,
+				0.0,
+				-19.56
+			],
+			"yaw": -112.3,
+			"on": -1
+		},
+		{
+			"gate": "C13e",
+			"pos": [
+				22.3649,
+				0.0,
+				-13.9923
+			],
+			"yaw": 22.7,
+			"on": -1
+		},
+		{
+			"gate": "C13e",
+			"pos": [
+				7.2222,
+				0.0,
+				21.8806
+			],
+			"yaw": -67.3,
+			"on": -1
+		},
+		{
+			"gate": "C13e",
+			"pos": [
+				-1.7823,
+				0.0,
+				18.4179
+			],
+			"yaw": -157.3,
+			"on": -1
+		},
+		{
+			"gate": "C13e",
+			"pos": [
+				0.4895,
+				0.0,
+				-4.2829
+			],
+			"yaw": 142.6,
+			"on": -1
+		},
+		{
+			"gate": "C13e",
+			"pos": [
+				-15.7193,
+				0.0,
+				18.5038
+			],
+			"yaw": -67.3,
+			"on": -1
+		},
+		{
+			"gate": "C13e",
+			"pos": [
+				-23.6999,
+				0.0,
+				15.3302
+			],
+			"yaw": -157.3,
+			"on": -1
+		},
+		{
+			"gate": "C13e",
+			"pos": [
+				-6.7038,
+				0.0,
+				-25.9077
+			],
+			"yaw": 112.7,
+			"on": -1
+		}
+	],
+	"route": [
+		{
+			"item": 0,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 1,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 2,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 14,
+			"mark": "right",
+			"orbit": true
+		},
+		{
+			"item": 15,
+			"mark": "right"
+		},
+		{
+			"item": 3,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 16,
+			"mark": "left"
+		},
+		{
+			"item": 4,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 5,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 17,
+			"mark": "right"
+		},
+		{
+			"item": 18,
+			"mark": "right"
+		},
+		{
+			"item": 6,
+			"mark": "left"
+		},
+		{
+			"item": 7,
+			"mark": "right"
+		},
+		{
+			"item": 8,
+			"mark": "left"
+		},
+		{
+			"item": 9,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 19,
+			"mark": "right"
+		},
+		{
+			"item": 10,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 11,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 12,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 13,
+			"mark": "right"
+		}
+	],
+	"spawn": {
+		"pos": [
+			23.2994,
+			0.3,
+			-10.2649
+		],
+		"yaw": 157.7,
+		"auto": false
+	}
+}

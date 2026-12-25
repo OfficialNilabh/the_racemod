@@ -1,0 +1,255 @@
+{
+ "name": "2025 MultiGP International Open - ORQA All Skills track (AyyyKayyy)",
+ "series": "MultiGP 2025",
+ "organiser": "MultiGP",
+ "year": 2025,
+ "class": "5inch",
+ "source_urls": [
+  "https://www.multigp.com/io25/tracks/allskills/",
+  "https://www.multigp.com/wp-content/uploads/2025/05/IO25-All_Skills_Line.webp"
+ ],
+ "year_evidence": "IO 2025 'All Skills' page: 'bringing back a fan favorite, now updated for IO 2025! Designed by AyyyKayyy ... championship-sized gates'; open fly and group races 12-14 June 2025; render uploaded 2025/05.",
+ "units": "ft",
+ "field_size": [
+  197.8,
+  89.9
+ ],
+ "laps": 3,
+ "frame": "Origin = bottom-left corner of the inner foot of the black net fence drawn in the render (image px given in each element's notes); +x along the bottom boundary to the image right, +y toward the image top; the boundary is 197.8 x 89.9 ft at the assumed scale. Pixel -> ground by a homography from the 4 boundary corners (perspective of the render removed), then scaled from gate widths. Compass orientation of the real field not published.",
+ "elements": [
+  {
+   "n": null,
+   "type": "launch",
+   "label": "start pads (E fence)",
+   "x": 194.3,
+   "y": 74.1,
+   "heading_deg": 180,
+   "size": null,
+   "height": null,
+   "notes": "launch run straight west along the north side (px 1590,262)"
+  },
+  {
+   "n": 1,
+   "type": "start",
+   "label": "start/finish gate (edge-on, N-centre)",
+   "x": 110.7,
+   "y": 74.7,
+   "heading_deg": 180,
+   "size": "7x6 (assumed MultiGP standard)",
+   "height": null,
+   "notes": "timing gate inferred: launch run and lap return (diagonal from the SE) both pass it heading west (px 1013,258)"
+  },
+  {
+   "n": 2,
+   "type": "gate",
+   "label": "blue-bannered gate NW",
+   "x": 48.2,
+   "y": 74.0,
+   "heading_deg": 180,
+   "size": "championship-size gate (page: \"championship-sized gates\")",
+   "height": null,
+   "notes": "feet px 565,242 / 590,285 (top banner px 533-540,198-255 leans out up-left by perspective - a standing gate, not a tilted dive gate); plane about N-S, flown W (px 558,245 was the banner)"
+  },
+  {
+   "n": 3,
+   "type": "flag",
+   "label": "flag on the north top corner of the W-centre gate (gate + flag)",
+   "x": 50.1,
+   "y": 48.2,
+   "heading_deg": null,
+   "size": "7x6 (assumed MultiGP standard)",
+   "height": null,
+   "notes": "grey blade leaning out from the gate banner top (px 533-565,425-435) = MultiGP gate + flag, placed on the north upright. The counter-clockwise loop after n2 goes W, S, E and turns N round this corner (it does not fly N through the gate, whose plane is N-S)",
+   "pass": "left"
+  },
+  {
+   "type": "gate",
+   "label": "blue-bannered gate NW (second pass, eastbound)",
+   "x": 48.2,
+   "y": 74.0,
+   "heading_deg": 0,
+   "size": null,
+   "height": null,
+   "notes": "after the counter-clockwise loop W of gate 2 the line returns N, then E back through gate 2 [recheck 2026-12-19: pass added from the render line (review_B)]",
+   "n": 4
+  },
+  {
+   "n": 5,
+   "type": "flag",
+   "label": "flag centre-left",
+   "x": 74.3,
+   "y": 52.2,
+   "heading_deg": null,
+   "size": null,
+   "height": null,
+   "notes": "(px 760,415)",
+   "pass": "right"
+  },
+  {
+   "n": 6,
+   "type": "gate",
+   "label": "gate south of the tower",
+   "x": 79.6,
+   "y": 29.1,
+   "heading_deg": 270,
+   "size": "7x6 (assumed MultiGP standard)",
+   "height": null,
+   "notes": "grey edge-on bar px 747-840,570-578 (plane E-W); the line comes S along px x~837 and crosses it heading S into the bottom loop (S, W, N, then E). Heading was 90"
+  },
+  {
+   "n": 7,
+   "type": "gate",
+   "label": "south gate of the centre pair (dark, plane N-S)",
+   "x": 88.4,
+   "y": 35.6,
+   "heading_deg": 0,
+   "size": "7x6",
+   "height": null,
+   "notes": "dark banner px 848,507-553 (legs hidden; position +-3 ft); after n6 and the bottom loop the line crosses it heading E at px 853,527, then loops N. Was recorded as a \"tower\""
+  },
+  {
+   "n": 8,
+   "type": "gate",
+   "label": "north gate of the centre pair (dark, plane N-S)",
+   "x": 88.4,
+   "y": 46.2,
+   "heading_deg": 180,
+   "size": "7x6",
+   "height": null,
+   "notes": "dark banner px 848,432-480; after the loop E of the pair the line crosses it heading W at px 847,456 and runs W to the W-centre gate (n7)"
+  },
+  {
+   "n": 9,
+   "type": "gate",
+   "label": "gate W-centre (dark banner, plane N-S)",
+   "x": 50.1,
+   "y": 45.3,
+   "heading_deg": 180,
+   "size": "7x6 (assumed MultiGP standard)",
+   "height": null,
+   "notes": "feet px 592,443 / 593,483, top banner px 567-573,432-480 leans out left; flown W along px y~462. Same frame that the old n3 was placed on"
+  },
+  {
+   "n": 10,
+   "type": "flag",
+   "label": "flag/blade SW (small loop round it)",
+   "x": 31.3,
+   "y": 22.4,
+   "heading_deg": null,
+   "size": null,
+   "height": null,
+   "notes": "dark blade px 380-462,618-625 leaning out left; base = inner (right) end px ~462,622; the small loop circles it (was placed at the blade middle px 412,617) [recheck 2026-12-19: render: full loop round this flag]",
+   "pass": "left",
+   "orbit": true
+  },
+  {
+   "n": 11,
+   "type": "gate",
+   "label": "edge-on gate S-centre",
+   "x": 87.2,
+   "y": 17.5,
+   "heading_deg": 0,
+   "size": "7x6 (assumed MultiGP standard)",
+   "height": null,
+   "notes": "(px 850,655)"
+  },
+  {
+   "n": 12,
+   "type": "flag",
+   "label": "small flag S",
+   "x": 128.1,
+   "y": 15.9,
+   "heading_deg": null,
+   "size": null,
+   "height": null,
+   "notes": "(px 1132,665)",
+   "pass": "left"
+  },
+  {
+   "n": 13,
+   "type": "flag",
+   "label": "flag SE",
+   "x": 162.3,
+   "y": 29.3,
+   "heading_deg": null,
+   "size": null,
+   "height": null,
+   "notes": "red-white feather px 1365-1415,568-590 leaning out right; base = inner (left) end px 1368,572 (was the fabric middle) [recheck 2026-12-19: flown before the dive gate, on its right]",
+   "pass": "right"
+  },
+  {
+   "n": 14,
+   "type": "dive",
+   "label": "big blue banner square (SE), lying/tilted",
+   "x": 172.9,
+   "y": 12.1,
+   "heading_deg": 45,
+   "size": "large banner square",
+   "height": null,
+   "notes": "yellow line loops round/through it; uncertain (px 1440,690) [recheck 2026-12-19: after the flag]"
+  },
+  {
+   "n": 15,
+   "type": "gate",
+   "label": "gate at the east fence",
+   "x": 193.3,
+   "y": 49.1,
+   "heading_deg": 90,
+   "size": "7x6 (assumed MultiGP standard)",
+   "height": null,
+   "notes": "(px 1582,435)"
+  },
+  {
+   "n": 16,
+   "type": "flag",
+   "label": "white flag of the NE gate+flag turn marker",
+   "x": 161.7,
+   "y": 56.2,
+   "heading_deg": null,
+   "size": null,
+   "height": null,
+   "notes": "base px ~1365,386 (fabric leans out to px 1418,352), about 0.9 m S of the gate foot: stand-alone. Passed on the SW side (right turn)",
+   "pass": "right"
+  }
+ ],
+ "how_positions_were_obtained": "Measured on the official VelociDrone top-down render (racing line + guide dots) published by MultiGP: element ground positions read off zoomed crops (gate leg feet / shadow bases where visible, else the top bar), rectified with a homography from the fence corners, aspect ratio taken from the render (camera assumed near-vertical). SCALE ASSUMED: no dimension is printed; the plain grey gates are taken as the MultiGP standard 7 ft wide gate (7x6 ft opening) and the blue banner hurdle as 10 ft. scale from 2 gate/hurdle widths: W estimates [182.0, 213.6] ft (median 197.8); aspect H/W=0.455",
+ "confidence": "low: scale assumed (7 ft gates), positions +/-3 ft, flight order low-medium (single dot loop, but the west loop and the tower loop are not fully decoded)",
+ "gaps": [
+  "No dimensions, gate numbers or direction arrows published; scale assumed.",
+  "Lap direction chosen so that the launch run and lap end agree at n1; the reverse direction is possible.",
+  "The Google Drive file linked on the page (IOBuildNFlyRules.pdf) is the Build-N-Fly rules, not a track sheet.",
+  "Passes round the centre pair (n6-n8 now) and the big square (n12 now) are best readings; the two centre banners' legs are hidden, positions +-3 ft.",
+  "Scale check: three gate foot spacings measure 5.8-7.2 ft (mean 6.3) at the assumed scale, so the real track may be ~10 % larger than recorded; not rescaled (foot readings +-0.5 ft each).",
+  "Dropped as decoration (not built): the flag mounted on the north top corner of the north centre gate (n7), at (88.4, 49.7) ft, px 793-845,432 - the line flies W through that gate and never rounds the flag.",
+  "Dropped (not built): the gate of the NE gate+flag turn marker at (159.8, 61.1) ft, feet px 1355,332 / 1350,372 - it is rounded on its SW side together with its flag (n15, kept, pass right), never flown through; the builder only builds gates that are flown."
+ ],
+ "laps_evidence": "LiveFPV timing (intermediatetrack.livefpv.com = 'Intermediate Track at IO', linked from multigp.com/io25/results/): 2025 IO Burnt Motors 2 (472075), Hammers 3 (472154) and 2 Pilots 1 Quad (472168) Main Events all 'Length: 3 Laps'; their dates match the All Skills page schedule. The page said '2 Lap Race'.",
+ "audit": {
+  "date": "2026-12-16",
+  "checked_against": [
+   "IO25-All_Skills_Line.png (zoomed crops, local-contrast mask for the faint yellow line)",
+   "https://www.multigp.com/io25/tracks/allskills/ (page text)",
+   "https://intermediatetrack.livefpv.com/results/?p=view_event&id=472075",
+   "https://intermediatetrack.livefpv.com/results/?p=view_event&id=472154",
+   "https://intermediatetrack.livefpv.com/results/?p=view_event&id=472168"
+  ],
+  "changes": [
+   "Old n3 (gate 'north-facing' on the same frame as n7) is the flag on that gate's north top corner: now a gate+flag flag on the north upright, passed left; the gate (n8 now) centred on its feet.",
+   "Old n5 'tower' is two dark gates in a N-S line: south gate flown E, north gate flown W (+ a flag mounted on the north gate's top corner, not raced separately).",
+   "Gate south of the pair (n5 now) heading 90 -> 270 (line comes S through it).",
+   "n2 type dive -> gate, position from its feet.",
+   "Flags n9 (SW) and n13 (SE) moved from the fabric middle to the pole base (4-7 ft).",
+   "NE turn marker: added its gate (not flown, n null); the flag (n15) marked stand-alone.",
+   "laps null -> 2.",
+   "follow-up 2026-12-17: laps 2 -> 3 from the LiveFPV mains (timing overrides the page).",
+   "follow-up 2026-12-17: Removed the two unnumbered elements (gate-mounted flag on the north centre gate; gate of the NE turn marker): decoration / rounded structure, never flown; positions kept in gaps. Flag n15 stays the NE turn marker (right)."
+  ],
+  "remaining_doubts": [
+   "centre pair: which is crossed first",
+   "big square (n12) manoeuvre",
+   "overall scale +-10-15 %",
+   "lap direction (reverse possible)"
+  ],
+  "follow_up_date": "2026-12-17"
+ }
+}

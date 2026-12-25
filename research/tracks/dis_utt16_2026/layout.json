@@ -1,0 +1,154 @@
+{
+ "name": "Drones in School Universal Time Trial Track 16 - December 2026 virtual race",
+ "series": "Drones in School 2026",
+ "organiser": "Drones in School (MultiGP STEM Alliance)",
+ "year": 2026,
+ "class": "whoop",
+ "source_urls": [
+  "https://www.dronesinschool.com/virtual",
+  "https://irp.cdn-website.com/e4c557cb/files/uploaded/UTT-Track-16.pdf"
+ ],
+ "year_evidence": "Linked as the 'December Track' on the 2026-27 season virtual-race page ('December 1 - UTT Track released', entries due January 10); PDF created 2026-11-29.",
+ "units": "ft",
+ "field_size": [
+  23,
+  28
+ ],
+ "laps": 3,
+ "frame": "As on the 'Course Setup' page: origin = START pad, +y towards the FINISH gate and up the court, +x to the right. field_size is the bounding box of the elements (x -13..8.25, y 0..26.5).",
+ "elements": [
+  {
+   "n": null,
+   "type": "launch",
+   "label": "START pad",
+   "x": 0,
+   "y": 0,
+   "heading_deg": 90,
+   "size": null,
+   "height": null,
+   "notes": "timing starts from the pad"
+  },
+  {
+   "n": 1,
+   "type": "start",
+   "label": "FINISH gate, 10' in front of START",
+   "x": 0,
+   "y": 10,
+   "heading_deg": 90,
+   "size": "36in wide x 30in high opening (MultiGP STEM Alliance gate)",
+   "height": null,
+   "notes": "start/finish line of every lap; the lap ends coming north over the START pad into this gate"
+  },
+  {
+   "n": 2,
+   "type": "gate",
+   "label": "far right gate, 16'6\" beyond the FINISH gate",
+   "x": 8.25,
+   "y": 26.5,
+   "heading_deg": 270,
+   "size": "36in wide x 30in high opening (MultiGP STEM Alliance gate)",
+   "height": null,
+   "notes": "6'6\" right of the centre line to its near (left) leg, centre 1.75 ft further; reached over the top after a right-hand turn, flown towards the basket"
+  },
+  {
+   "n": 3,
+   "type": "flag",
+   "label": "upper right flag, 10' below the far right gate",
+   "x": 8.25,
+   "y": 15.75,
+   "heading_deg": null,
+   "size": null,
+   "height": null,
+   "notes": "slalom: passed on its centre side; pole = icon base, 5 + 0.75 + 10 ft (the two 10' arrows run icon end to icon end)",
+   "pass": "left"
+  },
+  {
+   "n": 4,
+   "type": "flag",
+   "label": "lower right flag, 5' above the START row",
+   "x": 8.25,
+   "y": 5.0,
+   "heading_deg": null,
+   "size": null,
+   "height": null,
+   "notes": "slalom: passed on its outer side, then a right turn round it to the west",
+   "pass": "right"
+  },
+  {
+   "n": 5,
+   "type": "gate",
+   "label": "left gate, 14'6\" above the START row, 3' left of the START-row flag",
+   "x": -6.25,
+   "y": 14.5,
+   "heading_deg": 90,
+   "size": "36in wide x 30in high opening (MultiGP STEM Alliance gate)",
+   "height": null,
+   "notes": "reached from the baseline west of the pad, flown north, before the stack [recheck 2026-12-19: order/direction from renders p1+p4: the two lines at the pad cross]"
+  },
+  {
+   "n": 6,
+   "type": "double",
+   "level": 1,
+   "label": "double-stack gate, lower opening (13' below the left gate's row)",
+   "x": -13,
+   "y": 1.5,
+   "heading_deg": 90,
+   "size": "2 x 36in wide x 30in high opening (MultiGP STEM Alliance gate), one gate standing on top of the other",
+   "height": null,
+   "notes": "reached along the baseline side from the right, flown north; 5' left of the left gate's near leg, centre 1.75 ft further"
+  },
+  {
+   "n": 7,
+   "type": "double",
+   "level": 2,
+   "label": "double-stack gate, upper opening (corkscrew)",
+   "x": -13,
+   "y": 1.5,
+   "heading_deg": 90,
+   "size": "2 x 36in wide x 30in high opening (MultiGP STEM Alliance gate), one gate standing on top of the other",
+   "height": null,
+   "notes": "light-blue loop in the render: second pass, same direction"
+  },
+  {
+   "n": 8,
+   "type": "flag",
+   "label": "flag on the START row, 11'6\" left of the right column",
+   "x": -3.25,
+   "y": 0,
+   "heading_deg": null,
+   "size": null,
+   "height": null,
+   "notes": "anticlockwise round it (down its west side, round its south side), then north over the START pad into the FINISH gate (render: red finish cone where this line joins the START line)",
+   "pass": "left"
+  }
+ ],
+ "how_positions_were_obtained": "published distances between elements (dimension arrows on the Course Setup page): right column = 6'6\" to the far gate's near leg + half a gate = 8.25; START-row flag = 8.25 - 11'6\" = -3.25; left gate 3 ft further left; double stack 5 ft beyond the left gate's near leg + half a gate. Same sheet as dis_utt8_2024.",
+ "confidence": "medium (positions from printed distances); flight order medium-high (render line traced end to end, finish cone)",
+ "gaps": [
+  "The setup drawing is not to scale and arrows end at oversized gate icons: centres assumed half a gate (1.75 ft) beyond the legs the arrows touch.",
+  "Corkscrew loop side at the double stack is not readable; both passes northbound.",
+  "Same course as dis_utt8_2024 (October 2024 issue): identical setup page and render.",
+  "Sheet convention used throughout: every gate / flag icon is a front view laid flat on the floor plan; the gate stands on the line of its feet (that is where the dimension arrows end), and a flag icon drawn continuing from the end of a gate icon's top bar stands on top of that gate's upright (MultiGP 'gate + flag')."
+ ],
+ "laps_evidence": "3: the sheet's own 'Rules, Procedures & Regulations' page (diagram_p2.png / PDF page 2), Timing: 'Pilot times are measured by the completion of three laps.' (timed run from a red or blue starting pad to the finish gate)",
+ "audit": {
+  "date": "2026-12-16",
+  "checked_against": [
+   "diagram_p3.png (Course Setup)",
+   "diagram_p4.png (Full Court View)",
+   "diagram_p2.png (rules)",
+   "../dis_utt8_2024 (same course)"
+  ],
+  "changes": [
+   "Right column x 11.5 -> 8.25 and START-row flag x -4.5 (measured on the unscaled drawing) -> -3.25: the printed chain 6'6\" + half gate, 11'6\", 3', 5' closes only this way (the old values contradicted the 11'6\" arrow by 4.5 ft).",
+   "Left gate x -7.5 -> -6.25, double stack x -14 -> -13 (same chain).",
+   "Upper right flag y 15 -> 15.75 (pole at the icon base: 5 + 0.75 + 10).",
+   "Double-stack level-2 height 2.5 (assumed) -> null (the stack module sets it); level keys added.",
+   "Order / headings / sides unchanged (they already matched the render); laps_evidence added."
+  ],
+  "remaining_doubts": [
+   "Half-gate offsets where arrows end at legs.",
+   "Corkscrew loop side."
+  ]
+ }
+}

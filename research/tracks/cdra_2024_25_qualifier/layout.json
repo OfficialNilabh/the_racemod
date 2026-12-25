@@ -1,0 +1,158 @@
+{
+ "name": "CDRA 2024-2025 Qualification Track",
+ "series": "CDRA 2025",
+ "organiser": "MultiGP / Collegiate Drone Racing Association",
+ "year": 2025,
+ "class": "5inch",
+ "source_urls": [
+  "https://www.multigp.com/cdra/track/ (archived http://web.archive.org/web/20241115034019/https://www.multigp.com/cdra/track/)",
+  "https://drive.google.com/file/d/1W2O9YOnOv9dZxwMia7oD9g0TfWxYpXIe/view (linked 'Download Build Instructions'; PDF title '2024 CDRA Track Diagram')",
+  "https://www.multigp.com/wp-content/uploads/2024/10/CDRA-Track-v8-v1-build.png",
+  "https://www.multigp.com/wp-content/uploads/2024/10/CDRA-Track-v8-v1.png",
+  "https://www.multigp.com/wp-content/uploads/2024/10/Diagram.jpg"
+ ],
+ "year_evidence": "PDF cover 'CDRA 2024-2025 Qualification Track' (created 2024-09-30); archived /cdra/track/ page (Nov 2024 - Jul 2025) headed '2025 TRACK & BUILD GUIDE' with these images; replaced by the 2025-26 track in Aug 2025.",
+ "units": "ft",
+ "field_size": [
+  57,
+  62
+ ],
+ "laps": 3,
+ "frame": "Top view as Diagram.jpg: origin = point A, +x along A -> gate 5 (the 18 / 47 ft dimensions), +y along A -> gate 2 (the 13 / 43 ft dimensions); right-handed seen from above. Point B (gates 3/4 shared rebar) = (47,39). field_size = staked extents (no field size printed).",
+ "elements": [
+  {
+   "n": null,
+   "type": "launch",
+   "label": "point A (build origin)",
+   "x": 0,
+   "y": 0,
+   "heading_deg": null,
+   "size": null,
+   "height": null,
+   "notes": "build guide starts at point A (cone); launch position not printed - racing line enters gate 1 from behind A"
+  },
+  {
+   "n": 1,
+   "type": "start",
+   "label": "gate #1 (lap timing starts here)",
+   "x": 0,
+   "y": 16.5,
+   "heading_deg": 0,
+   "size": "7x6 (max opening 7 ft wide x 6 ft tall, MultiGP standard)",
+   "height": null,
+   "notes": "rebar 13 ft from A on the A-gate 2 line; other leg 7 ft further (drawn); 'your lap time starts when passing the first gate'"
+  },
+  {
+   "n": 2,
+   "type": "gate",
+   "label": "gate #2",
+   "x": 0,
+   "y": 39.5,
+   "heading_deg": 0,
+   "size": "7x6 (max opening 7 ft wide x 6 ft tall, MultiGP standard)",
+   "height": null,
+   "notes": "rebar 43 ft from A (far leg); racing ribbon climbs and turns back between gates 1 and 2"
+  },
+  {
+   "n": 3,
+   "type": "flag",
+   "label": "top flag",
+   "x": 18,
+   "y": 62,
+   "heading_deg": null,
+   "size": null,
+   "height": null,
+   "notes": "26.2 ft from gate 2 and 37 ft from point B (Step 5); 62 ft line from the 18 ft mark on the A-gate 5 line (top view). Not numbered; racing ribbon goes round it clockwise",
+   "pass": "right"
+  },
+  {
+   "n": 4,
+   "type": "gate",
+   "label": "gate #3 (grey gate with flag)",
+   "x": 43.5,
+   "y": 39,
+   "heading_deg": 270,
+   "size": "7x6 (max opening 7 ft wide x 6 ft tall, MultiGP standard)",
+   "height": null,
+   "notes": "legs (40,39) and B=(47,39) (Step 4: 'place 2 rebar for gate #3 and gate #4' at B); flown -y, down from the top-flag side (ribbon: descends through it, swings out past its flag end and curls left under the pair into gate 4). Audit zoom: the thin ribbon is hidden by gate 3's bar and drawn over the 40 ft leg base = through the opening heading -y; the other (wide) ribbon is drawn over the bar and leg = passes outside/over the gate, not a pass"
+  },
+  {
+   "n": 5,
+   "type": "gate",
+   "label": "gate #4 (MultiGP gate)",
+   "x": 50.5,
+   "y": 39,
+   "heading_deg": 90,
+   "size": "7x6 (max opening 7 ft wide x 6 ft tall, MultiGP standard)",
+   "height": null,
+   "notes": "legs B=(47,39) and (54,39); flown +y after the left-hand curl under the pair, then a right-hand U-turn beyond it and the 39 ft run down to gate 5"
+  },
+  {
+   "n": 6,
+   "type": "gate",
+   "label": "gate #5",
+   "x": 50.5,
+   "y": 0,
+   "heading_deg": 90,
+   "size": "7x6 (max opening 7 ft wide x 6 ft tall, MultiGP standard)",
+   "height": null,
+   "notes": "rebar (47,0): 47 ft from A and 63.7 ft from gate 2 (Step 3); other leg 7 ft further. Ribbon (zoomed): the run from gate 4 arrives on the camera (-y / +x) side, swings round the 47 ft leg and goes diagonally through the opening to the far side, then orbits its flag clockwise - so it is flown +y (was -y before the audit)"
+  },
+  {
+   "n": 7,
+   "type": "flag",
+   "label": "flag beside gate #5",
+   "x": 56,
+   "y": 0,
+   "heading_deg": null,
+   "size": null,
+   "height": null,
+   "notes": "drawn ~2 ft beyond gate 5's 54 ft leg, a separate pole: stand-alone. Ribbon: clockwise orbit (behind it, round its +x side, in front) right after gate 5, then the line runs back up (+y) past gate 3's flag end [recheck 2026-12-19: organiser diagram: full loop round this flag]",
+   "pass": "right",
+   "orbit": true
+  },
+  {
+   "n": 8,
+   "type": "flag",
+   "label": "flag at the open end of gate #3 (turned at the end of the lap)",
+   "x": 38,
+   "y": 39,
+   "heading_deg": null,
+   "size": null,
+   "height": null,
+   "notes": "drawn ~2 ft beyond gate 3's 40 ft leg, a separate pole: stand-alone. Ribbon: the thin branch from the gate-5 orbit climbs back (+y) past gate 3's flag end and turns sharply left round this flag into the long diagonal run back past A to gate 1 (two ribbons cross at that junction: top flag -> gate 3, and gate 5 -> this flag -> long run). Audit 2026-12-16 zoom: the run up from gate 5 passes in front of (south-east of) this flag and over gate 3, the line back west passes behind it (the flag hides the ribbon) = an anticlockwise turn round it, pass left; it ends heading south-west, the same way gate 3 is flown, so it does not turn back into gate 3",
+   "pass": "left"
+  }
+ ],
+ "how_positions_were_obtained": "published distances: build guide trilateration (43 / 13 ft on the A line, 47 ft & 63.7 ft -> gate 5, 39 ft & 61.1 ft -> B, 26.2 ft & 37 ft -> top flag) solves exactly to a rectangle-based layout (A-gate 2 perpendicular to A-gate 5); flag offsets beside gates 3 and 5 read from the drawings (~2 ft). Flight order = printed gate numbers 1-5; directions and the role of the three flags from the blue racing ribbon on PDF page 1 (pdf_p1_Im0.png).",
+ "confidence": "high for positions; medium for order (numbers printed); medium-low for directions at gates 3-5 and the flag orbits",
+ "gaps": [
+  "Flags are not numbered; their use as turn markers (and sides) is read from the 3D ribbon on PDF page 1.",
+  "Directions at gates 3-5 and the place of the gate-3 flag in the order read from a single oblique ribbon render (audit 2026-12-16 re-read: gate 5 +y, gate-3 flag turned last).",
+  "Exact flag positions beside gates 3 and 5 not dimensioned (~2 ft from the legs as drawn).",
+  "Time trial: pilots submit their fastest 3 consecutive laps; laps = 3."
+ ],
+ "laps_evidence": "CDRA 2024-25 guide (https://web.archive.org/web/20241115034236/https://www.multigp.com/cdra/rules/): \"After a day of flying, individual pilots should submit their fastest three consecutive lap times for the day. Lap times begin and end with the start/finish gate\" - a time trial scored on 3 consecutive laps, so a 3-lap run.",
+ "audit": {
+  "date": "2026-12-16",
+  "checked_against": [
+   "2024 CDRA Track Diagram.pdf (text: build guide steps 1-5, gate numbers)",
+   "pdf_p1_Im0.png (ribbon render)",
+   "Diagram.jpg",
+   "CDRA-Track-v8-v1.png",
+   "CDRA-Track-v8-v1-build.png",
+   "https://www.multigp.com/cdra/rules/ (scoring rule)"
+  ],
+  "changes": [
+   "(draft by the first audit pass, verified here) gate 5 heading 270 -> 90",
+   "order changed: gate-3 flag moved from right after gate 3 to the end of the lap (after the gate-5 flag); in-game order is now gate1, gate2, flag, gate#3, gate#4, gate#5, flag, flag (the old build printed gate1, gate2, flag, gate#3, flag, gate, gate, flag)",
+   "flags beside gates 3 and 5 marked stand-alone (2 ft from the legs)",
+   "laps 3 with evidence"
+  ],
+  "remaining_doubts": [
+   "the end-of-lap turn round the gate-3 flag (pass left) goes over gate 3 in the render; on the ground the line has to pass between the flag and gate 3's 40 ft leg (2 ft gap) or over the gate",
+   "flag offsets beside gates 3 and 5 are drawn, not dimensioned",
+   "launch position not printed"
+  ]
+ }
+}

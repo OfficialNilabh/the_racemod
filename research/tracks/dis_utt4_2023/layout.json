@@ -1,0 +1,165 @@
+{
+ "name": "Drones in School Universal Time Trial Track 4 - February 2023 virtual race",
+ "series": "Drones in School 2023",
+ "organiser": "Drones in School (MultiGP STEM Alliance)",
+ "year": 2023,
+ "class": "whoop",
+ "source_urls": [
+  "https://www.dronesinschool.com/virtual",
+  "https://irp.cdn-website.com/e4c557cb/files/uploaded/UTT-Track-4.pdf"
+ ],
+ "year_evidence": "PDF title 'Drones in School UTT4_012923-JTE', created 2023-02-01 (2022-23 season).",
+ "units": "ft",
+ "field_size": [
+  40,
+  32
+ ],
+ "laps": 5,
+ "frame": "Origin = FINISH gate (on the lane centre line near the basket; the sheet is drawn with the basket at the page bottom). +x = to the right across the court, +y = towards half court. x = +-19.75 are the 3-point corner lines (sheet: 4'4\" + 13'9\" + 12' + 13'9\" + 4'4\").",
+ "elements": [
+  {
+   "n": null,
+   "type": "launch",
+   "label": "START pads",
+   "x": -19.75,
+   "y": 0,
+   "heading_deg": 90,
+   "size": null,
+   "height": null,
+   "notes": "19'9\" left of the FINISH gate on the left 3-point corner line"
+  },
+  {
+   "n": 1,
+   "type": "double",
+   "label": "double-stack corkscrew gate, 31' above START: lower opening",
+   "x": -19.75,
+   "y": 31,
+   "heading_deg": 90,
+   "size": "2 x 36in wide x 30in high opening (MultiGP STEM Alliance gate), one gate standing on top of the other",
+   "height": null,
+   "notes": "corkscrew: through the lower opening heading north, loop round the stack's side, through the upper opening heading north again (render p1 close-up)",
+   "level": 1
+  },
+  {
+   "n": 2,
+   "type": "double",
+   "label": "double-stack corkscrew gate: upper opening",
+   "x": -19.75,
+   "y": 31,
+   "heading_deg": 90,
+   "size": "2 x 36in wide x 30in high opening (MultiGP STEM Alliance gate), one gate standing on top of the other",
+   "height": null,
+   "notes": "second pass of the same stack, same direction",
+   "level": 2
+  },
+  {
+   "n": 3,
+   "type": "gate",
+   "label": "gate with flag (turned 90 deg) on the 31' row, first pass",
+   "x": 0,
+   "y": 31,
+   "heading_deg": 0,
+   "size": "36in wide x 30in high opening (MultiGP STEM Alliance gate)",
+   "height": null,
+   "notes": "centre on the 19'9\" arrow row (same row as the double stack, 31 ft); the 12' arrow from the 6'/12' junction ends at its south upright (30 ft)"
+  },
+  {
+   "n": 4,
+   "type": "flag",
+   "label": "flag on top of gate 3's north (+y) upright (gate + flag)",
+   "x": 0,
+   "y": 32.6,
+   "heading_deg": null,
+   "size": null,
+   "height": null,
+   "notes": "drawn standing on the end of the gate icon's top bar; anticlockwise loop round this corner between the two passes (render p4)",
+   "pass": "left"
+  },
+  {
+   "n": 5,
+   "type": "gate",
+   "label": "gate with flag, second pass",
+   "x": 0,
+   "y": 31,
+   "heading_deg": 0,
+   "size": "36in wide x 30in high opening (MultiGP STEM Alliance gate)",
+   "height": null,
+   "notes": "same gate as n 3, flown east again after the loop"
+  },
+  {
+   "n": 6,
+   "type": "flag",
+   "label": "right flag, 15' above the right-gate row",
+   "x": 12,
+   "y": 18,
+   "heading_deg": null,
+   "size": null,
+   "height": null,
+   "notes": "rounded CLOCKWISE: both renders show the line passing its far (north-east) side and curling round its east side towards flag 7 (flag on the drone's right)",
+   "pass": "right"
+  },
+  {
+   "n": 7,
+   "type": "flag",
+   "label": "centre flag, 9' above the right-gate row",
+   "x": 0,
+   "y": 12,
+   "heading_deg": null,
+   "size": null,
+   "height": null,
+   "notes": "U-turn anticlockwise round it (line down its west side, round its south side, away east to the right gate)",
+   "pass": "left"
+  },
+  {
+   "n": 8,
+   "type": "gate",
+   "label": "right gate (turned 90 deg) on the right 3-point corner line, 3' above FINISH",
+   "x": 19.75,
+   "y": 3,
+   "heading_deg": 180,
+   "size": "36in wide x 30in high opening (MultiGP STEM Alliance gate)",
+   "height": null,
+   "notes": "hook round its far side, flown back towards the centre"
+  },
+  {
+   "n": 9,
+   "type": "gate",
+   "label": "FINISH gate (turned 90 deg)",
+   "x": 0,
+   "y": 0,
+   "heading_deg": 180,
+   "size": "36in wide x 30in high opening (MultiGP STEM Alliance gate)",
+   "height": null,
+   "notes": "ends every lap; the line then climbs the left side back to the double stack"
+  }
+ ],
+ "how_positions_were_obtained": "published distances (19'9\" x 3, 31', 3', 15', 7'9\", 12', 6', 9', 12') on the 'Course Setup' page; order/directions from the 3D render (no path on the sheet) after fitting a floor homography through 7 element positions (residuals 1-3 ft).",
+ "confidence": "medium (positions); flight order medium-low (render only)",
+ "gaps": [
+  "The render puts its FINISH label at the double stack and starts the line from START straight to the double stack; the sheet labels the gate at the lane centre as FINISH. Here the sheet is followed: the lap ends at that gate.",
+  "Corkscrew direction of the double stack and the double pass of gate 2 are read from the render (medium-low).",
+  "Flag 6 is drawn lying horizontally; its base end is taken at the lane centre column.",
+  "Gate with flag: centre taken on the 31 ft row (19'9\" arrow); the 12 ft arrow from the junction reaches its south upright at about 30 ft, consistent within 0.5 ft.",
+  "Sheet convention used throughout: every gate / flag icon is a front view laid flat on the floor plan; the gate stands on the line of its feet (that is where the dimension arrows end), and a flag icon drawn continuing from the end of a gate icon's top bar stands on top of that gate's upright (MultiGP 'gate + flag')."
+ ],
+ "laps_evidence": "5: the sheet's own 'Rules, Procedures & Regulations' page (diagram_p2.png / PDF page 2), Timing: 'Pilot times are measured by the completion of five laps.' (timed run from a red or blue starting pad to the finish gate)",
+ "audit": {
+  "date": "2026-12-16",
+  "checked_against": [
+   "diagram_p3.png (Course Setup)",
+   "diagram_p4.png (Full Court View)",
+   "diagram_p1.png (renders, double-stack close-up)",
+   "diagram_p2.png (rules)"
+  ],
+  "changes": [
+   "Double stack split into its two passes (n 1 level 1, n 2 level 2, both heading 90): it was one entry for two openings.",
+   "Gate with flag: y 30 -> 31 (centre on the 31 ft row); its flag moved onto the north upright (0, 32.6).",
+   "Flag at (12, 18): pass left -> RIGHT (clockwise; renders p1 and p4 both show the line round its far side).",
+   "Renumbered n 1..9; laps_evidence added."
+  ],
+  "remaining_doubts": [
+   "Render labels the double stack \"FINISH\"; the sheet labels the gate at the lane centre FINISH (sheet followed: lap ends there).",
+   "Corkscrew loop side at the double stack not readable; both passes northbound."
+  ]
+ }
+}

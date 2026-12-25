@@ -1,0 +1,597 @@
+{
+	"version": 2,
+	"id": "builtin_racegow_2025_s5t5",
+	"name": "RaceGOW 5 Track 5",
+	"zone": "climb",
+	"laps": 3,
+	"author": "RaceGOW",
+	"series": "RaceGOW 2025",
+	"source": "RaceGOW (International Game of Whoop) 2025. https://www.racegow.com/racegow5; https://www.youtube.com/watch?v=nrQ571-0who",
+	"drone": {
+		"vehicle": "65mm_freestyle"
+	},
+	"items": [
+		{
+			"gate": "RG5T5",
+			"pos": [
+				-9.3875,
+				0.0,
+				4.3509
+			],
+			"yaw": -9.9,
+			"on": -1
+		}
+	],
+	"route": [
+		{
+			"item": 0,
+			"opening": 0,
+			"flip": false,
+			"either": false,
+			"plane": {
+				"center": [
+					0.3048,
+					0.3186,
+					-0.9144
+				],
+				"normal": [
+					0,
+					0,
+					-1.0
+				],
+				"up": [
+					0,
+					1,
+					0
+				],
+				"size": [
+					0.5796,
+					0.5796
+				],
+				"shape": "rect"
+			}
+		},
+		{
+			"item": 0,
+			"opening": 0,
+			"flip": false,
+			"either": false,
+			"plane": {
+				"center": [
+					0.9144,
+					0.6234,
+					-0.9144
+				],
+				"normal": [
+					0,
+					0,
+					1.0
+				],
+				"up": [
+					0,
+					1,
+					0
+				],
+				"size": [
+					0.5796,
+					1.1892
+				],
+				"shape": "rect"
+			}
+		},
+		{
+			"item": 0,
+			"opening": 0,
+			"flip": false,
+			"either": false,
+			"plane": {
+				"center": [
+					0.0,
+					0.9282,
+					-0.9144
+				],
+				"normal": [
+					0,
+					0,
+					-1.0
+				],
+				"up": [
+					0,
+					1,
+					0
+				],
+				"size": [
+					1.1892,
+					0.5796
+				],
+				"shape": "rect"
+			}
+		},
+		{
+			"item": 0,
+			"opening": 0,
+			"flip": false,
+			"either": false,
+			"plane": {
+				"center": [
+					-0.9144,
+					0.9282,
+					-0.3048
+				],
+				"normal": [
+					0,
+					0,
+					1.0
+				],
+				"up": [
+					0,
+					1,
+					0
+				],
+				"size": [
+					0.5796,
+					1.7988
+				],
+				"shape": "rect"
+			}
+		},
+		{
+			"item": 0,
+			"opening": 0,
+			"flip": false,
+			"either": false,
+			"plane": {
+				"center": [
+					0.3048,
+					1.233,
+					-0.3048
+				],
+				"normal": [
+					0,
+					0,
+					-1.0
+				],
+				"up": [
+					0,
+					1,
+					0
+				],
+				"size": [
+					0.5796,
+					1.1892
+				],
+				"shape": "rect"
+			}
+		},
+		{
+			"item": 0,
+			"opening": 0,
+			"flip": false,
+			"either": false,
+			"plane": {
+				"center": [
+					-0.3048,
+					0.9282,
+					-0.3048
+				],
+				"normal": [
+					0,
+					0,
+					1.0
+				],
+				"up": [
+					0,
+					1,
+					0
+				],
+				"size": [
+					0.5796,
+					0.5796
+				],
+				"shape": "rect"
+			}
+		},
+		{
+			"item": 0,
+			"opening": 0,
+			"flip": false,
+			"either": false,
+			"plane": {
+				"center": [
+					-0.9144,
+					0.9282,
+					-0.3048
+				],
+				"normal": [
+					0,
+					0,
+					-1.0
+				],
+				"up": [
+					0,
+					1,
+					0
+				],
+				"size": [
+					0.5796,
+					1.7988
+				],
+				"shape": "rect"
+			}
+		},
+		{
+			"item": 0,
+			"opening": 0,
+			"flip": false,
+			"either": false,
+			"plane": {
+				"center": [
+					-0.3048,
+					0.3186,
+					-0.3048
+				],
+				"normal": [
+					0,
+					0,
+					1.0
+				],
+				"up": [
+					0,
+					1,
+					0
+				],
+				"size": [
+					0.5796,
+					0.5796
+				],
+				"shape": "rect"
+			}
+		},
+		{
+			"item": 0,
+			"opening": 0,
+			"flip": false,
+			"either": false,
+			"plane": {
+				"center": [
+					-0.9144,
+					0.9282,
+					-0.3048
+				],
+				"normal": [
+					0,
+					0,
+					-1.0
+				],
+				"up": [
+					0,
+					1,
+					0
+				],
+				"size": [
+					0.5796,
+					1.7988
+				],
+				"shape": "rect"
+			}
+		},
+		{
+			"item": 0,
+			"opening": 0,
+			"flip": false,
+			"either": false,
+			"plane": {
+				"center": [
+					0.0,
+					0.3186,
+					-0.6096
+				],
+				"normal": [
+					1.0,
+					0,
+					0
+				],
+				"up": [
+					0,
+					1,
+					0
+				],
+				"size": [
+					0.5796,
+					0.5796
+				],
+				"shape": "rect"
+			}
+		},
+		{
+			"item": 0,
+			"opening": 0,
+			"flip": false,
+			"either": false,
+			"plane": {
+				"center": [
+					0.0,
+					0.3186,
+					0.3048
+				],
+				"normal": [
+					-1.0,
+					0,
+					0
+				],
+				"up": [
+					0,
+					1,
+					0
+				],
+				"size": [
+					1.1892,
+					0.5796
+				],
+				"shape": "rect"
+			}
+		},
+		{
+			"item": 0,
+			"opening": 0,
+			"flip": false,
+			"either": false,
+			"plane": {
+				"center": [
+					0.0,
+					0.9282,
+					0.3048
+				],
+				"normal": [
+					1.0,
+					0,
+					0
+				],
+				"up": [
+					0,
+					1,
+					0
+				],
+				"size": [
+					1.1892,
+					0.5796
+				],
+				"shape": "rect"
+			}
+		},
+		{
+			"item": 0,
+			"opening": 0,
+			"flip": false,
+			"either": false,
+			"plane": {
+				"center": [
+					0.0,
+					0.3186,
+					0.3048
+				],
+				"normal": [
+					-1.0,
+					0,
+					0
+				],
+				"up": [
+					0,
+					1,
+					0
+				],
+				"size": [
+					1.1892,
+					0.5796
+				],
+				"shape": "rect"
+			}
+		},
+		{
+			"item": 0,
+			"opening": 0,
+			"flip": false,
+			"either": false,
+			"plane": {
+				"center": [
+					0.3048,
+					0.9282,
+					0.9144
+				],
+				"normal": [
+					0,
+					0,
+					1.0
+				],
+				"up": [
+					0,
+					1,
+					0
+				],
+				"size": [
+					0.5796,
+					0.5796
+				],
+				"shape": "rect"
+			}
+		},
+		{
+			"item": 0,
+			"opening": 0,
+			"flip": false,
+			"either": false,
+			"plane": {
+				"center": [
+					-0.9144,
+					0.9282,
+					-0.3048
+				],
+				"normal": [
+					0,
+					0,
+					-1.0
+				],
+				"up": [
+					0,
+					1,
+					0
+				],
+				"size": [
+					0.5796,
+					1.7988
+				],
+				"shape": "rect"
+			}
+		},
+		{
+			"item": 0,
+			"opening": 0,
+			"flip": false,
+			"either": false,
+			"plane": {
+				"center": [
+					0.9144,
+					0.6234,
+					-0.9144
+				],
+				"normal": [
+					0,
+					0,
+					1.0
+				],
+				"up": [
+					0,
+					1,
+					0
+				],
+				"size": [
+					0.5796,
+					1.1892
+				],
+				"shape": "rect"
+			}
+		},
+		{
+			"item": 0,
+			"opening": 0,
+			"flip": false,
+			"either": false,
+			"plane": {
+				"center": [
+					0.3048,
+					0.9282,
+					0.9144
+				],
+				"normal": [
+					0,
+					0,
+					1.0
+				],
+				"up": [
+					0,
+					1,
+					0
+				],
+				"size": [
+					0.5796,
+					0.5796
+				],
+				"shape": "rect"
+			}
+		},
+		{
+			"item": 0,
+			"opening": 0,
+			"flip": false,
+			"either": false,
+			"plane": {
+				"center": [
+					0.9144,
+					0.6234,
+					0.9144
+				],
+				"normal": [
+					0,
+					0,
+					-1.0
+				],
+				"up": [
+					0,
+					1,
+					0
+				],
+				"size": [
+					0.5796,
+					1.1892
+				],
+				"shape": "rect"
+			}
+		},
+		{
+			"item": 0,
+			"opening": 0,
+			"flip": false,
+			"either": false,
+			"plane": {
+				"center": [
+					0.3048,
+					0.3186,
+					0.9144
+				],
+				"normal": [
+					0,
+					0,
+					1.0
+				],
+				"up": [
+					0,
+					1,
+					0
+				],
+				"size": [
+					0.5796,
+					0.5796
+				],
+				"shape": "rect"
+			}
+		},
+		{
+			"item": 0,
+			"opening": 0,
+			"flip": false,
+			"either": false,
+			"plane": {
+				"center": [
+					0.0,
+					0.9282,
+					0.3048
+				],
+				"normal": [
+					1.0,
+					0,
+					0
+				],
+				"up": [
+					0,
+					1,
+					0
+				],
+				"size": [
+					1.1892,
+					0.5796
+				],
+				"shape": "rect"
+			}
+		}
+	],
+	"spawn": {
+		"pos": [
+			-7.9348,
+			0.05,
+			4.9963
+		],
+		"yaw": -9.9,
+		"auto": false
+	},
+	"class": "whoop"
+}

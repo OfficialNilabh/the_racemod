@@ -1,0 +1,21 @@
+{
+ "source": "organiser PDF blue line: bottom straight after the 360 at flag 20 (recheck 2026-12-19)",
+ "vias": [
+  {
+   "after_n": 20,
+   "sheet": [
+    60.0,
+    12.5
+   ],
+   "y": 0.06
+  },
+  {
+   "after_n": 20,
+   "sheet": [
+    70.0,
+    12.6
+   ],
+   "y": 0.17
+  }
+ ]
+}

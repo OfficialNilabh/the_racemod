@@ -1,0 +1,339 @@
+{
+	"version": 2,
+	"id": "builtin_style_popup_5",
+	"name": "Pop-up Gates 5 - Advanced",
+	"zone": "three",
+	"class": "whoop",
+	"laps": 3,
+	"author": "The Zone race mod",
+	"series": "AI",
+	"style": "popup",
+	"level": 5,
+	"source": "Original track for the race mod: pop-up squares and rounds, stacked pop-ups and whoop cubes; on the basketball court.",
+	"variant": 102,
+	"drone": {
+		"vehicle": "65mm_freestyle"
+	},
+	"items": [
+		{
+			"gate": "ZCP",
+			"pos": [
+				3.6097,
+				0.0,
+				5.8821
+			],
+			"yaw": 86.1,
+			"on": -1
+		},
+		{
+			"gate": "ZCP",
+			"pos": [
+				3.6097,
+				1.016,
+				5.8821
+			],
+			"yaw": 86.1,
+			"on": 0
+		},
+		{
+			"gate": "A03a",
+			"pos": [
+				-0.0039,
+				0.0,
+				5.6357
+			],
+			"yaw": 86.1,
+			"on": -1
+		},
+		{
+			"gate": "A03b",
+			"pos": [
+				-3.4978,
+				0.0,
+				5.3975
+			],
+			"yaw": 86.1,
+			"on": -1
+		},
+		{
+			"gate": "ZCP",
+			"pos": [
+				-7.1114,
+				0.0,
+				5.1512
+			],
+			"yaw": 86.1,
+			"on": -1
+		},
+		{
+			"gate": "ZCP",
+			"pos": [
+				-7.1114,
+				1.016,
+				5.1512
+			],
+			"yaw": 86.1,
+			"on": 4
+		},
+		{
+			"gate": "ZCP",
+			"pos": [
+				-6.9317,
+				0.0,
+				2.7208
+			],
+			"yaw": -93.9,
+			"on": -1
+		},
+		{
+			"gate": "ZCP",
+			"pos": [
+				-3.3041,
+				0.0,
+				2.9681
+			],
+			"yaw": -93.9,
+			"on": -1
+		},
+		{
+			"gate": "ZCP",
+			"pos": [
+				0.3235,
+				0.0,
+				3.2154
+			],
+			"yaw": -93.9,
+			"on": -1
+		},
+		{
+			"gate": "ZCP",
+			"pos": [
+				0.4168,
+				0.0,
+				1.7433
+			],
+			"yaw": 86.1,
+			"on": -1
+		},
+		{
+			"gate": "ZCP",
+			"pos": [
+				-3.2177,
+				0.0,
+				1.4955
+			],
+			"yaw": 86.1,
+			"on": -1
+		},
+		{
+			"gate": "ZCP",
+			"pos": [
+				-6.8523,
+				0.0,
+				1.2478
+			],
+			"yaw": 86.1,
+			"on": -1
+		},
+		{
+			"gate": "ZCP",
+			"pos": [
+				-6.2221,
+				0.0,
+				-0.1887
+			],
+			"yaw": -93.9,
+			"on": -1
+		},
+		{
+			"gate": "ZCN",
+			"pos": [
+				-2.0568,
+				0.0,
+				0.0953
+			],
+			"yaw": -93.9,
+			"on": -1
+		},
+		{
+			"gate": "ZCNI",
+			"pos": [
+				-1.3983,
+				0.0,
+				0.1402
+			],
+			"yaw": 86.1,
+			"on": -1
+		},
+		{
+			"gate": "ZCN",
+			"pos": [
+				-0.7399,
+				0.0,
+				0.185
+			],
+			"yaw": -93.9,
+			"on": -1
+		},
+		{
+			"gate": "A01a",
+			"pos": [
+				3.4255,
+				0.0,
+				0.469
+			],
+			"yaw": -93.9,
+			"on": -1
+		},
+		{
+			"gate": "ZCNI",
+			"pos": [
+				7.0364,
+				0.0,
+				5.2687
+			],
+			"yaw": -48.9,
+			"on": -1
+		},
+		{
+			"gate": "ZCNI",
+			"pos": [
+				-10.4242,
+				0.0,
+				4.0794
+			],
+			"yaw": -138.9,
+			"on": -1
+		},
+		{
+			"gate": "ZCNI",
+			"pos": [
+				-10.8233,
+				0.0,
+				2.8173
+			],
+			"yaw": 131.1,
+			"on": -1
+		},
+		{
+			"gate": "ZCNI",
+			"pos": [
+				7.2037,
+				0.0,
+				1.6527
+			],
+			"yaw": 41.1,
+			"on": -1
+		}
+	],
+	"route": [
+		{
+			"item": 12,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 13,
+			"mark": "left"
+		},
+		{
+			"item": 14,
+			"mark": "right"
+		},
+		{
+			"item": 15,
+			"mark": "left"
+		},
+		{
+			"item": 16,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 20,
+			"mark": "right",
+			"orbit": true
+		},
+		{
+			"item": 17,
+			"mark": "right"
+		},
+		{
+			"item": 0,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 1,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 2,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 3,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 5,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 4,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 18,
+			"mark": "right"
+		},
+		{
+			"item": 19,
+			"mark": "right"
+		},
+		{
+			"item": 6,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 7,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 8,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 9,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 10,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 11,
+			"opening": 0,
+			"flip": false
+		}
+	],
+	"spawn": {
+		"pos": [
+			-7.0203,
+			0.3,
+			-0.2431
+		],
+		"yaw": -93.9,
+		"auto": false
+	}
+}

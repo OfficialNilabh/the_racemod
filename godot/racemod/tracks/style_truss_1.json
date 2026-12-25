@@ -1,0 +1,306 @@
+{
+	"version": 2,
+	"id": "builtin_style_truss_1",
+	"name": "Truss Gates 1 - Beginner",
+	"zone": "field3",
+	"class": "5inch",
+	"laps": 3,
+	"author": "The Zone race mod",
+	"series": "AI",
+	"style": "truss",
+	"level": 1,
+	"source": "Original track for the race mod: tournament truss and box-frame gates (square, double, pyramid, portal, show gates).",
+	"variant": 123,
+	"drone": {
+		"vehicle": "5in_racer"
+	},
+	"items": [
+		{
+			"gate": "C28b",
+			"pos": [
+				-5.5997,
+				0.0,
+				-22.557
+			],
+			"yaw": -93.9,
+			"on": -1
+		},
+		{
+			"gate": "C28a",
+			"pos": [
+				2.6212,
+				0.0,
+				-21.9966
+			],
+			"yaw": -93.9,
+			"on": -1
+		},
+		{
+			"gate": "C28a",
+			"pos": [
+				10.8421,
+				0.0,
+				-21.4361
+			],
+			"yaw": -93.9,
+			"on": -1
+		},
+		{
+			"gate": "C28a",
+			"pos": [
+				9.6878,
+				0.0,
+				-5.9748
+			],
+			"yaw": 86.1,
+			"on": -1
+		},
+		{
+			"gate": "C28a",
+			"pos": [
+				1.3662,
+				0.0,
+				-6.5422
+			],
+			"yaw": 86.1,
+			"on": -1
+		},
+		{
+			"gate": "C28a",
+			"pos": [
+				-12.436,
+				0.0,
+				2.7085
+			],
+			"yaw": 176.1,
+			"on": -1
+		},
+		{
+			"gate": "C28a",
+			"pos": [
+				1.3279,
+				0.0,
+				13.8384
+			],
+			"yaw": -93.9,
+			"on": -1
+		},
+		{
+			"gate": "C28a",
+			"pos": [
+				1.3392,
+				0.0,
+				22.2587
+			],
+			"yaw": 86.1,
+			"on": -1
+		},
+		{
+			"gate": "C28a",
+			"pos": [
+				-7.7457,
+				0.0,
+				21.6394
+			],
+			"yaw": 86.1,
+			"on": -1
+		},
+		{
+			"gate": "C13d",
+			"pos": [
+				-20.5639,
+				0.0,
+				5.2095
+			],
+			"yaw": 176.1,
+			"on": -1
+		},
+		{
+			"gate": "C13d",
+			"pos": [
+				-20.115,
+				0.0,
+				-1.3752
+			],
+			"yaw": -3.9,
+			"on": -1
+		},
+		{
+			"gate": "C13d",
+			"pos": [
+				-19.6661,
+				0.0,
+				-7.96
+			],
+			"yaw": 176.1,
+			"on": -1
+		},
+		{
+			"gate": "C13d",
+			"pos": [
+				-16.1859,
+				0.0,
+				-20.6647
+			],
+			"yaw": 131.1,
+			"on": -1
+		},
+		{
+			"gate": "C13d",
+			"pos": [
+				21.0726,
+				0.0,
+				-18.1246
+			],
+			"yaw": 41.1,
+			"on": -1
+		},
+		{
+			"gate": "C13d",
+			"pos": [
+				20.3542,
+				0.0,
+				-7.8818
+			],
+			"yaw": -48.9,
+			"on": -1
+		},
+		{
+			"gate": "C13d",
+			"pos": [
+				-9.8535,
+				0.0,
+				-5.2683
+			],
+			"yaw": 131.1,
+			"on": -1
+		},
+		{
+			"gate": "C13d",
+			"pos": [
+				-10.96,
+				0.0,
+				10.963
+			],
+			"yaw": -138.9,
+			"on": -1
+		},
+		{
+			"gate": "C13d",
+			"pos": [
+				15.2592,
+				0.0,
+				18.9979
+			],
+			"yaw": 75.9,
+			"on": -1
+		},
+		{
+			"gate": "C13d",
+			"pos": [
+				-18.6558,
+				0.0,
+				18.1081
+			],
+			"yaw": -138.9,
+			"on": -1
+		}
+	],
+	"route": [
+		{
+			"item": 7,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 8,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 18,
+			"mark": "right"
+		},
+		{
+			"item": 9,
+			"mark": "right"
+		},
+		{
+			"item": 10,
+			"mark": "left"
+		},
+		{
+			"item": 11,
+			"mark": "right"
+		},
+		{
+			"item": 12,
+			"mark": "right",
+			"orbit": true
+		},
+		{
+			"item": 0,
+			"opening": 1,
+			"flip": false
+		},
+		{
+			"item": 1,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 2,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 13,
+			"mark": "right"
+		},
+		{
+			"item": 14,
+			"mark": "right"
+		},
+		{
+			"item": 3,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 4,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 15,
+			"mark": "left"
+		},
+		{
+			"item": 5,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 16,
+			"mark": "left"
+		},
+		{
+			"item": 6,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 17,
+			"mark": "right"
+		}
+	],
+	"spawn": {
+		"pos": [
+			9.3207,
+			0.3,
+			22.8028
+		],
+		"yaw": 86.1,
+		"auto": false
+	}
+}

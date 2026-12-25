@@ -1,0 +1,322 @@
+{
+ "name": "Japan Drone League 2025 Round 1 - Kitahama multi-purpose ball field",
+ "series": "JDL 2025",
+ "organiser": "Japan Drone League (一般社団法人ジャパン・ドローン・リーグ)",
+ "year": 2025,
+ "class": "5inch",
+ "source_urls": [
+  "https://www.japandroneleague.com/アーカイブ/2025-league/round1",
+  "https://drive.google.com/file/d/1eCME_Rta8TTxhASCgUbx3G-deolWbjXT (JDL '2025 R1コース.pdf', linked from the round page)"
+ ],
+ "year_evidence": "Course sheet title 'JAPAN DRONE LEAGUE 2025 Round1 Course Layout'; round page: 12-13 April 2025, venue 北海浜多目的球技場.",
+ "units": "m",
+ "field_size": [
+  105,
+  68
+ ],
+ "laps": 4,
+ "laps_evidence": "Finals (quarter-finals, semi-finals, finals) of this round were flown over 4 laps: official MYLAPS Speedhive timing of the JDL account, https://speedhive.mylaps.com/Events/2969769 - Pro Final3: 4 laps in 43.097 s. Qualifying is a timed heat (most laps in the round's heat time, JDL RuleBook 2026 s7.2, https://www.japandroneleague.com/レギュレーション), plus a 1-lap time attack in 2026; the fixed race distance is the finals' 4 laps. The start pass through the timing gate is not counted as a lap.",
+ "frame": "Football pitch printed under the course (satellite photo): origin = bottom-left corner of the pitch (lower touchline / left goal line); +x along the lower touchline to the right (towards the pits), +y up the sheet. Pitch taken as the standard 105 x 68 m.",
+ "elements": [
+  {
+   "n": null,
+   "type": "launch",
+   "label": "start pad / take-off box (white rectangle)",
+   "x": 76.0,
+   "y": 4.1,
+   "heading_deg": 181,
+   "size": null,
+   "height": null,
+   "notes": "white box at the start of the racing line; heading = direction the drawn line leaves the box (the way the drones face at the start); the drawn line first rounds the run-up flag (flag (icon 11)), so the drones face 181 deg, not straight at the timing gate (bearing to the timing gate: 75 deg)"
+  },
+  {
+   "n": null,
+   "type": "flag",
+   "label": "flag (icon 11)",
+   "x": 52.5,
+   "y": 7.9,
+   "heading_deg": null,
+   "size": null,
+   "height": null,
+   "notes": "position = bottom tip of the flag icon (pole base); line heading 170 deg at closest approach, 2.5 m from the base; line turns 108 deg round it; side set by hand from the drawing; the line loops clockwise round it; RUN-UP ONLY: rounded once on the way from the start box to the timing gate, not part of the lap (the lap returns to the timing gate by another route)",
+   "pass": "right"
+  },
+  {
+   "n": 1,
+   "type": "start",
+   "label": "timing / start gate (purple icon 20)",
+   "x": 82.4,
+   "y": 28.6,
+   "heading_deg": 126,
+   "size": "JDL gate (not dimensioned on the sheet)",
+   "height": null,
+   "notes": "position = icon centre (racing line passes 0.2 m from it); heading = perpendicular to the drawn gate bar, the line crosses it at 127 deg (0 deg off square)"
+  },
+  {
+   "n": 2,
+   "type": "flag",
+   "label": "flag (icon 12)",
+   "x": 78.9,
+   "y": 36.3,
+   "heading_deg": null,
+   "size": null,
+   "height": null,
+   "notes": "position = bottom tip of the flag icon (pole base); line heading 103 deg at closest approach, 2.1 m from the base; line turns 94 deg round it",
+   "pass": "right"
+  },
+  {
+   "n": 3,
+   "type": "flag",
+   "label": "flag (icon 13)",
+   "x": 82.0,
+   "y": 48.4,
+   "heading_deg": null,
+   "size": null,
+   "height": null,
+   "notes": "position = bottom tip of the flag icon (pole base); line heading 90 deg at closest approach, 3.1 m from the base; line turns 114 deg round it",
+   "pass": "left"
+  },
+  {
+   "n": 4,
+   "type": "flag",
+   "label": "flag (icon 7)",
+   "x": 78.9,
+   "y": 59.1,
+   "heading_deg": null,
+   "size": null,
+   "height": null,
+   "notes": "position = bottom tip of the flag icon (pole base); line heading 125 deg at closest approach, 2.7 m from the base",
+   "pass": "right"
+  },
+  {
+   "n": 5,
+   "type": "gate",
+   "label": "gate (yellow icon 22)",
+   "x": 76.0,
+   "y": 66.0,
+   "heading_deg": 51,
+   "size": "JDL gate (not dimensioned on the sheet)",
+   "height": null,
+   "notes": "position = icon centre (racing line passes 0.6 m from it); heading = perpendicular to the drawn gate bar, the line crosses it at 82 deg (31 deg off square); flown north, loop behind it, back south-west through it (pass 2)"
+  },
+  {
+   "n": 6,
+   "type": "gate",
+   "label": "gate (yellow icon 22) - pass 2",
+   "x": 76.0,
+   "y": 66.0,
+   "heading_deg": 231,
+   "size": "JDL gate (not dimensioned on the sheet)",
+   "height": null,
+   "notes": "position = icon centre (racing line passes 0.7 m from it); heading = perpendicular to the drawn gate bar, the line crosses it at 228 deg (3 deg off square)"
+  },
+  {
+   "n": 7,
+   "type": "flag",
+   "label": "flag (icon 14)",
+   "x": 53.0,
+   "y": 61.0,
+   "heading_deg": null,
+   "size": null,
+   "height": null,
+   "notes": "position = bottom tip of the flag icon (pole base); line heading 177 deg at closest approach, 3.3 m from the base",
+   "pass": "left"
+  },
+  {
+   "n": 8,
+   "type": "flag",
+   "label": "flag (icon 1)",
+   "x": 52.0,
+   "y": 65.2,
+   "heading_deg": null,
+   "size": null,
+   "height": null,
+   "notes": "position = bottom tip of the flag icon (pole base); line heading 177 deg at closest approach, 0.8 m from the base",
+   "pass": "right"
+  },
+  {
+   "n": 9,
+   "type": "gate",
+   "label": "gate (yellow icon 23)",
+   "x": 40.1,
+   "y": 65.2,
+   "heading_deg": 181,
+   "size": "JDL gate (not dimensioned on the sheet)",
+   "height": null,
+   "notes": "position = icon centre (racing line passes 0.3 m from it); heading = perpendicular to the drawn gate bar, the line crosses it at 177 deg (4 deg off square)"
+  },
+  {
+   "n": 10,
+   "type": "flag",
+   "label": "flag (icon 25)",
+   "x": 17.3,
+   "y": 60.5,
+   "heading_deg": null,
+   "size": null,
+   "height": null,
+   "notes": "position = bottom tip of the flag icon (pole base); line heading 296 deg at closest approach, 2.1 m from the base; line turns 114 deg round it",
+   "pass": "left"
+  },
+  {
+   "n": 11,
+   "type": "flag",
+   "label": "flag (icon 4)",
+   "x": 29.1,
+   "y": 49.4,
+   "heading_deg": null,
+   "size": null,
+   "height": null,
+   "notes": "position = bottom tip of the flag icon (pole base); line heading 334 deg at closest approach, 2.4 m from the base; line turns 71 deg round it",
+   "pass": "left"
+  },
+  {
+   "n": 12,
+   "type": "flag",
+   "label": "flag (icon 15)",
+   "x": 59.4,
+   "y": 49.4,
+   "heading_deg": null,
+   "size": null,
+   "height": null,
+   "notes": "position = bottom tip of the flag icon (pole base); line heading 338 deg at closest approach, 2.8 m from the base; line turns 88 deg round it",
+   "pass": "right"
+  },
+  {
+   "n": 13,
+   "type": "flag",
+   "label": "flag (icon 9)",
+   "x": 59.4,
+   "y": 40.0,
+   "heading_deg": null,
+   "size": null,
+   "height": null,
+   "notes": "position = bottom tip of the flag icon (pole base); line heading 221 deg at closest approach, 2.6 m from the base; line turns 75 deg round it",
+   "pass": "right"
+  },
+  {
+   "n": 14,
+   "type": "gate",
+   "label": "gate (yellow icon 16)",
+   "x": 52.8,
+   "y": 34.8,
+   "heading_deg": 194,
+   "size": "JDL gate (not dimensioned on the sheet)",
+   "height": null,
+   "notes": "position = icon centre (racing line passes 0.2 m from it); heading = perpendicular to the drawn gate bar, the line crosses it at 198 deg (3 deg off square)"
+  },
+  {
+   "n": 15,
+   "type": "gate",
+   "label": "gate (yellow icon 17)",
+   "x": 31.6,
+   "y": 20.7,
+   "heading_deg": 221,
+   "size": "JDL gate (not dimensioned on the sheet)",
+   "height": null,
+   "notes": "position = icon centre (racing line passes 0.2 m from it); heading = perpendicular to the drawn gate bar, the line crosses it at 223 deg (1 deg off square)"
+  },
+  {
+   "n": 16,
+   "type": "flag",
+   "label": "flag (icon 8)",
+   "x": 18.1,
+   "y": 13.5,
+   "heading_deg": null,
+   "size": null,
+   "height": null,
+   "notes": "position = bottom tip of the flag icon (pole base); line heading 166 deg at closest approach, 1.8 m from the base; line turns 98 deg round it",
+   "pass": "right"
+  },
+  {
+   "n": 17,
+   "type": "flag",
+   "label": "flag (icon 19)",
+   "x": 14.4,
+   "y": 29.3,
+   "heading_deg": null,
+   "size": null,
+   "height": null,
+   "notes": "position = bottom tip of the flag icon (pole base); line heading 62 deg at closest approach, 3.7 m from the base; line turns 122 deg round it",
+   "pass": "right"
+  },
+  {
+   "n": 18,
+   "type": "flag",
+   "label": "flag (icon 18)",
+   "x": 26.7,
+   "y": 21.9,
+   "heading_deg": null,
+   "size": null,
+   "height": null,
+   "notes": "position = bottom tip of the flag icon (pole base); line heading 334 deg at closest approach, 3.4 m from the base",
+   "pass": "right"
+  },
+  {
+   "n": 19,
+   "type": "flag",
+   "label": "flag (icon 5)",
+   "x": 29.9,
+   "y": 25.5,
+   "heading_deg": null,
+   "size": null,
+   "height": null,
+   "notes": "position = bottom tip of the flag icon (pole base); line heading 356 deg at closest approach, 1.0 m from the base",
+   "pass": "left"
+  },
+  {
+   "n": 20,
+   "type": "flag",
+   "label": "flag (icon 10)",
+   "x": 52.5,
+   "y": 16.3,
+   "heading_deg": null,
+   "size": null,
+   "height": null,
+   "notes": "position = bottom tip of the flag icon (pole base); line heading 179 deg at closest approach, 2.4 m from the base; line turns 302 deg round it; side set by hand from the drawing; the line makes a full anticlockwise loop round it [recheck 2026-12-19: PDF: full anticlockwise 360 round it]",
+   "pass": "left",
+   "orbit": true
+  },
+  {
+   "n": 21,
+   "type": "flag",
+   "label": "flag (icon 6)",
+   "x": 80.3,
+   "y": 16.3,
+   "heading_deg": null,
+   "size": null,
+   "height": null,
+   "notes": "position = bottom tip of the flag icon (pole base); line heading 44 deg at closest approach, 3.0 m from the base; line turns 85 deg round it; side set by hand from the drawing; the drawn line ends where the lap rejoins the run-up path just before this flag; taken from that identical section (box -> timing gate), which every lap re-uses into the timing gate",
+   "pass": "left"
+  }
+ ],
+ "how_positions_were_obtained": "Vector extraction from the organiser's course PDF: the racing line is one vector path (cyan) from the start box through the purple timing gate round the course and back to it; flags (red icons) and gates (light-blue bars, purple = timing gate) are separate vector shapes. Positions (audit 2026-12-16): a flag = the bottom tip of its feather-flag icon (the pole base; the drawn line wraps round these tips), a gate = the icon centre (the line is drawn through it). Order = position along the line, re-read pass by pass on an overlay of the PDF; gate heading = perpendicular to the drawn gate bar, oriented along the line; flag side = side of the line the pole base lies on, checked against the drawing. Scale from the football pitch markings on the satellite photo (touchlines 282 x 182 pt = 105 x 68 m, 0.373 m/pt); cross-check: the parking stalls beside the pitch measure 2.5 m on this scale.",
+ "confidence": "medium-high for order and pass sides (organiser's vector racing line, re-checked pass by pass on an overlay); medium for positions (scale from an assumed 105 x 68 m pitch, checked on the parking stalls; flags at the pole tip of the icon, gates at the icon centre, about +-2 m)",
+ "gaps": [
+  "The sheet notes that part of the layout may change depending on analog / HD video conditions (アナログ波、HD波の状況により一部レイアウトが変更となる可能性があります).",
+  "The top-right gate is flown twice (north through it, a loop just behind it, back south-west through it).",
+  "Background photo is the same as the 2024 Round 1 sheet (pitch scale 0.373 m/pt reused).",
+  "Icons are not to scale. Flags are placed at the pole tip of the flag icon, gates at the icon centre; gate sizes and flag heights are not on the sheet (the game uses its standard gate).",
+  "Run-up: the line from the start box rounds flag (icon 11) once before the timing gate; the lap comes back to the timing gate by another route, so they are kept with n = null (placed, flown only on the way to the first timing-gate pass)."
+ ],
+ "audit": {
+  "date": "2026-12-16",
+  "checked_against": [
+   "2025 R1コース.pdf",
+   "diagram_p1.png",
+   "vector paths of the course PDF (work/audit_C/jdl_extract_c.py, overlay ov2_*.png)",
+   "https://speedhive.mylaps.com/Events/2969769"
+  ],
+  "changes": [
+   "Flags moved from the icon centroid to the icon's bottom tip (the pole base): about 5.2 m each.",
+   "Every flag pass side re-checked on an overlay of the PDF (several were wrong with the centroid positions).",
+   "Gate headings now perpendicular to the drawn gate bar (were the line direction).",
+   "Launch heading added: the direction the drawn line leaves the start box.",
+   "laps set from the official timing (was null).",
+   "Flag 11 (bottom centre) is a run-up-only flag (n null); flag 6 closes every lap (taken from the shared run-up section).",
+   "Flag 5 listed once (its close pass between flags 18 and 5); the far pass 5.7 m away was dropped. Gate 15 (icon 17) is flown once: the second line pass is 4.6 m beside it."
+  ],
+  "remaining_doubts": [
+   "Scale is not printed on the sheet (see frame), positions about +-2 m."
+  ]
+ }
+}

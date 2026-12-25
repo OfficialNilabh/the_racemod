@@ -1,0 +1,77 @@
+{
+ "source": "Main-Track-Sections.png: anticlockwise ~25 ft loops round the tower 21/22, gate 23 from the east",
+ "vias": [
+  {
+   "after_n": 21,
+   "sheet": [
+    100.0,
+    24.0
+   ],
+   "y": 2.6
+  },
+  {
+   "after_n": 21,
+   "sheet": [
+    113.0,
+    33.0
+   ],
+   "y": 2.2
+  },
+  {
+   "after_n": 21,
+   "sheet": [
+    103.0,
+    48.0
+   ],
+   "y": 2.0
+  },
+  {
+   "after_n": 21,
+   "sheet": [
+    84.0,
+    45.0
+   ],
+   "y": 2.2
+  },
+  {
+   "after_n": 21,
+   "sheet": [
+    77.0,
+    32.0
+   ],
+   "y": 2.6
+  },
+  {
+   "after_n": 21,
+   "sheet": [
+    84.0,
+    19.0
+   ],
+   "y": 3.0
+  },
+  {
+   "after_n": 22,
+   "sheet": [
+    106.0,
+    49.0
+   ],
+   "y": 2.0
+  },
+  {
+   "after_n": 22,
+   "sheet": [
+    118.0,
+    46.0
+   ],
+   "y": 1.6
+  },
+  {
+   "after_n": 22,
+   "sheet": [
+    118.0,
+    58.0
+   ],
+   "y": 1.2
+  }
+ ]
+}

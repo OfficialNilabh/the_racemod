@@ -1,0 +1,313 @@
+{
+	"version": 2,
+	"id": "builtin_multigp_io_2024_spec",
+	"name": "2024 MultiGP International Open - HDZero 7in Spec track (FPVgan)",
+	"zone": "track",
+	"laps": 3,
+	"author": "MultiGP",
+	"series": "MultiGP 2024",
+	"source": "MultiGP 2024. https://www.multigp.com/international-open-2024/tracks/spec-track/; https://www.multigp.com/wp-content/uploads/2024/05/2024_Spec_Track.png",
+	"drone": {
+		"vehicle": "5in_racer"
+	},
+	"items": [
+		{
+			"gate": "ZLS",
+			"pos": [
+				-14.9351,
+				0.0,
+				8.3694
+			],
+			"yaw": -72.3,
+			"on": -1
+		},
+		{
+			"gate": "ZLG",
+			"pos": [
+				-24.2451,
+				0.0,
+				23.1977
+			],
+			"yaw": 67.7,
+			"on": -1
+		},
+		{
+			"gate": "ZLG",
+			"pos": [
+				-37.3383,
+				0.0,
+				-2.4995
+			],
+			"yaw": -22.3,
+			"on": -1
+		},
+		{
+			"gate": "ZLG",
+			"pos": [
+				-34.4979,
+				0.0,
+				-1.3346
+			],
+			"yaw": -22.3,
+			"on": -1,
+			"beside": 2
+		},
+		{
+			"gate": "ZLG",
+			"pos": [
+				-24.6892,
+				0.0,
+				-13.5524
+			],
+			"yaw": -22.3,
+			"on": -1
+		},
+		{
+			"gate": "ZLG",
+			"pos": [
+				-7.7471,
+				0.0,
+				-6.5055
+			],
+			"yaw": 7.7,
+			"on": -1
+		},
+		{
+			"gate": "ZLG",
+			"pos": [
+				-19.6061,
+				0.0,
+				-38.3167
+			],
+			"yaw": -27.3,
+			"on": -1
+		},
+		{
+			"gate": "ZLG",
+			"pos": [
+				-13.5132,
+				0.0,
+				-46.4262
+			],
+			"yaw": -57.3,
+			"on": -1
+		},
+		{
+			"gate": "ZLG",
+			"pos": [
+				-3.3565,
+				0.0,
+				-45.3248
+			],
+			"yaw": -132.3,
+			"on": -1
+		},
+		{
+			"gate": "ZLG",
+			"pos": [
+				10.0747,
+				0.0,
+				-12.7694
+			],
+			"yaw": -122.3,
+			"on": -1
+		},
+		{
+			"gate": "ZLG",
+			"pos": [
+				39.2843,
+				0.0,
+				-0.1304
+			],
+			"yaw": -112.3,
+			"on": -1
+		},
+		{
+			"gate": "ZLG",
+			"pos": [
+				21.7557,
+				0.0,
+				4.3752
+			],
+			"yaw": 157.7,
+			"on": -1
+		},
+		{
+			"gate": "ZLG",
+			"pos": [
+				23.3813,
+				0.0,
+				25.6319
+			],
+			"yaw": 167.7,
+			"on": -1
+		},
+		{
+			"gate": "ZLG",
+			"pos": [
+				8.4937,
+				0.0,
+				32.695
+			],
+			"yaw": 67.7,
+			"on": -1
+		},
+		{
+			"gate": "ZLG",
+			"pos": [
+				9.6586,
+				0.0,
+				29.8546
+			],
+			"yaw": 67.7,
+			"on": -1,
+			"beside": 13
+		},
+		{
+			"gate": "ZLG",
+			"pos": [
+				10.8236,
+				0.0,
+				27.0142
+			],
+			"yaw": 67.7,
+			"on": -1,
+			"beside": 13
+		},
+		{
+			"gate": "ZLG",
+			"pos": [
+				-9.6485,
+				0.0,
+				21.3427
+			],
+			"yaw": 67.7,
+			"on": -1
+		},
+		{
+			"gate": "ZLXT",
+			"pos": [
+				-0.7378,
+				0.0,
+				39.46
+			],
+			"yaw": -127.6,
+			"on": -1
+		},
+		{
+			"gate": "ZLXTI",
+			"pos": [
+				10.3233,
+				0.0,
+				32.7298
+			],
+			"yaw": 157.7,
+			"on": -1
+		}
+	],
+	"route": [
+		{
+			"item": 0,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 17,
+			"mark": "left"
+		},
+		{
+			"item": 1,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 2,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 4,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 3,
+			"opening": 0,
+			"flip": true
+		},
+		{
+			"item": 0,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 5,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 6,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 7,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 8,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 9,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 10,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 10,
+			"opening": 0,
+			"flip": true
+		},
+		{
+			"item": 11,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 12,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 18,
+			"mark": "right"
+		},
+		{
+			"item": 15,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 16,
+			"opening": 0,
+			"flip": false
+		}
+	],
+	"spawn": {
+		"pos": [
+			-50.4684,
+			0.3,
+			20.5469
+		],
+		"yaw": -69.3,
+		"auto": false
+	},
+	"class": "5inch"
+}

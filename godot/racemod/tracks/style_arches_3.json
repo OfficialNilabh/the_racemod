@@ -1,0 +1,348 @@
+{
+	"version": 2,
+	"id": "builtin_style_arches_3",
+	"name": "Arch Gates 3 - Intermediate",
+	"zone": "small",
+	"class": "5inch",
+	"laps": 3,
+	"author": "The Zone race mod",
+	"series": "AI",
+	"style": "arches",
+	"level": 3,
+	"source": "Original track for the race mod: rod arch gates of one make per track, arch lanes and the arch tunnel.",
+	"variant": 1,
+	"drone": {
+		"vehicle": "5in_racer"
+	},
+	"items": [
+		{
+			"gate": "C20f",
+			"pos": [
+				21.4204,
+				0.0,
+				-10.4277
+			],
+			"yaw": -180.0,
+			"on": -1
+		},
+		{
+			"gate": "C20f",
+			"pos": [
+				21.4204,
+				0.0,
+				-3.7417
+			],
+			"yaw": -180.0,
+			"on": -1
+		},
+		{
+			"gate": "C20f",
+			"pos": [
+				21.4204,
+				0.0,
+				2.9443
+			],
+			"yaw": -180.0,
+			"on": -1
+		},
+		{
+			"gate": "C20f",
+			"pos": [
+				21.4204,
+				0.0,
+				6.8443
+			],
+			"yaw": -180.0,
+			"on": -1
+		},
+		{
+			"gate": "C20f",
+			"pos": [
+				21.4204,
+				0.0,
+				10.7443
+			],
+			"yaw": -180.0,
+			"on": -1
+		},
+		{
+			"gate": "C20f",
+			"pos": [
+				13.6204,
+				0.0,
+				10.6963
+			],
+			"yaw": 0.0,
+			"on": -1
+		},
+		{
+			"gate": "C20f",
+			"pos": [
+				13.6204,
+				0.0,
+				3.9623
+			],
+			"yaw": 0.0,
+			"on": -1
+		},
+		{
+			"gate": "C12",
+			"pos": [
+				-3.9466,
+				0.0,
+				5.2353
+			],
+			"yaw": -180.0,
+			"on": -1
+		},
+		{
+			"gate": "C20f",
+			"pos": [
+				-3.9466,
+				0.0,
+				13.2423
+			],
+			"yaw": -180.0,
+			"on": -1
+		},
+		{
+			"gate": "C20f",
+			"pos": [
+				-11.7466,
+				0.0,
+				15.0613
+			],
+			"yaw": 0.0,
+			"on": -1
+		},
+		{
+			"gate": "C13a",
+			"pos": [
+				-11.7466,
+				0.0,
+				8.8733
+			],
+			"yaw": -180.0,
+			"on": -1
+		},
+		{
+			"gate": "C13a",
+			"pos": [
+				-11.7466,
+				0.0,
+				2.2733
+			],
+			"yaw": 0.0,
+			"on": -1
+		},
+		{
+			"gate": "C13a",
+			"pos": [
+				-11.7466,
+				0.0,
+				-4.3267
+			],
+			"yaw": -180.0,
+			"on": -1
+		},
+		{
+			"gate": "C13a",
+			"pos": [
+				-11.7466,
+				0.0,
+				-10.9267
+			],
+			"yaw": 0.0,
+			"on": -1
+		},
+		{
+			"gate": "C20f",
+			"pos": [
+				0.9094,
+				0.0,
+				-21.9137
+			],
+			"yaw": -90.0,
+			"on": -1
+		},
+		{
+			"gate": "C20f",
+			"pos": [
+				8.7644,
+				0.0,
+				-23.5307
+			],
+			"yaw": -90.0,
+			"on": -1
+		},
+		{
+			"gate": "C20f",
+			"pos": [
+				8.7644,
+				0.0,
+				-20.2977
+			],
+			"yaw": -90.0,
+			"on": -1,
+			"beside": 15
+		},
+		{
+			"gate": "C13b",
+			"pos": [
+				19.1204,
+				0.0,
+				-19.6147
+			],
+			"yaw": 45.0,
+			"on": -1
+		},
+		{
+			"gate": "C13a",
+			"pos": [
+				17.5204,
+				0.0,
+				21.9903
+			],
+			"yaw": -12.9,
+			"on": -1
+		},
+		{
+			"gate": "C13b",
+			"pos": [
+				11.3154,
+				0.0,
+				-5.2667
+			],
+			"yaw": 45.0,
+			"on": -1
+		},
+		{
+			"gate": "C13b",
+			"pos": [
+				-1.3846,
+				0.0,
+				-5.0097
+			],
+			"yaw": 135.0,
+			"on": -1
+		},
+		{
+			"gate": "C13b",
+			"pos": [
+				-9.5486,
+				0.0,
+				-19.7167
+			],
+			"yaw": 135.0,
+			"on": -1
+		}
+	],
+	"route": [
+		{
+			"item": 0,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 1,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 2,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 3,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 4,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 18,
+			"mark": "right"
+		},
+		{
+			"item": 5,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 6,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 19,
+			"mark": "left"
+		},
+		{
+			"item": 20,
+			"mark": "left",
+			"orbit": true
+		},
+		{
+			"item": 7,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 8,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 9,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 10,
+			"mark": "right"
+		},
+		{
+			"item": 11,
+			"mark": "left"
+		},
+		{
+			"item": 12,
+			"mark": "right"
+		},
+		{
+			"item": 13,
+			"mark": "left"
+		},
+		{
+			"item": 21,
+			"mark": "right"
+		},
+		{
+			"item": 14,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 16,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 17,
+			"mark": "right"
+		}
+	],
+	"spawn": {
+		"pos": [
+			21.4204,
+			0.3,
+			-18.4277
+		],
+		"yaw": -180.0,
+		"auto": false
+	}
+}

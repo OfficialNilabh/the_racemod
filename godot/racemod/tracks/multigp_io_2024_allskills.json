@@ -1,0 +1,263 @@
+{
+	"version": 2,
+	"id": "builtin_multigp_io_2024_allskills",
+	"name": "2024 MultiGP International Open - WREKD All Skills track (AyyyKayyy)",
+	"zone": "field3",
+	"laps": 3,
+	"author": "MultiGP",
+	"series": "MultiGP 2024",
+	"source": "MultiGP 2024. https://www.multigp.com/international-open-2024/tracks/all-skills/; https://www.multigp.com/wp-content/uploads/2024/05/2024_WREKD_All_Skills.png",
+	"drone": {
+		"vehicle": "5in_racer"
+	},
+	"items": [
+		{
+			"gate": "ZYS",
+			"pos": [
+				6.875,
+				0.0,
+				14.0262
+			],
+			"yaw": -93.9,
+			"on": -1
+		},
+		{
+			"gate": "ZYM",
+			"pos": [
+				16.4699,
+				0.0,
+				-12.4486
+			],
+			"yaw": 84.1,
+			"on": -1
+		},
+		{
+			"gate": "ZYG",
+			"pos": [
+				16.4699,
+				2.471,
+				-12.4486
+			],
+			"yaw": 84.1,
+			"on": 1
+		},
+		{
+			"gate": "ZYD",
+			"pos": [
+				5.2603,
+				0.0,
+				-9.3969
+			],
+			"yaw": 175.1,
+			"on": -1
+		},
+		{
+			"gate": "ZYG",
+			"pos": [
+				16.2984,
+				0.0,
+				-8.5803
+			],
+			"yaw": 86.1,
+			"on": -1
+		},
+		{
+			"gate": "ZYG",
+			"pos": [
+				15.5889,
+				0.0,
+				3.1637
+			],
+			"yaw": 86.1,
+			"on": -1
+		},
+		{
+			"gate": "ZYD",
+			"pos": [
+				3.1973,
+				0.0,
+				-5.4681
+			],
+			"yaw": 45.1,
+			"on": -1
+		},
+		{
+			"gate": "ZYG",
+			"pos": [
+				-28.2056,
+				0.0,
+				-6.0233
+			],
+			"yaw": 56.1,
+			"on": -1
+		},
+		{
+			"gate": "ZYG",
+			"pos": [
+				-28.1404,
+				0.0,
+				-12.8016
+			],
+			"yaw": 175.1,
+			"on": -1
+		},
+		{
+			"gate": "ZYG",
+			"pos": [
+				-17.5128,
+				0.0,
+				3.8408
+			],
+			"yaw": -34.9,
+			"on": -1
+		},
+		{
+			"gate": "ZYG",
+			"pos": [
+				-7.7906,
+				0.0,
+				4.6249
+			],
+			"yaw": 175.1,
+			"on": -1
+		},
+		{
+			"gate": "ZYXT",
+			"pos": [
+				32.1617,
+				0.0,
+				12.8172
+			],
+			"yaw": -3.9,
+			"on": -1
+		},
+		{
+			"gate": "ZYXTI",
+			"pos": [
+				31.3178,
+				0.0,
+				3.6867
+			],
+			"yaw": -179.5,
+			"on": -1
+		},
+		{
+			"gate": "ZYXT",
+			"pos": [
+				31.9488,
+				0.0,
+				-4.6717
+			],
+			"yaw": -3.9,
+			"on": -1
+		},
+		{
+			"gate": "ZYXT",
+			"pos": [
+				-7.6169,
+				0.0,
+				-12.2574
+			],
+			"yaw": 51.0,
+			"on": -1
+		},
+		{
+			"gate": "ZYXTI",
+			"pos": [
+				-25.7479,
+				0.0,
+				-7.5667
+			],
+			"yaw": -65.8,
+			"on": -1
+		}
+	],
+	"route": [
+		{
+			"item": 0,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 11,
+			"mark": "left"
+		},
+		{
+			"item": 12,
+			"mark": "right"
+		},
+		{
+			"item": 13,
+			"mark": "left",
+			"orbit": true
+		},
+		{
+			"item": 1,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 3,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 2,
+			"opening": 0,
+			"flip": true
+		},
+		{
+			"item": 4,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 5,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 6,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 14,
+			"mark": "left"
+		},
+		{
+			"item": 15,
+			"mark": "right"
+		},
+		{
+			"item": 7,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 8,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 9,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 10,
+			"opening": 0,
+			"flip": false
+		}
+	],
+	"spawn": {
+		"pos": [
+			-32.5202,
+			0.3,
+			11.555
+		],
+		"yaw": -93.9,
+		"auto": false
+	},
+	"class": "5inch"
+}

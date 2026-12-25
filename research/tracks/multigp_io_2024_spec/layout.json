@@ -1,0 +1,285 @@
+{
+ "name": "2024 MultiGP International Open - HDZero 7in Spec track (FPVgan)",
+ "series": "MultiGP 2024",
+ "organiser": "MultiGP",
+ "year": 2024,
+ "class": "5inch",
+ "source_urls": [
+  "https://www.multigp.com/international-open-2024/tracks/spec-track/",
+  "https://www.multigp.com/wp-content/uploads/2024/05/2024_Spec_Track.png"
+ ],
+ "year_evidence": "Page 'Spec Track' under /international-open-2024/tracks/: 'the Hdzero Spec Track, designed by Travis FPVgan Daley'; IO 7in Spec qualifying WED JUNE 12, 7in Stock Race THU JUNE 13 (2024 dates); image uploaded 2024/05.",
+ "units": "ft",
+ "field_size": [
+  302.5,
+  283
+ ],
+ "laps": 3,
+ "frame": "Origin = image px (420,1050) (SW of everything drawn: left fence line x=420 px, bottom edge of the render), +x = image right, +y = image up; uniform scale 3.57 px/ft (render is close to top-down, mild perspective ignored). SCALE IS ASSUMED.",
+ "elements": [
+  {
+   "n": null,
+   "type": "launch",
+   "label": "launch pad (NE corner)",
+   "x": 278.1,
+   "y": 265.6,
+   "heading_deg": 223,
+   "size": null,
+   "height": null,
+   "notes": "dashed launch line runs SW to the centre gate [image px 1413,102]"
+  },
+  {
+   "n": 1,
+   "type": "start",
+   "label": "centre gate (start/finish)",
+   "x": 185.4,
+   "y": 184.4,
+   "heading_deg": 220,
+   "size": "7x6 (assumed)",
+   "height": null,
+   "notes": "gate frame rotated about 45 deg; a small flag/post stands just N of it [image px 1082,392]"
+  },
+  {
+   "n": 2,
+   "type": "flag",
+   "label": "white feather flag of the top turn marker (rounded with the dark gate beside it)",
+   "x": 103.6,
+   "y": 261.1,
+   "heading_deg": null,
+   "size": null,
+   "height": null,
+   "notes": "base px ~790,120 (fabric leans out radially to px 775,90); the line loops counter-clockwise round this flag and the dark edge-on gate 1 m east of it (N up px x~830, W over px y~95, S down px x~752, E along px y~175): flag inside the loop = left. The gate itself is not flown (see gaps). stand-alone",
+   "pass": "left"
+  },
+  {
+   "n": 3,
+   "type": "gate",
+   "label": "top gate (E run)",
+   "x": 195.2,
+   "y": 241.0,
+   "heading_deg": 0,
+   "size": "7x6 (assumed)",
+   "height": null,
+   "notes": " [image px 1117,190]"
+  },
+  {
+   "n": 4,
+   "type": "side2",
+   "label": "right gate pair (2 side by side), southbound pass",
+   "x": 261.9,
+   "y": 179.3,
+   "heading_deg": 270,
+   "size": "2 x 7x6 side by side (~16 ft span incl. lean)",
+   "height": null,
+   "notes": "two frames side by side px 1325-1384,404-418 (plane E-W). The line goes S through the W opening (px 1337,412) = opening 1 looking S, round a clockwise teardrop, and back N through the E opening [recheck 2026-12-19: render line through the other opening / the other way]",
+   "opening": 0
+  },
+  {
+   "n": 5,
+   "type": "gate",
+   "label": "gate at the bottom of the right teardrop (missing before)",
+   "x": 242.3,
+   "y": 130.0,
+   "heading_deg": 270,
+   "size": "7x6",
+   "height": null,
+   "notes": "edge-on frame px 1272-1297,585 with its shadow at px 1247-1265,567-582; the teardrop's W side passes through its W half heading N (px 1280,585) [recheck 2026-12-19: render line through the other opening / the other way]"
+  },
+  {
+   "n": 6,
+   "type": "side2",
+   "label": "right gate pair, northbound pass",
+   "x": 261.9,
+   "y": 179.3,
+   "heading_deg": 90,
+   "size": "2 x 7x6 side by side (~16 ft span incl. lean)",
+   "height": null,
+   "notes": "back N through the E opening (px 1359,404) = opening 1 looking N [recheck 2026-12-19: render line through the other opening / the other way]",
+   "opening": 0
+  },
+  {
+   "n": 7,
+   "type": "gate",
+   "label": "centre gate, second pass (tight loop)",
+   "x": 185.4,
+   "y": 184.4,
+   "heading_deg": 180,
+   "size": "7x6 (assumed)",
+   "height": null,
+   "notes": "line returns W at y~345 px and makes a tight loop SE of the centre gate before heading S; whether the gate itself is flown again is uncertain [image px 1082,392]"
+  },
+  {
+   "n": 8,
+   "type": "gate",
+   "label": "gate S of centre",
+   "x": 182.1,
+   "y": 130.3,
+   "heading_deg": 300,
+   "size": "7x6 (assumed)",
+   "height": null,
+   "notes": "24 px wide [image px 1070,585]"
+  },
+  {
+   "n": 9,
+   "type": "gate",
+   "label": "bottom-right gate",
+   "x": 257.7,
+   "y": 48.5,
+   "heading_deg": 265,
+   "size": "7x6 (assumed)",
+   "height": null,
+   "notes": " [image px 1340,877]"
+  },
+  {
+   "n": 10,
+   "type": "gate",
+   "label": "bottom gate 2",
+   "x": 249.3,
+   "y": 16.3,
+   "heading_deg": 235,
+   "size": "7x6 (assumed)",
+   "height": null,
+   "notes": " [image px 1310,992]"
+  },
+  {
+   "n": 11,
+   "type": "gate",
+   "label": "bottom gate 3",
+   "x": 217.1,
+   "y": 7.0,
+   "heading_deg": 160,
+   "size": "7x6 (assumed)",
+   "height": null,
+   "notes": " [image px 1195,1025]"
+  },
+  {
+   "n": 12,
+   "type": "gate",
+   "label": "bottom-centre gate",
+   "x": 135.8,
+   "y": 89.1,
+   "heading_deg": 170,
+   "size": "7x6 (assumed)",
+   "height": null,
+   "notes": "line returns NW then W [image px 905,732]"
+  },
+  {
+   "n": 13,
+   "type": "gate",
+   "label": "W hairpin gate",
+   "x": 31.4,
+   "y": 91.1,
+   "heading_deg": 180,
+   "size": "7x6 (assumed)",
+   "height": null,
+   "notes": "hairpin just W of it [image px 532,725]"
+  },
+  {
+   "n": 14,
+   "type": "gate",
+   "label": "W hairpin gate, return",
+   "x": 31.4,
+   "y": 91.1,
+   "heading_deg": 0,
+   "size": "7x6 (assumed)",
+   "height": null,
+   "notes": "return E (second pass uncertain) [image px 532,725]"
+  },
+  {
+   "n": 15,
+   "type": "gate",
+   "label": "left-centre gate",
+   "x": 79.0,
+   "y": 126.6,
+   "heading_deg": 90,
+   "size": "7x6 (assumed)",
+   "height": null,
+   "notes": " [image px 702,598]"
+  },
+  {
+   "n": 16,
+   "type": "gate",
+   "label": "left gate",
+   "x": 47.6,
+   "y": 189.1,
+   "heading_deg": 100,
+   "size": "7x6 (assumed)",
+   "height": null,
+   "notes": " [image px 590,375]"
+  },
+  {
+   "n": 17,
+   "type": "flag",
+   "label": "white feather flag NW of the slalom cluster",
+   "x": 78.4,
+   "y": 226.9,
+   "heading_deg": null,
+   "size": null,
+   "height": null,
+   "notes": "fabric px 668-705,220-245 (base at the inner end ~px 700,240); the line arcs over its N side and comes back down its E side (clockwise). stand-alone",
+   "pass": "right"
+  },
+  {
+   "n": 18,
+   "type": "side3",
+   "label": "top-left slalom: 3 gates side by side in a N-S line",
+   "x": 84.0,
+   "y": 219.0,
+   "heading_deg": 0,
+   "size": "7x6 (assumed), 3 frames",
+   "height": null,
+   "notes": "three edge-on frames px 712,225-300 (top banners) with feet at ~px 720-728; the line comes back SW across the N/middle frames, loops, and finally runs E through the S frame (px 700-730,283) = opening 2 looking E. The weave (which frames are flown in which direction before that) is not readable; only the final E pass is recorded",
+   "opening": 2
+  },
+  {
+   "n": 19,
+   "type": "gate",
+   "label": "gate on the E run back to centre",
+   "x": 153.2,
+   "y": 217.2,
+   "heading_deg": 0,
+   "size": "7x6 (assumed)",
+   "height": null,
+   "notes": "then SE back to the centre gate (finish) [image px 967,275]"
+  }
+ ],
+ "how_positions_were_obtained": "Measured on the official high-altitude VelociDrone render (no dimensions or numbers). Gates are drawn very small; ground points = gate frame centres. SCALE ASSUMPTION: 7 ft gate width = about 25 px (centre gate 25 px, gate at (1070,585) 24 px, hairpin gate 30 px incl. lean) -> 3.57 px/ft; uncertainty about +/-20 percent. Flight order traced along the yellow racing line with a pixel tracer: launch pad -> centre gate -> W/N loop -> top -> E -> right loop -> back through the centre -> S -> big bottom loop -> W to the hairpin -> N up the left -> slalom -> E back to the centre gate.",
+ "confidence": "low: scale assumed (+/-20 percent), positions +/-5 ft, order medium (single clean racing line), gate types (single vs pairs) low because gates are tiny in the render",
+ "gaps": [
+  "No printed scale, numbering or field size; the field is not closed by fences on the S side.",
+  "Class is a 7-inch spec class (MultiGP Spec firmware, 7in props, LED night race); recorded as '5inch' because the schema has no 7-inch value.",
+  "Top-left pair, top-left slalom cluster (3 small gates) and the right loop: exact gate count/type and which ones are flown through are not readable at this resolution.",
+  "Hairpin at the W gate: read as through the gate W and back E beside/through it (second pass uncertain).",
+  "Red dotted bars are VelociDrone checkpoints, not transcribed.",
+  "Slalom cluster: only the last (eastbound, south frame) pass is recorded; the weave through the other frames is not readable at 3.6 px/ft.",
+  "Dropped (not built): the dark edge-on gate of the top turn marker at (107.3, 258.3) ft (feet px 803,115-140, plane N-S). The yellow line encircles both it and its flag (loop px 752-833 x 95-178); at any drone height up to ~8 ft the line passes at or outside the gate's north upright, so the gate is rounded, not flown. The builder only builds gates that are flown, so only the flag (n2) is kept."
+ ],
+ "laps_evidence": "LiveFPV timing (spectrack.livefpv.com, linked from multigp.com/international-open-2024/results/): IO Spec Qual and Top24 (438249) and MultiGP 7in Stock Race (438250) Main Events 'Length: 3 Laps' (e.g. winner 3/1:43.734); the side races on this track, Hammers Group Race 2 and 3 (438251, 438254) and the Chapter Organizers Race (438252), were 2 laps. 3 = the headline spec races.",
+ "audit": {
+  "date": "2026-12-16",
+  "checked_against": [
+   "2024_Spec_Track.png (zoomed crops, yellow-line mask)",
+   "https://www.multigp.com/international-open-2024/tracks/spec-track/ (page text)",
+   "https://spectrack.livefpv.com/results/?p=view_event&id=438249",
+   "https://spectrack.livefpv.com/results/?p=view_event&id=438250",
+   "https://spectrack.livefpv.com/results/?p=view_event&id=438251",
+   "2024_Spec_Track.png (yellow-line crop px 700-880 x 70-200, work/audit_B/fu/sp24_topy.png)"
+  ],
+  "changes": [
+   "n2 'gate pair' split into the dark edge-on gate (flown W) + the white feather flag beside it (pass left, stand-alone).",
+   "Right gate (old n4) is a pair of side-by-side frames: now side2 flown S (W opening), then the teardrop, then N back through the E opening (second pass added).",
+   "Added the gate at the bottom of the right teardrop (px 1285,586), flown N.",
+   "Added the white feather flag NW of the slalom cluster (pass right).",
+   "Slalom cluster (old n15) typed side3, heading E, opening 2.",
+   "n renumbered; laps null -> 3.",
+   "follow-up 2026-12-17: laps 3 confirmed by the LiveFPV mains; evidence replaced.",
+   "follow-up 2026-12-17: Top gate (old n2, flown W) removed from the order: the CCW loop goes round the gate and its flag, never through the gate (it was why flag 'left' turned against the gate heading). Flag is now n2 (left); later n shift by -1."
+  ],
+  "remaining_doubts": [
+   "slalom weave",
+   "scale +-20 % (7 ft gate = 25 px)",
+   "centre gate second pass (n7 now) - tight loop beside it"
+  ],
+  "follow_up_date": "2026-12-17"
+ }
+}

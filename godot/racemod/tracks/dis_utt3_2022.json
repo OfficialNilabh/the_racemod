@@ -1,0 +1,144 @@
+{
+	"version": 2,
+	"id": "builtin_dis_utt3_2022",
+	"name": "Drones in School Universal Time Trial Track 3 - January 2023 virtual race (published Dec 2022)",
+	"zone": "rink",
+	"laps": 5,
+	"author": "Drones in School (MultiGP STEM Alliance)",
+	"series": "Drones in School 2022",
+	"source": "Drones in School (MultiGP STEM Alliance) 2022. https://www.dronesinschool.com/virtual; https://irp.cdn-website.com/e4c557cb/files/uploaded/UTT-Track-3.pdf",
+	"drone": {
+		"vehicle": "65mm_freestyle"
+	},
+	"items": [
+		{
+			"gate": "ZCP",
+			"pos": [
+				0.4812,
+				0.0,
+				-6.4732
+			],
+			"yaw": 96.6,
+			"on": -1
+		},
+		{
+			"gate": "ZCP",
+			"pos": [
+				-5.8774,
+				0.0,
+				-5.7374
+			],
+			"yaw": -83.4,
+			"on": -1
+		},
+		{
+			"gate": "ZCP",
+			"pos": [
+				-3.3335,
+				0.0,
+				0.3354
+			],
+			"yaw": -173.4,
+			"on": -1
+		},
+		{
+			"gate": "ZCP",
+			"pos": [
+				1.9352,
+				0.0,
+				6.093
+			],
+			"yaw": -83.4,
+			"on": -1
+		},
+		{
+			"gate": "ZCP",
+			"pos": [
+				5.2614,
+				0.0,
+				3.0234
+			],
+			"yaw": 6.6,
+			"on": -1
+		},
+		{
+			"gate": "ZCNI",
+			"pos": [
+				1.6286,
+				0.0,
+				3.4437
+			],
+			"yaw": -83.4,
+			"on": -1
+		},
+		{
+			"gate": "ZCN",
+			"pos": [
+				1.2082,
+				0.0,
+				-0.1901
+			],
+			"yaw": 6.6,
+			"on": -1
+		},
+		{
+			"gate": "ZCNI",
+			"pos": [
+				0.7877,
+				0.0,
+				-3.8238
+			],
+			"yaw": 127.9,
+			"on": -1
+		}
+	],
+	"route": [
+		{
+			"item": 0,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 1,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 2,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 3,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 4,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 5,
+			"mark": "right"
+		},
+		{
+			"item": 6,
+			"mark": "left"
+		},
+		{
+			"item": 7,
+			"mark": "right"
+		}
+	],
+	"spawn": {
+		"pos": [
+			4.114,
+			0.3,
+			-6.8935
+		],
+		"yaw": 96.6,
+		"auto": false
+	},
+	"class": "micro"
+}

@@ -1,0 +1,329 @@
+{
+	"version": 2,
+	"id": "builtin_style_panel_3",
+	"name": "Panel Gates 3 - Intermediate",
+	"zone": "track",
+	"class": "5inch",
+	"laps": 3,
+	"author": "The Zone race mod",
+	"series": "AI",
+	"style": "panel",
+	"level": 3,
+	"source": "Original track for the race mod: A2RL style panel gates with 1.5 m openings: raised, double, framed.",
+	"variant": 78,
+	"drone": {
+		"vehicle": "5in_racer"
+	},
+	"items": [
+		{
+			"gate": "C29a",
+			"pos": [
+				26.1016,
+				0.0,
+				-4.5372
+			],
+			"yaw": 157.7,
+			"on": -1
+		},
+		{
+			"gate": "C13g",
+			"pos": [
+				22.8216,
+				0.0,
+				3.4603
+			],
+			"yaw": -22.3,
+			"on": -1
+		},
+		{
+			"gate": "C13g",
+			"pos": [
+				20.3172,
+				0.0,
+				9.5667
+			],
+			"yaw": 157.7,
+			"on": -1
+		},
+		{
+			"gate": "C13g",
+			"pos": [
+				17.8127,
+				0.0,
+				15.673
+			],
+			"yaw": -22.3,
+			"on": -1
+		},
+		{
+			"gate": "C13g",
+			"pos": [
+				15.3083,
+				0.0,
+				21.7794
+			],
+			"yaw": 157.7,
+			"on": -1
+		},
+		{
+			"gate": "C29a",
+			"pos": [
+				-2.4195,
+				0.0,
+				14.5768
+			],
+			"yaw": -22.3,
+			"on": -1
+		},
+		{
+			"gate": "C29d",
+			"pos": [
+				0.8363,
+				0.0,
+				6.6385
+			],
+			"yaw": -22.3,
+			"on": -1
+		},
+		{
+			"gate": "C29a",
+			"pos": [
+				-6.2316,
+				0.0,
+				3.3161
+			],
+			"yaw": 157.7,
+			"on": -1
+		},
+		{
+			"gate": "C29a",
+			"pos": [
+				-9.3382,
+				0.0,
+				10.8908
+			],
+			"yaw": 157.7,
+			"on": -1
+		},
+		{
+			"gate": "C29a",
+			"pos": [
+				-22.0393,
+				0.0,
+				17.9038
+			],
+			"yaw": 67.7,
+			"on": -1
+		},
+		{
+			"gate": "C29c",
+			"pos": [
+				-25.611,
+				0.0,
+				2.6572
+			],
+			"yaw": -22.3,
+			"on": -1
+		},
+		{
+			"gate": "C29a",
+			"pos": [
+				-21.9568,
+				0.0,
+				-6.2526
+			],
+			"yaw": -22.3,
+			"on": -1
+		},
+		{
+			"gate": "C29a",
+			"pos": [
+				-18.7576,
+				0.0,
+				-14.053
+			],
+			"yaw": -22.3,
+			"on": -1
+		},
+		{
+			"gate": "C29a",
+			"pos": [
+				-15.5584,
+				0.0,
+				-21.8535
+			],
+			"yaw": -22.3,
+			"on": -1
+		},
+		{
+			"gate": "C29a",
+			"pos": [
+				0.7025,
+				0.0,
+				-27.6691
+			],
+			"yaw": -112.3,
+			"on": -1
+		},
+		{
+			"gate": "C29b",
+			"pos": [
+				9.6946,
+				0.0,
+				-23.9812
+			],
+			"yaw": -112.3,
+			"on": -1
+		},
+		{
+			"gate": "C29a",
+			"pos": [
+				18.6867,
+				0.0,
+				-20.2932
+			],
+			"yaw": -112.3,
+			"on": -1
+		},
+		{
+			"gate": "C13g",
+			"pos": [
+				8.7394,
+				0.0,
+				30.7097
+			],
+			"yaw": -67.3,
+			"on": -1
+		},
+		{
+			"gate": "C13g",
+			"pos": [
+				-4.0048,
+				0.0,
+				25.497
+			],
+			"yaw": -157.3,
+			"on": -1
+		},
+		{
+			"gate": "C13g",
+			"pos": [
+				2.214,
+				0.0,
+				-6.9986
+			],
+			"yaw": 147.3,
+			"on": -1
+		}
+	],
+	"route": [
+		{
+			"item": 0,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 1,
+			"mark": "right"
+		},
+		{
+			"item": 2,
+			"mark": "left"
+		},
+		{
+			"item": 3,
+			"mark": "right"
+		},
+		{
+			"item": 4,
+			"mark": "left"
+		},
+		{
+			"item": 17,
+			"mark": "right",
+			"orbit": true
+		},
+		{
+			"item": 18,
+			"mark": "right"
+		},
+		{
+			"item": 5,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 6,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 19,
+			"mark": "left"
+		},
+		{
+			"item": 7,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 8,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 9,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 10,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 10,
+			"opening": 1,
+			"flip": false
+		},
+		{
+			"item": 11,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 12,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 13,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 14,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 15,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 16,
+			"opening": 0,
+			"flip": false
+		}
+	],
+	"spawn": {
+		"pos": [
+			29.1372,
+			0.3,
+			-11.9389
+		],
+		"yaw": 157.7,
+		"auto": false
+	}
+}

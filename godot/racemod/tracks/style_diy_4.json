@@ -1,0 +1,327 @@
+{
+	"version": 2,
+	"id": "builtin_style_diy_4",
+	"name": "DIY Gates 4 - Hard",
+	"zone": "small",
+	"class": "micro",
+	"laps": 3,
+	"author": "The Zone race mod",
+	"series": "AI",
+	"style": "diy",
+	"level": 4,
+	"source": "Original track for the race mod: home-made gates: PVC frames and cubes, pool noodle arches, hula hoops; on the tennis courts.",
+	"variant": 25,
+	"drone": {
+		"vehicle": "2.5in_freestyle"
+	},
+	"items": [
+		{
+			"gate": "D02a",
+			"pos": [
+				0.7734,
+				0.0,
+				14.2463
+			],
+			"yaw": 90.0,
+			"on": -1
+		},
+		{
+			"gate": "D02b",
+			"pos": [
+				-5.7806,
+				0.0,
+				14.2463
+			],
+			"yaw": 90.0,
+			"on": -1
+		},
+		{
+			"gate": "D02a",
+			"pos": [
+				-5.6296,
+				0.0,
+				6.5523
+			],
+			"yaw": -90.0,
+			"on": -1
+		},
+		{
+			"gate": "D02a",
+			"pos": [
+				-6.0526,
+				0.0,
+				2.8023
+			],
+			"yaw": 90.0,
+			"on": -1
+		},
+		{
+			"gate": "D02c",
+			"pos": [
+				-5.0796,
+				0.0,
+				-0.9477
+			],
+			"yaw": -90.0,
+			"on": -1
+		},
+		{
+			"gate": "D03b",
+			"pos": [
+				-2.1416,
+				0.0,
+				-10.4737
+			],
+			"yaw": 90.0,
+			"on": -1
+		},
+		{
+			"gate": "D02a",
+			"pos": [
+				-7.3036,
+				0.0,
+				-10.4737
+			],
+			"yaw": 90.0,
+			"on": -1
+		},
+		{
+			"gate": "D02a",
+			"pos": [
+				-7.3676,
+				0.0,
+				-14.2237
+			],
+			"yaw": -90.0,
+			"on": -1
+		},
+		{
+			"gate": "D01",
+			"pos": [
+				-2.2706,
+				0.0,
+				-14.2237
+			],
+			"yaw": -90.0,
+			"on": -1
+		},
+		{
+			"gate": "D01",
+			"pos": [
+				-0.3206,
+				0.0,
+				-14.2237
+			],
+			"yaw": -90.0,
+			"on": -1
+		},
+		{
+			"gate": "D01",
+			"pos": [
+				1.6294,
+				0.0,
+				-14.2237
+			],
+			"yaw": -90.0,
+			"on": -1
+		},
+		{
+			"gate": "A13",
+			"pos": [
+				9.7274,
+				0.0,
+				-4.9387
+			],
+			"yaw": 0.0,
+			"on": -1
+		},
+		{
+			"gate": "A13",
+			"pos": [
+				9.7274,
+				0.0,
+				-1.6387
+			],
+			"yaw": -180.0,
+			"on": -1
+		},
+		{
+			"gate": "A13",
+			"pos": [
+				9.7274,
+				0.0,
+				1.6613
+			],
+			"yaw": 0.0,
+			"on": -1
+		},
+		{
+			"gate": "A13",
+			"pos": [
+				9.7274,
+				0.0,
+				4.9613
+			],
+			"yaw": -180.0,
+			"on": -1
+		},
+		{
+			"gate": "A13",
+			"pos": [
+				7.9364,
+				0.0,
+				12.4553
+			],
+			"yaw": -45.0,
+			"on": -1
+		},
+		{
+			"gate": "A13",
+			"pos": [
+				-12.5536,
+				0.0,
+				8.2833
+			],
+			"yaw": 135.0,
+			"on": -1
+		},
+		{
+			"gate": "A13",
+			"pos": [
+				2.8744,
+				0.0,
+				4.6773
+			],
+			"yaw": 0.4,
+			"on": -1
+		},
+		{
+			"gate": "A13",
+			"pos": [
+				2.9604,
+				0.0,
+				-2.9577
+			],
+			"yaw": -23.9,
+			"on": -1
+		},
+		{
+			"gate": "A13",
+			"pos": [
+				8.1074,
+				0.0,
+				-12.6037
+			],
+			"yaw": 45.0,
+			"on": -1
+		}
+	],
+	"route": [
+		{
+			"item": 0,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 1,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 1,
+			"opening": 1,
+			"flip": false
+		},
+		{
+			"item": 16,
+			"mark": "right"
+		},
+		{
+			"item": 2,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 17,
+			"mark": "left"
+		},
+		{
+			"item": 3,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 4,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 18,
+			"mark": "left"
+		},
+		{
+			"item": 5,
+			"opening": 1,
+			"flip": false
+		},
+		{
+			"item": 6,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 7,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 8,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 9,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 10,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 19,
+			"mark": "right"
+		},
+		{
+			"item": 11,
+			"mark": "right"
+		},
+		{
+			"item": 12,
+			"mark": "left"
+		},
+		{
+			"item": 13,
+			"mark": "right"
+		},
+		{
+			"item": 14,
+			"mark": "left"
+		},
+		{
+			"item": 15,
+			"mark": "right",
+			"orbit": true
+		}
+	],
+	"spawn": {
+		"pos": [
+			3.7734,
+			0.3,
+			14.2463
+		],
+		"yaw": 90.0,
+		"auto": false
+	}
+}

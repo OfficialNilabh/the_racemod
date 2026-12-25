@@ -1,0 +1,146 @@
+{
+ "name": "CDRA Qualification Track (seasons 2025-2026 and 2026-2027, identical layout)",
+ "series": "CDRA 2026",
+ "organiser": "MultiGP / Collegiate Drone Racing Association",
+ "year": 2026,
+ "class": "5inch",
+ "source_urls": [
+  "https://www.multigp.com/cdra/track/",
+  "https://www.multigp.com/wp-content/uploads/2026/11/2026-CDRA-Track-Diagram.pdf",
+  "https://www.multigp.com/wp-content/uploads/2025/08/2026-CDRA-Track-Diagram.pdf"
+ ],
+ "year_evidence": "PDF cover 'CDRA 2026-2027 Qualification Track' (uploaded 2026-11-17, page '2027 TRACK'); the earlier upload of August 2025 is titled 'CDRA 2025-2026 Qualification Track' and has the same build guide and dimensions.",
+ "units": "ft",
+ "field_size": [
+  64,
+  78
+ ],
+ "laps": 3,
+ "frame": "Origin = point 5 level under point 2: point 2 (left leg of gate 2) is (0,45), point 1 (right leg of the start gate) is (64,45); +x from point 2 towards point 1, +y towards gate 3 (up on page 3 of the PDF). Point 5 (gate 5 rebar) is (28,0), the gate-4 flag (28,61), point 3 (0,78).",
+ "elements": [
+  {
+   "n": 1,
+   "type": "start",
+   "label": "gate 1 (start gate)",
+   "x": 60.5,
+   "y": 45,
+   "heading_deg": 90,
+   "size": "7x6 (max opening 7 ft wide x 6 ft tall, MultiGP standard)",
+   "height": null,
+   "notes": "legs (64,45) and (57,45); lap time starts here. Cover ribbon: the run-up from the launch side (south-west) crosses it heading +y into the big clockwise arc round the east side of the field"
+  },
+  {
+   "n": 2,
+   "type": "gate",
+   "label": "gate 2",
+   "x": 3.5,
+   "y": 45,
+   "heading_deg": 90,
+   "size": "7x6 (max opening 7 ft wide x 6 ft tall, MultiGP standard)",
+   "height": null,
+   "notes": "legs (0,45),(7,45). Cover ribbon (zoomed): after the left-hand hairpin south-west of it the line passes in front of the x=0 leg and behind the x=7 leg, i.e. through the opening heading +y, straight on to gate 3 (was -y and after gate 3 before the audit)"
+  },
+  {
+   "n": 3,
+   "type": "gate",
+   "label": "gate 3",
+   "x": 3.5,
+   "y": 78,
+   "heading_deg": 90,
+   "size": "7x6 (max opening 7 ft wide x 6 ft tall, MultiGP standard)",
+   "height": null,
+   "notes": "legs (0,78),(7,78) (Step 6: 33 ft up from gate 2 left leg, 72 ft from the start gate right leg). Cover ribbon: in front of the x=0 leg, behind the x=7 leg = flown +y; the big arc from gate 1 passes north of it (behind its bar and flag) and is not a pass"
+  },
+  {
+   "n": 4,
+   "type": "flag",
+   "label": "flag beside gate 3",
+   "x": 9,
+   "y": 78,
+   "heading_deg": null,
+   "size": null,
+   "height": null,
+   "notes": "stand-alone flag drawn ~2-2.5 ft beyond gate 3's 7 ft leg (page-2 picture and cover render; not dimensioned, placed 2 ft out like the dimensioned gate-4 and gate-5 flags). Ribbon: out of gate 3 (+y) the line passes behind (north of) the flag and turns right (clockwise) down to gate 4, so pass = right",
+   "pass": "right"
+  },
+  {
+   "n": 5,
+   "type": "gate",
+   "label": "gate 4",
+   "x": 33.5,
+   "y": 61,
+   "heading_deg": 270,
+   "size": "7x6 (max opening 7 ft wide x 6 ft tall, MultiGP standard)",
+   "height": null,
+   "notes": "legs (30,61),(37,61): Step 4 'in line with the flag, leg 2 ft from the flag', 16 ft from the gate 1-2 line; page 2 draws the gate on the +x side of its flag. Cover ribbon (zoomed): the line from flag 3 comes down behind the bar's +x end and leaves in front of the x=30 leg base = flown -y (was +y before the audit)"
+  },
+  {
+   "n": 6,
+   "type": "flag",
+   "label": "flag at gate 4",
+   "x": 28,
+   "y": 61,
+   "heading_deg": null,
+   "size": null,
+   "height": null,
+   "notes": "stand-alone flag 2 ft from gate 4's x=30 leg (Step 4); 39.4 ft from gate 1 right leg, 32.2 ft from gate 2 left leg. Ribbon: out of gate 4 (-y) the line turns right round the flag (west side going north, north side going east, back over the gate and west in front of it) - a clockwise orbit, so pass = right (was left before the audit) [recheck 2026-12-19: organiser diagram: full loop round this flag]",
+   "pass": "right",
+   "orbit": true
+  },
+  {
+   "n": 7,
+   "type": "flag",
+   "label": "flag at gate 5",
+   "x": 28,
+   "y": 9,
+   "heading_deg": null,
+   "size": null,
+   "height": null,
+   "notes": "stand-alone flag 2 ft beyond gate 5's 7 ft leg on the tape from flag 4 to the gate-5 rebar (Step 5). Ribbon: anticlockwise orbit round it (seen from above) that ends heading south then east into gate 5, so pass = left",
+   "pass": "left"
+  },
+  {
+   "n": 8,
+   "type": "gate",
+   "label": "gate 5",
+   "x": 28,
+   "y": 3.5,
+   "heading_deg": 0,
+   "size": "7x6 (max opening 7 ft wide x 6 ft tall, MultiGP standard)",
+   "height": null,
+   "notes": "legs (28,0),(28,7); rebar 57.6 ft from gate 1 right leg and 53 ft from gate 2 left leg. Cover ribbon: behind the bar, out in front past the y=0 leg base = flown +x after the flag-5 orbit; the line then runs north-east to close the lap at gate 1"
+  }
+ ],
+ "how_positions_were_obtained": "published distances (build guide triangulation; page-3 drawing gives 64, 28/36, 16, 45, 61, 33, 72 ft); gate-3 flag offset read from the page-2 picture and the cover render (~2 ft beyond the leg). Order and directions from the blue ribbon in the cover render (diagram_p1.png / track-2026-CDRA.png), read by which gate leg / bar hides the ribbon.",
+ "confidence": "high for positions (gate-3 flag offset drawn only); medium-high for order and directions (printed gate numbers 1-5 agree with the ribbon)",
+ "gaps": [
+  "Gate numbers on the sheet match the flown order 1-2-3-4-5 (audit 2026-12-16; the earlier 1-3-2 reading was wrong).",
+  "Gate-3 flag position not dimensioned (~2 ft beyond the 7 ft leg as drawn).",
+  "Build step 6 says 'right leg of gate 4' where it clearly places the second leg of gate 3 (33 ft up from gate 2's right leg).",
+  "The ribbon crosses gate 1 near its top-right corner in the render (drawn in front of the bar); read as the start pass +y.",
+  "Launch position not printed (the ribbon starts south-west of gate 1)."
+ ],
+ "laps_evidence": "CDRA rules page (https://www.multigp.com/cdra/rules/, '2027 RULES', read 2026-12-17), IRL Qualification Track Scoring: \"individual pilots should submit their fastest three consecutive lap times for the day. Lap times begin and end with the start/finish gate\" - a time trial scored on 3 consecutive laps (same rule in the 2024-25 guide).",
+ "audit": {
+  "date": "2026-12-16",
+  "checked_against": [
+   "2026-CDRA-Track-Diagram.pdf (text)",
+   "diagram_p1.png (cover ribbon)",
+   "diagram_p2.png",
+   "diagram_p3.png",
+   "track-2026-CDRA.png",
+   "https://www.multigp.com/cdra/rules/"
+  ],
+  "changes": [
+   "order 1-3-2-4 -> 1-2-3-4 (gates 2 and 3 flown +y, not -y)",
+   "added the gate-3 flag (9,78), pass right, after gate 3 (it is raced round)",
+   "gate 4 heading 90 -> 270; gate-4 flag pass left -> right (clockwise orbit after the gate)",
+   "stand-alone noted on all three 2 ft flags",
+   "laps null -> 3 with evidence"
+  ],
+  "remaining_doubts": [
+   "gate-3 flag offset not dimensioned",
+   "launch pad position not printed"
+  ]
+ }
+}

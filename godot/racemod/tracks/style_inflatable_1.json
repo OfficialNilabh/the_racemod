@@ -1,0 +1,292 @@
+{
+	"version": 2,
+	"id": "builtin_style_inflatable_1",
+	"name": "Inflatable Gates 1 - Beginner",
+	"zone": "field3",
+	"class": "5inch",
+	"laps": 3,
+	"author": "The Zone race mod",
+	"series": "AI",
+	"style": "inflatable",
+	"level": 1,
+	"source": "Original track for the race mod: inflatable gates, arches and frames, inflatable pylons as the turn markers.",
+	"variant": 0,
+	"drone": {
+		"vehicle": "5in_racer"
+	},
+	"items": [
+		{
+			"gate": "C23d",
+			"pos": [
+				-8.3515,
+				0.0,
+				20.8072
+			],
+			"yaw": -93.9,
+			"on": -1
+		},
+		{
+			"gate": "C23e",
+			"pos": [
+				0.6596,
+				0.0,
+				21.4215
+			],
+			"yaw": -93.9,
+			"on": -1
+		},
+		{
+			"gate": "C23d",
+			"pos": [
+				2.3702,
+				0.0,
+				13.1187
+			],
+			"yaw": 86.1,
+			"on": -1
+		},
+		{
+			"gate": "C23d",
+			"pos": [
+				2.4068,
+				0.0,
+				-4.7522
+			],
+			"yaw": -93.9,
+			"on": -1
+		},
+		{
+			"gate": "C23d",
+			"pos": [
+				10.7784,
+				0.0,
+				-4.1815
+			],
+			"yaw": -93.9,
+			"on": -1
+		},
+		{
+			"gate": "C23b",
+			"pos": [
+				13.0711,
+				0.0,
+				-20.346
+			],
+			"yaw": -93.9,
+			"on": -1
+		},
+		{
+			"gate": "C23b",
+			"pos": [
+				6.4864,
+				0.0,
+				-20.7949
+			],
+			"yaw": 86.1,
+			"on": -1
+		},
+		{
+			"gate": "C23b",
+			"pos": [
+				-0.0983,
+				0.0,
+				-21.2438
+			],
+			"yaw": -93.9,
+			"on": -1
+		},
+		{
+			"gate": "C23d",
+			"pos": [
+				-7.2846,
+				0.0,
+				-21.7337
+			],
+			"yaw": 86.1,
+			"on": -1
+		},
+		{
+			"gate": "C23d",
+			"pos": [
+				-20.145,
+				0.0,
+				-9.5512
+			],
+			"yaw": 176.1,
+			"on": -1
+		},
+		{
+			"gate": "C23d",
+			"pos": [
+				-20.7046,
+				0.0,
+				-1.3423
+			],
+			"yaw": 176.1,
+			"on": -1
+		},
+		{
+			"gate": "C23a",
+			"pos": [
+				-21.2643,
+				0.0,
+				6.8677
+			],
+			"yaw": 176.1,
+			"on": -1
+		},
+		{
+			"gate": "C23b",
+			"pos": [
+				-19.3733,
+				0.0,
+				17.4438
+			],
+			"yaw": -138.9,
+			"on": -1
+		},
+		{
+			"gate": "C23b",
+			"pos": [
+				14.5048,
+				0.0,
+				18.1557
+			],
+			"yaw": 176.1,
+			"on": -1
+		},
+		{
+			"gate": "C23b",
+			"pos": [
+				-7.5846,
+				0.0,
+				9.8961
+			],
+			"yaw": -138.9,
+			"on": -1
+		},
+		{
+			"gate": "C23b",
+			"pos": [
+				21.4854,
+				0.0,
+				-6.0957
+			],
+			"yaw": -48.9,
+			"on": -1
+		},
+		{
+			"gate": "C23b",
+			"pos": [
+				22.4867,
+				0.0,
+				-17.2985
+			],
+			"yaw": 41.1,
+			"on": -1
+		},
+		{
+			"gate": "C23b",
+			"pos": [
+				-17.0276,
+				0.0,
+				-19.9924
+			],
+			"yaw": 131.1,
+			"on": -1
+		}
+	],
+	"route": [
+		{
+			"item": 9,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 10,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 11,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 12,
+			"mark": "left",
+			"orbit": true
+		},
+		{
+			"item": 0,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 1,
+			"opening": 1,
+			"flip": false
+		},
+		{
+			"item": 13,
+			"mark": "left"
+		},
+		{
+			"item": 2,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 14,
+			"mark": "right"
+		},
+		{
+			"item": 3,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 4,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 15,
+			"mark": "left"
+		},
+		{
+			"item": 16,
+			"mark": "left"
+		},
+		{
+			"item": 5,
+			"mark": "left"
+		},
+		{
+			"item": 6,
+			"mark": "right"
+		},
+		{
+			"item": 7,
+			"mark": "left"
+		},
+		{
+			"item": 8,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 17,
+			"mark": "left"
+		}
+	],
+	"spawn": {
+		"pos": [
+			-19.6009,
+			0.3,
+			-17.5327
+		],
+		"yaw": 176.1,
+		"auto": false
+	}
+}

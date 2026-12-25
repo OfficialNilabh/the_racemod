@@ -1,0 +1,357 @@
+{
+ "name": "2025 MultiGP Championship track (USA BMX, Tulsa)",
+ "series": "MultiGP 2025",
+ "organiser": "MultiGP (Track Team: Adrone, Tbone, Mayan Hawk, Hyper)",
+ "year": 2025,
+ "class": "5inch",
+ "source_urls": [
+  "https://www.multigp.com/multigp-championship-2025/2025-track/",
+  "https://www.multigp.com/wp-content/uploads/2025/09/Main-Track-Sections.png",
+  "https://www.multigp.com/wp-content/uploads/2025/09/Sections-1.webp"
+ ],
+ "year_evidence": "Page heading '2025 MULTIGP CHAMPIONSHIP TRACK' (dated 2025-09-22): 'This year's Championship track will be built at the USA BMX Hall of Fame'; simulator name '2025 MultiGP Championship Track'.",
+ "units": "ft",
+ "field_size": [
+  365,
+  200
+ ],
+ "laps": 3,
+ "frame": "Origin = bottom-left corner of the published map image (2191 x 1204 px), +x right, +y up. x = px/6.0, y = (1204 - py)/6.0. THE SCALE IS AN ASSUMPTION (see below).",
+ "elements": [
+  {
+   "n": null,
+   "type": "launch",
+   "label": "START",
+   "x": 10.33,
+   "y": 142.67,
+   "heading_deg": 0,
+   "size": null,
+   "height": null,
+   "notes": ""
+  },
+  {
+   "n": 1,
+   "type": "start",
+   "label": "1 finish gate",
+   "x": 28.17,
+   "y": 98.17,
+   "heading_deg": 10,
+   "size": null,
+   "height": null,
+   "notes": ""
+  },
+  {
+   "n": 2,
+   "type": "flag",
+   "label": "2",
+   "x": 100.67,
+   "y": 153.0,
+   "heading_deg": null,
+   "size": null,
+   "height": null,
+   "notes": "flag beside gate 5, passed heading north. audit: pass side confirmed - line heads north east of the flag (flag on the left)",
+   "pass": "left"
+  },
+  {
+   "n": 3,
+   "type": "gate",
+   "label": "3",
+   "x": 85.83,
+   "y": 186.0,
+   "heading_deg": 180,
+   "size": null,
+   "height": null,
+   "notes": ""
+  },
+  {
+   "n": 4,
+   "type": "gate",
+   "label": "4",
+   "x": 87.0,
+   "y": 171.83,
+   "heading_deg": 180,
+   "size": null,
+   "height": null,
+   "notes": ""
+  },
+  {
+   "n": 5,
+   "type": "gate",
+   "label": "5",
+   "x": 105.83,
+   "y": 145.5,
+   "heading_deg": 0,
+   "size": null,
+   "height": null,
+   "notes": ""
+  },
+  {
+   "n": 6,
+   "type": "flag",
+   "label": "6",
+   "x": 197.83,
+   "y": 134.67,
+   "heading_deg": null,
+   "size": null,
+   "height": null,
+   "notes": "audit: pass side confirmed - clockwise round the east side",
+   "pass": "right"
+  },
+  {
+   "n": 7,
+   "type": "flag",
+   "label": "7",
+   "x": 164.17,
+   "y": 120.17,
+   "heading_deg": null,
+   "size": null,
+   "height": null,
+   "notes": "flag on top of the 8/10 gate; loop round it before 8. audit: pass side confirmed - clockwise loop round the flag on the 8/10 gate, then 8 heading west (arrows)",
+   "pass": "right"
+  },
+  {
+   "n": 8,
+   "type": "gate",
+   "label": "8",
+   "x": 164.17,
+   "y": 116.0,
+   "heading_deg": 180,
+   "size": null,
+   "height": null,
+   "notes": "same gate as 10"
+  },
+  {
+   "n": 9,
+   "type": "gate",
+   "label": "9",
+   "x": 166.0,
+   "y": 92.67,
+   "heading_deg": 200,
+   "size": null,
+   "height": null,
+   "notes": ""
+  },
+  {
+   "n": 10,
+   "type": "gate",
+   "label": "10",
+   "x": 164.17,
+   "y": 116.0,
+   "heading_deg": 0,
+   "size": null,
+   "height": null,
+   "notes": ""
+  },
+  {
+   "n": 11,
+   "type": "gate",
+   "label": "11",
+   "x": 271.17,
+   "y": 116.0,
+   "heading_deg": 20,
+   "size": null,
+   "height": null,
+   "notes": ""
+  },
+  {
+   "n": 12,
+   "type": "flag",
+   "label": "12",
+   "x": 246.83,
+   "y": 139.17,
+   "heading_deg": null,
+   "size": null,
+   "height": null,
+   "notes": "audit: pass side confirmed - anticlockwise loop (arrow heading south on its west side)",
+   "pass": "left"
+  },
+  {
+   "n": 13,
+   "type": "gate",
+   "label": "13",
+   "x": 319.83,
+   "y": 88.5,
+   "heading_deg": 90,
+   "size": null,
+   "height": null,
+   "notes": "very wide bar-shaped gate (bridge-like)"
+  },
+  {
+   "n": 14,
+   "type": "gate",
+   "label": "14",
+   "x": 310.83,
+   "y": 109.67,
+   "heading_deg": 200,
+   "size": null,
+   "height": null,
+   "notes": ""
+  },
+  {
+   "n": 15,
+   "type": "flag",
+   "label": "15",
+   "x": 273.0,
+   "y": 87.5,
+   "heading_deg": null,
+   "size": null,
+   "height": null,
+   "notes": "audit: pass side confirmed - anticlockwise round its west end",
+   "pass": "left"
+  },
+  {
+   "n": 16,
+   "type": "flag",
+   "label": "16",
+   "x": 302.5,
+   "y": 47.67,
+   "heading_deg": null,
+   "size": null,
+   "height": null,
+   "notes": "audit: pass side confirmed - passed on the east side heading south, right turn into the cube 17",
+   "pass": "right"
+  },
+  {
+   "n": 17,
+   "type": "dive",
+   "label": "17",
+   "x": 304.5,
+   "y": 28.17,
+   "heading_deg": null,
+   "size": null,
+   "height": null,
+   "notes": "large cube; page text names an 'Emax Dive Gate in Turn 3' - assumed to be this one; entry/exit faces not readable"
+  },
+  {
+   "n": 18,
+   "type": "gate",
+   "label": "18",
+   "x": 304.5,
+   "y": 63.5,
+   "heading_deg": 180,
+   "size": null,
+   "height": null,
+   "notes": ""
+  },
+  {
+   "n": 19,
+   "type": "gate",
+   "label": "19",
+   "x": 190.67,
+   "y": 61.0,
+   "heading_deg": 180,
+   "size": null,
+   "height": null,
+   "notes": ""
+  },
+  {
+   "n": 20,
+   "type": "gate",
+   "label": "20",
+   "x": 101.0,
+   "y": 59.0,
+   "heading_deg": 180,
+   "size": null,
+   "height": null,
+   "notes": "same gate as 23"
+  },
+  {
+   "n": 21,
+   "type": "tower",
+   "label": "21",
+   "x": 93.0,
+   "y": 34.0,
+   "heading_deg": null,
+   "size": null,
+   "height": null,
+   "notes": "loop round the tall centre-stage tower ('TBS Tower'); exact line not decodable"
+  },
+  {
+   "n": 22,
+   "type": "tower",
+   "label": "22",
+   "x": 93.0,
+   "y": 34.0,
+   "heading_deg": null,
+   "size": null,
+   "height": null,
+   "notes": "second numbered point on the tower loops"
+  },
+  {
+   "n": 23,
+   "type": "gate",
+   "label": "23",
+   "x": 101.0,
+   "y": 59.0,
+   "heading_deg": 180,
+   "size": null,
+   "height": null,
+   "notes": ""
+  },
+  {
+   "n": 24,
+   "type": "flag",
+   "label": "24",
+   "x": 32.67,
+   "y": 51.33,
+   "heading_deg": null,
+   "size": null,
+   "height": null,
+   "notes": "audit: pass right confirmed - the line from gate 23 runs west south of the flag, turns right (north) round its west end, runs north-east past gate 25 and hooks back anticlockwise to fly gate 25 west (arrow). The flag turn and the gate direction disagree on purpose: the line passes the gate first and comes back",
+   "pass": "right"
+  },
+  {
+   "n": 25,
+   "type": "gate",
+   "label": "25",
+   "x": 39.17,
+   "y": 59.67,
+   "heading_deg": 180,
+   "size": null,
+   "height": null,
+   "notes": "audit: heading 180 confirmed by the printed arrow; reached by an anticlockwise hook east of the gate after flag 24"
+  },
+  {
+   "n": 26,
+   "type": "flag",
+   "label": "26",
+   "x": 21.83,
+   "y": 76.5,
+   "heading_deg": null,
+   "size": null,
+   "height": null,
+   "notes": "red-lit pole east of the path. audit: pass side confirmed - passed heading north, flag on the east (right)",
+   "pass": "right"
+  }
+ ],
+ "how_positions_were_obtained": "measured from the diagram: no dimension is printed; scale assumed 6.0 px/ft from the apparent gate width (gates measure about 42-58 px; taken as roughly 8 ft outside width). Could be off by +/-30 percent; relative layout is unaffected.",
+ "confidence": "low",
+ "gaps": [
+  "No printed scale.",
+  "The map is a VelociDrone render over the BMX track terrain (berms and jumps are part of the course, not captured here).",
+  "Headings +/-25 deg.",
+  "Elements 21/22 (tower loops) and 17 (cube) are not decodable in detail.",
+  "The label '4' printed again near (1095,612) px on the map is a stray duplicate.",
+  "Flag 24 / gate 25: pass right (clockwise) then gate 25 flown west after an anticlockwise hook - source-faithful, the racing line must pass the gate on its east side before turning back into it.",
+  "The 2025 report says a pilot was penalised for \"flying over the double gate instead of passing to its left, as required by the rules\" - no double gate is drawn on this map, so the event course may differ from the published render."
+ ],
+ "laps_evidence": "2025 report https://www.multigp.com/kings-of-tulsa-multigp-champs-2025/ (read 2026-12-17): Pro final \"Yuki crossing the finish line of the third and final lap\". Qualifying = fastest 3 consecutive laps.",
+ "audit": {
+  "date": "2026-12-16",
+  "checked_against": [
+   "Main-Track-Sections.png (numbered top view with direction arrows, zoomed per section)",
+   "Sections-1.png",
+   "2025 report https://www.multigp.com/kings-of-tulsa-multigp-champs-2025/"
+  ],
+  "changes": [
+   "no position/order/direction change: every flag side and gate direction matches the printed arrows",
+   "notes on all flags; laps None -> 3 with evidence"
+  ],
+  "remaining_doubts": [
+   "scale assumed (+-30 %)",
+   "flag 24 vs gate 25 (coordinator conflict route #23) is real in the source: clockwise flag, then the gate is flown back west",
+   "tower loops 21/22 and cube 17 not decodable",
+   "event course may differ (report mentions a double gate not on the map)"
+  ]
+ }
+}

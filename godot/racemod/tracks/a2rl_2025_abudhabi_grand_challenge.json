@@ -1,0 +1,202 @@
+{
+	"version": 2,
+	"id": "builtin_a2rl_2025_abudhabi_grand_challenge",
+	"name": "A2RL x DCL Autonomous Drone Championship 2025 - Grand Challenge track (ADNEC, Abu Dhabi)",
+	"zone": "field3",
+	"laps": 2,
+	"author": "Abu Dhabi Autonomous Racing League (A2RL, ASPIRE / ATRC) with the Drone Champions League (DCL)",
+	"series": "A2RL 2025",
+	"source": "Abu Dhabi Autonomous Racing League (A2RL, ASPIRE / ATRC) with the Drone Champions League (DCL) 2025. https://arxiv.org/abs/2601.15222; https://arxiv.org/html/2601.15222v1/LAP16_reality_gap.png",
+	"drone": {
+		"vehicle": "5in_racer"
+	},
+	"items": [
+		{
+			"gate": "ZKS",
+			"pos": [
+				-32.3545,
+				0.0,
+				-11.3268
+			],
+			"yaw": -58.9,
+			"on": -1
+		},
+		{
+			"gate": "ZKG",
+			"pos": [
+				-16.8064,
+				0.0,
+				-4.1526
+			],
+			"yaw": -108.9,
+			"on": -1
+		},
+		{
+			"gate": "ZKG",
+			"pos": [
+				-0.4331,
+				0.0,
+				-6.1436
+			],
+			"yaw": -85.9,
+			"on": -1
+		},
+		{
+			"gate": "ZKM",
+			"pos": [
+				16.2917,
+				0.0,
+				-2.9988
+			],
+			"yaw": -93.9,
+			"on": -1
+		},
+		{
+			"gate": "ZKG",
+			"pos": [
+				16.2917,
+				2.471,
+				-2.9988
+			],
+			"yaw": -93.9,
+			"on": 3
+		},
+		{
+			"gate": "ZKM",
+			"pos": [
+				38.1047,
+				0.0,
+				0.4929
+			],
+			"yaw": -93.9,
+			"on": -1
+		},
+		{
+			"gate": "ZKG",
+			"pos": [
+				38.1047,
+				2.471,
+				0.4929
+			],
+			"yaw": -93.9,
+			"on": 5
+		},
+		{
+			"gate": "ZKG",
+			"pos": [
+				20.804,
+				0.0,
+				4.3251
+			],
+			"yaw": 106.1,
+			"on": -1
+		},
+		{
+			"gate": "ZKG",
+			"pos": [
+				7.426,
+				0.0,
+				9.427
+			],
+			"yaw": 86.1,
+			"on": -1
+		},
+		{
+			"gate": "ZKG",
+			"pos": [
+				-10.1922,
+				0.0,
+				3.2143
+			],
+			"yaw": 86.1,
+			"on": -1
+		},
+		{
+			"gate": "ZKG",
+			"pos": [
+				-28.4906,
+				0.0,
+				6.9784
+			],
+			"yaw": 86.1,
+			"on": -1
+		},
+		{
+			"gate": "ZKG",
+			"pos": [
+				-38.0911,
+				0.0,
+				-0.6923
+			],
+			"yaw": -3.9,
+			"on": -1
+		}
+	],
+	"route": [
+		{
+			"item": 0,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 1,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 2,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 4,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 6,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 5,
+			"opening": 0,
+			"flip": true
+		},
+		{
+			"item": 7,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 8,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 9,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 10,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 11,
+			"opening": 0,
+			"flip": false
+		}
+	],
+	"spawn": {
+		"pos": [
+			-38.6444,
+			0.3,
+			-8.7486
+		],
+		"yaw": -67.9,
+		"auto": false
+	},
+	"class": "5inch"
+}

@@ -1,0 +1,149 @@
+{
+	"version": 2,
+	"id": "builtin_dis_utt11_2025",
+	"name": "Drones in School Universal Time Trial Track 11 (2024-25 season track 3, January 2025)",
+	"zone": "pickle",
+	"laps": 3,
+	"author": "Drones in School (MultiGP STEM Alliance)",
+	"series": "Drones in School 2025",
+	"source": "Drones in School (MultiGP STEM Alliance) 2025. https://www.dronesinschool.com/virtual; https://irp.cdn-website.com/e4c557cb/files/uploaded/UTT-Track-11.pdf",
+	"drone": {
+		"vehicle": "65mm_freestyle"
+	},
+	"items": [
+		{
+			"gate": "ZOP",
+			"pos": [
+				0.7869,
+				0.0,
+				-8.6922
+			],
+			"yaw": 161.1,
+			"on": -1
+		},
+		{
+			"gate": "ZOP",
+			"pos": [
+				-0.2004,
+				0.0,
+				-5.8086
+			],
+			"yaw": 161.1,
+			"on": -1
+		},
+		{
+			"gate": "ZOP",
+			"pos": [
+				-2.2327,
+				0.0,
+				-10.6932
+			],
+			"yaw": 161.1,
+			"on": -1
+		},
+		{
+			"gate": "ZOP",
+			"pos": [
+				6.3013,
+				0.0,
+				-10.026
+			],
+			"yaw": -18.9,
+			"on": -1
+		},
+		{
+			"gate": "ZOP",
+			"pos": [
+				4.766,
+				0.0,
+				-10.8581
+			],
+			"yaw": 128.1,
+			"on": -1
+		},
+		{
+			"gate": "ZON",
+			"pos": [
+				0.4458,
+				0.0,
+				-5.5873
+			],
+			"yaw": -57.6,
+			"on": -1
+		},
+		{
+			"gate": "ZON",
+			"pos": [
+				-2.7157,
+				0.0,
+				-7.6369
+			],
+			"yaw": 161.1,
+			"on": -1
+		},
+		{
+			"gate": "ZONI",
+			"pos": [
+				3.6855,
+				0.0,
+				-6.5721
+			],
+			"yaw": 92.3,
+			"on": -1
+		}
+	],
+	"route": [
+		{
+			"item": 0,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 1,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 5,
+			"mark": "left"
+		},
+		{
+			"item": 0,
+			"opening": 0,
+			"flip": true
+		},
+		{
+			"item": 2,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 6,
+			"mark": "left"
+		},
+		{
+			"item": 7,
+			"mark": "right"
+		},
+		{
+			"item": 3,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 4,
+			"opening": 0,
+			"flip": false
+		}
+	],
+	"spawn": {
+		"pos": [
+			1.7742,
+			0.3,
+			-11.5759
+		],
+		"yaw": 161.1,
+		"auto": false
+	},
+	"class": "micro"
+}

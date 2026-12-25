@@ -1,0 +1,264 @@
+{
+	"version": 2,
+	"id": "builtin_style_micro_1",
+	"name": "Micro Gates 1 - Beginner",
+	"zone": "tennis1",
+	"class": "micro",
+	"laps": 3,
+	"author": "The Zone race mod",
+	"series": "AI",
+	"style": "micro",
+	"level": 1,
+	"source": "Original track for the race mod: 40 x 48 in micro gates of one colour set, micro arch and hoop, mini flags; on the tennis courts.",
+	"variant": 240,
+	"drone": {
+		"vehicle": "2.5in_freestyle"
+	},
+	"items": [
+		{
+			"gate": "ZOBS",
+			"pos": [
+				-3.3923,
+				0.0,
+				12.6186
+			],
+			"yaw": -90.3,
+			"on": -1
+		},
+		{
+			"gate": "B02",
+			"pos": [
+				2.6306,
+				0.0,
+				12.6501
+			],
+			"yaw": -90.3,
+			"on": -1
+		},
+		{
+			"gate": "ZOB",
+			"pos": [
+				4.4223,
+				0.0,
+				4.8884
+			],
+			"yaw": 89.7,
+			"on": -1
+		},
+		{
+			"gate": "ZOB",
+			"pos": [
+				0.1493,
+				0.0,
+				4.866
+			],
+			"yaw": 89.7,
+			"on": -1
+		},
+		{
+			"gate": "ZOB",
+			"pos": [
+				-0.6337,
+				0.0,
+				-4.8632
+			],
+			"yaw": -90.3,
+			"on": -1
+		},
+		{
+			"gate": "ZOB",
+			"pos": [
+				3.8552,
+				0.0,
+				-4.8397
+			],
+			"yaw": -90.3,
+			"on": -1
+		},
+		{
+			"gate": "ZON",
+			"pos": [
+				4.3262,
+				0.0,
+				-9.0373
+			],
+			"yaw": 89.7,
+			"on": -1
+		},
+		{
+			"gate": "ZONI",
+			"pos": [
+				1.0262,
+				0.0,
+				-9.0546
+			],
+			"yaw": -90.3,
+			"on": -1
+		},
+		{
+			"gate": "ZON",
+			"pos": [
+				-2.2737,
+				0.0,
+				-9.0719
+			],
+			"yaw": 89.7,
+			"on": -1
+		},
+		{
+			"gate": "ZOB",
+			"pos": [
+				-6.3127,
+				0.0,
+				-9.093
+			],
+			"yaw": 89.7,
+			"on": -1
+		},
+		{
+			"gate": "ZOB",
+			"pos": [
+				-12.341,
+				0.0,
+				-1.5925
+			],
+			"yaw": 179.7,
+			"on": -1
+		},
+		{
+			"gate": "ZOB",
+			"pos": [
+				-12.3702,
+				0.0,
+				3.9895
+			],
+			"yaw": 179.7,
+			"on": -1
+		},
+		{
+			"gate": "ZON",
+			"pos": [
+				-10.6902,
+				0.0,
+				10.8643
+			],
+			"yaw": -135.3,
+			"on": -1
+		},
+		{
+			"gate": "ZON",
+			"pos": [
+				9.86,
+				0.0,
+				10.8849
+			],
+			"yaw": -45.3,
+			"on": -1
+		},
+		{
+			"gate": "ZON",
+			"pos": [
+				10.4407,
+				0.0,
+				6.1669
+			],
+			"yaw": 44.7,
+			"on": -1
+		},
+		{
+			"gate": "ZONI",
+			"pos": [
+				-5.661,
+				0.0,
+				3.3806
+			],
+			"yaw": -135.3,
+			"on": -1
+		}
+	],
+	"route": [
+		{
+			"item": 0,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 1,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 13,
+			"mark": "left"
+		},
+		{
+			"item": 14,
+			"mark": "left"
+		},
+		{
+			"item": 2,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 3,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 15,
+			"mark": "right"
+		},
+		{
+			"item": 4,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 5,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 6,
+			"mark": "left"
+		},
+		{
+			"item": 7,
+			"mark": "right"
+		},
+		{
+			"item": 8,
+			"mark": "left"
+		},
+		{
+			"item": 9,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 10,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 11,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 12,
+			"mark": "left",
+			"orbit": true
+		}
+	],
+	"spawn": {
+		"pos": [
+			-6.3923,
+			0.3,
+			12.6029
+		],
+		"yaw": -90.3,
+		"auto": false
+	}
+}

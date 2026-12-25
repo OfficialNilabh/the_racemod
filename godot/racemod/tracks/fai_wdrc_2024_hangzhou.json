@@ -1,0 +1,983 @@
+{
+	"version": 2,
+	"id": "builtin_fai_wdrc_2024_hangzhou",
+	"name": "2024 FAI World Drone Racing Championship track (Hangzhou)",
+	"zone": "track",
+	"laps": 3,
+	"author": "FAI / Chinese organising committee (2024 FAI World Drone Racing Championship, Hangzhou, Shangcheng District Sports Centre)",
+	"series": "FAI 2024",
+	"source": "FAI / Chinese organising committee (2024 FAI World Drone Racing Championship, Hangzhou, Shangcheng District Sports Centre) 2024. https://www-2025.fai.org/node/199600; https://www-2025.fai.org/sites/default/files/ciam/wcup_drones/2024_wdrc_track_2d_design_v1.pdf",
+	"drone": {
+		"vehicle": "5in_racer"
+	},
+	"items": [
+		{
+			"gate": "ZOS",
+			"pos": [
+				11.7593,
+				0.0,
+				-41.059
+			],
+			"yaw": -179.3,
+			"on": -1
+		},
+		{
+			"gate": "ZOG",
+			"pos": [
+				8.0744,
+				0.0,
+				-27.3305
+			],
+			"yaw": 35.7,
+			"on": -1
+		},
+		{
+			"gate": "ZOG",
+			"pos": [
+				3.9297,
+				0.0,
+				-31.192
+			],
+			"yaw": 102.7,
+			"on": -1
+		},
+		{
+			"gate": "ZOG",
+			"pos": [
+				0.5448,
+				0.0,
+				-28.4731
+			],
+			"yaw": 147.7,
+			"on": -1
+		},
+		{
+			"gate": "ZOG",
+			"pos": [
+				-1.2506,
+				0.0,
+				-24.8861
+			],
+			"yaw": 157.7,
+			"on": -1
+		},
+		{
+			"gate": "ZOG",
+			"pos": [
+				-3.332,
+				0.0,
+				-11.905
+			],
+			"yaw": 179.7,
+			"on": -1
+		},
+		{
+			"gate": "ZOG",
+			"pos": [
+				-3.1306,
+				0.0,
+				7.6326
+			],
+			"yaw": 157.7,
+			"on": -1
+		},
+		{
+			"gate": "ZOG",
+			"pos": [
+				-7.3758,
+				0.0,
+				17.4565
+			],
+			"yaw": 157.7,
+			"on": -1
+		},
+		{
+			"gate": "ZOG",
+			"pos": [
+				-8.5901,
+				0.0,
+				20.4171
+			],
+			"yaw": 157.7,
+			"on": -1
+		},
+		{
+			"gate": "ZOG",
+			"pos": [
+				-9.7664,
+				0.0,
+				23.2853
+			],
+			"yaw": 157.7,
+			"on": -1
+		},
+		{
+			"gate": "ZOG",
+			"pos": [
+				-16.4448,
+				0.0,
+				39.569
+			],
+			"yaw": 157.7,
+			"on": -1
+		},
+		{
+			"gate": "ZOG",
+			"pos": [
+				-17.6212,
+				0.0,
+				42.4371
+			],
+			"yaw": 157.7,
+			"on": -1
+		},
+		{
+			"gate": "ZOG",
+			"pos": [
+				-18.7975,
+				0.0,
+				45.3053
+			],
+			"yaw": 157.7,
+			"on": -1
+		},
+		{
+			"gate": "ZOG",
+			"pos": [
+				-22.7865,
+				0.0,
+				55.5585
+			],
+			"yaw": 157.7,
+			"on": -1
+		},
+		{
+			"gate": "ZOG",
+			"pos": [
+				-33.7939,
+				0.0,
+				52.8814
+			],
+			"yaw": 45.7,
+			"on": -1
+		},
+		{
+			"gate": "ZOG",
+			"pos": [
+				-36.2409,
+				0.0,
+				41.718
+			],
+			"yaw": -67.3,
+			"on": -1
+		},
+		{
+			"gate": "ZOG",
+			"pos": [
+				-28.1686,
+				0.0,
+				38.1113
+			],
+			"yaw": -67.3,
+			"on": -1
+		},
+		{
+			"gate": "ZOG",
+			"pos": [
+				-23.543,
+				0.0,
+				35.7932
+			],
+			"yaw": -67.3,
+			"on": -1
+		},
+		{
+			"gate": "ZOG",
+			"pos": [
+				-23.468,
+				0.0,
+				27.1772
+			],
+			"yaw": 67.7,
+			"on": -1
+		},
+		{
+			"gate": "ZOG",
+			"pos": [
+				-28.0015,
+				0.0,
+				25.3179
+			],
+			"yaw": 67.7,
+			"on": -1
+		},
+		{
+			"gate": "ZOG",
+			"pos": [
+				-36.0508,
+				0.0,
+				22.0166
+			],
+			"yaw": 67.7,
+			"on": -1
+		},
+		{
+			"gate": "ZOG",
+			"pos": [
+				-33.2932,
+				0.0,
+				10.2857
+			],
+			"yaw": -32.3,
+			"on": -1
+		},
+		{
+			"gate": "ZOG",
+			"pos": [
+				-22.6896,
+				0.0,
+				8.1495
+			],
+			"yaw": -157.3,
+			"on": -1
+		},
+		{
+			"gate": "ZOG",
+			"pos": [
+				-19.1754,
+				0.0,
+				16.1839
+			],
+			"yaw": -157.3,
+			"on": -1
+		},
+		{
+			"gate": "ZOG",
+			"pos": [
+				-17.2866,
+				0.0,
+				21.0657
+			],
+			"yaw": -157.3,
+			"on": -1
+		},
+		{
+			"gate": "ZOG",
+			"pos": [
+				-8.4075,
+				0.0,
+				42.1088
+			],
+			"yaw": -157.3,
+			"on": -1
+		},
+		{
+			"gate": "ZOG",
+			"pos": [
+				-6.6657,
+				0.0,
+				46.8222
+			],
+			"yaw": -157.3,
+			"on": -1
+		},
+		{
+			"gate": "ZOG",
+			"pos": [
+				-2.9712,
+				0.0,
+				55.4709
+			],
+			"yaw": -157.3,
+			"on": -1
+		},
+		{
+			"gate": "ZOG",
+			"pos": [
+				8.8539,
+				0.0,
+				51.6741
+			],
+			"yaw": -44.3,
+			"on": -1
+		},
+		{
+			"gate": "ZOG",
+			"pos": [
+				10.8573,
+				0.0,
+				41.255
+			],
+			"yaw": 67.7,
+			"on": -1
+		},
+		{
+			"gate": "ZOG",
+			"pos": [
+				2.0678,
+				0.0,
+				37.6502
+			],
+			"yaw": 67.7,
+			"on": -1
+		},
+		{
+			"gate": "ZOG",
+			"pos": [
+				-2.5582,
+				0.0,
+				35.7529
+			],
+			"yaw": 67.7,
+			"on": -1
+		},
+		{
+			"gate": "ZOG",
+			"pos": [
+				-2.4453,
+				0.0,
+				27.0445
+			],
+			"yaw": -67.3,
+			"on": -1
+		},
+		{
+			"gate": "ZOG",
+			"pos": [
+				2.1044,
+				0.0,
+				24.9113
+			],
+			"yaw": -67.3,
+			"on": -1
+		},
+		{
+			"gate": "ZOG",
+			"pos": [
+				7.2851,
+				0.0,
+				22.8209
+			],
+			"yaw": -67.3,
+			"on": -1
+		},
+		{
+			"gate": "ZOG",
+			"pos": [
+				-0.4892,
+				0.0,
+				17.7949
+			],
+			"yaw": 46.7,
+			"on": -1
+		},
+		{
+			"gate": "ZOG",
+			"pos": [
+				-5.3694,
+				0.0,
+				13.0913
+			],
+			"yaw": 67.7,
+			"on": -1
+		},
+		{
+			"gate": "ZOG",
+			"pos": [
+				-20.2077,
+				0.0,
+				13.1665
+			],
+			"yaw": 112.7,
+			"on": -1
+		},
+		{
+			"gate": "ZOG",
+			"pos": [
+				-31.2397,
+				0.0,
+				23.9898
+			],
+			"yaw": 157.7,
+			"on": -1
+		},
+		{
+			"gate": "ZOG",
+			"pos": [
+				-31.0768,
+				0.0,
+				39.4045
+			],
+			"yaw": -157.3,
+			"on": -1
+		},
+		{
+			"gate": "ZOG",
+			"pos": [
+				-20.5097,
+				0.0,
+				50.0072
+			],
+			"yaw": -112.3,
+			"on": -1
+		},
+		{
+			"gate": "ZOG",
+			"pos": [
+				-5.5243,
+				0.0,
+				50.1005
+			],
+			"yaw": -70.3,
+			"on": -1
+		},
+		{
+			"gate": "ZOG",
+			"pos": [
+				4.9905,
+				0.0,
+				38.957
+			],
+			"yaw": -22.3,
+			"on": -1
+		},
+		{
+			"gate": "ZOG",
+			"pos": [
+				10.6763,
+				0.0,
+				12.971
+			],
+			"yaw": 37.7,
+			"on": -1
+		},
+		{
+			"gate": "ZOG",
+			"pos": [
+				8.5163,
+				0.0,
+				0.8444
+			],
+			"yaw": -2.3,
+			"on": -1
+		},
+		{
+			"gate": "ZOG",
+			"pos": [
+				13.4382,
+				0.0,
+				-3.5139
+			],
+			"yaw": -148.3,
+			"on": -1
+		},
+		{
+			"gate": "ZOG",
+			"pos": [
+				22.3696,
+				0.0,
+				-3.4176
+			],
+			"yaw": 7.7,
+			"on": -1
+		},
+		{
+			"gate": "ZOM",
+			"pos": [
+				21.4426,
+				0.0,
+				-20.6589
+			],
+			"yaw": -1.3,
+			"on": -1
+		},
+		{
+			"gate": "ZOG",
+			"pos": [
+				21.4426,
+				2.471,
+				-20.6589
+			],
+			"yaw": -1.3,
+			"on": 47
+		},
+		{
+			"gate": "ZOG",
+			"pos": [
+				23.3031,
+				0.0,
+				-36.0003
+			],
+			"yaw": -12.3,
+			"on": -1
+		},
+		{
+			"gate": "ZOG",
+			"pos": [
+				20.4788,
+				0.0,
+				-48.6155
+			],
+			"yaw": 67.7,
+			"on": -1
+		},
+		{
+			"gate": "ZOXTI",
+			"pos": [
+				10.7954,
+				0.0,
+				-26.3226
+			],
+			"yaw": -114.4,
+			"on": -1
+		},
+		{
+			"gate": "ZOXTI",
+			"pos": [
+				-3.7672,
+				0.0,
+				-0.3024
+			],
+			"yaw": 2.2,
+			"on": -1
+		},
+		{
+			"gate": "ZOXTI",
+			"pos": [
+				-25.8891,
+				0.0,
+				57.8528
+			],
+			"yaw": -87.8,
+			"on": -1
+		},
+		{
+			"gate": "ZOXTI",
+			"pos": [
+				-38.7385,
+				0.0,
+				44.9089
+			],
+			"yaw": 176.9,
+			"on": -1
+		},
+		{
+			"gate": "ZOXT",
+			"pos": [
+				-18.3814,
+				0.0,
+				31.6412
+			],
+			"yaw": 67.7,
+			"on": -1
+		},
+		{
+			"gate": "ZOXTI",
+			"pos": [
+				-38.7152,
+				0.0,
+				18.7622
+			],
+			"yaw": -176.6,
+			"on": -1
+		},
+		{
+			"gate": "ZOXTI",
+			"pos": [
+				-25.973,
+				0.0,
+				5.6139
+			],
+			"yaw": 67.7,
+			"on": -1
+		},
+		{
+			"gate": "ZOXT",
+			"pos": [
+				0.2244,
+				0.0,
+				57.43
+			],
+			"yaw": -88.9,
+			"on": -1
+		},
+		{
+			"gate": "ZOXT",
+			"pos": [
+				12.9832,
+				0.0,
+				44.5048
+			],
+			"yaw": 67.7,
+			"on": -1
+		},
+		{
+			"gate": "ZOXTI",
+			"pos": [
+				-7.7207,
+				0.0,
+				31.474
+			],
+			"yaw": -179.8,
+			"on": -1
+		},
+		{
+			"gate": "ZOXT",
+			"pos": [
+				11.8463,
+				0.0,
+				17.2338
+			],
+			"yaw": 67.7,
+			"on": -1
+		},
+		{
+			"gate": "ZOXTI",
+			"pos": [
+				10.6911,
+				0.0,
+				-3.6678
+			],
+			"yaw": 67.7,
+			"on": -1
+		},
+		{
+			"gate": "ZOXT",
+			"pos": [
+				19.8507,
+				0.0,
+				0.0888
+			],
+			"yaw": -77.5,
+			"on": -1
+		},
+		{
+			"gate": "ZOXT",
+			"pos": [
+				23.9759,
+				0.0,
+				-45.0195
+			],
+			"yaw": 67.7,
+			"on": -1
+		}
+	],
+	"route": [
+		{
+			"item": 0,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 51,
+			"mark": "right"
+		},
+		{
+			"item": 1,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 2,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 3,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 4,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 5,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 52,
+			"mark": "right"
+		},
+		{
+			"item": 6,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 7,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 8,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 9,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 10,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 11,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 12,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 13,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 53,
+			"mark": "right"
+		},
+		{
+			"item": 14,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 54,
+			"mark": "right"
+		},
+		{
+			"item": 15,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 16,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 17,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 55,
+			"mark": "left"
+		},
+		{
+			"item": 18,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 19,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 20,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 56,
+			"mark": "right"
+		},
+		{
+			"item": 21,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 57,
+			"mark": "right"
+		},
+		{
+			"item": 22,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 23,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 24,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 25,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 26,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 27,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 58,
+			"mark": "left"
+		},
+		{
+			"item": 28,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 59,
+			"mark": "left"
+		},
+		{
+			"item": 29,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 30,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 31,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 60,
+			"mark": "right"
+		},
+		{
+			"item": 32,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 33,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 34,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 35,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 36,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 37,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 38,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 39,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 40,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 41,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 42,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 61,
+			"mark": "left"
+		},
+		{
+			"item": 43,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 44,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 62,
+			"mark": "right"
+		},
+		{
+			"item": 45,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 63,
+			"mark": "left"
+		},
+		{
+			"item": 46,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 47,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 49,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 64,
+			"mark": "left"
+		},
+		{
+			"item": 50,
+			"opening": 0,
+			"flip": false
+		}
+	],
+	"spawn": {
+		"pos": [
+			15.868,
+			0.3,
+			-62.9361
+		],
+		"yaw": 169.7,
+		"auto": false
+	},
+	"class": "5inch"
+}

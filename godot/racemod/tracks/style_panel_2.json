@@ -1,0 +1,308 @@
+{
+	"version": 2,
+	"id": "builtin_style_panel_2",
+	"name": "Panel Gates 2 - Easy",
+	"zone": "field3",
+	"class": "5inch",
+	"laps": 3,
+	"author": "The Zone race mod",
+	"series": "AI",
+	"style": "panel",
+	"level": 2,
+	"source": "Original track for the race mod: A2RL style panel gates with 1.5 m openings: raised, double, framed.",
+	"variant": 1,
+	"drone": {
+		"vehicle": "5in_racer"
+	},
+	"items": [
+		{
+			"gate": "C29a",
+			"pos": [
+				-24.5811,
+				0.0,
+				-8.716
+			],
+			"yaw": 176.1,
+			"on": -1
+		},
+		{
+			"gate": "C29a",
+			"pos": [
+				-25.1934,
+				0.0,
+				0.2662
+			],
+			"yaw": 176.1,
+			"on": -1
+		},
+		{
+			"gate": "C29b",
+			"pos": [
+				-25.8058,
+				0.0,
+				9.2483
+			],
+			"yaw": 176.1,
+			"on": -1
+		},
+		{
+			"gate": "C29a",
+			"pos": [
+				-6.2093,
+				0.0,
+				8.8803
+			],
+			"yaw": -3.9,
+			"on": -1
+		},
+		{
+			"gate": "C29a",
+			"pos": [
+				-5.5956,
+				0.0,
+				-0.1228
+			],
+			"yaw": -3.9,
+			"on": -1
+		},
+		{
+			"gate": "C29a",
+			"pos": [
+				10.5476,
+				0.0,
+				1.9089
+			],
+			"yaw": 176.1,
+			"on": -1
+		},
+		{
+			"gate": "C29a",
+			"pos": [
+				9.985,
+				0.0,
+				10.1617
+			],
+			"yaw": 176.1,
+			"on": -1
+		},
+		{
+			"gate": "C29a",
+			"pos": [
+				24.5033,
+				0.0,
+				10.5631
+			],
+			"yaw": -3.9,
+			"on": -1
+		},
+		{
+			"gate": "C29a",
+			"pos": [
+				25.1059,
+				0.0,
+				1.7237
+			],
+			"yaw": -3.9,
+			"on": -1
+		},
+		{
+			"gate": "C29c",
+			"pos": [
+				25.7085,
+				0.0,
+				-7.1148
+			],
+			"yaw": -3.9,
+			"on": -1
+		},
+		{
+			"gate": "C13g",
+			"pos": [
+				13.713,
+				0.0,
+				-19.9404
+			],
+			"yaw": -127.7,
+			"on": -1
+		},
+		{
+			"gate": "C13g",
+			"pos": [
+				7.1283,
+				0.0,
+				-20.3893
+			],
+			"yaw": 86.1,
+			"on": -1
+		},
+		{
+			"gate": "C13g",
+			"pos": [
+				0.5436,
+				0.0,
+				-20.8382
+			],
+			"yaw": -93.9,
+			"on": -1
+		},
+		{
+			"gate": "C29a",
+			"pos": [
+				-9.1549,
+				0.0,
+				-21.4994
+			],
+			"yaw": 86.1,
+			"on": -1
+		},
+		{
+			"gate": "C13g",
+			"pos": [
+				-21.0754,
+				0.0,
+				-19.5456
+			],
+			"yaw": 131.1,
+			"on": -1
+		},
+		{
+			"gate": "C13g",
+			"pos": [
+				-9.7201,
+				0.0,
+				19.7256
+			],
+			"yaw": -48.9,
+			"on": -1
+		},
+		{
+			"gate": "C13g",
+			"pos": [
+				8.65,
+				0.0,
+				-8.7027
+			],
+			"yaw": 41.1,
+			"on": -1
+		},
+		{
+			"gate": "C13g",
+			"pos": [
+				11.8816,
+				0.0,
+				20.7733
+			],
+			"yaw": -138.9,
+			"on": -1
+		},
+		{
+			"gate": "C13g",
+			"pos": [
+				21.3096,
+				0.0,
+				21.5955
+			],
+			"yaw": -48.9,
+			"on": -1
+		}
+	],
+	"route": [
+		{
+			"item": 13,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 14,
+			"mark": "left"
+		},
+		{
+			"item": 0,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 1,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 2,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 15,
+			"mark": "left",
+			"orbit": true
+		},
+		{
+			"item": 3,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 4,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 16,
+			"mark": "right"
+		},
+		{
+			"item": 5,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 6,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 17,
+			"mark": "left"
+		},
+		{
+			"item": 18,
+			"mark": "left"
+		},
+		{
+			"item": 7,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 8,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 9,
+			"opening": 1,
+			"flip": false
+		},
+		{
+			"item": 10,
+			"mark": "right"
+		},
+		{
+			"item": 11,
+			"mark": "left"
+		},
+		{
+			"item": 12,
+			"mark": "right"
+		}
+	],
+	"spawn": {
+		"pos": [
+			-1.1734,
+			0.3,
+			-20.9553
+		],
+		"yaw": 86.1,
+		"auto": false
+	}
+}

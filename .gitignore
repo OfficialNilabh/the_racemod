@@ -1,0 +1,73 @@
+# ---- never in the repo -------------------------------------------------------------------
+# the game's own scripts and scenes (not ours), and notes about unreleased versions of the game
+/ref/
+/research/vanilla_integration.md
+/docs/PORTING.md
+/tools/new_engine_compare.py
+/test/probe_port_compare.gd
+
+# ---- built by the tools (README says how) --------------------------------------------------
+/dist/*
+!/dist/mods/
+/dist/mods/*
+!/dist/mods/zracemod_boot.gd
+/map_kowloon/out*/
+/map_kowloon/hoop/refs/
+/map/godot_check/
+/map/renders/
+*.pck
+*.glb
+*.pkl
+*.blend
+*.blend1
+.godot/
+__pycache__/
+*.pyc
+.venv/
+
+# ---- scratch, backups, results of test runs ------------------------------------------------
+/backups/
+/work/*
+!/work/pack.sh
+!/work/bake.sh
+!/work/regress.sh
+/test/*/
+/test/ai/
+!/test/checkproj/
+/test/checkproj/racemod/
+/test/*.png
+/test/*.mp4
+*.log
+*.log.*
+*.mp4
+*.tmp
+
+# ---- photos, plans and papers of others that the tracks were measured from -----------------
+/research/**/*.pdf
+/research/**/*.jpg
+/research/**/*.png
+/research/**/*.webp
+/research/**/*.gif
+/research/**/*.xls
+/research/**/*.xlsx
+/research/**/*.html
+
+# ---- secrets, just in case -----------------------------------------------------------------
+.env
+*.pem
+*.key
+*credentials*
+settings.local.json
+/work/bench_new_engine.sh
+/map_kowloon/hoop/ktx/
+/map_kowloon/hoop/look_*
+
+# ---- the AI pilot: only for tests, not part of the mod and not for the public repo ---------
+/test/probe_ai*.gd
+/test/probe_physics.gd
+/test/showcase_ai.gd
+/test/checkproj/tests/pilot_test.gd
+/test/checkproj/tests/physics_compare.gd
+
+# ---- working notes ------------------------------------------------------------------------
+/research/tracks/_new/

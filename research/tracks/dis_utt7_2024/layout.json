@@ -1,0 +1,160 @@
+{
+ "name": "Drones in School Universal Time Trial Track 7 - January 2024 virtual race",
+ "series": "Drones in School 2024",
+ "organiser": "Drones in School (MultiGP STEM Alliance)",
+ "year": 2024,
+ "class": "whoop",
+ "source_urls": [
+  "https://www.dronesinschool.com/virtual",
+  "https://irp.cdn-website.com/e4c557cb/files/uploaded/UTT-Track-7.pdf"
+ ],
+ "year_evidence": "PDF title 'Drones in School UTT7_011524-JDD', created 2024-01-15 (2023-24 season).",
+ "units": "ft",
+ "field_size": [
+  23,
+  21
+ ],
+ "laps": 3,
+ "frame": "Origin = START/FINISH pad at the centre of the free-throw line. +x = to the right across the court, +y = towards half court (basket at the page bottom).",
+ "elements": [
+  {
+   "n": null,
+   "type": "launch",
+   "label": "START/FINISH pad",
+   "x": 0,
+   "y": 0,
+   "heading_deg": 90,
+   "size": null,
+   "height": null,
+   "notes": "centre of the free-throw line"
+  },
+  {
+   "n": null,
+   "type": "other",
+   "label": "START/FINISH mat (floor marker, flown over; no gate)",
+   "x": 0,
+   "y": 0,
+   "heading_deg": null,
+   "size": null,
+   "height": null,
+   "notes": "the blue mat at the pad is a timing line, not a gate (the sheet's 5 gates are all elsewhere); kept as a record only, not built"
+  },
+  {
+   "n": 1,
+   "type": "gate",
+   "label": "centre gate, 12' beyond START",
+   "x": 0,
+   "y": 12,
+   "heading_deg": 90,
+   "size": "36in wide x 30in high opening (MultiGP STEM Alliance gate)",
+   "height": null,
+   "notes": "then a right-hand turn back towards the basket"
+  },
+  {
+   "n": 2,
+   "type": "flag",
+   "label": "flag 5'6\" right of START",
+   "x": 5.5,
+   "y": 0,
+   "heading_deg": null,
+   "size": null,
+   "height": null,
+   "notes": "turn round its basket side",
+   "pass": "left"
+  },
+  {
+   "n": 3,
+   "type": "gate",
+   "label": "right gate, 3' above the START row, 5' right of flag 3",
+   "x": 10.5,
+   "y": 3,
+   "heading_deg": 90,
+   "size": "36in wide x 30in high opening (MultiGP STEM Alliance gate)",
+   "height": null,
+   "notes": ""
+  },
+  {
+   "n": 4,
+   "type": "flag",
+   "label": "top-right flag, 13' beyond the right gate",
+   "x": 10.5,
+   "y": 16,
+   "heading_deg": null,
+   "size": null,
+   "height": null,
+   "notes": "turn left round it",
+   "pass": "left"
+  },
+  {
+   "n": 5,
+   "type": "flag",
+   "label": "top-left flag, 23' left of the right column, 2' further out",
+   "x": -12.5,
+   "y": 18,
+   "heading_deg": null,
+   "size": null,
+   "height": null,
+   "notes": "turn left round it",
+   "pass": "left"
+  },
+  {
+   "n": 6,
+   "type": "gate",
+   "label": "left pair, upper gate (turned 90 deg), 10' below the top-left flag",
+   "x": -12.5,
+   "y": 8,
+   "heading_deg": 0,
+   "size": "36in wide x 30in high opening (MultiGP STEM Alliance gate)",
+   "height": null,
+   "notes": "two gates side by side along y"
+  },
+  {
+   "n": 7,
+   "type": "gate",
+   "label": "left pair, lower gate (turned 90 deg), 6' above the bottom-gate row",
+   "x": -12.5,
+   "y": 3,
+   "heading_deg": 180,
+   "size": "36in wide x 30in high opening (MultiGP STEM Alliance gate)",
+   "height": null,
+   "notes": "U-turn between the two"
+  },
+  {
+   "n": 8,
+   "type": "gate",
+   "label": "bottom gate (turned 90 deg), 3' below and 5'6\" left of START",
+   "x": -5.5,
+   "y": -3,
+   "heading_deg": 0,
+   "size": "36in wide x 30in high opening (MultiGP STEM Alliance gate)",
+   "height": null,
+   "notes": "7' right of the left column; then up to the pad"
+  }
+ ],
+ "how_positions_were_obtained": "published distances (12', 3', 5'6\" x 2, 7', 6', 10', 23', 2', 13', 5', 3') on the 'Course Setup' page; order/directions from the 3D render (cones mark the line), floor homography fitted through 5 elements (residuals about 1 ft).",
+ "confidence": "medium-high (positions); order medium",
+ "gaps": [
+  "The right gate's row is taken 3' above the START row (the 3' arrow sits between the flag and the gate row).",
+  "Measured to icon edges where arrows end at legs; gates assumed thin (+-1.75 ft).",
+  "Timed run = three laps.",
+  "START/FINISH is a floor mat crossed in flight, not a gate: the game times the lap at the first gate (centre gate) instead."
+ ],
+ "laps_evidence": "3: the sheet's own 'Rules, Procedures & Regulations' page (diagram_p2.png / PDF page 2), Timing: 'Pilot times are measured by the completion of three laps.' (timed run from a red or blue starting pad to the finish gate)",
+ "audit": {
+  "date": "2026-12-16",
+  "checked_against": [
+   "diagram_p3.png (Course Setup)",
+   "diagram_p4.png (Full Court View)",
+   "diagram_p1.png (renders)",
+   "diagram_p2.png (rules)"
+  ],
+  "changes": [
+   "Removed the stray START gate: the n 1 \"start\" element at the pad would have been built as a sixth gate (the course has 5) and would have captured flag 3 as a gate flag (1.28 m from it). It is now type other, n null.",
+   "Renumbered n 1..8; positions, headings and sides re-checked against the dims and the render (no change).",
+   "laps_evidence added."
+  ],
+  "remaining_doubts": [
+   "Right gate row taken 3 ft above the START row (the 3' arrow sits between the flag and the gate row)."
+  ]
+ }
+}

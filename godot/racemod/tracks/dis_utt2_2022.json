@@ -1,0 +1,188 @@
+{
+	"version": 2,
+	"id": "builtin_dis_utt2_2022",
+	"name": "Drones in School Universal Time Trial Track 2 - November/December 2022 virtual race",
+	"zone": "medium",
+	"laps": 5,
+	"author": "Drones in School (MultiGP STEM Alliance)",
+	"series": "Drones in School 2022",
+	"source": "Drones in School (MultiGP STEM Alliance) 2022. https://www.dronesinschool.com/virtual; https://irp.cdn-website.com/e4c557cb/files/uploaded/UTT-Track-2.pdf",
+	"drone": {
+		"vehicle": "65mm_freestyle"
+	},
+	"items": [
+		{
+			"gate": "ZPP",
+			"pos": [
+				1.0988,
+				0.0,
+				4.6437
+			],
+			"yaw": -93.9,
+			"on": -1
+		},
+		{
+			"gate": "ZPP",
+			"pos": [
+				5.7078,
+				0.0,
+				3.1247
+			],
+			"yaw": 86.1,
+			"on": -1
+		},
+		{
+			"gate": "ZPP",
+			"pos": [
+				5.8322,
+				0.0,
+				1.2999
+			],
+			"yaw": -93.9,
+			"on": -1
+		},
+		{
+			"gate": "ZPP",
+			"pos": [
+				-0.2284,
+				0.0,
+				-2.7797
+			],
+			"yaw": 176.1,
+			"on": -1
+		},
+		{
+			"gate": "ZPP",
+			"pos": [
+				-0.4772,
+				0.0,
+				0.8698
+			],
+			"yaw": 176.1,
+			"on": -1
+		},
+		{
+			"gate": "ZPN",
+			"pos": [
+				5.6712,
+				0.0,
+				3.6605
+			],
+			"yaw": -3.9,
+			"on": -1
+		},
+		{
+			"gate": "ZPN",
+			"pos": [
+				0.0596,
+				0.0,
+				0.9064
+			],
+			"yaw": -93.9,
+			"on": -1
+		},
+		{
+			"gate": "ZPN",
+			"pos": [
+				-6.7875,
+				0.0,
+				0.4396
+			],
+			"yaw": -115.9,
+			"on": -1
+		}
+	],
+	"route": [
+		{
+			"item": 0,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 5,
+			"mark": "left"
+		},
+		{
+			"item": 1,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 2,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 3,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 4,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 6,
+			"mark": "left",
+			"orbit": true,
+			"arc": false
+		},
+		{
+			"item": 7,
+			"mark": "left"
+		}
+	],
+	"spawn": {
+		"pos": [
+			-7.4005,
+			0.3,
+			4.0643
+		],
+		"yaw": -93.9,
+		"auto": false
+	},
+	"line_shape": [
+		{
+			"after": 5,
+			"pos": [
+				-0.4711,
+				0.37,
+				1.9126
+			]
+		},
+		{
+			"after": 5,
+			"pos": [
+				0.3211,
+				0.32,
+				1.9065
+			]
+		},
+		{
+			"after": 6,
+			"pos": [
+				1.0005,
+				0.22,
+				0.9104
+			]
+		},
+		{
+			"after": 6,
+			"pos": [
+				0.5143,
+				0.15,
+				-0.0449
+			]
+		},
+		{
+			"after": 6,
+			"pos": [
+				-0.6389,
+				0.57,
+				-0.1836
+			]
+		}
+	],
+	"class": "micro"
+}

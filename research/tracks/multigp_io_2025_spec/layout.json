@@ -1,0 +1,262 @@
+{
+ "name": "2025 MultiGP International Open - Spec track (NM_Grower)",
+ "series": "MultiGP 2025",
+ "organiser": "MultiGP",
+ "year": 2025,
+ "class": "5inch",
+ "source_urls": [
+  "https://www.multigp.com/io25/tracks/spec/",
+  "https://www.multigp.com/wp-content/uploads/2025/05/IO25-Spec_Line.webp"
+ ],
+ "year_evidence": "IO 2025 'Spec' page (designed by NM_Grower): Freedom Spec, Pro Spec and IO Spec races 11-14 June 2025; render uploaded 2025/05 as IO25-Spec_Line.",
+ "units": "ft",
+ "field_size": [
+  118.3,
+  118.3
+ ],
+ "laps": 4,
+ "frame": "Origin = bottom-left corner of the white track-boundary rectangle drawn in the render (image px given in each element's notes); +x along the bottom boundary to the image right, +y toward the image top; the boundary is 118.3 x 118.3 ft at the assumed scale. Pixel -> ground by a homography from the 4 boundary corners (perspective of the render removed), then scaled from gate widths. Compass orientation of the real field not published.",
+ "elements": [
+  {
+   "n": null,
+   "type": "launch",
+   "label": "start pads (SE)",
+   "x": 99.5,
+   "y": 16.3,
+   "heading_deg": 180,
+   "size": null,
+   "height": null,
+   "notes": "launch run west along the south edge to the start gate (px 1300,862)"
+  },
+  {
+   "n": 1,
+   "type": "start",
+   "label": "start/finish gate (edge-on, S)",
+   "x": 39.7,
+   "y": 17.5,
+   "heading_deg": 180,
+   "size": "7x6 (assumed MultiGP standard)",
+   "height": null,
+   "notes": "timing gate inferred (launch run and lap return both reach it heading west) (px 845,858)"
+  },
+  {
+   "n": 2,
+   "type": "flag",
+   "label": "flag SW",
+   "x": -1.5,
+   "y": 32.2,
+   "heading_deg": null,
+   "size": null,
+   "height": null,
+   "notes": "dark blade px 490-535,745-760 leaning out W; base = inner (E) end px 533,746. The line from the start gate runs W and turns N round it (right turn). Was missing",
+   "pass": "right"
+  },
+  {
+   "n": 3,
+   "type": "flag",
+   "label": "flag W",
+   "x": 5.8,
+   "y": 73.1,
+   "heading_deg": null,
+   "size": null,
+   "height": null,
+   "notes": "blade px 555-600,425-440 leaning out W; base px 598,440 (was the blade middle px 578,435). The line passes ~6 ft E of it heading N (flag on the left)",
+   "pass": "left"
+  },
+  {
+   "n": 4,
+   "type": "flag",
+   "label": "flag NW corner",
+   "x": -2.6,
+   "y": 116.5,
+   "heading_deg": null,
+   "size": null,
+   "height": null,
+   "notes": "blade px 512-550,95-140 leaning out NW; base px 548,137 (was px 533,115). The line passes W of it heading N and turns right (E) over its north side",
+   "pass": "right"
+  },
+  {
+   "n": 5,
+   "type": "gate",
+   "label": "gate N-centre-left",
+   "x": 31.3,
+   "y": 97.7,
+   "heading_deg": 270,
+   "size": "7x6 (assumed MultiGP standard)",
+   "height": null,
+   "notes": "(px 787,265)"
+  },
+  {
+   "n": 6,
+   "type": "side3",
+   "label": "centre 3-gate row, west gate (flown S)",
+   "x": 37.5,
+   "y": 60.8,
+   "heading_deg": 270,
+   "size": "7x6 (assumed MultiGP standard)",
+   "height": null,
+   "notes": "3 gates side by side, top bar px 742-922 at y 528 (gates ~742-795 | 795-860 | 860-922). The line from the NW gate comes S through the WEST gate (px 760-768) = opening 2 looking south. The yellow line then makes a narrow vertical loop (power loop drawn in perspective) before running E; the guide dots run E along the south side",
+   "opening": 2
+  },
+  {
+   "n": 7,
+   "type": "side3",
+   "label": "centre 3-gate row, east gate (flown N)",
+   "x": 37.5,
+   "y": 60.8,
+   "heading_deg": 90,
+   "size": "7x6 (assumed MultiGP standard)",
+   "height": null,
+   "notes": "crosses the EAST gate (px 890-900) heading N = opening 2 looking north; the yellow line shows a narrow loop here too (S then back N); the guide dots pass once, northward. The middle gate (with a yellow marker, px 835-860) is not flown",
+   "opening": 2
+  },
+  {
+   "n": 8,
+   "type": "tower",
+   "label": "raised gate on a frame (row east end)",
+   "x": 56.1,
+   "y": 61.1,
+   "heading_deg": 270,
+   "size": "7x6 (assumed MultiGP standard)",
+   "height": null,
+   "notes": "raised frame px 925-1000,520-545 at the row's east end; the line goes S through it (px 968), S through the gate below, U-turns (px 965,650) and comes back N along px x 955 over/through it - the return is not counted as a pass (vertical U-turn, not readable)"
+  },
+  {
+   "n": 9,
+   "type": "gate",
+   "label": "gate south of the tower",
+   "x": 56.1,
+   "y": 48.3,
+   "heading_deg": 270,
+   "size": "7x6 (assumed MultiGP standard)",
+   "height": null,
+   "notes": "bar px 945-1000,620; flown S (px 968); a tight U-turn below it (px 965,650) brings the line back N along px x 955 through the same column"
+  },
+  {
+   "n": 10,
+   "type": "flag",
+   "label": "flag N-centre",
+   "x": 62.2,
+   "y": 99.8,
+   "heading_deg": null,
+   "size": null,
+   "height": null,
+   "notes": "(px 1008,250)",
+   "pass": "right"
+  },
+  {
+   "n": 11,
+   "type": "gate",
+   "label": "gate on the north boundary (edge-on)",
+   "x": 78.9,
+   "y": 118.1,
+   "heading_deg": 0,
+   "size": "7x6 (assumed MultiGP standard)",
+   "height": null,
+   "notes": "edge-on frame px 1120-1135,65-150 (plane N-S, top leans out N); ground centre px 1123,125 (was px 1118,95 = 4 ft N). Line crosses heading E"
+  },
+  {
+   "n": 12,
+   "type": "flag",
+   "label": "flag NE",
+   "x": 113.1,
+   "y": 101.3,
+   "heading_deg": null,
+   "size": null,
+   "height": null,
+   "notes": "white feather px 1365-1405,205-240 leaning out NE; base px 1368,238 (was the fabric middle px 1383,218). Line passes E of it heading S (right)",
+   "pass": "right"
+  },
+  {
+   "n": 13,
+   "type": "gate",
+   "label": "gate E (1st pass, flown S)",
+   "x": 99.8,
+   "y": 52.2,
+   "heading_deg": 256,
+   "size": "7x6 (assumed MultiGP standard)",
+   "height": null,
+   "notes": "slanted bar px 1262-1325,580-595 with a gate-shaped shadow (plane WNW-ESE, normal 256/76 deg); 1st pass S at its east part (px 1320,592). A tall flag stands just E of its east upright (bar px 1330-1395,605-617, base px ~1332,605) - the line passes between them, it is not raced separately (mounted/decor). Centre was px 1312,583"
+  },
+  {
+   "n": 14,
+   "type": "flag",
+   "label": "blade/flag SE corner",
+   "x": 108.0,
+   "y": 20.2,
+   "heading_deg": null,
+   "size": null,
+   "height": null,
+   "notes": "blade px 1362-1402,830-857 leaning out SE; base px 1363,831. The line passes E/S of it in a clockwise loop (S, then W along the bottom): flag on the RIGHT. Was \"left\"",
+   "pass": "right"
+  },
+  {
+   "n": 15,
+   "type": "hurdle",
+   "label": "dark hurdle S-east",
+   "x": 87.4,
+   "y": 28.3,
+   "heading_deg": 90,
+   "size": null,
+   "height": null,
+   "notes": "dark banner px 1183-1230,762-785 (plane ~E-W, top leans out SE). The yellow line runs N along its west end (px 1186-1190) - treated as flown N; heading was 135. A red dotted line (px 1120,845 -> 1220,755) ends at it"
+  },
+  {
+   "n": 16,
+   "type": "gate",
+   "label": "gate E (2nd pass, flown N)",
+   "x": 99.8,
+   "y": 52.2,
+   "heading_deg": 76,
+   "size": "7x6 (assumed MultiGP standard)",
+   "height": null,
+   "notes": "2nd pass: after the clockwise loop round the SE corner the line comes back N through the west part of the same gate (px 1284,583), then turns W and SW to the angled gate. Was missing"
+  },
+  {
+   "n": 17,
+   "type": "gate",
+   "label": "angled gate (edge-on) S-east",
+   "x": 82.9,
+   "y": 33.5,
+   "heading_deg": 225,
+   "size": "7x6 (assumed MultiGP standard)",
+   "height": null,
+   "notes": "after an S-loop to the north (px 1200-1290,540-680) (px 1170,730)"
+  }
+ ],
+ "how_positions_were_obtained": "Measured on the official VelociDrone top-down render (racing line + guide dots) published by MultiGP: element ground positions read off zoomed crops (gate leg feet / shadow bases where visible, else the top bar), rectified with a homography from the boundary rectangle corners, aspect ratio taken from the render (camera assumed near-vertical). SCALE ASSUMED: no dimension is printed; the plain grey gates are taken as the MultiGP standard 7 ft wide gate (7x6 ft opening) and the blue banner hurdle as 10 ft. scale from 4 gate/hurdle widths: W estimates [122.4, 111.0, 136.8, 114.2] ft (median 118.3); aspect H/W=1.000",
+ "confidence": "low-medium: scale assumed (7 ft gates), positions +/-3 ft; order re-read on an enhanced yellow-line view (medium); centre-row manoeuvres and the hurdle low",
+ "gaps": [
+  "No dimensions or gate numbers published; scale assumed.",
+  "Timing gate inferred.",
+  "Centre row: the yellow line draws narrow loops at the west and east gates and a tight U-turn below the gate S of the tower; read as vertical manoeuvres (one pass each, as the guide dots show). The tower/gate return northward is not counted as a pass.",
+  "Hurdle (n15): the line runs along its west end; flown N assumed.",
+  "Three red dotted lines in the render (px 1025,95->1085,200; 1285,405->1400,460; 1120,845->1220,755) are not explained (timing / no-fly lines?) and are not built.",
+  "The tall flag beside the E gate's east upright (base ~0.5 m from it) is not raced on its own; not built separately."
+ ],
+ "laps_evidence": "LiveFPV results linked from multigp.com/io25/results/: '2025 IO IO Spec Race' (spectrack.livefpv.com event 472136) - every Main Events race 'Length: 4 Laps' (e.g. M1 Race #14 winner 4/1:23.724). Other races on this track: '2025 IO Hammers 4 Bracket' (event 472279) mains 3 laps, Pro Spec groups 2:00 timed. Track page: IO Spec / Pro Spec group 'Best to 3 Laps (unless track leader determines otherwise)'.",
+ "audit": {
+  "date": "2026-12-16",
+  "checked_against": [
+   "IO25-Spec_Line.png (enhanced yellow-line crops, work/audit_B/yline.py)",
+   "https://www.multigp.com/io25/tracks/spec/ (page text)",
+   "https://spectrack.livefpv.com/results/?p=view_event&id=472136 (race lengths)"
+  ],
+  "changes": [
+   "Added the SW flag the line turns round after the start gate (pass right).",
+   "Centre row typed side3 (3 adjacent gates): west gate S = opening 2, east gate N = opening 2; the separate unflown middle-gate entry removed (it is part of the side3).",
+   "E gate flown twice (S, clockwise loop round the SE corner, N): 2nd pass added; heading from the bar 270 -> 256 / 76; centre moved onto the bar.",
+   "SE flag pass left -> right (inside of the clockwise loop).",
+   "Hurdle heading 135 -> 90 (line runs N at its west end).",
+   "Flags W, NW, NE moved to their pole bases (3-4 ft); north gate onto its ground footprint (4 ft S).",
+   "laps null -> 4 (LiveFPV IO Spec Race)."
+  ],
+  "remaining_doubts": [
+   "centre-row loops (vertical manoeuvres vs extra passes)",
+   "hurdle pass",
+   "red dotted lines",
+   "laps: 4 (IO Spec) vs 3 (Hammers)",
+   "scale +-15 %"
+  ]
+ }
+}

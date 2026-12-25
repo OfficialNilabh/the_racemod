@@ -1,0 +1,506 @@
+[
+ {
+  "slug": "multigp_gq_2025_spring",
+  "zone": "large",
+  "name": "Global Qualifier 2025 Spring - Ursa",
+  "laps": 3
+ },
+ {
+  "slug": "multigp_gq_2025_summer",
+  "zone": "large",
+  "name": "Global Qualifier 2025 Summer - Sagittarius",
+  "laps": 3
+ },
+ {
+  "slug": "multigp_champs_2025",
+  "zone": "large",
+  "name": "MultiGP Championship 2025 - Tulsa",
+  "laps": 3
+ },
+ {
+  "slug": "fai_twg_2025_chengdu",
+  "zone": "large",
+  "name": "World Games 2025 - Chengdu",
+  "laps": 3,
+  "other_as_gate": true
+ },
+ {
+  "slug": "multigp_gq_2026",
+  "zone": "large",
+  "name": "Global Qualifier 2026",
+  "laps": 3
+ },
+ {
+  "slug": "multigp_champs_2026",
+  "zone": "large",
+  "name": "MultiGP Championship 2026 - Dallas",
+  "laps": 3
+ },
+ {
+  "slug": "cdra_qualifier_2025_27",
+  "zone": "medium",
+  "kit": "5inch",
+  "name": "CDRA Qualifier 2025-27",
+  "laps": 1,
+  "offset": [
+   0.0,
+   13.25
+  ]
+ },
+ {
+  "slug": "dis_utt15_2026",
+  "zone": "medium",
+  "kit": "stem",
+  "name": "Drones in School UTT 15",
+  "laps": 3,
+  "rotate": -90,
+  "anchor": {
+   "sheet": [
+    0,
+    0
+   ],
+   "at": [
+    -13.5,
+    -22.04
+   ]
+  }
+ },
+ {
+  "slug": "dis_utt16_2026",
+  "zone": "medium",
+  "kit": "stem",
+  "name": "Drones in School UTT 16",
+  "laps": 3,
+  "rotate": -90,
+  "anchor": {
+   "sheet": [
+    0,
+    0
+   ],
+   "at": [
+    -13.5,
+    -22.04
+   ]
+  }
+ },
+ {
+  "slug": "racegow_2025_s5t3",
+  "zone": "small",
+  "racegow": true,
+  "structure": "RG5T3",
+  "name": "RaceGOW 5 Track 3",
+  "laps": 3
+ },
+ {
+  "slug": "racegow_2025_s5t5",
+  "zone": "small",
+  "racegow": true,
+  "structure": "RG5T5",
+  "name": "RaceGOW 5 Track 5",
+  "laps": 3
+ },
+ {
+  "slug": "racegow_2025_s5t6",
+  "zone": "small",
+  "racegow": true,
+  "structure": "RG5T6",
+  "name": "RaceGOW 5 Track 6",
+  "laps": 3
+ },
+ {
+  "slug": "racegow_2026_s5t7",
+  "zone": "small",
+  "racegow": true,
+  "structure": "RG5T7",
+  "name": "RaceGOW 5 Track 7",
+  "laps": 3
+ },
+ {
+  "slug": "racegow_2026_s5t8",
+  "zone": "small",
+  "racegow": true,
+  "structure": "RG5T8",
+  "name": "RaceGOW 5 Track 8",
+  "laps": 3
+ },
+ {
+  "slug": "a2rl_2025_abudhabi_grand_challenge",
+  "name": "A2RL x DCL Autonomous Drone Championship 2025 - Grand Challenge track (ADNEC, Abu Dhabi)",
+  "laps": 2,
+  "other_as_gate": true,
+  "kit": "5inch",
+  "zone": "large",
+  "series": "A2RL 2025"
+ },
+ {
+  "slug": "cdra_2024_25_qualifier",
+  "name": "CDRA 2024-2025 Qualification Track",
+  "laps": 3,
+  "other_as_gate": true,
+  "kit": "5inch",
+  "zone": "medium",
+  "series": "CDRA 2025"
+ },
+ {
+  "slug": "dis_utt11_2025",
+  "name": "Drones in School Universal Time Trial Track 11 (2024-25 season track 3, January 2025)",
+  "laps": 3,
+  "other_as_gate": true,
+  "kit": "stem",
+  "zone": "medium",
+  "series": "Drones in School 2025"
+ },
+ {
+  "slug": "dis_utt1_2022",
+  "name": "Drones in School Universal Time Trial Track 1 - 2022 virtual race",
+  "laps": 5,
+  "other_as_gate": true,
+  "kit": "stem",
+  "zone": "medium",
+  "series": "Drones in School 2022"
+ },
+ {
+  "slug": "dis_utt2_2022",
+  "name": "Drones in School Universal Time Trial Track 2 - November/December 2022 virtual race",
+  "laps": 5,
+  "other_as_gate": true,
+  "kit": "stem",
+  "zone": "medium",
+  "series": "Drones in School 2022"
+ },
+ {
+  "slug": "dis_utt3_2022",
+  "name": "Drones in School Universal Time Trial Track 3 - January 2023 virtual race (published Dec 2022)",
+  "laps": 5,
+  "other_as_gate": true,
+  "kit": "stem",
+  "zone": "medium",
+  "series": "Drones in School 2022"
+ },
+ {
+  "slug": "dis_utt4_2023",
+  "name": "Drones in School Universal Time Trial Track 4 - February 2023 virtual race",
+  "laps": 5,
+  "other_as_gate": true,
+  "kit": "stem",
+  "zone": "medium",
+  "series": "Drones in School 2023"
+ },
+ {
+  "slug": "dis_utt7_2024",
+  "name": "Drones in School Universal Time Trial Track 7 - January 2024 virtual race",
+  "laps": 3,
+  "other_as_gate": true,
+  "kit": "stem",
+  "zone": "medium",
+  "series": "Drones in School 2024"
+ },
+ {
+  "slug": "dis_utt8_2024",
+  "name": "Drones in School Universal Time Trial Track 8 (2024-25 season track 1, October 2024)",
+  "laps": 3,
+  "other_as_gate": true,
+  "kit": "stem",
+  "zone": "medium",
+  "series": "Drones in School 2024"
+ },
+ {
+  "slug": "dis_utt9_2024",
+  "name": "Drones in School Universal Time Trial Track 9 (2024-25 season track 2, November/December 2024)",
+  "laps": 3,
+  "other_as_gate": true,
+  "kit": "stem",
+  "zone": "medium",
+  "series": "Drones in School 2024"
+ },
+ {
+  "slug": "fai_wdrc_2023_namwon",
+  "name": "2023 FAI World Drone Racing Championship track (Namwon, Korea)",
+  "laps": 3,
+  "other_as_gate": true,
+  "kit": "5inch",
+  "zone": "large",
+  "series": "FAI 2023"
+ },
+ {
+  "slug": "fai_wdrc_2024_hangzhou",
+  "name": "2024 FAI World Drone Racing Championship track (Hangzhou)",
+  "laps": 3,
+  "other_as_gate": true,
+  "kit": "5inch",
+  "zone": "large",
+  "series": "FAI 2024"
+ },
+ {
+  "slug": "jdl_2022_r2_misato",
+  "name": "Japan Drone League 2022 Round 2 - Misato Sky Park",
+  "laps": 3,
+  "other_as_gate": true,
+  "kit": "5inch",
+  "zone": "large",
+  "rotate": 90,
+  "series": "JDL 2022"
+ },
+ {
+  "slug": "jdl_2023_r5_ttc_fuchu",
+  "name": "Japan Drone League 2023 Round 5 - TTC Arena outdoor multi-purpose plaza (Fuchu, Hiroshima)",
+  "laps": 3,
+  "other_as_gate": true,
+  "kit": "5inch",
+  "zone": "large",
+  "series": "JDL 2023"
+ },
+ {
+  "slug": "jdl_2024_r1_kitahama",
+  "name": "Japan Drone League 2024 Round 1 - Kitahama multi-purpose ball field",
+  "laps": 3,
+  "other_as_gate": true,
+  "kit": "5inch",
+  "zone": "large",
+  "series": "JDL 2024"
+ },
+ {
+  "slug": "jdl_2024_r2_misato",
+  "name": "Japan Drone League 2024 Round 2 - Misato Sky Park",
+  "laps": 3,
+  "other_as_gate": true,
+  "kit": "5inch",
+  "zone": "large",
+  "rotate": 90,
+  "series": "JDL 2024"
+ },
+ {
+  "slug": "jdl_2024_r6_kaizuka",
+  "name": "Japan Drone League 2024 Round 6 - Kaizuka Drone & Cricket Field",
+  "laps": 3,
+  "other_as_gate": true,
+  "kit": "5inch",
+  "zone": "large",
+  "series": "JDL 2024"
+ },
+ {
+  "slug": "jdl_2025_r1_kitahama",
+  "name": "Japan Drone League 2025 Round 1 - Kitahama multi-purpose ball field",
+  "laps": 3,
+  "other_as_gate": true,
+  "kit": "5inch",
+  "zone": "large",
+  "series": "JDL 2025"
+ },
+ {
+  "slug": "jdl_2025_r2_misato",
+  "name": "Japan Drone League 2025 Round 2 - Misato Sky Park (D field)",
+  "laps": 3,
+  "other_as_gate": true,
+  "kit": "5inch",
+  "zone": "large",
+  "series": "JDL 2025"
+ },
+ {
+  "slug": "jdl_2025_r5_kamogata",
+  "name": "Japan Drone League 2025 Round 5 - Furusato Kamogata Plaza (indoor)",
+  "laps": 3,
+  "other_as_gate": true,
+  "kit": "5inch",
+  "zone": "large",
+  "series": "JDL 2025"
+ },
+ {
+  "slug": "jdl_2026_r5_mitsuyama",
+  "name": "Japan Drone League 2026 Round 5 - Mitsuyama Sports Park (Kodomo Hiroba)",
+  "laps": 3,
+  "other_as_gate": true,
+  "kit": "5inch",
+  "zone": "large",
+  "series": "JDL 2026"
+ },
+ {
+  "slug": "jdl_2026_r7_kaizuka",
+  "name": "Japan Drone League 2026 Round 7 - Kaizuka Drone & Cricket Field",
+  "laps": 3,
+  "other_as_gate": true,
+  "kit": "5inch",
+  "zone": "large",
+  "rotate": 90,
+  "series": "JDL 2026"
+ },
+ {
+  "slug": "multigp_champs_2023",
+  "name": "2023 MultiGP Championship track (SFPV, No Quarter Ranch)",
+  "laps": 3,
+  "other_as_gate": true,
+  "kit": "5inch",
+  "zone": "large",
+  "series": "MultiGP 2023"
+ },
+ {
+  "slug": "multigp_champs_2024",
+  "name": "2024 MultiGP Championship track (Hyper, No Quarter Ranch)",
+  "laps": 3,
+  "other_as_gate": true,
+  "kit": "5inch",
+  "zone": "large",
+  "series": "MultiGP 2024"
+ },
+ {
+  "slug": "multigp_gq_2022",
+  "name": "2022 MultiGP Global Qualifier track (AyyKayyy)",
+  "laps": 3,
+  "other_as_gate": true,
+  "kit": "5inch",
+  "zone": "large",
+  "series": "MultiGP 2022"
+ },
+ {
+  "slug": "multigp_gq_2023",
+  "name": "2023 MultiGP Global Qualifier track (AyyKayyy)",
+  "laps": 3,
+  "other_as_gate": true,
+  "kit": "5inch",
+  "zone": "large",
+  "series": "MultiGP 2023"
+ },
+ {
+  "slug": "multigp_gq_2024_spring",
+  "name": "2024 MultiGP Spring Global Qualifier 'Anole Trail'",
+  "laps": 3,
+  "other_as_gate": true,
+  "kit": "5inch",
+  "zone": "large",
+  "series": "MultiGP 2024"
+ },
+ {
+  "slug": "multigp_io_2023_all_skills",
+  "name": "2023 MultiGP International Open - Five33 All Skills Track (Groovy 2021 GQ design, championship-size gates)",
+  "laps": 3,
+  "other_as_gate": true,
+  "kit": "5inch",
+  "zone": "large",
+  "series": "MultiGP 2023"
+ },
+ {
+  "slug": "multigp_io_2024_allskills",
+  "name": "2024 MultiGP International Open - WREKD All Skills track (AyyyKayyy)",
+  "laps": 3,
+  "other_as_gate": true,
+  "kit": "5inch",
+  "zone": "large",
+  "series": "MultiGP 2024"
+ },
+ {
+  "slug": "multigp_io_2024_main_stage",
+  "name": "2024 MultiGP International Open - TBS Main Stage track (Adrone)",
+  "laps": 3,
+  "other_as_gate": true,
+  "kit": "5inch",
+  "zone": "large",
+  "series": "MultiGP 2024"
+ },
+ {
+  "slug": "multigp_io_2024_spec",
+  "name": "2024 MultiGP International Open - HDZero 7in Spec track (FPVgan)",
+  "laps": 3,
+  "other_as_gate": true,
+  "kit": "5inch",
+  "zone": "large",
+  "series": "MultiGP 2024"
+ },
+ {
+  "slug": "multigp_io_2024_wc1",
+  "name": "2024 MultiGP International Open - Hobbywing World Cup 1 track (NM_Grower)",
+  "laps": 3,
+  "other_as_gate": true,
+  "kit": "5inch",
+  "zone": "large",
+  "series": "MultiGP 2024"
+ },
+ {
+  "slug": "multigp_io_2025_all_skills",
+  "name": "2025 MultiGP International Open - ORQA All Skills track (AyyyKayyy)",
+  "laps": 3,
+  "other_as_gate": true,
+  "kit": "5inch",
+  "zone": "large",
+  "series": "MultiGP 2025"
+ },
+ {
+  "slug": "multigp_io_2025_main_stage",
+  "name": "2025 MultiGP International Open - Main Stage track (TBS, designer Neil)",
+  "laps": 3,
+  "other_as_gate": true,
+  "kit": "5inch",
+  "zone": "large",
+  "series": "MultiGP 2025"
+ },
+ {
+  "slug": "multigp_io_2025_spec",
+  "name": "2025 MultiGP International Open - Spec track (NM_Grower)",
+  "laps": 3,
+  "other_as_gate": true,
+  "kit": "5inch",
+  "zone": "large",
+  "series": "MultiGP 2025"
+ },
+ {
+  "slug": "multigp_io_2025_world_cup_1",
+  "name": "2025 MultiGP International Open - World Cup 1 track (Adrone)",
+  "laps": 3,
+  "other_as_gate": true,
+  "kit": "5inch",
+  "zone": "large",
+  "series": "MultiGP 2025"
+ },
+ {
+  "slug": "multigp_io_2025_world_cup_2",
+  "name": "2025 MultiGP International Open - World Cup 2 track (NM_Grower)",
+  "laps": 3,
+  "other_as_gate": true,
+  "kit": "5inch",
+  "zone": "large",
+  "series": "MultiGP 2025"
+ },
+ {
+  "slug": "multigp_io_2026_all_skills",
+  "name": "2026 MultiGP International Open - All Skills track (MR.E)",
+  "laps": 3,
+  "other_as_gate": true,
+  "kit": "5inch",
+  "zone": "medium",
+  "rotate": 90,
+  "series": "MultiGP 2026"
+ },
+ {
+  "slug": "multigp_io_2026_main_stage",
+  "name": "2026 MultiGP International Open - Main Stage / World Cup final track (Ayyykayyy)",
+  "laps": 3,
+  "other_as_gate": true,
+  "kit": "5inch",
+  "zone": "large",
+  "series": "MultiGP 2026"
+ },
+ {
+  "slug": "multigp_io_2026_tiny_trainer",
+  "name": "2026 MultiGP International Open - Tiny Trainer track (LedBoy)",
+  "laps": 2,
+  "other_as_gate": true,
+  "kit": "micro",
+  "zone": "medium",
+  "rotate": 90,
+  "series": "MultiGP 2026",
+  "kit_override": {
+   "gate": "C01",
+   "other": "C01",
+   "start": "C01",
+   "module": "C01S"
+  }
+ },
+ {
+  "slug": "fai_wdrc_2019_xiangshan",
+  "name": "2019 FAI World Drone Racing Championship Grand Final track (Xiangshan, Ningbo)",
+  "laps": 3,
+  "other_as_gate": true,
+  "kit": "5inch",
+  "zone": "large",
+  "series": "FAI 2019"
+ }
+]

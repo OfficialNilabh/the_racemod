@@ -1,0 +1,1229 @@
+{
+"builtin_fai_wdrc_2019_xiangshan": {
+"zone": "track",
+"s": 1.0,
+"clear": 2.19,
+"turn": 30,
+"x": 2.65,
+"z": 5.3,
+"mirror": true
+},
+"builtin_fai_wdrc_2023_namwon": {
+"zone": "track",
+"s": 1.0,
+"clear": 2.5,
+"turn": 0,
+"x": -0.55,
+"z": 0.1,
+"mirror": true
+},
+"builtin_fai_wdrc_2024_hangzhou": {
+"zone": "track",
+"s": 1.0,
+"clear": 2.5,
+"turn": 0,
+"x": 0.45,
+"z": 0.1,
+"mirror": true
+},
+"builtin_jdl_2022_r2_misato": {
+"zone": "track",
+"s": 1.0,
+"clear": 2.49,
+"turn": 0,
+"x": 3.45,
+"z": 2.9,
+"mirror": true
+},
+"builtin_jdl_2024_r1_kitahama": {
+"zone": "track",
+"s": 1.0,
+"clear": 2.5,
+"turn": 0,
+"x": 0.65,
+"z": 0.7,
+"mirror": true
+},
+"builtin_jdl_2024_r2_misato": {
+"zone": "track",
+"s": 1.0,
+"clear": 2.5,
+"turn": 0,
+"x": 1.45,
+"z": -0.5,
+"mirror": true
+},
+"builtin_jdl_2024_r6_kaizuka": {
+"zone": "track",
+"s": 1.0,
+"clear": 2.5,
+"turn": 90,
+"x": 0.85,
+"z": -2.1,
+"mirror": true
+},
+"builtin_jdl_2025_r1_kitahama": {
+"zone": "track",
+"s": 1.0,
+"clear": 2.5,
+"turn": 0,
+"x": 1.05,
+"z": 1.9,
+"mirror": true
+},
+"builtin_jdl_2025_r2_misato": {
+"zone": "track",
+"s": 1.0,
+"clear": 1.6,
+"turn": 165,
+"x": -4.15,
+"z": -1.3,
+"mirror": true
+},
+"builtin_jdl_2026_r7_kaizuka": {
+"zone": "track",
+"s": 1.0,
+"clear": 1.2,
+"turn": 0,
+"x": -1.15,
+"z": -2.1,
+"mirror": true
+},
+"builtin_multigp_champs_2026": {
+"zone": "track",
+"s": 1.0,
+"clear": 2.5,
+"turn": 0,
+"x": -0.55,
+"z": -0.7,
+"mirror": true
+},
+"builtin_multigp_io_2024_spec": {
+"zone": "track",
+"s": 1.0,
+"clear": 2.5,
+"turn": 90,
+"x": 1.25,
+"z": -1.3,
+"mirror": true
+},
+"builtin_style_inflatable_5": {
+"zone": "track",
+"s": 1.0,
+"clear": 2.5,
+"turn": 0,
+"x": 32.45,
+"z": 2.1,
+"mirror": true
+},
+"builtin_fai_twg_2025_chengdu": {
+"zone": "field2",
+"s": 1.0,
+"clear": 2.5,
+"turn": 0,
+"x": -0.1,
+"z": 0.5,
+"mirror": true
+},
+"builtin_jdl_2026_r5_mitsuyama": {
+"zone": "field2",
+"s": 1.0,
+"clear": 2.5,
+"turn": 90,
+"x": -1.1,
+"z": -0.9,
+"mirror": true
+},
+"builtin_style_dive_5": {
+"zone": "field2",
+"s": 1.0,
+"clear": 2.5,
+"turn": 0,
+"x": -19.1,
+"z": -4.9,
+"mirror": true
+},
+"builtin_style_inflatable_4": {
+"zone": "field2",
+"s": 1.0,
+"clear": 2.5,
+"turn": 0,
+"x": -36.5,
+"z": -6.9,
+"mirror": true
+},
+"builtin_style_panel_5": {
+"zone": "field2",
+"s": 1.0,
+"clear": 2.5,
+"turn": 0,
+"x": 15.1,
+"z": -6.9,
+"mirror": true
+},
+"builtin_style_raceset_4": {
+"zone": "field2",
+"s": 1.0,
+"clear": 2.5,
+"turn": 0,
+"x": 1.1,
+"z": -3.1,
+"mirror": true
+},
+"builtin_style_raceset_5": {
+"zone": "field2",
+"s": 1.0,
+"clear": 2.5,
+"turn": 0,
+"x": -28.7,
+"z": 6.3,
+"mirror": true
+},
+"builtin_style_rings_4": {
+"zone": "field2",
+"s": 1.0,
+"clear": 2.5,
+"turn": 0,
+"x": -25.3,
+"z": 3.7,
+"mirror": true
+},
+"builtin_style_sprint_5": {
+"zone": "field2",
+"s": 1.0,
+"clear": 2.5,
+"turn": 0,
+"x": 35.7,
+"z": -3.3,
+"mirror": true
+},
+"builtin_style_towers_4": {
+"zone": "field2",
+"s": 1.0,
+"clear": 2.39,
+"turn": 0,
+"x": 24.3,
+"z": 2.9,
+"mirror": true
+},
+"builtin_style_truss_4": {
+"zone": "field2",
+"s": 1.0,
+"clear": 2.5,
+"turn": 0,
+"x": 41.9,
+"z": -2.7,
+"mirror": true
+},
+"builtin_a2rl_2025_abudhabi_grand_challenge": {
+"zone": "field3",
+"s": 1.0,
+"clear": 2.5,
+"turn": 0,
+"x": -0.55,
+"z": -0.1,
+"mirror": true
+},
+"builtin_jdl_2023_r5_ttc_fuchu": {
+"zone": "field3",
+"s": 1.0,
+"clear": 2.5,
+"turn": 0,
+"x": -2.35,
+"z": 1.3,
+"mirror": true
+},
+"builtin_jdl_2025_r5_kamogata": {
+"zone": "field3",
+"s": 1.0,
+"clear": 2.5,
+"turn": 0,
+"x": -1.35,
+"z": 2.5,
+"mirror": true
+},
+"builtin_multigp_champs_2023": {
+"zone": "field3",
+"s": 1.0,
+"clear": 2.19,
+"turn": 90,
+"x": 0.65,
+"z": 0.7,
+"mirror": true
+},
+"builtin_multigp_champs_2024": {
+"zone": "field3",
+"s": 1.0,
+"clear": 2.5,
+"turn": 0,
+"x": -0.55,
+"z": 0.1,
+"mirror": true
+},
+"builtin_multigp_champs_2025": {
+"zone": "field2",
+"s": 1.0,
+"clear": 2.4,
+"turn": 0,
+"x": -0.7,
+"z": -0.5,
+"mirror": true
+},
+"builtin_multigp_gq_2023": {
+"zone": "field3",
+"s": 1.0,
+"clear": 2.5,
+"turn": 90,
+"x": 3.45,
+"z": 1.3,
+"mirror": true
+},
+"builtin_multigp_io_2023_all_skills": {
+"zone": "field2",
+"s": 1.0,
+"clear": 2.5,
+"turn": 0,
+"x": -0.1,
+"z": 0.5,
+"mirror": true
+},
+"builtin_multigp_io_2024_allskills": {
+"zone": "field3",
+"s": 1.0,
+"clear": 2.5,
+"turn": 0,
+"x": 0.65,
+"z": 0.1,
+"mirror": true
+},
+"builtin_multigp_io_2024_wc1": {
+"zone": "track",
+"s": 1.0,
+"clear": 2.5,
+"turn": 0,
+"x": 0.45,
+"z": 1.1,
+"mirror": true
+},
+"builtin_style_arches_2": {
+"zone": "field3",
+"s": 1.0,
+"clear": 2.5,
+"turn": 0,
+"x": 0.05,
+"z": -6.5,
+"mirror": true
+},
+"builtin_style_arches_4": {
+"zone": "field2",
+"s": 1.0,
+"clear": 2.5,
+"turn": 0,
+"x": 13.3,
+"z": 5.1,
+"mirror": true
+},
+"builtin_style_arches_5": {
+"zone": "track",
+"s": 1.0,
+"clear": 2.5,
+"turn": 0,
+"x": 29.45,
+"z": -4.9,
+"mirror": true
+},
+"builtin_style_dive_1": {
+"zone": "field3",
+"s": 1.0,
+"clear": 2.5,
+"turn": 0,
+"x": -19.15,
+"z": -15.7,
+"mirror": true
+},
+"builtin_style_dive_3": {
+"zone": "track",
+"s": 1.0,
+"clear": 2.5,
+"turn": 0,
+"x": 9.65,
+"z": -2.7,
+"mirror": true
+},
+"builtin_style_dive_4": {
+"zone": "field3",
+"s": 1.0,
+"clear": 2.5,
+"turn": 0,
+"x": 15.85,
+"z": -1.3,
+"mirror": true
+},
+"builtin_style_inflatable_1": {
+"zone": "field3",
+"s": 1.0,
+"clear": 2.5,
+"turn": 0,
+"x": -18.35,
+"z": -15.1,
+"mirror": true
+},
+"builtin_style_inflatable_2": {
+"zone": "field3",
+"s": 1.0,
+"clear": 2.5,
+"turn": 0,
+"x": -44.55,
+"z": 12.5,
+"mirror": true
+},
+"builtin_style_panel_2": {
+"zone": "field3",
+"s": 1.0,
+"clear": 2.5,
+"turn": 90,
+"x": -10.35,
+"z": 30.5,
+"mirror": true
+},
+"builtin_style_panel_3": {
+"zone": "track",
+"s": 1.0,
+"clear": 2.5,
+"turn": 0,
+"x": -19.95,
+"z": -3.7,
+"mirror": true
+},
+"builtin_style_panel_4": {
+"zone": "field2",
+"s": 1.0,
+"clear": 2.5,
+"turn": 0,
+"x": -46.9,
+"z": -4.5,
+"mirror": true
+},
+"builtin_style_rings_1": {
+"zone": "field3",
+"s": 1.0,
+"clear": 2.5,
+"turn": 0,
+"x": -13.55,
+"z": 11.5,
+"mirror": true
+},
+"builtin_style_rings_2": {
+"zone": "track",
+"s": 1.0,
+"clear": 2.5,
+"turn": 0,
+"x": -54.15,
+"z": -16.7,
+"mirror": true
+},
+"builtin_style_rings_3": {
+"zone": "field2",
+"s": 1.0,
+"clear": 2.5,
+"turn": 0,
+"x": -38.5,
+"z": 12.5,
+"mirror": true
+},
+"builtin_style_rings_5": {
+"zone": "field3",
+"s": 1.0,
+"clear": 2.5,
+"turn": 0,
+"x": 40.45,
+"z": 11.1,
+"mirror": true
+},
+"builtin_style_sprint_3": {
+"zone": "track",
+"s": 1.0,
+"clear": 2.5,
+"turn": 0,
+"x": -36.75,
+"z": 8.1,
+"mirror": true
+},
+"builtin_style_towers_3": {
+"zone": "field3",
+"s": 1.0,
+"clear": 2.5,
+"turn": 0,
+"x": -34.55,
+"z": -1.9,
+"mirror": true
+},
+"builtin_style_towers_5": {
+"zone": "track",
+"s": 1.0,
+"clear": 2.5,
+"turn": 0,
+"x": 24.05,
+"z": -1.1,
+"mirror": true
+},
+"builtin_style_truss_1": {
+"zone": "field3",
+"s": 1.0,
+"clear": 2.5,
+"turn": 0,
+"x": 19.05,
+"z": -0.9,
+"mirror": true
+},
+"builtin_style_truss_3": {
+"zone": "track",
+"s": 1.0,
+"clear": 2.5,
+"turn": 0,
+"x": 35.65,
+"z": -10.3,
+"mirror": true
+},
+"builtin_style_truss_5": {
+"zone": "field2",
+"s": 1.0,
+"clear": 2.5,
+"turn": 0,
+"x": 6.1,
+"z": 4.3,
+"mirror": true
+},
+"builtin_multigp_io_2024_main_stage": {
+"zone": "hall",
+"s": 1.0,
+"clear": 2.44,
+"turn": 180,
+"x": 6.85,
+"z": 0.85,
+"mirror": true
+},
+"builtin_multigp_io_2025_main_stage": {
+"zone": "hall",
+"s": 1.0,
+"clear": 1.72,
+"turn": 270,
+"x": 6.45,
+"z": 10.25,
+"mirror": true
+},
+"builtin_multigp_io_2025_spec": {
+"zone": "hall",
+"s": 1.0,
+"clear": 1.67,
+"turn": 270,
+"x": 6.25,
+"z": 6.85,
+"mirror": true
+},
+"builtin_multigp_io_2025_world_cup_1": {
+"zone": "hall",
+"s": 1.0,
+"clear": 1.76,
+"turn": 90,
+"x": 8.25,
+"z": 2.65,
+"mirror": true
+},
+"builtin_multigp_io_2026_main_stage": {
+"zone": "field2",
+"s": 1.0,
+"clear": 2.5,
+"turn": 0,
+"x": -0.1,
+"z": 1.3,
+"mirror": true
+},
+"builtin_style_arches_3": {
+"zone": "hall",
+"s": 1.0,
+"clear": 1.41,
+"turn": 270,
+"x": 12.65,
+"z": 33.45,
+"mirror": true
+},
+"builtin_style_dive_2": {
+"zone": "hall",
+"s": 1.0,
+"clear": 1.57,
+"turn": 75,
+"x": 1.45,
+"z": 32.45,
+"mirror": true
+},
+"builtin_style_inflatable_3": {
+"zone": "hall",
+"s": 1.0,
+"clear": 2.19,
+"turn": 90,
+"x": 4.45,
+"z": 54.45,
+"mirror": true
+},
+"builtin_style_panel_1": {
+"zone": "hall",
+"s": 1.0,
+"clear": 1.61,
+"turn": 0,
+"x": 25.05,
+"z": 10.25,
+"mirror": true
+},
+"builtin_style_raceset_1": {
+"zone": "track",
+"s": 1.0,
+"clear": 2.5,
+"turn": 0,
+"x": 57.25,
+"z": 6.7,
+"mirror": true
+},
+"builtin_style_raceset_2": {
+"zone": "field3",
+"s": 1.0,
+"clear": 2.5,
+"turn": 0,
+"x": 32.05,
+"z": 9.9,
+"mirror": true
+},
+"builtin_style_raceset_3": {
+"zone": "hall",
+"s": 1.0,
+"clear": 1.66,
+"turn": 0,
+"x": 25.25,
+"z": 1.45,
+"mirror": true
+},
+"builtin_style_sprint_1": {
+"zone": "field3",
+"s": 1.0,
+"clear": 2.5,
+"turn": 0,
+"x": -13.15,
+"z": -12.9,
+"mirror": true
+},
+"builtin_style_towers_2": {
+"zone": "field2",
+"s": 1.0,
+"clear": 2.5,
+"turn": 0,
+"x": -46.1,
+"z": 9.3,
+"mirror": true
+},
+"builtin_style_truss_2": {
+"zone": "hall",
+"s": 1.0,
+"clear": 2.42,
+"turn": 270,
+"x": 17.25,
+"z": -26.15,
+"mirror": true
+},
+"builtin_multigp_gq_2022": {
+"zone": "tennis1",
+"s": 1.0,
+"clear": 2.18,
+"turn": 90,
+"x": -4.65,
+"z": 0.35,
+"mirror": true
+},
+"builtin_multigp_gq_2024_spring": {
+"zone": "tennis2",
+"s": 1.0,
+"clear": 1.63,
+"turn": 180,
+"x": -3.35,
+"z": -0.5,
+"mirror": true
+},
+"builtin_multigp_gq_2025_spring": {
+"zone": "tennis1",
+"s": 1.0,
+"clear": 2.31,
+"turn": 0,
+"x": -2.25,
+"z": 2.15,
+"mirror": true
+},
+"builtin_multigp_gq_2026": {
+"zone": "tennis1",
+"s": 1.0,
+"clear": 2.44,
+"turn": 0,
+"x": 5.35,
+"z": -1.45,
+"mirror": true
+},
+"builtin_multigp_io_2025_all_skills": {
+"zone": "tennis2",
+"s": 1.0,
+"clear": 1.99,
+"turn": 180,
+"x": 1.05,
+"z": 3.3,
+"mirror": true
+},
+"builtin_multigp_gq_2025_summer": {
+"zone": "tennis2",
+"s": 1.0,
+"clear": 1.79,
+"turn": 180,
+"x": -6.55,
+"z": 1.7,
+"mirror": true
+},
+"builtin_multigp_io_2025_world_cup_2": {
+"zone": "tennis1",
+"s": 1.0,
+"clear": 1.56,
+"turn": 270,
+"x": 6.15,
+"z": 0.15,
+"mirror": true
+},
+"builtin_style_arches_1": {
+"zone": "tennis2",
+"s": 1.0,
+"clear": 1.83,
+"turn": 0,
+"x": 33.45,
+"z": -8.3,
+"mirror": true
+},
+"builtin_style_sprint_2": {
+"zone": "tennis1",
+"s": 1.0,
+"clear": 1.95,
+"turn": 0,
+"x": -26.85,
+"z": 6.55,
+"mirror": true
+},
+"builtin_style_sprint_4": {
+"zone": "tennis2",
+"s": 1.0,
+"clear": 1.77,
+"turn": 0,
+"x": -4.35,
+"z": -5.7,
+"mirror": true
+},
+"builtin_style_towers_1": {
+"zone": "tennis1",
+"s": 1.0,
+"clear": 2.45,
+"turn": 0,
+"x": 28.15,
+"z": 5.95,
+"mirror": true
+},
+"builtin_cdra_2024_25_qualifier": {
+"zone": "hall",
+"s": 1.0,
+"clear": 2.48,
+"turn": 0,
+"x": -1.15,
+"z": 0.45,
+"mirror": true
+},
+"builtin_multigp_io_2026_all_skills": {
+"zone": "tennis1",
+"s": 1.0,
+"clear": 2.43,
+"turn": 90,
+"x": 6.35,
+"z": -3.45,
+"mirror": true
+},
+"builtin_style_diy_3": {
+"zone": "tennis2",
+"s": 1.0,
+"clear": 2.43,
+"turn": 90,
+"x": 20.25,
+"z": 1.5,
+"mirror": true
+},
+"builtin_style_diy_4": {
+"zone": "hall",
+"s": 1.0,
+"clear": 2.48,
+"turn": 0,
+"x": -4.35,
+"z": 13.45,
+"mirror": true
+},
+"builtin_style_diy_5": {
+"zone": "tennis1",
+"s": 1.0,
+"clear": 2.15,
+"turn": 90,
+"x": 18.35,
+"z": 0.35,
+"mirror": true
+},
+"builtin_style_mck_1": {
+"zone": "tennis2",
+"s": 1.0,
+"clear": 1.6,
+"turn": 0,
+"x": -1.55,
+"z": 13.1,
+"mirror": true
+},
+"builtin_style_mck_2": {
+"zone": "hall",
+"s": 1.0,
+"clear": 2.46,
+"turn": 0,
+"x": 5.25,
+"z": 15.85,
+"mirror": true
+},
+"builtin_style_mck_3": {
+"zone": "tennis1",
+"s": 1.0,
+"clear": 2.45,
+"turn": 90,
+"x": 18.35,
+"z": 3.15,
+"mirror": true
+},
+"builtin_style_mck_4": {
+"zone": "tennis2",
+"s": 1.0,
+"clear": 1.88,
+"turn": 90,
+"x": 10.05,
+"z": -1.9,
+"mirror": true
+},
+"builtin_style_mck_5": {
+"zone": "hall",
+"s": 1.0,
+"clear": 2.1,
+"turn": 0,
+"x": 11.65,
+"z": 5.45,
+"mirror": true
+},
+"builtin_style_micro_1": {
+"zone": "tennis1",
+"s": 1.0,
+"clear": 2.48,
+"turn": 90,
+"x": 12.35,
+"z": 2.55,
+"mirror": true
+},
+"builtin_style_micro_3": {
+"zone": "tennis2",
+"s": 1.0,
+"clear": 2.37,
+"turn": 90,
+"x": 7.05,
+"z": -0.9,
+"mirror": true
+},
+"builtin_style_micro_4": {
+"zone": "hall",
+"s": 1.0,
+"clear": 2.33,
+"turn": 0,
+"x": 10.25,
+"z": 20.25,
+"mirror": true
+},
+"builtin_style_diy_1": {
+"zone": "tennis1",
+"s": 1.0,
+"clear": 2.38,
+"turn": 0,
+"x": 8.15,
+"z": 10.55,
+"mirror": true
+},
+"builtin_cdra_qualifier_2025_27": {
+"zone": "futsal",
+"s": 1.0,
+"clear": 2.0,
+"turn": 225,
+"x": -13.2,
+"z": -9.5,
+"mirror": true
+},
+"builtin_style_micro_2": {
+"zone": "rink",
+"s": 1.0,
+"clear": 1.35,
+"turn": 180,
+"x": -1.85,
+"z": -15.25,
+"mirror": true
+},
+"builtin_multigp_io_2026_tiny_trainer": {
+"zone": "basket",
+"s": 1.0,
+"clear": 1.98,
+"turn": 75,
+"x": -2.8,
+"z": -2.9,
+"mirror": true
+},
+"builtin_style_diy_2": {
+"zone": "volley",
+"s": 1.0,
+"clear": 2.04,
+"turn": 180,
+"x": -5.5,
+"z": -14.4,
+"mirror": true
+},
+"builtin_style_micro_5": {
+"zone": "futsal",
+"s": 1.0,
+"clear": 2.5,
+"turn": 0,
+"x": 4.0,
+"z": 17.7,
+"mirror": true
+},
+"builtin_style_popup_2": {
+"zone": "climb",
+"s": 1.0,
+"clear": 1.62,
+"turn": 0,
+"x": -6.5,
+"z": -16.1,
+"mirror": true
+},
+"builtin_style_popup_4": {
+"zone": "rink",
+"s": 1.0,
+"clear": 2.5,
+"turn": 0,
+"x": -0.25,
+"z": -23.85,
+"mirror": true
+},
+"builtin_dis_utt7_2024": {
+"zone": "bowls",
+"s": 1.0,
+"clear": 2.32,
+"turn": 0,
+"x": -8.05,
+"z": 15.75,
+"mirror": true
+},
+"builtin_style_popup_3": {
+"zone": "takraw",
+"s": 1.0,
+"clear": 1.36,
+"turn": 0,
+"x": -0.5,
+"z": -25.2,
+"mirror": true
+},
+"builtin_style_popup_5": {
+"zone": "three",
+"s": 1.0,
+"clear": 2.47,
+"turn": 0,
+"x": -2.6,
+"z": -20.5,
+"mirror": true
+},
+"builtin_dis_utt11_2025": {
+"zone": "pickle",
+"s": 1.0,
+"clear": 2.07,
+"turn": 75,
+"x": 8.7,
+"z": 0.85,
+"mirror": true
+},
+"builtin_dis_utt15_2026": {
+"zone": "basket",
+"s": 1.0,
+"clear": 2.42,
+"turn": 0,
+"x": 16.4,
+"z": -20.3,
+"mirror": true
+},
+"builtin_dis_utt16_2026": {
+"zone": "volley",
+"s": 1.0,
+"clear": 2.46,
+"turn": 0,
+"x": 6.1,
+"z": -24.4,
+"mirror": true
+},
+"builtin_dis_utt1_2022": {
+"zone": "climb",
+"s": 1.0,
+"clear": 2.44,
+"turn": 0,
+"x": -3.5,
+"z": 4.3,
+"mirror": true
+},
+"builtin_dis_utt2_2022": {
+"zone": "futsal",
+"s": 1.0,
+"clear": 2.5,
+"turn": 0,
+"x": -0.6,
+"z": 0.9,
+"mirror": true
+},
+"builtin_dis_utt3_2022": {
+"zone": "rink",
+"s": 1.0,
+"clear": 2.5,
+"turn": 0,
+"x": -0.05,
+"z": 0.15,
+"mirror": true
+},
+"builtin_dis_utt4_2023": {
+"zone": "takraw",
+"s": 1.0,
+"clear": 1.45,
+"turn": 270,
+"x": -4.3,
+"z": 2.2,
+"mirror": true
+},
+"builtin_dis_utt8_2024": {
+"zone": "three",
+"s": 1.0,
+"clear": 2.5,
+"turn": 0,
+"x": 0.0,
+"z": 0.3,
+"mirror": true
+},
+"builtin_dis_utt9_2024": {
+"zone": "bowls",
+"s": 1.0,
+"clear": 2.32,
+"turn": 0,
+"x": -13.65,
+"z": -11.45,
+"mirror": true
+},
+"builtin_style_popup_1": {
+"zone": "pickle",
+"s": 1.0,
+"clear": 2.11,
+"turn": 90,
+"x": -14.7,
+"z": 3.25,
+"mirror": true
+},
+"builtin_racegow_2025_s5t1": {
+"zone": "hall",
+"s": 1.0,
+"clear": 2.49,
+"turn": 90.0,
+"x": -13.75,
+"z": -12.95
+},
+"builtin_racegow_2025_s5t2": {
+"zone": "padel",
+"s": 1.0,
+"clear": 2.49,
+"turn": 0.30000000000001137,
+"x": -5.15,
+"z": -5.9
+},
+"builtin_racegow_2025_s5t3": {
+"zone": "tables",
+"s": 1.0,
+"clear": 1.55,
+"turn": 270,
+"x": -12.4,
+"z": -0.25
+},
+"builtin_racegow_2025_s5t4": {
+"zone": "padel",
+"s": 1.0,
+"clear": 2.49,
+"turn": 0.30000000000001137,
+"x": 5.65,
+"z": 5.9
+},
+"builtin_racegow_2025_s5t5": {
+"zone": "climb",
+"s": 1.0,
+"clear": 2.5,
+"turn": 0,
+"x": -8.5,
+"z": 5.9
+},
+"builtin_racegow_2025_s5t6": {
+"zone": "tables",
+"s": 1.0,
+"clear": 1.7,
+"turn": 90,
+"x": 0.4,
+"z": -0.25
+},
+"builtin_racegow_2026_s5t7": {
+"zone": "bowls",
+"s": 1.0,
+"clear": 2.49,
+"turn": 0,
+"x": -17.65,
+"z": 18.35
+},
+"builtin_racegow_2026_s5t8": {
+"zone": "hall",
+"s": 1.0,
+"clear": 2.5,
+"turn": 0.0,
+"x": 0.25,
+"z": 13.45
+},
+"builtin_racegow_2026_s6t1": {
+"zone": "hall",
+"s": 1.0,
+"clear": 2.5,
+"turn": 90.0,
+"x": 13.45,
+"z": -12.75
+},
+"builtin_racegow_2026_s6t2": {
+"zone": "padel",
+"s": 1.0,
+"clear": 2.49,
+"turn": 0.30000000000001137,
+"x": 5.65,
+"z": -6.9
+},
+"builtin_racegow_2026_s6t3": {
+"zone": "hall",
+"s": 1.0,
+"clear": 2.5,
+"turn": 90.0,
+"x": -14.55,
+"z": 12.85
+},
+"builtin_racegow_2026_s6t4": {
+"zone": "hall",
+"s": 1.0,
+"clear": 2.5,
+"turn": 90.0,
+"x": 13.45,
+"z": 12.85
+},
+"builtin_racegow_2026_s6t5": {
+"zone": "hall",
+"s": 1.0,
+"clear": 2.5,
+"turn": 90.0,
+"x": -0.55,
+"z": -14.15
+},
+"builtin_racegow_2026_s6t6": {
+"zone": "padel",
+"s": 1.0,
+"clear": 2.49,
+"turn": 0.30000000000001137,
+"x": -5.15,
+"z": 5.9
+},
+"builtin_style_led_1": {
+"zone": "takraw",
+"s": 1.0,
+"clear": 2.5,
+"turn": 0,
+"x": -5.1,
+"z": 5.2
+},
+"builtin_style_led_2": {
+"zone": "three",
+"s": 1.0,
+"clear": 2.5,
+"turn": 0,
+"x": -6.2,
+"z": 0.1
+},
+"builtin_style_led_3": {
+"zone": "bowls",
+"s": 1.0,
+"clear": 2.48,
+"turn": 0,
+"x": 17.75,
+"z": -16.85
+},
+"builtin_style_led_4": {
+"zone": "climb",
+"s": 1.0,
+"clear": 2.49,
+"turn": 0,
+"x": 7.5,
+"z": 6.1
+},
+"builtin_style_led_5": {
+"zone": "pickle",
+"s": 1.0,
+"clear": 2.01,
+"turn": 0,
+"x": 8.1,
+"z": -0.35
+},
+"builtin_style_whoop_1": {
+"zone": "takraw",
+"s": 1.0,
+"clear": 2.5,
+"turn": 0,
+"x": 4.9,
+"z": -4.4
+},
+"builtin_style_whoop_2": {
+"zone": "three",
+"s": 1.0,
+"clear": 2.5,
+"turn": 0,
+"x": 6.2,
+"z": -0.1
+},
+"builtin_style_whoop_3": {
+"zone": "climb",
+"s": 1.0,
+"clear": 2.49,
+"turn": 0,
+"x": -7.1,
+"z": 5.9
+},
+"builtin_style_whoop_4": {
+"zone": "climb",
+"s": 1.0,
+"clear": 2.5,
+"turn": 0,
+"x": 7.9,
+"z": 6.1
+},
+"builtin_style_whoop_5": {
+"zone": "hall",
+"s": 1.0,
+"clear": 2.5,
+"turn": 0,
+"x": -0.15,
+"z": 13.85
+}
+}

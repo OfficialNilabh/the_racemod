@@ -1,2 +1,138 @@
-# the_racemod
-Racing Mode Overhaul for The Zone FPV Drone Simulator
+<p align="center">
+  <img src="docs/img/banner.png" alt="The Zone race mod: track builder, racing lines, leaderboards" width="100%">
+</p>
+
+<h3 align="center">A racing overhaul for The Zone FPV drone simulator</h3>
+
+<p align="center">
+  142 tracks on 17 courts, a full track builder and leaderboards that stand in the level.
+</p>
+
+<p align="center">
+  <a href="#download"><b>Download</b></a> &nbsp;·&nbsp;
+  <a href="#install">Install</a> &nbsp;·&nbsp;
+  <a href="#features">Features</a> &nbsp;·&nbsp;
+  <a href="#build-your-own-track">Track builder</a> &nbsp;·&nbsp;
+  <a href="#share-a-track">Share a track</a> &nbsp;·&nbsp;
+  <a href="#slow-pc">Slow PC</a> &nbsp;·&nbsp;
+  <a href="docs/DEVELOPMENT.md">For developers</a>
+</p>
+
+<p align="center">
+  <img src="docs/img/hero.jpg" alt="Gates and flags of a race track on the big field, with the racing line through them" width="100%">
+</p>
+
+<img src="docs/img/strip.png" alt="" width="100%">
+
+## Features
+
+<table>
+  <tr>
+    <td width="50%"><img src="docs/img/race.jpg" alt="View from the drone during a race"></td>
+    <td width="50%"><img src="docs/img/racing_page.jpg" alt="The Racing page with a track seen from above"></td>
+  </tr>
+  <tr>
+    <td valign="top"><b>Race</b><br>Real layouts from MultiGP, RaceGOW, FAI, JDL, Drones in School, CDRA and A2RL, 75 more made for the mod, and Mambo's own. For 5 inch, 3 inch and whoop.</td>
+    <td valign="top"><b>See the track before you fly it</b><br>The menu flies over the level and shows every track where it stands, with its racing line. Sort by series, favorites or your own categories.</td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="docs/img/builder.jpg" alt="The track builder with a gate selected"></td>
+    <td width="50%"><img src="docs/img/board.jpg" alt="The leaderboard beside the big field, with sample times"></td>
+  </tr>
+  <tr>
+    <td valign="top"><b>Build</b><br>543 pieces you drag into place. The racing line draws itself through your gates, and you can bend it by hand.</td>
+    <td valign="top"><b>Leaderboards in the level</b><br>Every court has its own board with a lamp clock. It shows the best times of the track you picked. <i>(Sample times in the picture.)</i></td>
+  </tr>
+</table>
+
+**Racing**
+- **Ranked:** everyone flies the track's own drone, and the time goes on the board.
+- **Practice:** any drone on any track, no times kept.
+- Racing line, path cones, a ghost of your best run and mirrored tracks, each with its own switch.
+- Fly only a section of a track, or press <kbd>G</kbd> to go back to the last gate.
+- Best lap, best three laps in a row, and replays.
+
+**The map**
+- Kowloon Tsai Park in Hong Kong, with 17 courts from the big football field down to the table tennis tables.
+
+<img src="docs/img/strip.png" alt="" width="100%">
+
+## Download
+
+<!-- RELEASE LINKS: put the two zips under Releases and replace "coming soon" with the links. -->
+
+| | For | Status |
+|---|---|---|
+| **The_Zone_Race_Mod.zip** | The full race mod with the map | *coming soon* |
+| **The_Zone_Mambo_Races.zip** | Three races and the map, for the game without the mod | *coming soon* |
+
+You need [The Zone FPV on Steam](https://store.steampowered.com/app/3491280/) and Windows.
+
+## Install
+
+1. Close the game.
+2. Unpack the zip inside your Steam library folder, the one that holds `steamapps`. Say yes when Windows asks to merge folders.
+3. Start the game, open the custom maps and pick **the_racemod**.
+4. Press pause and open **Racing**.
+
+> **Where is that folder?** In Steam, right-click The Zone FPV > Manage > Browse local files, then go three folders up.
+
+> **You already use another mod with its own `override.cfg`?** Keep your file and add this line under `[autoload]`:
+> `ZRaceMod="*res://mods/zracemod_boot.gd"`
+
+**Switch it off:** put an empty file named `RACEMOD_DISABLED` into the game's `mods` folder.
+**Remove it:** the read-me in the zip lists the files to delete. Your tracks and times stay.
+
+<img src="docs/img/strip.png" alt="" width="100%">
+
+## Build your own track
+
+<p align="center">
+  <img src="docs/img/gates.png" alt="Some of the pieces: cloth gates, dive gate, flag, cube, inflatable, box frame, ring, truss, light gates" width="100%">
+</p>
+
+- Gates, stacks, towers, dives, cubes, flags, rings, tunnels, truss, light and inflatable gates, in real sizes.
+- Pick size, colour and print style once; change them later for the whole track.
+- Every opening of a stack, ladder or cube can be a gate of its own: click its plus.
+- Snapping, undo, copy and paste, mirror, repeat, and your own saved pieces.
+- Test from any gate and press <kbd>B</kbd> to come straight back to the builder.
+- Press <kbd>?</kbd> for the list of all keys.
+
+<p align="center">
+  <img src="docs/img/builder_piece.jpg" alt="A three-gate tower selected in the builder, each opening with its number" width="100%">
+</p>
+
+## Share a track
+
+| | How |
+|---|---|
+| **Share code** | Builder > Share > Copy share code. The other player pastes it on the Racing page. |
+| **File** | Export, on the Racing page or in the builder. **The same file runs with and without the race mod.** |
+
+Where an exported file goes:
+
+- **With the mod:** the tracks folder. The Racing page and the builder both open it for you.
+- **Without the mod:** `mods\races` in the game folder, once *The_Zone_Mambo_Races.zip* is installed. The track shows up on the game's own Racing page and uses the game's own gates.
+
+<p align="center">
+  <img src="docs/img/vanilla.jpg" alt="The same track in the game without the mod, with the game's own gates" width="100%">
+</p>
+
+<img src="docs/img/strip.png" alt="" width="100%">
+
+## Slow PC
+
+Set these in the game's settings **before** you open the map, the most useful first:
+
+1. **Texture quality:** Low or Potato. Needs about 1.2 GB less graphics memory.
+2. **Shadows:** off.
+3. **3D render scale:** 50 to 75 %.
+
+## Credits
+
+- **Map data:** © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), Open Database License. Terrain: Mapzen / AWS open terrain tiles.
+- **Scanned surfaces and plants:** Poly Haven, ambientCG and 3dtextures.me (CC0).
+- **Lettering:** Anton, SIL Open Font License.
+- **Code:** [MIT](LICENSE).
+
+The race series named here publish their own track layouts. They are not involved in this mod.

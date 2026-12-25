@@ -1,0 +1,337 @@
+{
+	"version": 2,
+	"id": "builtin_multigp_io_2025_main_stage",
+	"name": "2025 MultiGP International Open - Main Stage track (TBS, designer Neil)",
+	"zone": "small",
+	"laps": 3,
+	"author": "MultiGP",
+	"series": "MultiGP 2025",
+	"source": "MultiGP 2025. https://www.multigp.com/io25/tracks/mainstage/; https://www.multigp.com/wp-content/uploads/2025/05/IO25-MWCO40_Line.webp",
+	"drone": {
+		"vehicle": "5in_racer"
+	},
+	"items": [
+		{
+			"gate": "ZWS",
+			"pos": [
+				-8.4996,
+				0.0,
+				1.5333
+			],
+			"yaw": 0.0,
+			"on": -1
+		},
+		{
+			"gate": "ZWG",
+			"pos": [
+				4.5454,
+				0.0,
+				-2.6947
+			],
+			"yaw": -90.0,
+			"on": -1
+		},
+		{
+			"gate": "ZWG",
+			"pos": [
+				4.5454,
+				0.0,
+				0.3743
+			],
+			"yaw": -90.0,
+			"on": -1,
+			"beside": 1
+		},
+		{
+			"gate": "ZWG",
+			"pos": [
+				4.5454,
+				0.0,
+				3.4443
+			],
+			"yaw": -90.0,
+			"on": -1,
+			"beside": 1
+		},
+		{
+			"gate": "ZWG",
+			"pos": [
+				12.5614,
+				0.0,
+				-2.1547
+			],
+			"yaw": 90.0,
+			"on": -1
+		},
+		{
+			"gate": "ZWM",
+			"pos": [
+				4.8194,
+				0.0,
+				5.8913
+			],
+			"yaw": -90.0,
+			"on": -1
+		},
+		{
+			"gate": "ZWG",
+			"pos": [
+				4.8194,
+				2.471,
+				5.8913
+			],
+			"yaw": -90.0,
+			"on": 5
+		},
+		{
+			"gate": "ZWG",
+			"pos": [
+				14.4214,
+				0.0,
+				6.7453
+			],
+			"yaw": -90.0,
+			"on": -1
+		},
+		{
+			"gate": "ZWG",
+			"pos": [
+				23.3824,
+				0.0,
+				15.2493
+			],
+			"yaw": -180.0,
+			"on": -1
+		},
+		{
+			"gate": "ZWG",
+			"pos": [
+				9.1174,
+				0.0,
+				18.2883
+			],
+			"yaw": 90.0,
+			"on": -1
+		},
+		{
+			"gate": "ZWG",
+			"pos": [
+				9.1174,
+				0.0,
+				15.2183
+			],
+			"yaw": 90.0,
+			"on": -1,
+			"beside": 9
+		},
+		{
+			"gate": "ZWG",
+			"pos": [
+				9.1174,
+				0.0,
+				12.1483
+			],
+			"yaw": 90.0,
+			"on": -1,
+			"beside": 9
+		},
+		{
+			"gate": "ZWG",
+			"pos": [
+				-3.6236,
+				0.0,
+				14.1213
+			],
+			"yaw": 90.0,
+			"on": -1
+		},
+		{
+			"gate": "ZWG",
+			"pos": [
+				-6.5186,
+				0.0,
+				18.3273
+			],
+			"yaw": -135.0,
+			"on": -1
+		},
+		{
+			"gate": "ZWM",
+			"pos": [
+				2.2894,
+				0.0,
+				21.3753
+			],
+			"yaw": 90.0,
+			"on": -1
+		},
+		{
+			"gate": "ZWG",
+			"pos": [
+				2.2894,
+				2.471,
+				21.3753
+			],
+			"yaw": 90.0,
+			"on": 14
+		},
+		{
+			"gate": "ZWXTI",
+			"pos": [
+				-4.8426,
+				0.0,
+				-3.6177
+			],
+			"yaw": 105.8,
+			"on": -1
+		},
+		{
+			"gate": "ZWX",
+			"pos": [
+				14.4214,
+				2.474,
+				5.2413
+			],
+			"yaw": 90.0,
+			"on": 7
+		},
+		{
+			"gate": "ZWXTI",
+			"pos": [
+				19.2064,
+				0.0,
+				9.5183
+			],
+			"yaw": 48.0,
+			"on": -1
+		},
+		{
+			"gate": "ZWXTI",
+			"pos": [
+				14.4214,
+				0.0,
+				24.1183
+			],
+			"yaw": -90.0,
+			"on": -1
+		},
+		{
+			"gate": "ZWXT",
+			"pos": [
+				8.9344,
+				0.0,
+				19.4243
+			],
+			"yaw": 85.2,
+			"on": -1
+		}
+	],
+	"route": [
+		{
+			"item": 0,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 16,
+			"mark": "right"
+		},
+		{
+			"item": 2,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 4,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 1,
+			"opening": 0,
+			"flip": true
+		},
+		{
+			"item": 3,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 6,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 7,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 17,
+			"mark": "left"
+		},
+		{
+			"item": 7,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 18,
+			"mark": "right"
+		},
+		{
+			"item": 8,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 19,
+			"mark": "right"
+		},
+		{
+			"item": 20,
+			"mark": "left",
+			"orbit": true
+		},
+		{
+			"item": 9,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 10,
+			"opening": 0,
+			"flip": true
+		},
+		{
+			"item": 11,
+			"opening": 0,
+			"flip": true
+		},
+		{
+			"item": 12,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 13,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 14,
+			"opening": 0,
+			"flip": false
+		}
+	],
+	"spawn": {
+		"pos": [
+			-10.4816,
+			0.3,
+			20.6133
+		],
+		"yaw": 0.0,
+		"auto": false
+	},
+	"class": "5inch"
+}

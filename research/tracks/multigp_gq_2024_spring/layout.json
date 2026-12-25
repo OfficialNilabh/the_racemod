@@ -1,0 +1,252 @@
+{
+ "name": "2024 MultiGP Spring Global Qualifier 'Anole Trail'",
+ "series": "MultiGP 2024",
+ "organiser": "MultiGP",
+ "year": 2024,
+ "class": "5inch",
+ "source_urls": [
+  "https://www.multigp.com/globalqualifier/gq-2024-spring-track/",
+  "https://www.multigp.com/wp-content/uploads/2024/03/2024-Spring-GQ-Build-Technique-Imerial.pdf",
+  "https://www.multigp.com/wp-content/uploads/2024/03/2024-Imperial-Layout.pdf",
+  "https://www.multigp.com/wp-content/uploads/2024/03/2024-GQ-Anole-Top-View.png",
+  "https://www.multigp.com/wp-content/uploads/2024/03/2024-GQSpring_i_1.png",
+  "https://www.multigp.com/wp-content/uploads/2024/03/2024-GQ-Anole-45-right.png",
+  "https://www.multigp.com/wp-content/uploads/2024/03/2024-MultiGP-GQ-Anole-Trail-1.jpg",
+  "https://www.multigp.com/2024-gq-track-contest/"
+ ],
+ "year_evidence": "Page '2024 SPRING GQ TRACK BUILD INSTRUCTIONS' (2024 Spring GQ Verification), files uploaded 2024/03; the 2024 GQ contest page lists 'Anole Trail' among the 2024 entries and its render is the same layout.",
+ "units": "ft",
+ "field_size": [
+  172,
+  86
+ ],
+ "laps": 3,
+ "frame": "Build-sheet coordinates turned into a right-handed top view: origin = along 172 ft on the base line (left end of the top view 2024-GQ-Anole-Top-View.png); +x = toward the build 0,0 stake (x = 172 - distance along the 172 ft base line), +y = perpendicular 'out' distance from the base line (up in the top view). The build 0,0 stake (launch) is at (172,0). field_size = staked extents (172 x 86 ft); MultiGP minimum field 200 x 100 ft.",
+ "elements": [
+  {
+   "n": null,
+   "type": "launch",
+   "label": "launch area (blue square at the 0,0 stake)",
+   "x": 170,
+   "y": 4,
+   "heading_deg": 180,
+   "size": null,
+   "height": null,
+   "notes": "drawn as a ~4 x 8 ft square at the origin stake"
+  },
+  {
+   "n": 1,
+   "type": "start",
+   "label": "start/finish gate (44 ft mark)",
+   "x": 128,
+   "y": 3.5,
+   "heading_deg": 180,
+   "size": "7 ft wide gate (build sheet squares every gate with a 7 ft leg spacing)",
+   "height": null,
+   "notes": "legs at along 44, out 0 and 7 (Step 6)"
+  },
+  {
+   "n": 2,
+   "type": "gate",
+   "label": "93 ft pair, outer gate",
+   "x": 79,
+   "y": 16.5,
+   "heading_deg": 180,
+   "size": "7 ft wide gate (build sheet squares every gate with a 7 ft leg spacing)",
+   "height": null,
+   "notes": "legs out 13 and 20 on the 93 ft line (Step 7: rebar at 5, 12, 13, 20)"
+  },
+  {
+   "n": 3,
+   "type": "gate",
+   "label": "93 ft pair, inner gate",
+   "x": 79,
+   "y": 8.5,
+   "heading_deg": 180,
+   "size": "7 ft wide gate (build sheet squares every gate with a 7 ft leg spacing)",
+   "height": null,
+   "notes": "legs out 5 and 12; same direction as 2 after a loop round the base-line end (VelociDrone line)"
+  },
+  {
+   "n": 4,
+   "type": "gate",
+   "label": "gate at 132 ft",
+   "x": 40,
+   "y": 6.5,
+   "heading_deg": 180,
+   "size": "7 ft wide gate (build sheet squares every gate with a 7 ft leg spacing)",
+   "height": null,
+   "notes": "legs out 3 and 10 (Step 9)"
+  },
+  {
+   "n": 5,
+   "type": "double",
+   "label": "double gate on the 142 ft line, first pass",
+   "x": 30,
+   "y": 58.5,
+   "heading_deg": 0,
+   "size": "7 ft wide gate (build sheet squares every gate with a 7 ft leg spacing), two stacked",
+   "height": null,
+   "notes": "legs out 55 and 62 (Step 8); flown away from the launch end. Flown TWICE: the designer render (Anole Trail) crosses the double heading +x, loops clockwise round its base-line leg and crosses it again heading +x, i.e. one pass per level; which level first is not readable (lower first assumed)",
+   "level": 1
+  },
+  {
+   "n": 6,
+   "type": "double",
+   "label": "double gate on the 142 ft line, second pass (other level)",
+   "x": 30,
+   "y": 58.5,
+   "heading_deg": 0,
+   "size": "7 ft wide gate (build sheet squares every gate with a 7 ft leg spacing), two stacked",
+   "height": null,
+   "notes": "legs out 55 and 62 (Step 8); flown away from the launch end. Flown TWICE: the designer render (Anole Trail) crosses the double heading +x, loops clockwise round its base-line leg and crosses it again heading +x, i.e. one pass per level; which level first is not readable (lower first assumed)",
+   "level": 2
+  },
+  {
+   "n": 7,
+   "type": "hurdle",
+   "label": "hurdle on the 142 ft line",
+   "x": 30,
+   "y": 68,
+   "heading_deg": 180,
+   "size": "10 ft wide hurdle",
+   "height": null,
+   "notes": "rebar out 63 and 73 (Step 8). Flown over toward the far (172 ft) end: the designer render crosses it heading -x right after the double loop, with the stand-alone flag 2 ft past its far end on the drone's right"
+  },
+  {
+   "n": 8,
+   "type": "flag",
+   "label": "stand-alone flag (142,75)",
+   "x": 30,
+   "y": 75,
+   "heading_deg": null,
+   "size": null,
+   "height": null,
+   "notes": "MUST be a stand-alone flag, not on the hurdle (Step 8 + page text); trilaterated 89.6 ft from the 93 mark and 75 ft from the 142 mark; 2 ft past the hurdle's 73 ft end. The line crosses the hurdle heading -x with this flag on its right (render), so pass = right",
+   "pass": "right"
+  },
+  {
+   "n": 9,
+   "type": "gate",
+   "label": "far-end gate (172 ft)",
+   "x": 0,
+   "y": 69.5,
+   "heading_deg": 180,
+   "size": "7 ft wide gate (build sheet squares every gate with a 7 ft leg spacing)",
+   "height": null,
+   "notes": "right leg (172,73) from Step 8 (30 ft from the hurdle end, 78.9 ft from the 142 mark); other leg 7 ft toward the base line (drawn inside the 73 ft dashed line)"
+  },
+  {
+   "n": 10,
+   "type": "flag",
+   "label": "gate/flag combo flag (116,77)",
+   "x": 56,
+   "y": 77,
+   "heading_deg": null,
+   "size": null,
+   "height": null,
+   "notes": "first gate + flag combo; MUST be a stand-alone flag, not on the gate (Step 7: \"At the 77 foot mark, pound a flag stake. This MUST be a stand alone flag\"), 2 ft from the gate's 79 ft leg. Render: passed heading +x on the base-line side, then a counter-clockwise orbit round the whole gate. Audit 2026-12-16: the render loop here is anticlockwise round the WHOLE gate + flag obstacle (south of the flag heading +x, up its +x side, back over the 86 ft leg heading -x, down the -x side) and then through the gate +x. So pass = left is right for the flag, but at the gate pass the flag is on the drone's right: the line must go round the gate's 86 ft upright as well, not cut through the opening backwards",
+   "pass": "left"
+  },
+  {
+   "n": 11,
+   "type": "gate",
+   "label": "gate at 116 ft",
+   "x": 56,
+   "y": 82.5,
+   "heading_deg": 0,
+   "size": "7 ft wide gate (build sheet squares every gate with a 7 ft leg spacing)",
+   "height": null,
+   "notes": "legs out 79 and 86 (Step 7: 102.6 ft from the 60 mark and 86 ft from the 116 mark); flown +x after the counter-clockwise orbit that starts at flag 77 (render)"
+  },
+  {
+   "n": 12,
+   "type": "flag",
+   "label": "second gate + flag combo: flag on the 79 ft corner of the 60 ft gate",
+   "x": 112,
+   "y": 79,
+   "heading_deg": null,
+   "size": null,
+   "height": null,
+   "notes": "page text: \"For the second gate and flag combo you are allowed to use a stand alone flag, OR a flag on the corner of the gate\"; the official isometric (2024-GQSpring_i_1.png) and ANy-flag.jpg draw it on the gate's base-line (79 ft) leg. Render: through the gate +x, clockwise orbit round this leg/flag, through the gate +x again [recheck 2026-12-19: Anole-Trail-1: clockwise 360 round leg + flag]",
+   "pass": "right",
+   "orbit": true
+  },
+  {
+   "n": 13,
+   "type": "gate",
+   "label": "gate at 60 ft",
+   "x": 112,
+   "y": 82.5,
+   "heading_deg": 0,
+   "size": "7 ft wide gate (build sheet squares every gate with a 7 ft leg spacing)",
+   "height": null,
+   "notes": "legs out 79 and 86 (Step 5: 86 ft out, 104.9 ft from origin); the gate of the second gate + flag combo, flown +x after the clockwise orbit round its flagged 79 ft leg (render)"
+  },
+  {
+   "n": 14,
+   "type": "flag",
+   "label": "stand-alone flag (34,44)",
+   "x": 138,
+   "y": 44,
+   "heading_deg": null,
+   "size": null,
+   "height": null,
+   "notes": "along 34, out 44 (top view; Step 4 text)",
+   "pass": "left"
+  },
+  {
+   "n": 15,
+   "type": "gate",
+   "label": "corner gate (0-7 along, 73 out)",
+   "x": 168.5,
+   "y": 73,
+   "heading_deg": 270,
+   "size": "7 ft wide gate (build sheet squares every gate with a 7 ft leg spacing)",
+   "height": null,
+   "notes": "legs (along 0, out 73) and (along 7, out 73) (Step 3); flown back toward the base line"
+  },
+  {
+   "n": 16,
+   "type": "flag",
+   "label": "stand-alone flag (15,28)",
+   "x": 157,
+   "y": 28,
+   "heading_deg": null,
+   "size": null,
+   "height": null,
+   "notes": "along 15, out 28 (top view and isometric; the Step 4 text words it the other way round); inside of the turn back to the start",
+   "pass": "right"
+  }
+ ],
+ "how_positions_were_obtained": "published distances: build sheet (base line with marks 15/34/44/60/93/116/132/142/172 ft and perpendicular offsets; trilateration distances solved and checked, e.g. 104.9 ft from origin + 86 ft out -> (60,86)), cross-checked on the dimensioned top view and isometric renders. Gate x/y = centre between the two leg stakes.",
+ "confidence": "high for positions; medium for order (contest render 'Anole Trail' with racing line, same layout within ~5-10 ft); low for the double/hurdle/flag section on the 142 ft line and the orbits at the 116 and 60 ft gates",
+ "gaps": [
+  "The official sheet prints no flight order; order and directions come from the contest render (2024-MultiGP-GQ-Anole-Trail-1.jpg), whose element positions are offset up to ~10 ft from the final sheet.",
+  "How the hurdle (n6) is crossed and which double level is used are not readable.",
+  "Pass counts at gates 10 and 11 (orbits drawn round them) uncertain.",
+  "Flag 77 / gate 116 combo: the source loop circles the whole obstacle anticlockwise before the gate pass (see the flag note)."
+ ],
+ "audit": {
+  "date": "2026-12-16",
+  "checked_against": [
+   "2024-Spring-GQ-Build-Technique-Imerial.txt (steps 1-9)",
+   "2024-GQ-Anole-Top-View.png",
+   "2024-MultiGP-GQ-Anole-Trail-1.jpg (designer render, zoomed per element)",
+   "2024-GQSpring_i_1.png",
+   "MultiGP Road to the Championship rule doc (GQ format)"
+  ],
+  "changes": [
+   "(first audit pass, verified here) double flown twice, +x, one pass per level",
+   "hurdle heading 0 -> 180 and its stand-alone flag pass left -> right (the line crosses the hurdle -x with the flag on its right, then runs on to the far-end gate)",
+   "added the second gate + flag combo flag on the 60 ft gate's 79 ft corner (pass right, clockwise orbit into the gate +x)",
+   "laps_evidence added"
+  ],
+  "remaining_doubts": [
+   "the render is the contest version (positions off by up to ~10 ft); which double level first",
+   "flag 77 loop encloses the whole 116 ft gate (anticlockwise) - pass left is the source reading",
+   "launch square not dimensioned"
+  ]
+ },
+ "laps_evidence": "MultiGP Global Qualifier race format (MultiGP \"Road to the Championship\" rule doc, https://docs.google.com/document/d/1Jpg1UQT6Q4GK58MPrs0SlsK6SriNQCWZdix-k9HiaI8, linked from multigp.com/organizer-resources/rule-book/, read 2026-12-17): \"1.3 Global Qualifier Race Format / 1.3.1 Fastest 3 Consecutive Laps ... Fixed time: 2 min\". The GQ is scored on the fastest 3 consecutive laps (the qualifying rule, not a heads-up race), so laps = 3."
+}

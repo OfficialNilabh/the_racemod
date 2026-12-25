@@ -1,0 +1,236 @@
+{
+	"version": 2,
+	"id": "builtin_dis_utt9_2024",
+	"name": "Drones in School Universal Time Trial Track 9 (2024-25 season track 2, November/December 2024)",
+	"zone": "bowls",
+	"laps": 3,
+	"author": "Drones in School (MultiGP STEM Alliance)",
+	"series": "Drones in School 2024",
+	"source": "Drones in School (MultiGP STEM Alliance) 2024. https://www.dronesinschool.com/virtual; https://irp.cdn-website.com/e4c557cb/files/uploaded/UTT-Track-9.pdf",
+	"drone": {
+		"vehicle": "65mm_freestyle"
+	},
+	"items": [
+		{
+			"gate": "ZKP",
+			"pos": [
+				-15.3808,
+				0.0,
+				2.6645
+			],
+			"yaw": 54.4,
+			"on": -1
+		},
+		{
+			"gate": "ZKP",
+			"pos": [
+				-21.3877,
+				0.0,
+				3.3314
+			],
+			"yaw": 144.4,
+			"on": -1
+		},
+		{
+			"gate": "ZKP",
+			"pos": [
+				-21.3877,
+				1.016,
+				3.3314
+			],
+			"yaw": 144.4,
+			"on": 1
+		},
+		{
+			"gate": "ZKP",
+			"pos": [
+				-18.0422,
+				0.0,
+				6.382
+			],
+			"yaw": -125.6,
+			"on": -1
+		},
+		{
+			"gate": "ZKP",
+			"pos": [
+				-14.8812,
+				0.0,
+				7.9896
+			],
+			"yaw": -35.6,
+			"on": -1
+		},
+		{
+			"gate": "ZKN",
+			"pos": [
+				-18.9131,
+				0.0,
+				0.7923
+			],
+			"yaw": 54.4,
+			"on": -1
+		},
+		{
+			"gate": "ZKNI",
+			"pos": [
+				-18.4427,
+				0.0,
+				6.9414
+			],
+			"yaw": 69.4,
+			"on": -1
+		},
+		{
+			"gate": "ZKN",
+			"pos": [
+				-13.2751,
+				0.0,
+				4.8288
+			],
+			"yaw": 54.4,
+			"on": -1
+		}
+	],
+	"route": [
+		{
+			"item": 0,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 5,
+			"mark": "left"
+		},
+		{
+			"item": 1,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 2,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 6,
+			"mark": "right",
+			"orbit": true,
+			"arc": false
+		},
+		{
+			"item": 3,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 4,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 7,
+			"mark": "left"
+		}
+	],
+	"spawn": {
+		"pos": [
+			-15.2564,
+			0.3,
+			2.7536
+		],
+		"yaw": 54.4,
+		"auto": false
+	},
+	"line_shape": [
+		{
+			"after": 2,
+			"pos": [
+				-22.0169,
+				1.59,
+				3.8169
+			]
+		},
+		{
+			"after": 2,
+			"pos": [
+				-22.6348,
+				1.58,
+				3.3745
+			]
+		},
+		{
+			"after": 2,
+			"pos": [
+				-22.4445,
+				1.58,
+				2.576
+			]
+		},
+		{
+			"after": 2,
+			"pos": [
+				-21.628,
+				0.58,
+				2.2259
+			]
+		},
+		{
+			"after": 2,
+			"pos": [
+				-21.0832,
+				0.59,
+				2.6159
+			]
+		},
+		{
+			"after": 3,
+			"pos": [
+				-19.029,
+				1.55,
+				5.6731
+			]
+		},
+		{
+			"after": 3,
+			"pos": [
+				-17.419,
+				1.5,
+				6.8257
+			]
+		},
+		{
+			"after": 3,
+			"pos": [
+				-17.5313,
+				0.8,
+				7.4464
+			]
+		},
+		{
+			"after": 4,
+			"pos": [
+				-18.6022,
+				0.7,
+				7.6882
+			]
+		},
+		{
+			"after": 4,
+			"pos": [
+				-19.3744,
+				0.7,
+				6.8771
+			]
+		},
+		{
+			"after": 4,
+			"pos": [
+				-19.0828,
+				0.6,
+				5.9544
+			]
+		}
+	],
+	"class": "micro"
+}

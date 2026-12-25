@@ -1,0 +1,242 @@
+{
+	"version": 2,
+	"id": "builtin_multigp_io_2026_all_skills",
+	"name": "2026 MultiGP International Open - All Skills track (MR.E)",
+	"zone": "tennis1",
+	"laps": 3,
+	"author": "MultiGP",
+	"series": "MultiGP 2026",
+	"source": "MultiGP 2026. https://www.multigp.com/io26/tracks/; https://www.multigp.com/wp-content/uploads/2026/05/All-Skill.png",
+	"drone": {
+		"vehicle": "5in_racer"
+	},
+	"items": [
+		{
+			"gate": "ZYS",
+			"pos": [
+				-12.0372,
+				0.0,
+				4.1642
+			],
+			"yaw": 149.7,
+			"on": -1
+		},
+		{
+			"gate": "ZYG",
+			"pos": [
+				5.0933,
+				0.0,
+				4.1319
+			],
+			"yaw": -0.3,
+			"on": -1
+		},
+		{
+			"gate": "ZYG",
+			"pos": [
+				4.6653,
+				0.0,
+				-8.0935
+			],
+			"yaw": -0.3,
+			"on": -1
+		},
+		{
+			"gate": "ZYG",
+			"pos": [
+				1.5953,
+				0.0,
+				-8.1096
+			],
+			"yaw": 179.7,
+			"on": -1,
+			"beside": 2
+		},
+		{
+			"gate": "ZYD",
+			"pos": [
+				5.6012,
+				0.0,
+				-28.1399
+			],
+			"yaw": -0.3,
+			"on": -1
+		},
+		{
+			"gate": "ZYG",
+			"pos": [
+				3.5543,
+				0.0,
+				-26.6356
+			],
+			"yaw": 179.7,
+			"on": -1
+		},
+		{
+			"gate": "ZYG",
+			"pos": [
+				0.8859,
+				0.0,
+				-26.9496
+			],
+			"yaw": 179.7,
+			"on": -1,
+			"beside": 5
+		},
+		{
+			"gate": "ZYG",
+			"pos": [
+				-6.0534,
+				0.0,
+				-20.9818
+			],
+			"yaw": 89.7,
+			"on": -1
+		},
+		{
+			"gate": "ZYD",
+			"pos": [
+				-11.4155,
+				0.0,
+				-27.289
+			],
+			"yaw": 44.7,
+			"on": -1
+		},
+		{
+			"gate": "ZYG",
+			"pos": [
+				-6.9843,
+				0.0,
+				-17.7556
+			],
+			"yaw": -150.3,
+			"on": -1
+		},
+		{
+			"gate": "ZYXT",
+			"pos": [
+				-4.6238,
+				0.0,
+				14.6272
+			],
+			"yaw": 179.7,
+			"on": -1
+		},
+		{
+			"gate": "ZYXT",
+			"pos": [
+				-6.2839,
+				0.0,
+				-5.9868
+			],
+			"yaw": 35.8,
+			"on": -1
+		},
+		{
+			"gate": "ZYXT",
+			"pos": [
+				1.8889,
+				0.0,
+				-18.3492
+			],
+			"yaw": -27.1,
+			"on": -1
+		}
+	],
+	"route": [
+		{
+			"item": 0,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 10,
+			"mark": "left"
+		},
+		{
+			"item": 1,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 2,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 3,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 11,
+			"mark": "left"
+		},
+		{
+			"item": 12,
+			"mark": "left"
+		},
+		{
+			"item": 4,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 6,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 7,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 8,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 9,
+			"opening": 0,
+			"flip": false
+		}
+	],
+	"spawn": {
+		"pos": [
+			1.8954,
+			0.3,
+			15.1793
+		],
+		"yaw": 44.7,
+		"auto": false
+	},
+	"line_shape": [
+		{
+			"after": 4,
+			"pos": [
+				0.9978,
+				0.9,
+				-5.3347
+			]
+		},
+		{
+			"after": 4,
+			"pos": [
+				-2.3626,
+				0.2,
+				-3.3722
+			]
+		},
+		{
+			"after": 4,
+			"pos": [
+				-4.5001,
+				0.24,
+				-3.8434
+			]
+		}
+	],
+	"class": "micro"
+}

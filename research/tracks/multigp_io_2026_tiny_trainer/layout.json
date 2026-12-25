@@ -1,0 +1,234 @@
+{
+ "name": "2026 MultiGP International Open - Tiny Trainer track (LedBoy)",
+ "series": "MultiGP 2026",
+ "organiser": "MultiGP",
+ "year": 2026,
+ "class": "micro",
+ "source_urls": [
+  "https://www.multigp.com/io26/tracks/",
+  "https://www.multigp.com/wp-content/uploads/2026/05/2026_IO_TT-1.webp"
+ ],
+ "year_evidence": "IO 2026 tracks page: 'Tiny trainer - Designed by LedBoy'; render uploaded 2026/05 as 2026_IO_TT-1.",
+ "units": "ft",
+ "field_size": [
+  93.4,
+  61.1
+ ],
+ "laps": 2,
+ "frame": "Origin = bottom-left corner of the white track-boundary rectangle drawn in the render (image px given in each element's notes); +x along the bottom boundary to the image right, +y toward the image top; the boundary is 93.4 x 61.1 ft at the assumed scale. Pixel -> ground by a homography from the 4 boundary corners (perspective of the render removed), then scaled from gate widths. Compass orientation of the real field not published.",
+ "elements": [
+  {
+   "n": null,
+   "type": "launch",
+   "label": "start pads (SW)",
+   "x": 8.8,
+   "y": 6.6,
+   "heading_deg": 90,
+   "size": null,
+   "height": null,
+   "notes": "launch run straight north up the west side (px 450,907)"
+  },
+  {
+   "n": 1,
+   "type": "side2",
+   "label": "start/finish: 2 gates side by side (W), west opening",
+   "x": 9.6,
+   "y": 26.4,
+   "heading_deg": 90,
+   "size": "about 3 gate widths long",
+   "height": null,
+   "notes": "thin bar px 390-547,618-623 = ~15 ft at the old scale (2 gates side by side, plane E-W); the launch run and the lap both cross it heading N at px ~452 = the WEST gate = opening 0 looking north. Type other -> side2 (other is not built); timing gate inferred",
+   "opening": 0
+  },
+  {
+   "n": 2,
+   "type": "gate",
+   "label": "gate W edge",
+   "x": 5.9,
+   "y": 44.1,
+   "heading_deg": 90,
+   "size": "5x5 (MultiGP chapter gate, per the IO page)",
+   "height": null,
+   "notes": "line passes its east end (px 420,370)"
+  },
+  {
+   "n": 3,
+   "type": "flag",
+   "label": "flag NW",
+   "x": 15.1,
+   "y": 56.9,
+   "heading_deg": null,
+   "size": null,
+   "height": null,
+   "notes": "(px 552,192)",
+   "pass": "right"
+  },
+  {
+   "n": 4,
+   "type": "gate",
+   "label": "gate N-west (loop round it)",
+   "x": 19.4,
+   "y": 54.6,
+   "heading_deg": 270,
+   "size": "5x5 (MultiGP chapter gate, per the IO page)",
+   "height": null,
+   "notes": "uncertain direction (px 612,222)"
+  },
+  {
+   "n": 5,
+   "type": "gate",
+   "label": "column gate top (N-centre)",
+   "x": 57.3,
+   "y": 53.3,
+   "heading_deg": 0,
+   "size": "5x5 (MultiGP chapter gate, per the IO page)",
+   "height": null,
+   "notes": "column of 3 gates in a line along y at px x 1142 (px 1142,235)"
+  },
+  {
+   "n": 6,
+   "type": "gate",
+   "label": "column gate middle",
+   "x": 57.1,
+   "y": 46.8,
+   "heading_deg": 180,
+   "size": "5x5 (MultiGP chapter gate, per the IO page)",
+   "height": null,
+   "notes": "uncertain (px 1142,325) [recheck 2026-12-19: east half reversed (was n12)]"
+  },
+  {
+   "n": 7,
+   "type": "gate",
+   "label": "column gate bottom",
+   "x": 57.1,
+   "y": 41.0,
+   "heading_deg": 180,
+   "size": "5x5 (MultiGP chapter gate, per the IO page)",
+   "height": null,
+   "notes": "uncertain (px 1142,405) [recheck 2026-12-19: east half reversed (was n11)]"
+  },
+  {
+   "n": 8,
+   "type": "flag",
+   "label": "flag E",
+   "x": 70.8,
+   "y": 29.3,
+   "heading_deg": null,
+   "size": null,
+   "height": null,
+   "notes": "blade px 1340-1395,550-575 leaning out SE; base = inner (W) end px ~1342,570 (was the blade end px 1390,557). Line passes E/S of it turning clockwise: right [recheck 2026-12-19: east half reversed (was n10)]",
+   "pass": "left"
+  },
+  {
+   "n": 9,
+   "type": "gate",
+   "label": "gate E-centre (plane N-S) - second pass",
+   "x": 68.0,
+   "y": 34.0,
+   "heading_deg": 180,
+   "size": "5x5 (MultiGP chapter gate, per the IO page)",
+   "height": null,
+   "notes": "feet px 1300,480 / 1300,525 (posts lean out right to px 1325; top bar px 1320-1330,470-530 - the old position px 1318,515 was the leaning top bar). Second pass: after the loop the line comes S down px x~1275 again and E through the gate (px 1300,507), then SE to flag E. Feet only ~3.2 ft apart at this scale - smaller than the 5 ft gates, or the scale is still off. [recheck 2026-12-19: east half reversed (was n9)]"
+  },
+  {
+   "n": 10,
+   "type": "hurdle",
+   "label": "long flat bar E-centre (hurdle, line circles it)",
+   "x": 74.2,
+   "y": 36.9,
+   "heading_deg": 270,
+   "size": null,
+   "height": null,
+   "notes": "Placed at the CROSSING POINT, not the bar centre. Long flat bar px 1303-1412 x 460-468 (plane E-W) = 7.5 ft long at the 5/7 scale (68.3 -> 75.8 ft), centre (72.1, 36.7). The line crosses it heading N at px ~1388 = 2.1 ft east of the centre, 1.6 ft in from its east end, then continues the counter-clockwise circle (about 9 ft across) W over the top and S down the west side back to the gate E-centre (n9). [recheck 2026-12-19: east half reversed (was n8)]"
+  },
+  {
+   "n": 11,
+   "type": "gate",
+   "label": "gate E-centre (plane N-S) - first pass",
+   "x": 68.0,
+   "y": 34.0,
+   "heading_deg": 180,
+   "size": "5x5 (MultiGP chapter gate, per the IO page)",
+   "height": null,
+   "notes": "same gate as the second pass. The diagonal from the NE gate joins the CCW circle at its top-left (px 1300,420), runs S down px x~1275 and E through this gate (px 1300,488, near its north upright), then NE to the hurdle. [recheck 2026-12-19: east half reversed (was n7)]"
+  },
+  {
+   "n": 12,
+   "type": "gate",
+   "label": "gate NE (edge-on)",
+   "x": 82.1,
+   "y": 52.6,
+   "heading_deg": 180,
+   "size": "5x5 (MultiGP chapter gate, per the IO page)",
+   "height": null,
+   "notes": "clockwise turn round its end afterwards (px 1492,240) [recheck 2026-12-19: east half reversed (was n6)]"
+  },
+  {
+   "n": 13,
+   "type": "gate",
+   "x": 57.3,
+   "y": 53.3,
+   "heading_deg": 180,
+   "label": "column top gate, second pass",
+   "notes": "render: the line comes back west through the column top gate [recheck 2026-12-19: added]"
+  },
+  {
+   "n": 14,
+   "type": "gate",
+   "label": "gate S-centre (loop)",
+   "x": 30.3,
+   "y": 25.2,
+   "heading_deg": 90,
+   "size": "5x5 (MultiGP chapter gate, per the IO page)",
+   "height": null,
+   "notes": "(px 762,633) [recheck 2026-12-19: was n13]"
+  },
+  {
+   "n": 15,
+   "type": "flag",
+   "label": "flag W-centre",
+   "x": 17.2,
+   "y": 36.8,
+   "heading_deg": null,
+   "size": null,
+   "height": null,
+   "notes": "(px 578,470) [recheck 2026-12-19: was n14]",
+   "pass": "right"
+  }
+ ],
+ "how_positions_were_obtained": "Measured on the official VelociDrone top-down render (racing line + guide dots) published by MultiGP: element ground positions read off zoomed crops (gate leg feet / shadow bases where visible, else the top bar), rectified with a homography from the boundary rectangle corners, aspect ratio taken from the render (camera assumed near-vertical). SCALE ASSUMED: no dimension is printed; the plain grey gates are taken as the MultiGP standard 7 ft wide gate (7x6 ft opening) and the blue banner hurdle as 10 ft. Class: the page only says 'Tiny Trainer' (MultiGP's small-quad training class); recorded as 'micro', but the render uses the same full-size gates as the 5-inch tracks. scale from 3 gate/hurdle widths: W estimates [170.1, 130.7, 130.4] ft (median 130.7); aspect H/W=0.654 AUDIT 2026-12-16: all coordinates and the field size multiplied by 5/7 because the IO 2026 race-formats page says the Tiny Trainer course \"features a layout built with chapter-size gates\" (MultiGP chapter gate 5 ft wide), so the ~70 px gate width is 5 ft, not 7 ft.",
+ "confidence": "low-medium: scale from the page (5 ft chapter gates), positions +/-2 ft; order medium, low at the 3-gate column (n10-n11)",
+ "gaps": [
+  "Passes through the 3-gate column after the east loop (n10-n11) not decoded; the top column gate n5 is clear.",
+  "Timing gate inferred.",
+  "Scale from the page's 'chapter-size gates' (5 ft) - still not a printed dimension (+-15 %).",
+  "W edge element (n2): a dark bar + blade (px 388-480,367-382); the line passes at the joint - kept as a gate flown N.",
+  "Short red dotted lines (e.g. px 1000-1030,205-240, 810-840,655-690) and the blue dot line (px 1235,485 -> 1430,320) are not physical objects, not built.",
+  "E-centre hurdle (n8) is placed at its crossing point (74.2, 36.9) ft; the real bar is 7.5 ft long, centred at (72.1, 36.7) ft. The micro kit has no hurdle model, so it is built as a 5 ft gate; at the bar centre the built gate would sit 2 ft off the line."
+ ],
+ "laps_evidence": "LiveFPV results linked from multigp.com/io26/results/ (track 'Tiny Trainer', microtrack.livefpv.com): 'Tinytrainer-Hammers' (event 506477), 'Tinytrainer-Cracked Props' (506476) and 'Tinytrainer-Burnt Motors' (506478) Main Events all 'Length: 2 Laps' (e.g. winner 2/41.996); 'Tinytrainer-Lipo Fires' (506475) 2 laps except its last main (3). Race-formats page: '2-3 Lap Race'.",
+ "audit": {
+  "date": "2026-12-16",
+  "checked_against": [
+   "2026_IO_TT-1.png (enhanced yellow-line crops, work/audit_B/yline.py)",
+   "https://www.multigp.com/io26/race-formats/ (tiny trainer section)",
+   "https://microtrack.livefpv.com/results/?p=view_event&id=506477 (and 506476, 506478, 506475)",
+   "2026_IO_TT-1.png (crops px 1220-1460 x 400-600 and 1290-1420 x 440-540, work/audit_B/fu/tt_h*.png)"
+  ],
+  "changes": [
+   "Whole layout scaled by 5/7: the course uses chapter-size 5 ft gates (IO page), not 7 ft (field 130.7 x 85.5 -> 93.4 x 61.1 ft).",
+   "Start bar type other -> side2 (2 gates side by side), west opening flown N; centred on the bar.",
+   "E hurdle heading 225 -> 90 (long E-W bar crossed heading N).",
+   "Flag E moved to its pole base (5 ft at the old scale).",
+   "laps null -> 2 (LiveFPV).",
+   "follow-up 2026-12-17: E hurdle moved from the bar centre to the crossing point (2.1 ft east of centre, heading 90); bar 7.5 ft long noted.",
+   "follow-up 2026-12-17: Gate E-centre moved from its leaning top bar to its feet (69.2,33.1 -> 68.0,34.0) and flown twice: on the way in (S down the west side, E through it, NE to the hurdle) and again after the loop; flag E and later n shifted by +1."
+  ],
+  "remaining_doubts": [
+   "3-gate column passes (n10-n11)",
+   "W edge element n2",
+   "scale +-15 %"
+  ],
+  "follow_up_date": "2026-12-17"
+ }
+}

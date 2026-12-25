@@ -1,0 +1,753 @@
+{
+ "name": "RaceGOW5 Track7 (sponsored by BetaFPV, designed by FPVBean)",
+ "series": "RaceGOW 2026",
+ "organiser": "IGOW: International Game of Whoop / RaceGOW (Skittles FPV)",
+ "year": 2026,
+ "class": "whoop",
+ "source_urls": [
+  "https://www.racegow.com/racegow5",
+  "https://www.youtube.com/watch?v=yhhwtcwVdsk",
+  "https://www.racegow.com/"
+ ],
+ "year_evidence": "Official track video on the 'IGOW: International Game of WHOOP' channel published 2026-01-02; its description gives the submission deadline 'Sunday January 18th'. RaceGOW5 ran Track1 (10 Oct 2025) to Track8 (16 Jan 2026), one track every two weeks.",
+ "units": "ft",
+ "field_size": [
+  4,
+  6
+ ],
+ "room_height": 6,
+ "laps": 3,
+ "frame": "Elements: floor coordinates in ft, origin at the structure corner lattice node (0,0,3); +x = lattice x (across, 0..4 ft), +y = towards lattice z = 0 (y = (3 - z) x 2 ft, 0..6 ft), heights up from the floor; heading_deg counter-clockwise from +x. Lattice: every pipe is one edge of a cubic grid whose spacing is the builder's gate size (minimum 24 in centre to centre; all gates the same size, whole track scaled with it). At 24 in 'all RaceGOW tracks fit in a 4 ft x 6 ft rectangle' (2 x 3 cells) and stand up to 3 cells (6 ft) high. The game builds this track from work/racegow/racegow_2026_s5t7_planes.json (same planes, lattice units).",
+ "elements": [
+  {
+   "n": 1,
+   "type": "start",
+   "label": "Start/Finish structure, right opening",
+   "x": 3.0,
+   "y": 0.0,
+   "heading_deg": 90,
+   "size": "2x2",
+   "height": 0.0,
+   "notes": "lattice plane z=3, x 1..2, y 0..1; flown -z; direction read clearly from the diagram. Arrow runs along the floor run 201-203, passes in front of the 203 foot and curls up into the opening, arrowhead pointing up-right (= -z) at f14. Organiser's build caption names this 7-section N structure 'Start/Finish'.",
+   "pass": null
+  },
+  {
+   "n": 2,
+   "type": "other",
+   "label": "round the outside of the 203-223 pole",
+   "x": 5.0,
+   "y": 0.0,
+   "heading_deg": 270,
+   "size": "2x4",
+   "height": 0.0,
+   "notes": "lattice plane z=3, x 2..3, y 0..2; flown +z; direction read from the diagram with some doubt. Ring round the 203-223 pole: its upper branch is hidden by the pole and by the 113-213 bar at f16-20 (behind, z<3), then swings round the outside (x>2) to the front (+z).",
+   "pass": null
+  },
+  {
+   "n": 3,
+   "type": "gate",
+   "label": "Start/Finish structure, upper opening between the two tall poles (no top bar)",
+   "x": 3.0,
+   "y": 0.0,
+   "heading_deg": 90,
+   "size": "2x2",
+   "height": 2.0,
+   "notes": "lattice plane z=3, x 1..2, y 1..2; flown -z; direction read from the diagram with some doubt. After the ring the arrow comes up the front and rises through the window between the 113-123 and 213-223 poles heading up-right (f32-35); crossings of z=3 alternate (#1 -z, #2 +z, #3 -z).",
+   "pass": null
+  },
+  {
+   "n": 4,
+   "type": "other",
+   "label": "round the outside of the left post 003-013 (not through the left opening)",
+   "x": -1.0,
+   "y": 0.0,
+   "heading_deg": 270,
+   "size": "2x4",
+   "height": 0.0,
+   "notes": "lattice plane z=3, x -1..0, y 0..2; flown +z; direction read from the diagram with some doubt. Green highlight f34-46 is an L-shaped region of the z=3 plane: above the 013-113 bar up to y=2 and left of the 003-013 post, with the left opening cut out. Arrow goes over the 123 pole top heading left, drops down on the far left (x about -1) and turns back into the left opening; the rect is put where it comes down. Old rect x=-1 plane (z 2..3) was a mis-match (iou 0.46, no pipes). Direction from alternation (#3 -z, #4 +z, #5 -z).",
+   "pass": null
+  },
+  {
+   "n": 5,
+   "type": "gate",
+   "label": "Start/Finish structure, left opening",
+   "x": 1.0,
+   "y": 0.0,
+   "heading_deg": 90,
+   "size": "2x2",
+   "height": 0.0,
+   "notes": "lattice plane z=3, x 0..1, y 0..1; flown -z; direction read clearly from the diagram. Arrow curls in from the far left low and enters the opening with the arrowhead pointing right / up-right (= -z) at f54.",
+   "pass": null
+  },
+  {
+   "n": 6,
+   "type": "gate",
+   "label": "under the 011-111 arm",
+   "x": 1.0,
+   "y": 4.0,
+   "heading_deg": 90,
+   "size": "2x2",
+   "height": 0.0,
+   "notes": "lattice plane z=1, x 0..1, y 0..1; flown -z; direction read clearly from the diagram. Straight run from the lower left to the opening under the arm, arrowhead up-right (= -z) at f64.",
+   "pass": null
+  },
+  {
+   "n": 7,
+   "type": "gate",
+   "label": "cube, right face (200-210 / 201-211)",
+   "x": 4.0,
+   "y": 5.0,
+   "heading_deg": 180,
+   "size": "2x2",
+   "height": 0.0,
+   "notes": "lattice plane x=2, y 0..1, z 0..1; flown -x; direction read clearly from the diagram. Line passes the 210 corner, loops round outside on the right and comes back into the face with the arrowhead pointing left (f88) = -x.",
+   "pass": null
+  },
+  {
+   "n": 8,
+   "type": "gate",
+   "label": "cube, top square (flown upward)",
+   "x": 3.0,
+   "y": 5.0,
+   "heading_deg": null,
+   "size": "2x2",
+   "height": 2.0,
+   "notes": "lattice plane y=1, x 1..2, z 0..1; flown +y; direction read clearly from the diagram. Missed by the automatic matcher (pale green over the floor). Highlighted f89-91; arrow inside the cube climbs up through the top square (arrowhead up-left) towards the pole gate. Horizontal plane flown upward.",
+   "pass": null
+  },
+  {
+   "n": 9,
+   "type": "gate",
+   "label": "pole gate above the cube (110-120 / 111-121 poles, open top)",
+   "x": 2.0,
+   "y": 5.0,
+   "heading_deg": 180,
+   "size": "2x2",
+   "height": 2.0,
+   "notes": "lattice plane x=1, y 1..2, z 0..1; flown -x; direction read clearly from the diagram. Arrow rises up-left through the gate between the two tall poles (f92-94) = -x.",
+   "pass": null
+  },
+  {
+   "n": 10,
+   "type": "other",
+   "label": "round the 111-121 pole (x=1 plane beside it)",
+   "x": 2.0,
+   "y": 3.0,
+   "heading_deg": 0,
+   "size": "2x2",
+   "height": 2.0,
+   "notes": "lattice plane x=1, y 1..2, z 1..2; flown +x; direction read from the diagram with some doubt. Highlight f95-103 is attached to the 111-121 pole on its +z side. The arrow curls round the pole top-left and comes back to dive into the top square (which lies at x>1), so it re-crosses x=1 going +x (alternation with the pole gate -x).",
+   "pass": null
+  },
+  {
+   "n": 11,
+   "type": "dive",
+   "label": "cube, top square (flown downward)",
+   "x": 3.0,
+   "y": 5.0,
+   "heading_deg": null,
+   "size": "2x2",
+   "height": 2.0,
+   "notes": "lattice plane y=1, x 1..2, z 0..1; flown -y; direction read clearly from the diagram. Missed by the automatic matcher (frames 104-121 had no plane). Arrow sweeps over the top, loops round outside the 210 corner and dives down through the square (arrowhead down-left at f120-121), then out of the front face. Horizontal plane flown downward.",
+   "pass": null
+  },
+  {
+   "n": 12,
+   "type": "gate",
+   "label": "cube, front face (101-111 / 201-211)",
+   "x": 3.0,
+   "y": 4.0,
+   "heading_deg": 270,
+   "size": "2x2",
+   "height": 0.0,
+   "notes": "lattice plane z=1, x 1..2, y 0..1; flown +z; direction read clearly from the diagram. After diving through the top the arrow leaves through the front face with the arrowhead pointing down-left (= +z) at f124-125.",
+   "pass": null
+  },
+  {
+   "n": 13,
+   "type": "gate",
+   "label": "under the 011-111 arm (second pass)",
+   "x": 1.0,
+   "y": 4.0,
+   "heading_deg": 90,
+   "size": "2x2",
+   "height": 0.0,
+   "notes": "lattice plane z=1, x 0..1, y 0..1; flown -z; direction read clearly from the diagram. Arrow curls left along the floor in front of the 101 foot and enters the opening with the arrowhead pointing up/up-right (= -z) at f132-134.",
+   "pass": null
+  },
+  {
+   "n": 14,
+   "type": "gate",
+   "label": "cube, right face (second pass)",
+   "x": 4.0,
+   "y": 5.0,
+   "heading_deg": 0,
+   "size": "2x2",
+   "height": 0.0,
+   "notes": "lattice plane x=2, y 0..1, z 0..1; flown +x; direction read clearly from the diagram. From behind the arm the arrow crosses the cube (open left face x=1) and leaves through the right face heading right (f140-142) = +x.",
+   "pass": null
+  },
+  {
+   "n": 15,
+   "type": "gate",
+   "label": "cube, back face (100-110 / 200-210)",
+   "x": 3.0,
+   "y": 6.0,
+   "heading_deg": 270,
+   "size": "2x2",
+   "height": 0.0,
+   "notes": "lattice plane z=0, x 1..2, y 0..1; flown +z; direction read from the diagram with some doubt. Arrow loops round the 200 corner; at f153-155 it is hidden by the 200-210 leg and the 110-210 bar (behind, z<0) as it enters the back face heading left, i.e. into the cube (+z).",
+   "pass": null
+  },
+  {
+   "n": 16,
+   "type": "gate",
+   "label": "cube, right face (third pass)",
+   "x": 4.0,
+   "y": 5.0,
+   "heading_deg": 0,
+   "size": "2x2",
+   "height": 0.0,
+   "notes": "lattice plane x=2, y 0..1, z 0..1; flown +x; direction read from the diagram with some doubt. Inside the cube the arrow loops and leaves through the right face outward (f158-160), then turns down towards the floor run and the Start/Finish (f162-166) = +x.",
+   "pass": null
+  }
+ ],
+ "structure_pipes": {
+  "cell_ft": 2,
+  "format": "'abc-def' = pipe from lattice node (a,b,c) to (d,e,f); a across 0..2, b up 0..3 (0 = floor), c along the long bar 0..3",
+  "pipes": [
+   "203-213",
+   "213-223",
+   "113-213",
+   "103-113",
+   "113-123",
+   "013-113",
+   "003-013",
+   "202-203",
+   "201-202",
+   "201-211",
+   "210-211",
+   "200-210",
+   "111-211",
+   "101-111",
+   "111-121",
+   "011-111",
+   "110-111",
+   "100-110",
+   "110-120",
+   "110-210"
+  ],
+  "note": "Read by eye from the still picture (median of diagram.gif) on 2026-12-15, then checked by fitting the diagram camera to it (tools/rg_calib.py). 20 pipes."
+ },
+ "highlighted_passes_detected": [
+  {
+   "i": 1,
+   "frames": [
+    0,
+    14
+   ],
+   "highlight_bbox_px": [
+    296,
+    440,
+    766,
+    775
+   ]
+  },
+  {
+   "i": 2,
+   "frames": [
+    15,
+    24
+   ],
+   "highlight_bbox_px": [
+    432,
+    492,
+    640,
+    959
+   ]
+  },
+  {
+   "i": 3,
+   "frames": [
+    25,
+    33
+   ],
+   "highlight_bbox_px": [
+    257,
+    353,
+    640,
+    777
+   ]
+  },
+  {
+   "i": 4,
+   "frames": [
+    34,
+    46
+   ],
+   "highlight_bbox_px": [
+    53,
+    191,
+    257,
+    543
+   ]
+  },
+  {
+   "i": 5,
+   "frames": [
+    47,
+    50
+   ],
+   "highlight_bbox_px": [
+    192,
+    453,
+    405,
+    645
+   ]
+  },
+  {
+   "i": 6,
+   "frames": [
+    51,
+    55
+   ],
+   "highlight_bbox_px": [
+    192,
+    454,
+    293,
+    645
+   ]
+  },
+  {
+   "i": 7,
+   "frames": [
+    56,
+    65
+   ],
+   "highlight_bbox_px": [
+    498,
+    328,
+    585,
+    487
+   ]
+  },
+  {
+   "i": 8,
+   "frames": [
+    66,
+    88
+   ],
+   "highlight_bbox_px": [
+    626,
+    412,
+    852,
+    717
+   ]
+  },
+  {
+   "i": 9,
+   "frames": [
+    89,
+    89
+   ],
+   "highlight_bbox_px": [
+    626,
+    332,
+    830,
+    717
+   ]
+  },
+  {
+   "i": 10,
+   "frames": [
+    90,
+    90
+   ],
+   "highlight_bbox_px": [
+    633,
+    332,
+    833,
+    435
+   ]
+  },
+  {
+   "i": 11,
+   "frames": [
+    91,
+    91
+   ],
+   "highlight_bbox_px": [
+    633,
+    332,
+    833,
+    434
+   ]
+  },
+  {
+   "i": 12,
+   "frames": [
+    92,
+    94
+   ],
+   "highlight_bbox_px": [
+    620,
+    168,
+    849,
+    417
+   ]
+  },
+  {
+   "i": 13,
+   "frames": [
+    95,
+    103
+   ],
+   "highlight_bbox_px": [
+    478,
+    214,
+    695,
+    411
+   ]
+  },
+  {
+   "i": 14,
+   "frames": [
+    104,
+    104
+   ],
+   "highlight_bbox_px": [
+    633,
+    336,
+    833,
+    442
+   ]
+  },
+  {
+   "i": 15,
+   "frames": [
+    105,
+    105
+   ],
+   "highlight_bbox_px": [
+    633,
+    338,
+    833,
+    442
+   ]
+  },
+  {
+   "i": 16,
+   "frames": [
+    106,
+    106
+   ],
+   "highlight_bbox_px": [
+    633,
+    334,
+    833,
+    437
+   ]
+  },
+  {
+   "i": 17,
+   "frames": [
+    107,
+    107
+   ],
+   "highlight_bbox_px": [
+    654,
+    334,
+    833,
+    440
+   ]
+  },
+  {
+   "i": 18,
+   "frames": [
+    108,
+    108
+   ],
+   "highlight_bbox_px": [
+    660,
+    336,
+    833,
+    437
+   ]
+  },
+  {
+   "i": 19,
+   "frames": [
+    109,
+    109
+   ],
+   "highlight_bbox_px": [
+    664,
+    336,
+    833,
+    437
+   ]
+  },
+  {
+   "i": 20,
+   "frames": [
+    110,
+    110
+   ],
+   "highlight_bbox_px": [
+    664,
+    334,
+    833,
+    437
+   ]
+  },
+  {
+   "i": 21,
+   "frames": [
+    111,
+    111
+   ],
+   "highlight_bbox_px": [
+    623,
+    214,
+    825,
+    437
+   ]
+  },
+  {
+   "i": 22,
+   "frames": [
+    112,
+    112
+   ],
+   "highlight_bbox_px": [
+    664,
+    332,
+    829,
+    437
+   ]
+  },
+  {
+   "i": 23,
+   "frames": [
+    113,
+    113
+   ],
+   "highlight_bbox_px": [
+    664,
+    331,
+    829,
+    437
+   ]
+  },
+  {
+   "i": 24,
+   "frames": [
+    114,
+    114
+   ],
+   "highlight_bbox_px": [
+    660,
+    331,
+    829,
+    437
+   ]
+  },
+  {
+   "i": 25,
+   "frames": [
+    115,
+    115
+   ],
+   "highlight_bbox_px": [
+    660,
+    331,
+    829,
+    437
+   ]
+  },
+  {
+   "i": 26,
+   "frames": [
+    116,
+    116
+   ],
+   "highlight_bbox_px": [
+    660,
+    332,
+    830,
+    437
+   ]
+  },
+  {
+   "i": 27,
+   "frames": [
+    117,
+    117
+   ],
+   "highlight_bbox_px": [
+    660,
+    332,
+    828,
+    437
+   ]
+  },
+  {
+   "i": 28,
+   "frames": [
+    118,
+    118
+   ],
+   "highlight_bbox_px": [
+    660,
+    332,
+    831,
+    437
+   ]
+  },
+  {
+   "i": 29,
+   "frames": [
+    119,
+    119
+   ],
+   "highlight_bbox_px": [
+    660,
+    331,
+    828,
+    437
+   ]
+  },
+  {
+   "i": 30,
+   "frames": [
+    120,
+    120
+   ],
+   "highlight_bbox_px": [
+    656,
+    331,
+    828,
+    437
+   ]
+  },
+  {
+   "i": 31,
+   "frames": [
+    121,
+    121
+   ],
+   "highlight_bbox_px": [
+    650,
+    331,
+    831,
+    437
+   ]
+  },
+  {
+   "i": 32,
+   "frames": [
+    122,
+    125
+   ],
+   "highlight_bbox_px": [
+    606,
+    396,
+    725,
+    573
+   ]
+  },
+  {
+   "i": 33,
+   "frames": [
+    126,
+    134
+   ],
+   "highlight_bbox_px": [
+    498,
+    328,
+    585,
+    487
+   ]
+  },
+  {
+   "i": 34,
+   "frames": [
+    135,
+    143
+   ],
+   "highlight_bbox_px": [
+    736,
+    412,
+    850,
+    579
+   ]
+  },
+  {
+   "i": 35,
+   "frames": [
+    144,
+    155
+   ],
+   "highlight_bbox_px": [
+    716,
+    339,
+    841,
+    499
+   ]
+  },
+  {
+   "i": 36,
+   "frames": [
+    156,
+    160
+   ],
+   "highlight_bbox_px": [
+    736,
+    414,
+    847,
+    579
+   ]
+  },
+  {
+   "i": 37,
+   "frames": [
+    161,
+    167
+   ],
+   "highlight_bbox_px": [
+    296,
+    558,
+    407,
+    775
+   ]
+  }
+ ],
+ "how_positions_were_obtained": "Official animated diagram (diagram.gif, fixed camera): the green rectangle marks the next plane to fly, the red arrow draws the line. Camera fitted to the pipe structure (tools/rg_calib.py), each green highlight matched to a lattice rectangle (tools/rg_planes.py), then every plane and its direction checked by eye on 2026-12-17 (audit E): frame strips around each highlight switch, the arrowheads, which pipes hide the arrow (depth), and the rule that consecutive crossings of the same lattice plane must alternate unless the line visibly goes round the outside. One element per plane in flight order; virtual planes (fly over a bar / round a post) are type \"other\".",
+ "confidence": "medium-high: structure confirmed piece by piece against the organiser's build captions (20 sections); all 16 highlighted planes identified, 11 directions read clearly, 5 likely (occlusion / alternation). Lattice positions are exact by construction (24 in grid).",
+ "gaps": [
+  "No printed floor coordinates: positions are lattice nodes at the builder's gate size (24 in minimum); the whole track scales with the gate size.",
+  "Virtual planes (round a pole / round a post) are where the diagram highlights open space; their extent beyond the pipes follows the green highlight only approximately."
+ ],
+ "laps_evidence": "RaceGOW rules: pilots submit a video of their best 3 consecutive laps (racegow.com home page 'How to Participate', Step 3). RaceGOW5 Track7 is a time-trial track (official video description: Velocidrone / Liftoff leaderboards, submission deadline Sunday January 18th 2026); no track-specific lap count differs from the 3-lap rule.",
+ "audit": {
+  "date": "2026-12-16",
+  "checked_against": [
+   "diagram.gif (all 168 frames)",
+   "key_frames.png",
+   "work/racegow/racegow_2026_s5t7_fit.png",
+   "YouTube yhhwtcwVdsk storyboard (build captions at 0:50-0:55: Start/Finish 7 sections 1 elbow 3 tees 1 4-way 1 5-way; Horizontal Gate and 3 Poles 11 sections 2 tees 5 4-ways 1 5-way; Spacers 2 sections 1 tee)"
+  ],
+  "changes": [
+   "Flight directions corrected against the diagram (old automatic values kept in work/audit_E/backup/racegow_2026_s5t7_planes.json); 11 of the 14 old planes were flown the wrong way: Start/Finish right opening +z -> -z; round the 203-223 pole -z -> +z; left-post plane (old x=-1 plane, -x) -> +z on z=3; Start/Finish left opening +z -> -z; cube right face (1st) +x -> -x; x=1 plane beside the 111-121 pole -x -> +x; cube front face -z -> +z; arm opening (2nd) +z -> -z; cube right face (2nd) -x -> +x; cube back face -z -> +z; cube right face (3rd) -x -> +x.",
+   "Plane 4 rect changed from a mis-matched x=-1 plane [0,-1,0,1,2,3] to the z=3 plane left of the 003-013 post [2,3,-1,0,0,2].",
+   "Two missing passes added: the cube's top square flown UPWARD (frames 89-91) after the right face, and flown DOWNWARD (frames 104-121) after the loop round the 111-121 pole. 16 passes per lap instead of 14.",
+   "All 16 directions are now one-way in the game file (old file: 3 planes 'either', 11 wrong).",
+   "layout.json: elements transcribed (16, flight order, floor coordinates in ft), frame / how_positions_were_obtained / confidence / gaps rewritten, laps_evidence added. structure_pipes checked and left unchanged."
+  ],
+  "remaining_doubts": [
+   "The left-post plane (n=4): the highlight is an L-shaped region (over the 013-113 bar or left of the 003-013 post); the rect is put left of the post where the arrow comes down, a drone going over the bar instead would miss it.",
+   "n=2, 3, 4, 10, 15, 16 directions rest on pipe occlusion and the alternation rule rather than an unambiguous arrowhead; all are consistent with one continuous line.",
+   "The diagram's red line is a drawn spline; its depth is only read where it passes behind pipes."
+  ]
+ }
+}

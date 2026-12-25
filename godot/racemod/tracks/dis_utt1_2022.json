@@ -1,0 +1,202 @@
+{
+	"version": 2,
+	"id": "builtin_dis_utt1_2022",
+	"name": "Drones in School Universal Time Trial Track 1 - 2022 virtual race",
+	"zone": "climb",
+	"laps": 5,
+	"author": "Drones in School (MultiGP STEM Alliance)",
+	"series": "Drones in School 2022",
+	"source": "Drones in School (MultiGP STEM Alliance) 2022. https://www.dronesinschool.com/virtual; https://irp.cdn-website.com/e4c557cb/files/uploaded/UTT-Track-1.pdf",
+	"drone": {
+		"vehicle": "65mm_freestyle"
+	},
+	"items": [
+		{
+			"gate": "ZLP",
+			"pos": [
+				-3.7768,
+				0.0,
+				5.7169
+			],
+			"yaw": 80.1,
+			"on": -1
+		},
+		{
+			"gate": "ZLP",
+			"pos": [
+				-7.3803,
+				0.0,
+				5.088
+			],
+			"yaw": 80.1,
+			"on": -1
+		},
+		{
+			"gate": "ZLP",
+			"pos": [
+				-6.8562,
+				0.0,
+				2.0854
+			],
+			"yaw": 80.1,
+			"on": -1
+		},
+		{
+			"gate": "ZLP",
+			"pos": [
+				-6.5942,
+				0.0,
+				0.5841
+			],
+			"yaw": -99.9,
+			"on": -1
+		},
+		{
+			"gate": "ZLP",
+			"pos": [
+				0.3218,
+				0.0,
+				7.0514
+			],
+			"yaw": 170.1,
+			"on": -1
+		},
+		{
+			"gate": "ZLNI",
+			"pos": [
+				-9.1671,
+				0.0,
+				2.9195
+			],
+			"yaw": 164.7,
+			"on": -1
+		},
+		{
+			"gate": "ZLN",
+			"pos": [
+				-3.148,
+				0.0,
+				2.1144
+			],
+			"yaw": -106.9,
+			"on": -1
+		},
+		{
+			"gate": "ZLNI",
+			"pos": [
+				0.1551,
+				0.0,
+				2.6908
+			],
+			"yaw": -9.9,
+			"on": -1
+		}
+	],
+	"route": [
+		{
+			"item": 0,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 1,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 5,
+			"mark": "right"
+		},
+		{
+			"item": 2,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 3,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 6,
+			"mark": "left"
+		},
+		{
+			"item": 7,
+			"mark": "right"
+		},
+		{
+			"item": 4,
+			"opening": 0,
+			"flip": false
+		}
+	],
+	"spawn": {
+		"pos": [
+			-0.1732,
+			0.3,
+			6.3458
+		],
+		"yaw": 80.1,
+		"auto": false
+	},
+	"line_shape": [
+		{
+			"after": 2,
+			"pos": [
+				-8.1411,
+				0.57,
+				2.386
+			]
+		},
+		{
+			"after": 2,
+			"pos": [
+				-7.0178,
+				0.57,
+				2.988
+			]
+		},
+		{
+			"after": 2,
+			"pos": [
+				-5.9741,
+				0.57,
+				3.2311
+			]
+		},
+		{
+			"after": 2,
+			"pos": [
+				-5.5793,
+				0.57,
+				2.7722
+			]
+		},
+		{
+			"after": 2,
+			"pos": [
+				-6.1011,
+				0.57,
+				2.2141
+			]
+		},
+		{
+			"after": 3,
+			"pos": [
+				-7.6788,
+				0.57,
+				1.482
+			]
+		},
+		{
+			"after": 3,
+			"pos": [
+				-7.6941,
+				0.57,
+				0.6977
+			]
+		}
+	],
+	"class": "micro"
+}

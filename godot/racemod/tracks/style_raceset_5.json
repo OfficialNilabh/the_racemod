@@ -1,0 +1,440 @@
+{
+	"version": 2,
+	"id": "builtin_style_raceset_5",
+	"name": "Race Gate Sets 5 - Advanced",
+	"zone": "large",
+	"class": "5inch",
+	"laps": 3,
+	"author": "The Zone race mod",
+	"series": "AI",
+	"style": "raceset",
+	"level": 5,
+	"source": "Original track for the race mod: the 7 x 6 ft championship set of one colour: start gate, gates, stack modules, tower gates, dive gate, arch, feather flags.",
+	"variant": 183,
+	"drone": {
+		"vehicle": "5in_racer"
+	},
+	"items": [
+		{
+			"gate": "ZYG",
+			"pos": [
+				-15.7426,
+				0.0,
+				-26.4118
+			],
+			"yaw": -90.0,
+			"on": -1
+		},
+		{
+			"gate": "ZYXT",
+			"pos": [
+				-3.6866,
+				0.0,
+				-26.4118
+			],
+			"yaw": -90.0,
+			"on": -1
+		},
+		{
+			"gate": "ZYXTI",
+			"pos": [
+				2.9134,
+				0.0,
+				-26.4118
+			],
+			"yaw": 90.0,
+			"on": -1
+		},
+		{
+			"gate": "ZYXT",
+			"pos": [
+				9.5134,
+				0.0,
+				-26.4118
+			],
+			"yaw": -90.0,
+			"on": -1
+		},
+		{
+			"gate": "ZYXT",
+			"pos": [
+				16.1134,
+				0.0,
+				-26.4118
+			],
+			"yaw": -103.8,
+			"on": -1
+		},
+		{
+			"gate": "ZYT",
+			"pos": [
+				10.6654,
+				4.942,
+				-19.2118
+			],
+			"yaw": 90.0,
+			"on": -1,
+			"lift": 4.942
+		},
+		{
+			"gate": "ZYA",
+			"pos": [
+				4.8064,
+				0.0,
+				-12.0118
+			],
+			"yaw": -90.0,
+			"on": -1
+		},
+		{
+			"gate": "ZYG",
+			"pos": [
+				16.4534,
+				0.0,
+				-12.0118
+			],
+			"yaw": -90.0,
+			"on": -1
+		},
+		{
+			"gate": "ZYM",
+			"pos": [
+				12.1514,
+				0.0,
+				1.2302
+			],
+			"yaw": 90.0,
+			"on": -1
+		},
+		{
+			"gate": "ZYG",
+			"pos": [
+				12.1514,
+				2.471,
+				1.2302
+			],
+			"yaw": 90.0,
+			"on": 8
+		},
+		{
+			"gate": "ZYG",
+			"pos": [
+				-2.1166,
+				0.0,
+				1.2302
+			],
+			"yaw": 90.0,
+			"on": -1
+		},
+		{
+			"gate": "ZYG",
+			"pos": [
+				-0.2156,
+				0.0,
+				12.9522
+			],
+			"yaw": -90.0,
+			"on": -1
+		},
+		{
+			"gate": "ZYM",
+			"pos": [
+				14.2744,
+				0.0,
+				12.9522
+			],
+			"yaw": -90.0,
+			"on": -1
+		},
+		{
+			"gate": "ZYM",
+			"pos": [
+				14.2744,
+				2.471,
+				12.9522
+			],
+			"yaw": -90.0,
+			"on": 12
+		},
+		{
+			"gate": "ZYG",
+			"pos": [
+				14.2744,
+				4.942,
+				12.9522
+			],
+			"yaw": -90.0,
+			"on": 13
+		},
+		{
+			"gate": "ZYS",
+			"pos": [
+				14.8704,
+				0.0,
+				26.3632
+			],
+			"yaw": 90.0,
+			"on": -1
+		},
+		{
+			"gate": "ZYT",
+			"pos": [
+				0.9754,
+				4.942,
+				26.3632
+			],
+			"yaw": 90.0,
+			"on": -1,
+			"lift": 4.942
+		},
+		{
+			"gate": "ZYD",
+			"pos": [
+				-12.2246,
+				0.0,
+				26.3632
+			],
+			"yaw": 90.0,
+			"on": -1
+		},
+		{
+			"gate": "ZYG",
+			"pos": [
+				-30.9186,
+				0.0,
+				7.9582
+			],
+			"yaw": 90.0,
+			"on": -1
+		},
+		{
+			"gate": "ZYG",
+			"pos": [
+				-30.9186,
+				0.0,
+				4.8882
+			],
+			"yaw": 90.0,
+			"on": -1,
+			"beside": 18
+		},
+		{
+			"gate": "ZYG",
+			"pos": [
+				-30.9186,
+				0.0,
+				1.8182
+			],
+			"yaw": 90.0,
+			"on": -1,
+			"beside": 18
+		},
+		{
+			"gate": "ZYG",
+			"pos": [
+				-30.9186,
+				0.0,
+				-11.7868
+			],
+			"yaw": 0.0,
+			"on": -1
+		},
+		{
+			"gate": "ZYXT",
+			"pos": [
+				-11.3996,
+				0.0,
+				-15.6118
+			],
+			"yaw": -180.0,
+			"on": -1
+		},
+		{
+			"gate": "ZYXTI",
+			"pos": [
+				27.4004,
+				0.0,
+				-2.5888
+			],
+			"yaw": -45.0,
+			"on": -1
+		},
+		{
+			"gate": "ZYXT",
+			"pos": [
+				-14.6816,
+				0.0,
+				9.3292
+			],
+			"yaw": -135.0,
+			"on": -1
+		},
+		{
+			"gate": "ZYXTI",
+			"pos": [
+				29.7124,
+				0.0,
+				16.8042
+			],
+			"yaw": 45.0,
+			"on": -1
+		},
+		{
+			"gate": "ZYXTI",
+			"pos": [
+				31.5034,
+				0.0,
+				24.3022
+			],
+			"yaw": -45.0,
+			"on": -1
+		},
+		{
+			"gate": "ZYXTI",
+			"pos": [
+				-27.2376,
+				0.0,
+				22.6822
+			],
+			"yaw": -135.0,
+			"on": -1
+		}
+	],
+	"route": [
+		{
+			"item": 15,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 16,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 17,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 27,
+			"mark": "right"
+		},
+		{
+			"item": 18,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 19,
+			"opening": 0,
+			"flip": true
+		},
+		{
+			"item": 20,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 21,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 0,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 1,
+			"mark": "left"
+		},
+		{
+			"item": 2,
+			"mark": "right"
+		},
+		{
+			"item": 3,
+			"mark": "left"
+		},
+		{
+			"item": 4,
+			"mark": "left"
+		},
+		{
+			"item": 5,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 22,
+			"mark": "left"
+		},
+		{
+			"item": 6,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 7,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 23,
+			"mark": "right"
+		},
+		{
+			"item": 9,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 8,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 10,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 24,
+			"mark": "left",
+			"orbit": true
+		},
+		{
+			"item": 11,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 12,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 14,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 25,
+			"mark": "right"
+		},
+		{
+			"item": 26,
+			"mark": "right"
+		}
+	],
+	"spawn": {
+		"pos": [
+			22.8704,
+			0.3,
+			26.3632
+		],
+		"yaw": 90.0,
+		"auto": false
+	}
+}

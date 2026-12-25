@@ -1,0 +1,15 @@
+{
+ "note": "Gate feet read in Ursa.png (perspective render, about 60 ft up: tall gates lean away from the image centre, the feet are the leg ends nearest it) paired with the same gates' survey points (layout.json, ft). The render's course stands 3-8 ft off the survey; the cones are moved by the nearby gates' offsets so they line up with the track's gates (owner 2026-12-18: the cones do not line up with the gates).",
+ "pairs": [
+  {"what": "gate 38-45 on the 150 ft line", "image": [447, 408], "sheet": [150, 41.5]},
+  {"what": "gate 47-54 on the 150 ft line", "image": [447, 499], "sheet": [150, 50.5]},
+  {"what": "gate 75-82 on the 150 ft line", "image": [418, 672], "sheet": [150, 78.5]},
+  {"what": "double gate on the 105 ft line", "image": [847, 312], "sheet": [95, 31.5]},
+  {"what": "gate 60-67 on the 105 ft line", "image": [836, 532], "sheet": [95, 63.5]},
+  {"what": "gate A 0-7 on the 170 ft line", "image": [1345, 102], "sheet": [30, 3.5]},
+  {"what": "gate B 11-18 on the 170 ft line", "image": [1345, 231], "sheet": [30, 14.5]},
+  {"what": "start gate", "image": [126, 433], "sheet": [196.5, 45]},
+  {"what": "corner flag pt 8", "image": [318, 135], "sheet": [165, 10]},
+  {"what": "angled gate pts 26-27", "image": [1205, 490], "sheet": [45.88, 53.48]}
+ ]
+}

@@ -1,0 +1,478 @@
+{
+	"version": 2,
+	"id": "builtin_racegow_2025_s5t2",
+	"name": "RaceGOW 5 Track 2",
+	"zone": "padel",
+	"class": "whoop",
+	"laps": 3,
+	"author": "RaceGOW",
+	"series": "RaceGOW 2025",
+	"source": "RaceGOW (International Game of Whoop) 2025. https://www.racegow.com/racegow5; https://www.youtube.com/watch?v=vttIi2UANKk",
+	"drone": {
+		"vehicle": "65mm_freestyle"
+	},
+	"items": [
+		{
+			"gate": "RGV",
+			"pos": [
+				-6.5367,
+				0.0,
+				4.8143
+			],
+			"yaw": 90.0,
+			"on": -1
+		},
+		{
+			"gate": "RGV",
+			"pos": [
+				-6.5367,
+				0.0,
+				5.4239
+			],
+			"yaw": 90.0,
+			"on": -1
+		},
+		{
+			"gate": "RGV",
+			"pos": [
+				-7.1463,
+				0.3186,
+				5.7425
+			],
+			"yaw": -180.0,
+			"on": -1,
+			"pitch": 90.0
+		},
+		{
+			"gate": "RGV",
+			"pos": [
+				-6.8553,
+				-0.291,
+				4.8143
+			],
+			"yaw": 90.0,
+			"on": -1,
+			"pitch": 90.0
+		},
+		{
+			"gate": "RGV",
+			"pos": [
+				-5.9271,
+				0.0,
+				4.8143
+			],
+			"yaw": 90.0,
+			"on": -1
+		},
+		{
+			"gate": "RGV",
+			"pos": [
+				-6.2457,
+				0.3186,
+				4.8143
+			],
+			"yaw": 90.0,
+			"on": -1,
+			"pitch": 90.0
+		},
+		{
+			"gate": "RGV",
+			"pos": [
+				-5.3175,
+				0.0,
+				4.8143
+			],
+			"yaw": 90.0,
+			"on": -1
+		},
+		{
+			"gate": "RGV",
+			"pos": [
+				-5.3175,
+				0.6096,
+				4.8143
+			],
+			"yaw": 90.0,
+			"on": -1
+		},
+		{
+			"gate": "RGV",
+			"pos": [
+				-5.6361,
+				-0.291,
+				4.8143
+			],
+			"yaw": 90.0,
+			"on": -1,
+			"pitch": 90.0
+		},
+		{
+			"gate": "RGV",
+			"pos": [
+				-4.7079,
+				0.0,
+				4.8143
+			],
+			"yaw": 90.0,
+			"on": -1
+		},
+		{
+			"gate": "RGV",
+			"pos": [
+				-4.7079,
+				0.6096,
+				4.8143
+			],
+			"yaw": 90.0,
+			"on": -1
+		},
+		{
+			"gate": "RGV",
+			"pos": [
+				-4.7079,
+				0.0,
+				5.4239
+			],
+			"yaw": 90.0,
+			"on": -1
+		},
+		{
+			"gate": "RGV",
+			"pos": [
+				-4.7079,
+				0.6096,
+				5.4239
+			],
+			"yaw": 90.0,
+			"on": -1
+		},
+		{
+			"gate": "RGV",
+			"pos": [
+				-4.7079,
+				1.2192,
+				5.4239
+			],
+			"yaw": 90.0,
+			"on": -1
+		},
+		{
+			"gate": "RGV",
+			"pos": [
+				-5.3175,
+				0.3186,
+				5.7425
+			],
+			"yaw": -180.0,
+			"on": -1,
+			"pitch": 90.0
+		},
+		{
+			"gate": "RGV",
+			"pos": [
+				-5.3175,
+				0.9282,
+				5.7425
+			],
+			"yaw": -180.0,
+			"on": -1,
+			"pitch": 90.0
+		},
+		{
+			"gate": "RGV",
+			"pos": [
+				-5.3175,
+				0.9282,
+				5.1329
+			],
+			"yaw": -180.0,
+			"on": -1,
+			"pitch": 90.0
+		}
+	],
+	"route": [
+		{
+			"item": 0,
+			"opening": 0,
+			"flip": false,
+			"either": false,
+			"plane": {
+				"center": [
+					-0.6096,
+					0.3186,
+					-0.3048
+				],
+				"normal": [
+					0,
+					0,
+					1
+				],
+				"up": [
+					0,
+					1,
+					0
+				],
+				"size": [
+					0.5796,
+					0.5796
+				],
+				"shape": "rect"
+			}
+		},
+		{
+			"item": 0,
+			"opening": 0,
+			"flip": false,
+			"either": false,
+			"plane": {
+				"center": [
+					-0.6096,
+					0.3186,
+					1.524
+				],
+				"normal": [
+					0,
+					0,
+					1
+				],
+				"up": [
+					0,
+					1,
+					0
+				],
+				"size": [
+					0.5796,
+					0.5796
+				],
+				"shape": "rect"
+			}
+		},
+		{
+			"item": 0,
+			"opening": 0,
+			"flip": false,
+			"either": false,
+			"plane": {
+				"center": [
+					-0.6096,
+					0.9282,
+					1.524
+				],
+				"normal": [
+					0,
+					0,
+					-1
+				],
+				"up": [
+					0,
+					1,
+					0
+				],
+				"size": [
+					0.5796,
+					0.5796
+				],
+				"shape": "rect"
+			}
+		},
+		{
+			"item": 0,
+			"opening": 0,
+			"flip": false,
+			"either": false,
+			"plane": {
+				"center": [
+					-0.3048,
+					1.5378,
+					1.524
+				],
+				"normal": [
+					0,
+					0,
+					-1
+				],
+				"up": [
+					0,
+					1,
+					0
+				],
+				"size": [
+					1.1892,
+					0.5796
+				],
+				"shape": "rect"
+			}
+		},
+		{
+			"item": 0,
+			"opening": 0,
+			"flip": false,
+			"either": false,
+			"plane": {
+				"center": [
+					0.0,
+					0.6234,
+					1.524
+				],
+				"normal": [
+					0,
+					0,
+					1
+				],
+				"up": [
+					0,
+					1,
+					0
+				],
+				"size": [
+					0.5796,
+					1.1892
+				],
+				"shape": "rect"
+			}
+		},
+		{
+			"item": 0,
+			"opening": 0,
+			"flip": false,
+			"either": false,
+			"plane": {
+				"center": [
+					-1.2192,
+					0.6234,
+					1.524
+				],
+				"normal": [
+					0,
+					0,
+					-1
+				],
+				"up": [
+					0,
+					1,
+					0
+				],
+				"size": [
+					0.5796,
+					1.1892
+				],
+				"shape": "rect"
+			}
+		},
+		{
+			"item": 0,
+			"opening": 0,
+			"flip": false,
+			"either": false,
+			"plane": {
+				"center": [
+					-0.3048,
+					0.9282,
+					0.6096
+				],
+				"normal": [
+					1,
+					0,
+					0
+				],
+				"up": [
+					0,
+					1,
+					0
+				],
+				"size": [
+					0.5796,
+					0.5796
+				],
+				"shape": "rect"
+			}
+		},
+		{
+			"item": 0,
+			"opening": 0,
+			"flip": false,
+			"either": false,
+			"plane": {
+				"center": [
+					-0.3048,
+					0.3186,
+					0.6096
+				],
+				"normal": [
+					-1,
+					0,
+					0
+				],
+				"up": [
+					0,
+					1,
+					0
+				],
+				"size": [
+					0.5796,
+					0.5796
+				],
+				"shape": "rect"
+			}
+		}
+	],
+	"spawn": {
+		"pos": [
+			-8.1411,
+			0.05,
+			5.4241
+		],
+		"yaw": -90.0,
+		"auto": false
+	},
+	"line_shape": [
+		{
+			"after": 2,
+			"pos": [
+				-5.3175,
+				1.1111,
+				6.0945
+			]
+		},
+		{
+			"after": 2,
+			"pos": [
+				-4.7689,
+				1.5988,
+				6.1554
+			]
+		},
+		{
+			"after": 2,
+			"pos": [
+				-4.6469,
+				1.5988,
+				5.4239
+			]
+		},
+		{
+			"after": 7,
+			"pos": [
+				-6.3538,
+				0.3796,
+				6.0945
+			]
+		},
+		{
+			"after": 7,
+			"pos": [
+				-7.1463,
+				0.3186,
+				6.2773
+			]
+		},
+		{
+			"after": 7,
+			"pos": [
+				-7.3901,
+				0.3186,
+				5.6068
+			]
+		}
+	]
+}

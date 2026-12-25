@@ -1,0 +1,396 @@
+{
+	"version": 2,
+	"id": "builtin_style_towers_5",
+	"name": "Towers and Ladders 5 - Advanced",
+	"zone": "track",
+	"class": "5inch",
+	"laps": 3,
+	"author": "The Zone race mod",
+	"series": "AI",
+	"style": "towers",
+	"level": 5,
+	"source": "Original track for the race mod: 7 x 6 ft towers, double gates and ladders, flown low, high and looped.",
+	"variant": 1,
+	"drone": {
+		"vehicle": "5in_racer"
+	},
+	"items": [
+		{
+			"gate": "ZPXT",
+			"pos": [
+				24.5902,
+				0.0,
+				-8.231
+			],
+			"yaw": -171.3,
+			"on": -1
+		},
+		{
+			"gate": "ZPXTI",
+			"pos": [
+				22.0858,
+				0.0,
+				-2.1246
+			],
+			"yaw": -22.3,
+			"on": -1
+		},
+		{
+			"gate": "ZPXT",
+			"pos": [
+				19.5813,
+				0.0,
+				3.9818
+			],
+			"yaw": 157.7,
+			"on": -1
+		},
+		{
+			"gate": "ZPXTI",
+			"pos": [
+				17.0769,
+				0.0,
+				10.0881
+			],
+			"yaw": -22.3,
+			"on": -1
+		},
+		{
+			"gate": "ZPXT",
+			"pos": [
+				14.5725,
+				0.0,
+				16.1945
+			],
+			"yaw": 157.7,
+			"on": -1
+		},
+		{
+			"gate": "C26",
+			"pos": [
+				10.7358,
+				0.0,
+				25.5493
+			],
+			"yaw": 157.7,
+			"on": -1
+		},
+		{
+			"gate": "C02",
+			"pos": [
+				-0.2254,
+				0.0,
+				20.7436
+			],
+			"yaw": -22.3,
+			"on": -1
+		},
+		{
+			"gate": "C02",
+			"pos": [
+				3.0827,
+				0.0,
+				12.6776
+			],
+			"yaw": -22.3,
+			"on": -1
+		},
+		{
+			"gate": "C06c",
+			"pos": [
+				6.8465,
+				0.0,
+				3.5005
+			],
+			"yaw": -22.3,
+			"on": -1
+		},
+		{
+			"gate": "C05b",
+			"pos": [
+				-5.4868,
+				0.0,
+				-4.2793
+			],
+			"yaw": 157.7,
+			"on": -1
+		},
+		{
+			"gate": "C02",
+			"pos": [
+				-8.9322,
+				0.0,
+				4.1216
+			],
+			"yaw": 157.7,
+			"on": -1
+		},
+		{
+			"gate": "C02",
+			"pos": [
+				-11.9227,
+				0.0,
+				11.4131
+			],
+			"yaw": 157.7,
+			"on": -1
+		},
+		{
+			"gate": "C06b",
+			"pos": [
+				-23.3514,
+				0.0,
+				5.3122
+			],
+			"yaw": -22.3,
+			"on": -1
+		},
+		{
+			"gate": "C06b",
+			"pos": [
+				-19.4093,
+				0.0,
+				-4.2999
+			],
+			"yaw": -22.3,
+			"on": -1
+		},
+		{
+			"gate": "C02",
+			"pos": [
+				-15.4675,
+				0.0,
+				-13.9109
+			],
+			"yaw": -22.3,
+			"on": -1
+		},
+		{
+			"gate": "C02",
+			"pos": [
+				-11.9806,
+				0.0,
+				-22.4127
+			],
+			"yaw": -22.3,
+			"on": -1
+		},
+		{
+			"gate": "C02",
+			"pos": [
+				5.007,
+				0.0,
+				-30.5643
+			],
+			"yaw": -112.3,
+			"on": -1
+		},
+		{
+			"gate": "C02",
+			"pos": [
+				12.2459,
+				0.0,
+				-27.5954
+			],
+			"yaw": -112.3,
+			"on": -1
+		},
+		{
+			"gate": "C04b",
+			"pos": [
+				19.4847,
+				0.0,
+				-24.6265
+			],
+			"yaw": -112.3,
+			"on": -1
+		},
+		{
+			"gate": "ZPXTI",
+			"pos": [
+				-1.8209,
+				0.0,
+				31.7731
+			],
+			"yaw": -157.3,
+			"on": -1
+		},
+		{
+			"gate": "ZPXT",
+			"pos": [
+				8.5977,
+				0.0,
+				-8.5147
+			],
+			"yaw": 22.7,
+			"on": -1
+		},
+		{
+			"gate": "ZPXTI",
+			"pos": [
+				-18.115,
+				0.0,
+				19.844
+			],
+			"yaw": -67.3,
+			"on": -1
+		},
+		{
+			"gate": "ZPXTI",
+			"pos": [
+				-25.8777,
+				0.0,
+				17.0904
+			],
+			"yaw": -157.3,
+			"on": -1
+		},
+		{
+			"gate": "ZPXTI",
+			"pos": [
+				-5.2921,
+				0.0,
+				-32.0537
+			],
+			"yaw": 112.7,
+			"on": -1
+		}
+	],
+	"route": [
+		{
+			"item": 5,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 19,
+			"mark": "right"
+		},
+		{
+			"item": 6,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 7,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 8,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 8,
+			"opening": 1,
+			"flip": false
+		},
+		{
+			"item": 20,
+			"mark": "left",
+			"orbit": true
+		},
+		{
+			"item": 9,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 9,
+			"opening": 1,
+			"flip": false
+		},
+		{
+			"item": 10,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 11,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 21,
+			"mark": "right"
+		},
+		{
+			"item": 22,
+			"mark": "right"
+		},
+		{
+			"item": 12,
+			"opening": 1,
+			"flip": false
+		},
+		{
+			"item": 13,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 13,
+			"opening": 2,
+			"flip": false
+		},
+		{
+			"item": 14,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 15,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 23,
+			"mark": "right"
+		},
+		{
+			"item": 16,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 17,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 18,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 0,
+			"mark": "left"
+		},
+		{
+			"item": 1,
+			"mark": "right"
+		},
+		{
+			"item": 2,
+			"mark": "left"
+		},
+		{
+			"item": 3,
+			"mark": "right"
+		},
+		{
+			"item": 4,
+			"mark": "left"
+		}
+	],
+	"spawn": {
+		"pos": [
+			13.7715,
+			0.3,
+			18.1476
+		],
+		"yaw": 157.7,
+		"auto": false
+	}
+}

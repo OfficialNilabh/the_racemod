@@ -1,0 +1,209 @@
+{
+ "name": "2024 MultiGP Summer Global Qualifier",
+ "series": "MultiGP 2024",
+ "organiser": "MultiGP",
+ "year": 2024,
+ "class": "5inch",
+ "source_urls": [
+  "https://www.multigp.com/globalqualifier/2024-summer-gq-verification/",
+  "https://www.multigp.com/wp-content/uploads/2024/07/2024-Summer-GQ-Build-Technique-Imperial-V3.pdf",
+  "https://www.multigp.com/wp-content/uploads/2024/07/2024-Summer-Imperial-Layout.pdf",
+  "https://www.multigp.com/wp-content/uploads/2024/06/2024-Summer-Metric-Over.png",
+  "https://www.multigp.com/wp-content/uploads/2024/06/2024-Summer-ANgle-f.png",
+  "https://www.multigp.com/wp-content/uploads/2024/05/2024_MultiGP_Summer_GQ.png"
+ ],
+ "year_evidence": "Page '2024 Summer GQ Verification'; build PDF 2024-Summer-GQ-Build-Technique (uploaded 2024/07); VelociDrone render 2024_MultiGP_Summer_GQ.png (2024/05).",
+ "units": "ft",
+ "field_size": [
+  175,
+  101
+ ],
+ "laps": 3,
+ "frame": "Build-sheet coordinates turned into a right-handed top view: x = 168 - distance along the 168 ft base line (so the build 0,0 stake is at (168,0), bottom-right of the metric top view), y = perpendicular distance from the base line (up in the top view). field_size = green area of the metric top view (about 53.3 x 30.9 m).",
+ "elements": [
+  {
+   "n": null,
+   "type": "launch",
+   "label": "start blocks (render position, by the 4 gates in a row)",
+   "x": 169,
+   "y": 59,
+   "heading_deg": null,
+   "size": null,
+   "height": null,
+   "notes": "sheet: 'start blocks can go anywhere safe', suggestion 'by the 4 gates in a row'; position read from the official render"
+  },
+  {
+   "n": null,
+   "type": "gate",
+   "label": "diagonal gate at (37,31)/(31.6,26.5) build coords",
+   "x": 133.7,
+   "y": 28.75,
+   "heading_deg": 230,
+   "size": "7 ft wide gate (MultiGP 7x6 ft opening; build sheet squares gates on 7 ft)",
+   "height": null,
+   "notes": "legs (131,31) and (136.4,26.5); plane at 40 deg; the render's launch run (green dots) leads into it, so it is most likely the start/timing gate, heading 230 deg (toward the 84 ft line)"
+  },
+  {
+   "n": null,
+   "type": "gate",
+   "label": "84 ft line, gate y 0-7",
+   "x": 84,
+   "y": 3.5,
+   "heading_deg": 180,
+   "size": "7 ft wide gate (MultiGP 7x6 ft opening; build sheet squares gates on 7 ft)",
+   "height": null,
+   "notes": "legs (84,0),(84,7) (Steps 2/6); the guide dots pass through it heading -x after the diagonal gate"
+  },
+  {
+   "n": null,
+   "type": "flag",
+   "label": "84 ft line flag (y 9)",
+   "x": 84,
+   "y": 9,
+   "heading_deg": null,
+   "size": null,
+   "height": null,
+   "notes": "feather flag 2 ft from the gate, or a flag on the gate end"
+  },
+  {
+   "n": null,
+   "type": "gate",
+   "label": "84 ft line, gate y 24-31",
+   "x": 84,
+   "y": 27.5,
+   "heading_deg": null,
+   "size": "7 ft wide gate (MultiGP 7x6 ft opening; build sheet squares gates on 7 ft)",
+   "height": null,
+   "notes": "legs (84,24),(84,31) (Step 6)"
+  },
+  {
+   "n": null,
+   "type": "side2",
+   "label": "far pair: two gates side by side on the 31 ft line",
+   "x": 7.5,
+   "y": 31,
+   "heading_deg": null,
+   "size": "2 x 7 ft gates, 1 ft gap (15 ft between outer legs)",
+   "height": null,
+   "notes": "outer legs at build along 153 and 168 ft (Steps 4-5); 'place your 2 gates, 1 with a leg at each of the rebar'",
+   "opening": null
+  },
+  {
+   "n": null,
+   "type": "flag",
+   "label": "far pair flag",
+   "x": 17,
+   "y": 31,
+   "heading_deg": null,
+   "size": null,
+   "height": null,
+   "notes": "2 ft beyond the inner gate (metric top view 0.6 m)"
+  },
+  {
+   "n": null,
+   "type": "flag",
+   "label": "stand-alone flag (51,60) build coords",
+   "x": 117,
+   "y": 60,
+   "heading_deg": null,
+   "size": null,
+   "height": null,
+   "notes": "Step 8: 78.7 ft from zero, 51 ft from the 60 ft mark"
+  },
+  {
+   "n": null,
+   "type": "flag",
+   "label": "stand-alone flag (84,84) build coords",
+   "x": 84,
+   "y": 84,
+   "heading_deg": null,
+   "size": null,
+   "height": null,
+   "notes": "Step 8: 118.8 ft from zero, 84 ft from the 84 ft mark"
+  },
+  {
+   "n": null,
+   "type": "gate",
+   "label": "4 gates in a row, #1 (nearest the 60 ft mark)",
+   "x": 165.5,
+   "y": 62.5,
+   "heading_deg": null,
+   "size": "7 ft wide gate (MultiGP 7x6 ft opening; build sheet squares gates on 7 ft)",
+   "height": null,
+   "notes": "diagonal from (168,60) to (141,87) at 135 deg; rebar 0/7 ft along it (Step 9)"
+  },
+  {
+   "n": null,
+   "type": "gate",
+   "label": "4 gates in a row, #2",
+   "x": 159.9,
+   "y": 68.1,
+   "heading_deg": null,
+   "size": "7 ft wide gate (MultiGP 7x6 ft opening; build sheet squares gates on 7 ft)",
+   "height": null,
+   "notes": "rebar 8/15 ft along the diagonal"
+  },
+  {
+   "n": null,
+   "type": "gate",
+   "label": "4 gates in a row, #3",
+   "x": 149.1,
+   "y": 78.9,
+   "heading_deg": null,
+   "size": "7 ft wide gate (MultiGP 7x6 ft opening; build sheet squares gates on 7 ft)",
+   "height": null,
+   "notes": "rebar 23.2/30.2 ft"
+  },
+  {
+   "n": null,
+   "type": "gate",
+   "label": "4 gates in a row, #4",
+   "x": 143.5,
+   "y": 84.5,
+   "heading_deg": null,
+   "size": "7 ft wide gate (MultiGP 7x6 ft opening; build sheet squares gates on 7 ft)",
+   "height": null,
+   "notes": "rebar 31.2/38.2 ft (end at (141,87) = 27 ft from the 87 ft mark)"
+  },
+  {
+   "n": null,
+   "type": "hurdle",
+   "label": "hurdle on the 87 ft line",
+   "x": 57,
+   "y": 87,
+   "heading_deg": null,
+   "size": "10 ft wide hurdle",
+   "height": null,
+   "notes": "rebar at build along 106 and 116 on the 87 ft line (Step 10)"
+  },
+  {
+   "n": null,
+   "type": "gate",
+   "label": "last gate, outside the 87 ft line",
+   "x": 52,
+   "y": 90.5,
+   "heading_deg": 180,
+   "size": "7 ft wide gate (MultiGP 7x6 ft opening; build sheet squares gates on 7 ft)",
+   "height": null,
+   "notes": "legs (52,87) and (52,94) (Step 10 + metric top view, which draws it outward); the render guide dots pass it heading -x along the top"
+  },
+  {
+   "n": null,
+   "type": "flag",
+   "label": "last gate flag",
+   "x": 52,
+   "y": 85,
+   "heading_deg": null,
+   "size": null,
+   "height": null,
+   "notes": "2 ft from the gate (metric top view 0.6 m)"
+  }
+ ],
+ "how_positions_were_obtained": "published distances: build sheet trilateration solved exactly (e.g. 87 ft from zero and 120.9 ft from the 84 ft rebar -> perpendicular at the origin; 89.5 ft from the 84 ft rebar and 31 ft from the 168 ft mark -> (168,31) build coords), every point cross-checked against the metric top view (2024-Summer-Metric-Over.png) to within 0.3 m.",
+ "confidence": "high for positions; flight order NOT transcribed (n = null on every element)",
+ "gaps": [
+  "FLIGHT ORDER NOT TRANSCRIBED: the only racing-line source is the VelociDrone render 2024_MultiGP_Summer_GQ.png, where the yellow line, white and blue guide dots loop over each other at the 84 ft gate pair, the 4 gates in a row and the far pair; the sequence of those sections could not be read without guessing. Readable pieces (in the notes): launch run -> diagonal gate -> 84 ft gate y0-7 heading -x; top run heading -x past flag (117,60) and flag (84,84) to the last gate; dots then run down-left to the far pair.",
+  "Which side of the far pair is flown, and how the 4 gates in a row are woven, are unknown.",
+  "Hurdle crossing direction unknown."
+ ]
+}

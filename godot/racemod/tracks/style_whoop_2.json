@@ -1,0 +1,252 @@
+{
+	"version": 2,
+	"id": "builtin_style_whoop_2",
+	"name": "Whoop Gates 2 - Easy",
+	"zone": "three",
+	"class": "whoop",
+	"laps": 3,
+	"author": "The Zone race mod",
+	"series": "AI",
+	"style": "whoop",
+	"level": 2,
+	"source": "Original track for the race mod: 25 in whoop PVC gates of one colour set and their doubles; in the whoop room.",
+	"variant": 1,
+	"drone": {
+		"vehicle": "65mm_freestyle"
+	},
+	"items": [
+		{
+			"gate": "ZRW",
+			"pos": [
+				5.7042,
+				0.0,
+				-1.685
+			],
+			"yaw": -93.9,
+			"on": -1
+		},
+		{
+			"gate": "ZRW",
+			"pos": [
+				6.671,
+				0.0,
+				-1.6191
+			],
+			"yaw": -93.9,
+			"on": -1
+		},
+		{
+			"gate": "ZRW",
+			"pos": [
+				7.0105,
+				0.0,
+				-0.1145
+			],
+			"yaw": 86.1,
+			"on": -1
+		},
+		{
+			"gate": "ZRW",
+			"pos": [
+				6.9837,
+				0.0,
+				1.0283
+			],
+			"yaw": -93.9,
+			"on": -1
+		},
+		{
+			"gate": "ZRWS",
+			"pos": [
+				6.6448,
+				0.0,
+				2.4856
+			],
+			"yaw": 86.1,
+			"on": -1
+		},
+		{
+			"gate": "ZRWE",
+			"pos": [
+				5.5523,
+				0.0,
+				2.4112
+			],
+			"yaw": 86.1,
+			"on": -1
+		},
+		{
+			"gate": "ZRN",
+			"pos": [
+				4.1043,
+				0.0,
+				0.9212
+			],
+			"yaw": -3.9,
+			"on": -1
+		},
+		{
+			"gate": "ZRNI",
+			"pos": [
+				4.1492,
+				0.0,
+				0.2628
+			],
+			"yaw": 176.1,
+			"on": -1
+		},
+		{
+			"gate": "ZRN",
+			"pos": [
+				4.1941,
+				0.0,
+				-0.3957
+			],
+			"yaw": -3.9,
+			"on": -1
+		},
+		{
+			"gate": "ZRNI",
+			"pos": [
+				4.547,
+				0.0,
+				-1.4852
+			],
+			"yaw": 131.1,
+			"on": -1
+		},
+		{
+			"gate": "ZRNI",
+			"pos": [
+				7.7841,
+				0.0,
+				-1.2585
+			],
+			"yaw": 41.1,
+			"on": -1
+		},
+		{
+			"gate": "ZRNI",
+			"pos": [
+				7.805,
+				0.0,
+				-0.2568
+			],
+			"yaw": -48.9,
+			"on": -1
+		},
+		{
+			"gate": "ZRN",
+			"pos": [
+				6.0168,
+				0.0,
+				0.3901
+			],
+			"yaw": 176.1,
+			"on": -1
+		},
+		{
+			"gate": "ZRNI",
+			"pos": [
+				7.7917,
+				0.0,
+				1.2899
+			],
+			"yaw": 41.1,
+			"on": -1
+		},
+		{
+			"gate": "ZRNI",
+			"pos": [
+				4.3061,
+				0.0,
+				2.0486
+			],
+			"yaw": -138.9,
+			"on": -1
+		}
+	],
+	"route": [
+		{
+			"item": 4,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 5,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 5,
+			"opening": 1,
+			"flip": false
+		},
+		{
+			"item": 14,
+			"mark": "right",
+			"orbit": true
+		},
+		{
+			"item": 6,
+			"mark": "left"
+		},
+		{
+			"item": 7,
+			"mark": "right"
+		},
+		{
+			"item": 8,
+			"mark": "left"
+		},
+		{
+			"item": 9,
+			"mark": "right"
+		},
+		{
+			"item": 0,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 1,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 10,
+			"mark": "right"
+		},
+		{
+			"item": 11,
+			"mark": "right"
+		},
+		{
+			"item": 2,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 12,
+			"mark": "left"
+		},
+		{
+			"item": 3,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 13,
+			"mark": "right"
+		}
+	],
+	"spawn": {
+		"pos": [
+			7.4429,
+			0.3,
+			2.5401
+		],
+		"yaw": 86.1,
+		"auto": false
+	}
+}

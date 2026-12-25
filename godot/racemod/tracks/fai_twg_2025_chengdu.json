@@ -1,0 +1,757 @@
+{
+	"version": 2,
+	"id": "builtin_fai_twg_2025_chengdu",
+	"name": "World Games 2025 - Chengdu",
+	"zone": "large",
+	"laps": 3,
+	"author": "FAI / The World Games 2025 (simulator version by EreaDrone)",
+	"series": "FAI 2025",
+	"source": "FAI / The World Games 2025 (simulator version by EreaDrone) 2025. https://www-2025.fai.org/worldgames2025-racetrack; https://www-2025.fai.org/sites/default/files/ciam/wcup_drones/top_night_path_numbers_2.pdf",
+	"drone": {
+		"vehicle": "5in_racer"
+	},
+	"items": [
+		{
+			"gate": "ZRG",
+			"pos": [
+				4.0054,
+				0.0,
+				21.7352
+			],
+			"yaw": 20.0,
+			"on": -1
+		},
+		{
+			"gate": "ZRG",
+			"pos": [
+				-1.8606,
+				0.0,
+				5.7752
+			],
+			"yaw": -6.0,
+			"on": -1
+		},
+		{
+			"gate": "ZRG",
+			"pos": [
+				1.1914,
+				0.0,
+				6.0952
+			],
+			"yaw": -6.0,
+			"on": -1,
+			"beside": 1
+		},
+		{
+			"gate": "ZRG",
+			"pos": [
+				7.0654,
+				0.0,
+				-6.4648
+			],
+			"yaw": -41.0,
+			"on": -1
+		},
+		{
+			"gate": "ZRM",
+			"pos": [
+				15.7354,
+				0.0,
+				-12.2648
+			],
+			"yaw": -84.0,
+			"on": -1
+		},
+		{
+			"gate": "ZRG",
+			"pos": [
+				15.7354,
+				2.471,
+				-12.2648
+			],
+			"yaw": -84.0,
+			"on": 4
+		},
+		{
+			"gate": "ZRG",
+			"pos": [
+				24.6654,
+				0.0,
+				12.1952
+			],
+			"yaw": 107.0,
+			"on": -1
+		},
+		{
+			"gate": "ZRG",
+			"pos": [
+				14.2054,
+				0.0,
+				11.5352
+			],
+			"yaw": 64.0,
+			"on": -1
+		},
+		{
+			"gate": "ZRG",
+			"pos": [
+				8.2054,
+				0.0,
+				4.1952
+			],
+			"yaw": 42.0,
+			"on": -1
+		},
+		{
+			"gate": "ZRG",
+			"pos": [
+				-0.2646,
+				0.0,
+				-4.5348
+			],
+			"yaw": 88.0,
+			"on": -1
+		},
+		{
+			"gate": "ZRG",
+			"pos": [
+				-9.0646,
+				0.0,
+				3.5352
+			],
+			"yaw": 136.0,
+			"on": -1
+		},
+		{
+			"gate": "ZRG",
+			"pos": [
+				-15.5346,
+				0.0,
+				11.5352
+			],
+			"yaw": 119.0,
+			"on": -1
+		},
+		{
+			"gate": "ZRG",
+			"pos": [
+				-24.3346,
+				0.0,
+				12.1352
+			],
+			"yaw": 69.0,
+			"on": -1
+		},
+		{
+			"gate": "ZRM",
+			"pos": [
+				-16.3946,
+				0.0,
+				-13.4048
+			],
+			"yaw": -102.0,
+			"on": -1
+		},
+		{
+			"gate": "ZRG",
+			"pos": [
+				-16.3946,
+				2.471,
+				-13.4048
+			],
+			"yaw": -102.0,
+			"on": 13
+		},
+		{
+			"gate": "ZRG",
+			"pos": [
+				-8.1946,
+				0.0,
+				-7.0048
+			],
+			"yaw": 178.0,
+			"on": -1
+		},
+		{
+			"gate": "ZRG",
+			"pos": [
+				-17.8646,
+				0.0,
+				27.1952
+			],
+			"yaw": 141.0,
+			"on": -1
+		},
+		{
+			"gate": "ZRG",
+			"pos": [
+				-32.2646,
+				0.0,
+				22.9352
+			],
+			"yaw": 70.0,
+			"on": -1
+		},
+		{
+			"gate": "ZRG",
+			"pos": [
+				-37.8646,
+				0.0,
+				19.9352
+			],
+			"yaw": 49.0,
+			"on": -1
+		},
+		{
+			"gate": "ZRG",
+			"pos": [
+				-40.0646,
+				0.0,
+				16.2652
+			],
+			"yaw": 19.0,
+			"on": -1
+		},
+		{
+			"gate": "ZRG",
+			"pos": [
+				-41.1346,
+				0.0,
+				10.6652
+			],
+			"yaw": 5.0,
+			"on": -1
+		},
+		{
+			"gate": "ZRG",
+			"pos": [
+				-41.1346,
+				0.0,
+				3.7952
+			],
+			"yaw": -4.0,
+			"on": -1
+		},
+		{
+			"gate": "ZRG",
+			"pos": [
+				-39.7946,
+				0.0,
+				-7.4048
+			],
+			"yaw": -31.0,
+			"on": -1
+		},
+		{
+			"gate": "ZRG",
+			"pos": [
+				-28.1946,
+				0.0,
+				-17.7348
+			],
+			"yaw": -34.0,
+			"on": -1
+		},
+		{
+			"gate": "ZRG",
+			"pos": [
+				-26.4646,
+				0.0,
+				-27.4048
+			],
+			"yaw": 39.0,
+			"on": -1
+		},
+		{
+			"gate": "ZRG",
+			"pos": [
+				-36.3946,
+				0.0,
+				-27.8648
+			],
+			"yaw": 105.0,
+			"on": -1
+		},
+		{
+			"gate": "ZRG",
+			"pos": [
+				-41.7346,
+				0.0,
+				-23.3348
+			],
+			"yaw": 162.0,
+			"on": -1
+		},
+		{
+			"gate": "ZRG",
+			"pos": [
+				-40.6646,
+				0.0,
+				-14.7348
+			],
+			"yaw": -145.0,
+			"on": -1
+		},
+		{
+			"gate": "ZRG",
+			"pos": [
+				-11.1946,
+				0.0,
+				-22.6648
+			],
+			"yaw": -78.0,
+			"on": -1
+		},
+		{
+			"gate": "ZRG",
+			"pos": [
+				-0.2646,
+				0.0,
+				-23.1348
+			],
+			"yaw": -91.0,
+			"on": -1
+		},
+		{
+			"gate": "ZRG",
+			"pos": [
+				10.4054,
+				0.0,
+				-22.4648
+			],
+			"yaw": -103.0,
+			"on": -1
+		},
+		{
+			"gate": "ZRG",
+			"pos": [
+				40.6654,
+				0.0,
+				-13.6048
+			],
+			"yaw": -40.0,
+			"on": -1
+		},
+		{
+			"gate": "ZRG",
+			"pos": [
+				41.5354,
+				0.0,
+				-22.0648
+			],
+			"yaw": 16.0,
+			"on": -1
+		},
+		{
+			"gate": "ZRG",
+			"pos": [
+				36.4054,
+				0.0,
+				-28.0648
+			],
+			"yaw": 69.0,
+			"on": -1
+		},
+		{
+			"gate": "ZRG",
+			"pos": [
+				26.8654,
+				0.0,
+				-27.8048
+			],
+			"yaw": 141.0,
+			"on": -1
+		},
+		{
+			"gate": "ZRG",
+			"pos": [
+				27.5354,
+				0.0,
+				-17.1348
+			],
+			"yaw": -152.0,
+			"on": -1
+		},
+		{
+			"gate": "ZRG",
+			"pos": [
+				38.4054,
+				0.0,
+				-6.4648
+			],
+			"yaw": -148.0,
+			"on": -1
+		},
+		{
+			"gate": "ZRG",
+			"pos": [
+				40.8654,
+				0.0,
+				4.1952
+			],
+			"yaw": -171.0,
+			"on": -1
+		},
+		{
+			"gate": "ZRG",
+			"pos": [
+				41.0654,
+				0.0,
+				10.8652
+			],
+			"yaw": 174.0,
+			"on": -1
+		},
+		{
+			"gate": "ZRG",
+			"pos": [
+				39.5354,
+				0.0,
+				16.5952
+			],
+			"yaw": 155.0,
+			"on": -1
+		},
+		{
+			"gate": "ZRG",
+			"pos": [
+				36.8654,
+				0.0,
+				19.9352
+			],
+			"yaw": 129.0,
+			"on": -1
+		},
+		{
+			"gate": "ZRG",
+			"pos": [
+				31.7354,
+				0.0,
+				22.8652
+			],
+			"yaw": 109.0,
+			"on": -1
+		},
+		{
+			"gate": "ZRM",
+			"pos": [
+				21.5354,
+				0.0,
+				25.0652
+			],
+			"yaw": 88.0,
+			"on": -1
+		},
+		{
+			"gate": "ZRG",
+			"pos": [
+				21.5354,
+				2.471,
+				25.0652
+			],
+			"yaw": 88.0,
+			"on": 42
+		},
+		{
+			"gate": "ZRXTI",
+			"pos": [
+				25.0654,
+				0.0,
+				-8.2648
+			],
+			"yaw": 0.0,
+			"on": -1
+		},
+		{
+			"gate": "ZRXT",
+			"pos": [
+				30.0054,
+				0.0,
+				-1.1348
+			],
+			"yaw": -164.3,
+			"on": -1
+		},
+		{
+			"gate": "ZRXTI",
+			"pos": [
+				29.5354,
+				0.0,
+				6.9352
+			],
+			"yaw": 0.0,
+			"on": -1
+		},
+		{
+			"gate": "ZRXTI",
+			"pos": [
+				-29.9346,
+				0.0,
+				6.1352
+			],
+			"yaw": -160.2,
+			"on": -1
+		},
+		{
+			"gate": "ZRXT",
+			"pos": [
+				-29.4646,
+				0.0,
+				-1.8048
+			],
+			"yaw": 0.0,
+			"on": -1
+		},
+		{
+			"gate": "ZRXTI",
+			"pos": [
+				-26.9346,
+				0.0,
+				-10.8648
+			],
+			"yaw": 134.0,
+			"on": -1
+		}
+	],
+	"route": [
+		{
+			"item": 0,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 2,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 3,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 5,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 44,
+			"mark": "right"
+		},
+		{
+			"item": 45,
+			"mark": "left"
+		},
+		{
+			"item": 46,
+			"mark": "right"
+		},
+		{
+			"item": 6,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 7,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 8,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 9,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 10,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 11,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 12,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 47,
+			"mark": "right"
+		},
+		{
+			"item": 48,
+			"mark": "left"
+		},
+		{
+			"item": 49,
+			"mark": "right"
+		},
+		{
+			"item": 14,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 15,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 1,
+			"opening": 0,
+			"flip": true
+		},
+		{
+			"item": 16,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 17,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 18,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 19,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 20,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 21,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 22,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 23,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 24,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 25,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 26,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 27,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 28,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 29,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 30,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 31,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 32,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 33,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 34,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 35,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 36,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 37,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 38,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 39,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 40,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 41,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 43,
+			"opening": 0,
+			"flip": false
+		}
+	],
+	"spawn": {
+		"pos": [
+			8.2054,
+			0.3,
+			29.0652
+		],
+		"yaw": 30.0,
+		"auto": false
+	},
+	"class": "5inch"
+}

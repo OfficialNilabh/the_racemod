@@ -1,0 +1,61 @@
+{
+ "source": "render p4: return leg on the basket side of gate 4, hairpin inside the lane (recheck 2026-12-19)",
+ "vias": [
+  {
+   "after_n": 3,
+   "sheet": [
+    -10.0,
+    8.3
+   ],
+   "y": 0.57
+  },
+  {
+   "after_n": 3,
+   "sheet": [
+    -6.0,
+    7.0
+   ],
+   "y": 0.57
+  },
+  {
+   "after_n": 3,
+   "sheet": [
+    -2.5,
+    6.8
+   ],
+   "y": 0.57
+  },
+  {
+   "after_n": 3,
+   "sheet": [
+    -1.5,
+    8.5
+   ],
+   "y": 0.57
+  },
+  {
+   "after_n": 3,
+   "sheet": [
+    -3.5,
+    10.0
+   ],
+   "y": 0.57
+  },
+  {
+   "after_n": 4,
+   "sheet": [
+    -9.0,
+    11.5
+   ],
+   "y": 0.57
+  },
+  {
+   "after_n": 4,
+   "sheet": [
+    -9.5,
+    14.0
+   ],
+   "y": 0.57
+  }
+ ]
+}

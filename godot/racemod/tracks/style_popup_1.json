@@ -1,0 +1,260 @@
+{
+	"version": 2,
+	"id": "builtin_style_popup_1",
+	"name": "Pop-up Gates 1 - Beginner",
+	"zone": "pickle",
+	"class": "whoop",
+	"laps": 3,
+	"author": "The Zone race mod",
+	"series": "AI",
+	"style": "popup",
+	"level": 1,
+	"source": "Original track for the race mod: pop-up squares and rounds, stacked pop-ups and whoop cubes; on the basketball court.",
+	"variant": 60,
+	"drone": {
+		"vehicle": "65mm_freestyle"
+	},
+	"items": [
+		{
+			"gate": "A01a",
+			"pos": [
+				-1.7272,
+				0.0,
+				-11.3969
+			],
+			"yaw": -93.9,
+			"on": -1
+		},
+		{
+			"gate": "ZPP",
+			"pos": [
+				1.622,
+				0.0,
+				-11.1686
+			],
+			"yaw": -93.9,
+			"on": -1
+		},
+		{
+			"gate": "ZPP",
+			"pos": [
+				4.9723,
+				0.0,
+				-10.9402
+			],
+			"yaw": -93.9,
+			"on": -1
+		},
+		{
+			"gate": "ZPP",
+			"pos": [
+				4.9723,
+				1.016,
+				-10.9402
+			],
+			"yaw": -93.9,
+			"on": 2
+		},
+		{
+			"gate": "ZPP",
+			"pos": [
+				5.0245,
+				0.0,
+				-9.4572
+			],
+			"yaw": 86.1,
+			"on": -1
+		},
+		{
+			"gate": "ZPP",
+			"pos": [
+				1.8269,
+				0.0,
+				-9.6752
+			],
+			"yaw": 86.1,
+			"on": -1
+		},
+		{
+			"gate": "ZPP",
+			"pos": [
+				1.9232,
+				0.0,
+				-8.1902
+			],
+			"yaw": -93.9,
+			"on": -1
+		},
+		{
+			"gate": "ZPP",
+			"pos": [
+				5.3173,
+				0.0,
+				-7.9588
+			],
+			"yaw": -93.9,
+			"on": -1
+		},
+		{
+			"gate": "ZPP",
+			"pos": [
+				5.4434,
+				0.0,
+				-6.4708
+			],
+			"yaw": 86.1,
+			"on": -1
+		},
+		{
+			"gate": "ZPNI",
+			"pos": [
+				2.2747,
+				0.0,
+				-6.6868
+			],
+			"yaw": -93.9,
+			"on": -1
+		},
+		{
+			"gate": "ZPN",
+			"pos": [
+				1.6162,
+				0.0,
+				-6.7317
+			],
+			"yaw": 86.1,
+			"on": -1
+		},
+		{
+			"gate": "ZPNI",
+			"pos": [
+				0.9578,
+				0.0,
+				-6.7766
+			],
+			"yaw": -93.9,
+			"on": -1
+		},
+		{
+			"gate": "ZPP",
+			"pos": [
+				-2.2109,
+				0.0,
+				-6.9926
+			],
+			"yaw": 86.1,
+			"on": -1
+		},
+		{
+			"gate": "ZPNI",
+			"pos": [
+				-4.9407,
+				0.0,
+				-10.8222
+			],
+			"yaw": 131.1,
+			"on": -1
+		},
+		{
+			"gate": "ZPN",
+			"pos": [
+				-1.9905,
+				0.0,
+				-9.1957
+			],
+			"yaw": 87.5,
+			"on": -1
+		},
+		{
+			"gate": "ZPNI",
+			"pos": [
+				-5.1842,
+				0.0,
+				-7.941
+			],
+			"yaw": -138.9,
+			"on": -1
+		}
+	],
+	"route": [
+		{
+			"item": 8,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 9,
+			"mark": "right"
+		},
+		{
+			"item": 10,
+			"mark": "left"
+		},
+		{
+			"item": 11,
+			"mark": "right"
+		},
+		{
+			"item": 12,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 15,
+			"mark": "right",
+			"orbit": true
+		},
+		{
+			"item": 13,
+			"mark": "right"
+		},
+		{
+			"item": 0,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 1,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 3,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 4,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 5,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 14,
+			"mark": "left"
+		},
+		{
+			"item": 6,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 7,
+			"opening": 0,
+			"flip": false
+		}
+	],
+	"spawn": {
+		"pos": [
+			6.2415,
+			0.3,
+			-6.4164
+		],
+		"yaw": 86.1,
+		"auto": false
+	}
+}

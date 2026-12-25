@@ -1,0 +1,202 @@
+{
+ "name": "2026 MultiGP International Open - All Skills track (MR.E)",
+ "series": "MultiGP 2026",
+ "organiser": "MultiGP",
+ "year": 2026,
+ "class": "5inch",
+ "source_urls": [
+  "https://www.multigp.com/io26/tracks/",
+  "https://www.multigp.com/wp-content/uploads/2026/05/All-Skill.png"
+ ],
+ "year_evidence": "IO 2026 tracks page: 'all skills - Designed by MR.E'; render uploaded 2026/05 as All-Skill.png.",
+ "units": "ft",
+ "field_size": [
+  172.8,
+  80.8
+ ],
+ "laps": 3,
+ "frame": "Origin = bottom-left corner of the inner foot of the black net fence drawn in the render (image px given in each element's notes); +x along the bottom boundary to the image right, +y toward the image top; the boundary is 172.8 x 80.8 ft at the assumed scale. Pixel -> ground by a homography from the 4 boundary corners (perspective of the render removed), then scaled from gate widths. Compass orientation of the real field not published.",
+ "elements": [
+  {
+   "n": null,
+   "type": "launch",
+   "label": "start pads (NE)",
+   "x": 158.3,
+   "y": 62.3,
+   "heading_deg": 225,
+   "size": null,
+   "height": null,
+   "notes": "launch run straight SW to the start gate (green guide dots) (px 1325,262)"
+  },
+  {
+   "n": 1,
+   "type": "start",
+   "label": "dark tilted gate S-centre - start/finish",
+   "x": 122.4,
+   "y": 16.4,
+   "heading_deg": 330,
+   "size": "7x6 (assumed MultiGP standard)",
+   "height": null,
+   "notes": "timing gate inferred: launch run and lap return (bottom arc heading west) both enter it (px 1030,637) [recheck 2026-12-19: the lap crosses the start frame heading ESE; the launch run crosses it SSW (medium confidence)]"
+  },
+  {
+   "n": 2,
+   "type": "flag",
+   "label": "big flag E",
+   "x": 156.6,
+   "y": 40.9,
+   "heading_deg": null,
+   "size": null,
+   "height": null,
+   "notes": "white feather px 1305-1375,418-440 leaning out E; base px ~1310,437 (was px 1340,425). Line passes E of it heading S (right) [recheck 2026-12-19: whole lap reversed: the drawn line starts at the launch pads and ends in a stub just past the start frame (was n12)]",
+   "pass": "left"
+  },
+  {
+   "n": 3,
+   "type": "gate",
+   "label": "gate N-east (edge-on)",
+   "x": 122.0,
+   "y": 72.6,
+   "heading_deg": 180,
+   "size": "7x6 (assumed MultiGP standard)",
+   "height": null,
+   "notes": "(px 1028,178) [recheck 2026-12-19: whole lap reversed: the drawn line starts at the launch pads and ends in a stub just past the start frame (was n11)]"
+  },
+  {
+   "n": 4,
+   "type": "gate",
+   "label": "tall edge-on gate N-centre (north half)",
+   "x": 81.9,
+   "y": 69.9,
+   "heading_deg": 180,
+   "size": "7x6 (assumed MultiGP standard)",
+   "height": null,
+   "notes": "(px 700,200) [recheck 2026-12-19: whole lap reversed: the drawn line starts at the launch pads and ends in a stub just past the start frame (was n10)]"
+  },
+  {
+   "n": 5,
+   "type": "gate",
+   "label": "tall edge-on gate N-centre (south half)",
+   "x": 81.9,
+   "y": 62.0,
+   "heading_deg": 0,
+   "size": "7x6 (assumed MultiGP standard)",
+   "height": null,
+   "notes": "tall frame px 700,150-290 = 2 openings along y (assumed); loop round its west end (px 700,265) [recheck 2026-12-19: whole lap reversed: the drawn line starts at the launch pads and ends in a stub just past the start frame (was n9)]"
+  },
+  {
+   "n": 6,
+   "type": "flag",
+   "label": "white feather flag centre",
+   "x": 89.0,
+   "y": 35.1,
+   "heading_deg": null,
+   "size": null,
+   "height": null,
+   "notes": "white feather, pole from base px 758,485 to the blade top px 788,418 (shadow up-right). The line runs E just N of its base, then curls counter-clockwise (N, then W) to the tall gate: flag on the right (outside). Was an \"angled gate\" at px 820,392 - there is no gate there, only a short red dotted line [recheck 2026-12-19: whole lap reversed: the drawn line starts at the launch pads and ends in a stub just past the start frame (was n8)]",
+   "pass": "left"
+  },
+  {
+   "n": 7,
+   "type": "flag",
+   "label": "small flag/marker N-west",
+   "x": 48.3,
+   "y": 61.7,
+   "heading_deg": null,
+   "size": null,
+   "height": null,
+   "notes": "on the blue guide-dot line (px 425,268) [recheck 2026-12-19: whole lap reversed: the drawn line starts at the launch pads and ends in a stub just past the start frame (was n7)]",
+   "pass": "left"
+  },
+  {
+   "n": 8,
+   "type": "dive",
+   "label": "tilted gate NW corner",
+   "x": 17.1,
+   "y": 72.4,
+   "heading_deg": 180,
+   "size": "7x6 (assumed MultiGP standard)",
+   "height": null,
+   "notes": "(px 170,180) [recheck 2026-12-19: whole lap reversed: the drawn line starts at the launch pads and ends in a stub just past the start frame (was n6)]"
+  },
+  {
+   "n": 9,
+   "type": "side2",
+   "label": "2 gates in a line along y (NW)",
+   "x": 20.1,
+   "y": 63.3,
+   "heading_deg": 0,
+   "size": "7x6 (assumed MultiGP standard)",
+   "height": null,
+   "notes": "two gates standing in one N-S line (frames px 185-195, 215-268 and 268-320, plane N-S) so they are flown E/W, not N. The line (coming N from the low bar) crosses the column at px y ~300 heading W = the SOUTH gate = opening 0 looking west, then S-curves and loops round the NW corner gate. Heading was 90 (impossible for this orientation) [recheck 2026-12-19: whole lap reversed: the drawn line starts at the launch pads and ends in a stub just past the start frame (was n5)]",
+   "opening": 1
+  },
+  {
+   "n": 10,
+   "type": "gate",
+   "label": "low bar W-centre",
+   "x": 39.8,
+   "y": 35.6,
+   "heading_deg": 270,
+   "size": "7x6 (assumed MultiGP standard)",
+   "height": null,
+   "notes": "low bar px 315-400,478-483; the line crosses it at px ~385 (centre was px 338,483 -> px 357,481) [recheck 2026-12-19: whole lap reversed: the drawn line starts at the launch pads and ends in a stub just past the start frame (was n4)]"
+  },
+  {
+   "n": 11,
+   "type": "dive",
+   "label": "blue-framed square gate SW (tilted)",
+   "x": 19.2,
+   "y": 17.9,
+   "heading_deg": 225,
+   "size": "7x6 (assumed MultiGP standard)",
+   "height": null,
+   "notes": "loop after it (px 190,625) [recheck 2026-12-19: whole lap reversed: the drawn line starts at the launch pads and ends in a stub just past the start frame (was n3)]"
+  },
+  {
+   "n": 12,
+   "type": "gate",
+   "label": "diamond (rotated) gate W-centre",
+   "x": 50.4,
+   "y": 32.6,
+   "heading_deg": 30,
+   "size": "7x6 (assumed MultiGP standard)",
+   "height": null,
+   "notes": "on the long middle arc; uncertain (px 443,505). Type other -> gate (a square gate turned 45 deg, flown through; other is not built) [recheck 2026-12-19: whole lap reversed: the drawn line starts at the launch pads and ends in a stub just past the start frame (was n2)]"
+  }
+ ],
+ "how_positions_were_obtained": "Measured on the official VelociDrone top-down render (racing line + guide dots) published by MultiGP: element ground positions read off zoomed crops (gate leg feet / shadow bases where visible, else the top bar), rectified with a homography from the fence corners, aspect ratio taken from the render (camera assumed near-vertical). SCALE ASSUMED: no dimension is printed; the plain grey gates are taken as the MultiGP standard 7 ft wide gate (7x6 ft opening) and the blue banner hurdle as 10 ft. The two square (tilted) gates are taken as 7 ft wide. scale from 3 gate/hurdle widths: W estimates [166.2, 172.9, 172.8] ft (median 172.8); aspect H/W=0.467",
+ "confidence": "low: scale assumed (7 ft gates), positions +/-3 ft; lap direction from the launch run, order medium on the east half, low on the west half",
+ "gaps": [
+  "No dimensions or gate numbers published; scale assumed.",
+  "West half (n2-n7): the guide dots (white and blue) and the racing line diverge; order is a best reading.",
+  "Whether the tall frame at n9/n10 is one gate or two is unknown.",
+  "The yellow line ends inside the blue square gate (n3) with both neighbouring strands arriving from the NE: a turn-back there is assumed (earlier reading kept).",
+  "Short red dotted lines cross the line at 7 places (e.g. px 808-830,395-435, 855,170-215, 920-935,545-575) - not physical objects, not built (checkpoints?).",
+  "Blue guide dots (px 320,255 -> 720,430) follow a different route past the small marker n7; white/green dots are the launch run and guide.",
+  "Timing gate inferred (launch run ends at n1)."
+ ],
+ "laps_evidence": "LiveFPV results linked from multigp.com/io26/results/ ('Intermediate Track at IO', track 'Io 2026'): 'Allskills-Burnt Motors' bracket (intermediatetrack.livefpv.com event 505894) Main Events 'Length: 3 Laps' (one opening heat 2 laps; winners ~1:32 for 3 laps), 'Allskills-Lipo Fires' (event 505890) all 12 sampled mains 3 laps. The race-formats page says '2 Lap Race' for the group races and 'Best to 2 Laps' for the Burnt Motors finals, but the timing shows 3.",
+ "audit": {
+  "date": "2026-12-16",
+  "checked_against": [
+   "All-Skill.png (enhanced yellow-line crops, work/audit_B/yline.py)",
+   "https://www.multigp.com/io26/race-formats/ (page text)",
+   "https://intermediatetrack.livefpv.com/results/?p=view_event&id=505894 and id=505890 (race lengths)"
+  ],
+  "changes": [
+   "'Angled gate centre' (n8) was a misread of a short red dotted line; the real object next to it is a white feather flag (base px 758,485): now a flag, pass right.",
+   "NW side2 heading 90 -> 180: its two gates stand in a N-S line (plane N-S); crossed heading W through the south gate (opening 0).",
+   "Diamond gate type other -> gate (other is not built).",
+   "Low bar centred on its bar (3 ft E); big flag E moved to its pole base (4 ft).",
+   "laps null -> 3 (LiveFPV)."
+  ],
+  "remaining_doubts": [
+   "west half order (strands end in the blue square)",
+   "tall N-centre frame: one or two openings",
+   "red dotted lines",
+   "laps 3 (timing) vs 2 (page)",
+   "scale +-15 %"
+  ]
+ }
+}

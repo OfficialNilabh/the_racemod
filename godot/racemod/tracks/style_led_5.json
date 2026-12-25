@@ -1,0 +1,278 @@
+{
+	"version": 2,
+	"id": "builtin_style_led_5",
+	"name": "LED and Soft Gates 5 - Advanced",
+	"zone": "pickle",
+	"class": "whoop",
+	"laps": 3,
+	"author": "The Zone race mod",
+	"series": "AI",
+	"style": "led",
+	"level": 5,
+	"source": "Original track for the race mod: LED hoops and tube cubes, printed and inflatable rings, a cardboard gate; in the whoop room.",
+	"variant": 106,
+	"drone": {
+		"vehicle": "65mm_freestyle"
+	},
+	"items": [
+		{
+			"gate": "A04",
+			"pos": [
+				2.4926,
+				0.0,
+				-8.8249
+			],
+			"yaw": 176.1,
+			"on": -1
+		},
+		{
+			"gate": "A02",
+			"pos": [
+				2.414,
+				0.0,
+				-7.6716
+			],
+			"yaw": 176.1,
+			"on": -1
+		},
+		{
+			"gate": "A02",
+			"pos": [
+				2.414,
+				0.622,
+				-7.6716
+			],
+			"yaw": 176.1,
+			"on": 1
+		},
+		{
+			"gate": "A04",
+			"pos": [
+				0.5571,
+				0.0,
+				-7.3833
+			],
+			"yaw": -3.9,
+			"on": -1
+		},
+		{
+			"gate": "A06",
+			"pos": [
+				0.6184,
+				0.0,
+				-8.2822
+			],
+			"yaw": -3.9,
+			"on": -1
+		},
+		{
+			"gate": "A04",
+			"pos": [
+				-0.1515,
+				0.0,
+				-9.5304
+			],
+			"yaw": 86.1,
+			"on": -1
+		},
+		{
+			"gate": "A03c",
+			"pos": [
+				-1.2564,
+				0.0,
+				-8.1724
+			],
+			"yaw": 176.1,
+			"on": -1
+		},
+		{
+			"gate": "A04",
+			"pos": [
+				-1.9716,
+				0.0,
+				-8.2673
+			],
+			"yaw": -3.9,
+			"on": -1
+		},
+		{
+			"gate": "A05",
+			"pos": [
+				-1.9018,
+				0.0,
+				-9.2919
+			],
+			"yaw": -3.9,
+			"on": -1
+		},
+		{
+			"gate": "A13",
+			"pos": [
+				-0.6757,
+				0.0,
+				-10.5304
+			],
+			"yaw": -21.3,
+			"on": -1
+		},
+		{
+			"gate": "A13",
+			"pos": [
+				-0.0172,
+				0.0,
+				-10.4855
+			],
+			"yaw": 86.1,
+			"on": -1
+		},
+		{
+			"gate": "A13",
+			"pos": [
+				0.6412,
+				0.0,
+				-10.4406
+			],
+			"yaw": -93.9,
+			"on": -1
+		},
+		{
+			"gate": "A13",
+			"pos": [
+				1.2997,
+				0.0,
+				-10.3957
+			],
+			"yaw": 86.1,
+			"on": -1
+		},
+		{
+			"gate": "A13",
+			"pos": [
+				2.3177,
+				0.0,
+				-10.0667
+			],
+			"yaw": 41.1,
+			"on": -1
+		},
+		{
+			"gate": "A13",
+			"pos": [
+				2.0064,
+				0.0,
+				-6.4114
+			],
+			"yaw": -48.9,
+			"on": -1
+		},
+		{
+			"gate": "A13",
+			"pos": [
+				-0.9714,
+				0.0,
+				-9.3838
+			],
+			"yaw": 131.1,
+			"on": -1
+		},
+		{
+			"gate": "A13",
+			"pos": [
+				-1.7113,
+				0.0,
+				-6.7922
+			],
+			"yaw": -93.9,
+			"on": -1
+		}
+	],
+	"route": [
+		{
+			"item": 7,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 8,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 9,
+			"mark": "left"
+		},
+		{
+			"item": 10,
+			"mark": "right"
+		},
+		{
+			"item": 11,
+			"mark": "left"
+		},
+		{
+			"item": 12,
+			"mark": "right"
+		},
+		{
+			"item": 13,
+			"mark": "right"
+		},
+		{
+			"item": 0,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 1,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 2,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 14,
+			"mark": "right",
+			"orbit": true
+		},
+		{
+			"item": 3,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 4,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 5,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 15,
+			"mark": "left"
+		},
+		{
+			"item": 6,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 16,
+			"mark": "right"
+		}
+	],
+	"spawn": {
+		"pos": [
+			-2.026,
+			0.3,
+			-7.4691
+		],
+		"yaw": -3.9,
+		"auto": false
+	}
+}

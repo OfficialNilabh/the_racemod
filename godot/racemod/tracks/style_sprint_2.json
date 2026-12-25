@@ -1,0 +1,304 @@
+{
+	"version": 2,
+	"id": "builtin_style_sprint_2",
+	"name": "Sprint Gates 2 - Easy",
+	"zone": "tennis1",
+	"class": "5inch",
+	"laps": 3,
+	"author": "The Zone race mod",
+	"series": "AI",
+	"style": "sprint",
+	"level": 2,
+	"source": "Original track for the race mod: MultiGP 5 x 5 ft pipe-and-banner gates of one colour set, their stack modules, hurdle and launch gate.",
+	"variant": 181,
+	"drone": {
+		"vehicle": "5in_racer"
+	},
+	"items": [
+		{
+			"gate": "ZCQ",
+			"pos": [
+				-15.0144,
+				0.0,
+				14.8938
+			],
+			"yaw": -0.3,
+			"on": -1
+		},
+		{
+			"gate": "ZCQ",
+			"pos": [
+				-12.8594,
+				0.0,
+				14.905
+			],
+			"yaw": -0.3,
+			"on": -1,
+			"beside": 0
+		},
+		{
+			"gate": "ZCQ",
+			"pos": [
+				-13.8928,
+				0.0,
+				6.5655
+			],
+			"yaw": -0.3,
+			"on": -1
+		},
+		{
+			"gate": "ZCQM",
+			"pos": [
+				-13.8491,
+				0.0,
+				-1.7694
+			],
+			"yaw": -0.3,
+			"on": -1
+		},
+		{
+			"gate": "ZCQ",
+			"pos": [
+				-13.8491,
+				1.838,
+				-1.7694
+			],
+			"yaw": -0.3,
+			"on": 3
+		},
+		{
+			"gate": "ZCQ",
+			"pos": [
+				-5.7476,
+				0.0,
+				-2.035
+			],
+			"yaw": 179.7,
+			"on": -1
+		},
+		{
+			"gate": "ZCH",
+			"pos": [
+				2.3412,
+				0.0,
+				0.1224
+			],
+			"yaw": -0.3,
+			"on": -1
+		},
+		{
+			"gate": "ZCQ",
+			"pos": [
+				2.3722,
+				0.0,
+				-5.7895
+			],
+			"yaw": -0.3,
+			"on": -1
+		},
+		{
+			"gate": "ZCQS",
+			"pos": [
+				10.4683,
+				0.0,
+				-5.0311
+			],
+			"yaw": 179.7,
+			"on": -1
+		},
+		{
+			"gate": "ZCQ",
+			"pos": [
+				10.4226,
+				0.0,
+				3.6958
+			],
+			"yaw": -90.3,
+			"on": -1
+		},
+		{
+			"gate": "ZCQ",
+			"pos": [
+				10.4113,
+				0.0,
+				5.8508
+			],
+			"yaw": -90.3,
+			"on": -1,
+			"beside": 9
+		},
+		{
+			"gate": "ZCQ",
+			"pos": [
+				10.4,
+				0.0,
+				8.0067
+			],
+			"yaw": -90.3,
+			"on": -1,
+			"beside": 9
+		},
+		{
+			"gate": "ZCQ",
+			"pos": [
+				10.3543,
+				0.0,
+				16.7336
+			],
+			"yaw": 179.7,
+			"on": -1
+		},
+		{
+			"gate": "ZCQ",
+			"pos": [
+				-1.8553,
+				0.0,
+				28.0968
+			],
+			"yaw": 89.7,
+			"on": -1
+		},
+		{
+			"gate": "ZCFTI",
+			"pos": [
+				-11.5635,
+				0.0,
+				25.617
+			],
+			"yaw": -135.3,
+			"on": -1
+		},
+		{
+			"gate": "ZCFTI",
+			"pos": [
+				-9.7317,
+				0.0,
+				-14.642
+			],
+			"yaw": 8.8,
+			"on": -1
+		},
+		{
+			"gate": "ZCFT",
+			"pos": [
+				-1.7636,
+				0.0,
+				10.5731
+			],
+			"yaw": -90.3,
+			"on": -1
+		},
+		{
+			"gate": "ZCFTI",
+			"pos": [
+				6.4769,
+				0.0,
+				-16.2401
+			],
+			"yaw": 179.7,
+			"on": -1
+		},
+		{
+			"gate": "ZCFTI",
+			"pos": [
+				8.0215,
+				0.0,
+				25.8645
+			],
+			"yaw": -45.3,
+			"on": -1
+		}
+	],
+	"route": [
+		{
+			"item": 8,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 9,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 10,
+			"opening": 0,
+			"flip": true
+		},
+		{
+			"item": 11,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 12,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 18,
+			"mark": "right"
+		},
+		{
+			"item": 13,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 14,
+			"mark": "right",
+			"orbit": true
+		},
+		{
+			"item": 1,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 2,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 4,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 15,
+			"mark": "right"
+		},
+		{
+			"item": 5,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 16,
+			"mark": "left"
+		},
+		{
+			"item": 6,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 7,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 17,
+			"mark": "right"
+		}
+	],
+	"spawn": {
+		"pos": [
+			10.5102,
+			0.3,
+			-13.031
+		],
+		"yaw": 179.7,
+		"auto": false
+	}
+}

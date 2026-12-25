@@ -1,0 +1,189 @@
+{
+ "name": "A2RL x DCL Autonomous Drone Championship 2025 - Grand Challenge track (ADNEC, Abu Dhabi)",
+ "series": "A2RL 2025",
+ "organiser": "Abu Dhabi Autonomous Racing League (A2RL, ASPIRE / ATRC) with the Drone Champions League (DCL)",
+ "year": 2025,
+ "class": "5inch",
+ "source_urls": [
+  "https://arxiv.org/abs/2601.15222",
+  "https://arxiv.org/html/2601.15222v1/LAP16_reality_gap.png",
+  "https://arxiv.org/html/2601.15222v1/Figures/img1/multidrone.png",
+  "https://arxiv.org/abs/2512.20475",
+  "https://arxiv.org/html/2512.20475v1/figure1_v3.png"
+ ],
+ "year_evidence": "MonoRace (TU Delft, arXiv 2601.15222): 'A2RL x DCL' race, Abu Dhabi, April 2025 (11-12 April); KAIST paper (arXiv 2512.20475): A2RL x DCL Autonomous Drone Championship finals, ADNEC Centre Abu Dhabi, 9-11 April 2025, final championship track.",
+ "units": "m",
+ "field_size": [
+  100,
+  30
+ ],
+ "laps": 2,
+ "laps_evidence": "AI Grand Challenge = 2-lap time trial: MonoRace (arXiv 2601.15222) 'The objective was to complete two laps in minimal time... the interval from the first passage of Gate 1 to the second passage of Gate 11', figure caption 'The races consisted of two laps through eleven gates'; KAIST (arXiv 2512.20475) 'a two-lap time trial on a 170-meter, 11-gate course with total of 22 gates'; Abu Dhabi Media Office: drones must 'complete two timed laps to achieve a valid finish'.",
+ "frame": "World frame of the TU Delft paper's top-view plot (fig. 2B 'Drone Trajectory M16'): x as printed (0-90 m along the hall); y printed axis runs -25 (top) to -5 (bottom), i.e. drawn inverted. Here +y = minus the printed y, so the layout looks exactly like the figure seen from above (gates 1-4 along the top, 7-10 along the bottom). Headings CCW from +x in this frame.",
+ "elements": [
+  {
+   "n": null,
+   "type": "launch",
+   "label": "start position of the AI drone (trajectory start, fig. 2B)",
+   "x": 7.8,
+   "y": 22.0,
+   "heading_deg": 26,
+   "size": null,
+   "height": null,
+   "notes": "START star of the KAIST figure / trajectory start of fig. 2B; heading = towards gate 1, the first gate flown (the trajectory leaves the start in that direction)"
+  },
+  {
+   "n": 1,
+   "type": "start",
+   "label": "gate 1",
+   "x": 13.9,
+   "y": 25.0,
+   "heading_deg": 35,
+   "size": "1.5 x 1.5 m inner opening (square A2RL gate, about 2.7 m outer)",
+   "height": null,
+   "notes": "first gate of the lap; timing starts at the first pass of gate 1 (MonoRace paper)"
+  },
+  {
+   "n": 2,
+   "type": "gate",
+   "label": "gate 2",
+   "x": 29.9,
+   "y": 18.9,
+   "heading_deg": 345,
+   "size": "1.5 x 1.5 m inner opening (square A2RL gate, about 2.7 m outer)",
+   "height": null,
+   "notes": ""
+  },
+  {
+   "n": 3,
+   "type": "gate",
+   "label": "gate 3",
+   "x": 46.1,
+   "y": 22.0,
+   "heading_deg": 8,
+   "size": "1.5 x 1.5 m inner opening (square A2RL gate, about 2.7 m outer)",
+   "height": null,
+   "notes": ""
+  },
+  {
+   "n": 4,
+   "type": "double",
+   "label": "gate 4 (tall / double gate)",
+   "x": 63.0,
+   "y": 20.0,
+   "heading_deg": 0,
+   "size": "1.5 x 1.5 m inner opening (square A2RL gate, about 2.7 m outer)",
+   "height": null,
+   "notes": "second double gate (two openings stacked, KAIST fig. 1); the drawn trajectories pass the UPPER opening (level 2)",
+   "level": 2
+  },
+  {
+   "n": 5,
+   "type": "double",
+   "label": "gate 5 - upper opening of the split-S double gate",
+   "x": 85.0,
+   "y": 18.0,
+   "heading_deg": 0,
+   "size": "1.5 x 1.5 m inner opening (square A2RL gate, about 2.7 m outer)",
+   "height": null,
+   "notes": "split-S: through the upper gate, half loop down, back through the lower gate beneath it in the opposite direction",
+   "level": 2
+  },
+  {
+   "n": 6,
+   "type": "double",
+   "label": "gate 6 - lower opening of the split-S double gate",
+   "x": 85.0,
+   "y": 18.0,
+   "heading_deg": 180,
+   "size": "1.5 x 1.5 m inner opening (square A2RL gate, about 2.7 m outer)",
+   "height": null,
+   "notes": "same structure as gate 5, flown in the opposite direction",
+   "level": 1
+  },
+  {
+   "n": 7,
+   "type": "gate",
+   "label": "gate 7",
+   "x": 68.0,
+   "y": 13.0,
+   "heading_deg": 200,
+   "size": "1.5 x 1.5 m inner opening (square A2RL gate, about 2.7 m outer)",
+   "height": null,
+   "notes": "start of the slalom 7-10"
+  },
+  {
+   "n": 8,
+   "type": "gate",
+   "label": "gate 8",
+   "x": 55.0,
+   "y": 7.0,
+   "heading_deg": 180,
+   "size": "1.5 x 1.5 m inner opening (square A2RL gate, about 2.7 m outer)",
+   "height": null,
+   "notes": ""
+  },
+  {
+   "n": 9,
+   "type": "gate",
+   "label": "gate 9",
+   "x": 37.0,
+   "y": 12.0,
+   "heading_deg": 180,
+   "size": "1.5 x 1.5 m inner opening (square A2RL gate, about 2.7 m outer)",
+   "height": null,
+   "notes": ""
+  },
+  {
+   "n": 10,
+   "type": "gate",
+   "label": "gate 10",
+   "x": 19.0,
+   "y": 7.0,
+   "heading_deg": 180,
+   "size": "1.5 x 1.5 m inner opening (square A2RL gate, about 2.7 m outer)",
+   "height": null,
+   "notes": "then the high-angle turn 10 -> 11 -> 1"
+  },
+  {
+   "n": 11,
+   "type": "gate",
+   "label": "gate 11",
+   "x": 8.9,
+   "y": 14.0,
+   "heading_deg": 90,
+   "size": "1.5 x 1.5 m inner opening (square A2RL gate, about 2.7 m outer)",
+   "height": null,
+   "notes": "last gate; drawn bold (purple) in the KAIST figure; the race finishes at the second pass of gate 11"
+  }
+ ],
+ "how_positions_were_obtained": "measured on the TU Delft top-view trajectory plot (fig. 2B of arXiv 2601.15222): the purple bars mark where the fastest real flight (lap M16) crossed each gate, on a 5 m grid (15.2 px per m). Gate numbering and the split-S / slalom description from the KAIST figure (arXiv 2512.20475 fig. 1, gates 1-11 with 10 m scale bar) and the MonoRace text.",
+ "confidence": "medium-high for gate positions in plan (+-0.5 m, from measured trajectories); medium for headings (bar orientation and trajectory direction); heights not known",
+ "gaps": [
+  "Gate heights are not given; the track is 76 x 18 x 5.4 m (MonoRace) so the upper split-S opening is about 3-5 m up.",
+  "The organisers did not allow precise measurement of the track (MonoRace paper); positions are from the teams' own estimates.",
+  "Hall size given as 100 x 30 m (MonoRace) and 95 x 28 m (KAIST). Field_size uses 100 x 30.",
+  "Two laps (22 gate passes) for the AI Grand Challenge; human-pilot / AI-vs-human heats used the same track.",
+  "The 83-90 m AI drag-race straight (4 gates) is not included (no gate spacing published).",
+  "The 'two double-gates' (MonoRace): 5/6 is the split-S pair (upper gate 5 = level 2, lower gate 6 = level 1); gate 4, drawn as two stacked openings in the KAIST figure, is the second double and its drawn trajectories pass the upper opening (level 2)."
+ ],
+ "audit": {
+  "date": "2026-12-16",
+  "checked_against": [
+   "LAP16_reality_gap.png (fig. 2B top view, lap M16)",
+   "figure1_v3.png (KAIST fig. 1, gate numbers)",
+   "multidrone.png",
+   "arXiv 2601.15222 / 2512.20475 text"
+  ],
+  "changes": [
+   "Launch heading set to 26 deg (towards gate 1).",
+   "level added to the doubles: gate 4 upper (2), split-S gate 5 upper (2), gate 6 lower (1).",
+   "laps_evidence added (laps 2 unchanged)."
+  ],
+  "remaining_doubts": [
+   "Positions from the teams' own trajectory plot (organisers did not allow measuring), +-0.5-1 m.",
+   "Gate heights not published (hall 5.4 m high).",
+   "Gate 4 level read from a small 3D render."
+  ]
+ }
+}

@@ -1,0 +1,4 @@
+scene: res://menus/title_screen.tscn
+cards: 39, first five: ["the_racemod", "OG Bando v2", "Triangle Bando v2", "Random House", "Plaza"]
+first card: name=the_racemod description=Race mod: real 2025-26 tracks, track editor, leader boards picture=true
+DONE

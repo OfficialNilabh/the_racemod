@@ -1,0 +1,48 @@
+{
+ "source": "Final-Track.png: one loop on the x=7 side between the two passes of the (0-7,20) gate, no orbit round the flagged leg",
+ "vias": [
+  {
+   "after_n": 17,
+   "sheet": [
+    8.0,
+    12.0
+   ],
+   "y": 1.3
+  },
+  {
+   "after_n": 17,
+   "sheet": [
+    17.0,
+    14.0
+   ],
+   "y": 1.4
+  },
+  {
+   "after_n": 17,
+   "sheet": [
+    19.0,
+    24.0
+   ],
+   "y": 1.5
+  },
+  {
+   "after_n": 17,
+   "sheet": [
+    11.0,
+    30.0
+   ],
+   "y": 1.4
+  },
+  {
+   "after_n": 17,
+   "sheet": [
+    5.0,
+    28.0
+   ],
+   "y": 1.2
+  }
+ ],
+ "arc_off_n": [
+  17
+ ]
+}

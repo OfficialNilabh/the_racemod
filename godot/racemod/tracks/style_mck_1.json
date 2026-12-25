@@ -1,0 +1,357 @@
+{
+	"version": 2,
+	"id": "builtin_style_mck_1",
+	"name": "MCK Style 1 - Advanced",
+	"zone": "tennis2",
+	"class": "5inch",
+	"laps": 3,
+	"author": "The Zone race mod",
+	"series": "AI",
+	"style": "mck",
+	"level": 5,
+	"source": "Original track for the race mod: MCK's home practice field: padded ladders and cube towers, rows of low padded arches, slalom poles, hoops between poles.",
+	"variant": 1,
+	"drone": {
+		"vehicle": "5in_racer"
+	},
+	"items": [
+		{
+			"gate": "C27a",
+			"pos": [
+				-15.3744,
+				0.0,
+				-6.1796
+			],
+			"yaw": 179.6,
+			"on": -1
+		},
+		{
+			"gate": "C27c",
+			"pos": [
+				-15.4009,
+				0.0,
+				-2.3856
+			],
+			"yaw": 179.6,
+			"on": -1
+		},
+		{
+			"gate": "C27c",
+			"pos": [
+				-15.4218,
+				0.0,
+				0.6143
+			],
+			"yaw": 179.6,
+			"on": -1
+		},
+		{
+			"gate": "C27c",
+			"pos": [
+				-15.4428,
+				0.0,
+				3.6142
+			],
+			"yaw": 179.6,
+			"on": -1
+		},
+		{
+			"gate": "C27a",
+			"pos": [
+				-15.4692,
+				0.0,
+				7.4081
+			],
+			"yaw": 179.6,
+			"on": -1
+		},
+		{
+			"gate": "C27a",
+			"pos": [
+				-3.653,
+				0.0,
+				7.8506
+			],
+			"yaw": -0.4,
+			"on": -1
+		},
+		{
+			"gate": "C27e",
+			"pos": [
+				-3.6291,
+				0.0,
+				4.4167
+			],
+			"yaw": -0.4,
+			"on": -1
+		},
+		{
+			"gate": "C27a",
+			"pos": [
+				2.862,
+				0.0,
+				-2.8722
+			],
+			"yaw": -90.4,
+			"on": -1
+		},
+		{
+			"gate": "C27b",
+			"pos": [
+				7.8966,
+				0.0,
+				2.9271
+			],
+			"yaw": 179.6,
+			"on": -1
+		},
+		{
+			"gate": "C27a",
+			"pos": [
+				7.8741,
+				0.0,
+				6.1561
+			],
+			"yaw": 179.6,
+			"on": -1
+		},
+		{
+			"gate": "C27a",
+			"pos": [
+				15.0807,
+				0.0,
+				5.2363
+			],
+			"yaw": -0.4,
+			"on": -1
+		},
+		{
+			"gate": "C27a",
+			"pos": [
+				15.11,
+				0.0,
+				1.0374
+			],
+			"yaw": -0.4,
+			"on": -1
+		},
+		{
+			"gate": "C27f",
+			"pos": [
+				15.1477,
+				0.0,
+				-4.3614
+			],
+			"yaw": -0.4,
+			"on": -1
+		},
+		{
+			"gate": "C27d",
+			"pos": [
+				6.6958,
+				0.0,
+				-13.7207
+			],
+			"yaw": -90.4,
+			"on": -1
+		},
+		{
+			"gate": "C27d",
+			"pos": [
+				2.1959,
+				0.0,
+				-13.7521
+			],
+			"yaw": 89.6,
+			"on": -1
+		},
+		{
+			"gate": "C27d",
+			"pos": [
+				-2.304,
+				0.0,
+				-13.7835
+			],
+			"yaw": -90.4,
+			"on": -1
+		},
+		{
+			"gate": "C27d",
+			"pos": [
+				-6.8039,
+				0.0,
+				-13.8149
+			],
+			"yaw": 89.6,
+			"on": -1
+		},
+		{
+			"gate": "C13a",
+			"pos": [
+				-13.7914,
+				0.0,
+				-12.3237
+			],
+			"yaw": 134.6,
+			"on": -1
+		},
+		{
+			"gate": "C13a",
+			"pos": [
+				-13.9733,
+				0.0,
+				13.5747
+			],
+			"yaw": -135.4,
+			"on": -1
+		},
+		{
+			"gate": "C13a",
+			"pos": [
+				-5.2176,
+				0.0,
+				13.6498
+			],
+			"yaw": -45.4,
+			"on": -1
+		},
+		{
+			"gate": "C13a",
+			"pos": [
+				-2.0645,
+				0.0,
+				-1.3825
+			],
+			"yaw": 155.8,
+			"on": -1
+		},
+		{
+			"gate": "C13a",
+			"pos": [
+				13.4967,
+				0.0,
+				-11.9691
+			],
+			"yaw": 44.6,
+			"on": -1
+		}
+	],
+	"route": [
+		{
+			"item": 0,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 1,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 2,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 3,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 4,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 18,
+			"mark": "left"
+		},
+		{
+			"item": 19,
+			"mark": "left"
+		},
+		{
+			"item": 5,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 6,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 20,
+			"mark": "right"
+		},
+		{
+			"item": 7,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 8,
+			"opening": 1,
+			"flip": false
+		},
+		{
+			"item": 9,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 10,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 11,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 12,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 12,
+			"opening": 2,
+			"flip": false
+		},
+		{
+			"item": 21,
+			"mark": "left",
+			"orbit": true
+		},
+		{
+			"item": 13,
+			"mark": "left"
+		},
+		{
+			"item": 14,
+			"mark": "right"
+		},
+		{
+			"item": 15,
+			"mark": "left"
+		},
+		{
+			"item": 16,
+			"mark": "right"
+		},
+		{
+			"item": 17,
+			"mark": "left"
+		}
+	],
+	"spawn": {
+		"pos": [
+			-15.3395,
+			0.3,
+			-11.1794
+		],
+		"yaw": 179.6,
+		"auto": false
+	}
+}

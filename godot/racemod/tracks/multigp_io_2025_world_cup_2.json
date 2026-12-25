@@ -1,0 +1,335 @@
+{
+	"version": 2,
+	"id": "builtin_multigp_io_2025_world_cup_2",
+	"name": "2025 MultiGP International Open - World Cup 2 track (NM_Grower)",
+	"zone": "tennis1",
+	"laps": 3,
+	"author": "MultiGP",
+	"series": "MultiGP 2025",
+	"source": "MultiGP 2025. https://www.multigp.com/io25/tracks/wc2/; https://www.multigp.com/wp-content/uploads/2025/05/IO25-WC_Grower_Line.webp",
+	"drone": {
+		"vehicle": "5in_racer"
+	},
+	"items": [
+		{
+			"gate": "ZKS",
+			"pos": [
+				-3.185,
+				0.0,
+				5.3096
+			],
+			"yaw": 89.7,
+			"on": -1
+		},
+		{
+			"gate": "ZKG",
+			"pos": [
+				-10.5242,
+				0.0,
+				-1.74
+			],
+			"yaw": -0.3,
+			"on": -1
+		},
+		{
+			"gate": "ZKG",
+			"pos": [
+				-6.181,
+				0.0,
+				-13.0464
+			],
+			"yaw": -0.3,
+			"on": -1
+		},
+		{
+			"gate": "ZKD",
+			"pos": [
+				-10.0518,
+				0.0,
+				-13.8477
+			],
+			"yaw": 134.7,
+			"on": -1
+		},
+		{
+			"gate": "ZKM",
+			"pos": [
+				-14.2042,
+				0.0,
+				-14.9264
+			],
+			"yaw": 89.7,
+			"on": -1
+		},
+		{
+			"gate": "ZKG",
+			"pos": [
+				-14.2042,
+				2.471,
+				-14.9264
+			],
+			"yaw": 89.7,
+			"on": 4
+		},
+		{
+			"gate": "ZKG",
+			"pos": [
+				-11.4033,
+				0.0,
+				-8.6027
+			],
+			"yaw": -0.3,
+			"on": -1
+		},
+		{
+			"gate": "ZKM",
+			"pos": [
+				-1.9632,
+				0.0,
+				-6.8762
+			],
+			"yaw": -45.3,
+			"on": -1
+		},
+		{
+			"gate": "ZKG",
+			"pos": [
+				-1.9632,
+				2.471,
+				-6.8762
+			],
+			"yaw": -45.3,
+			"on": 7
+		},
+		{
+			"gate": "ZKG",
+			"pos": [
+				1.2603,
+				0.0,
+				-11.1574
+			],
+			"yaw": -90.3,
+			"on": -1
+		},
+		{
+			"gate": "ZKG",
+			"pos": [
+				1.3765,
+				0.0,
+				-6.4327
+			],
+			"yaw": -0.3,
+			"on": -1
+		},
+		{
+			"gate": "ZKG",
+			"pos": [
+				4.4465,
+				0.0,
+				-6.4166
+			],
+			"yaw": -0.3,
+			"on": -1,
+			"beside": 10
+		},
+		{
+			"gate": "ZKG",
+			"pos": [
+				5.3411,
+				0.0,
+				-22.2002
+			],
+			"yaw": -90.3,
+			"on": -1
+		},
+		{
+			"gate": "ZKG",
+			"pos": [
+				13.455,
+				0.0,
+				-11.6425
+			],
+			"yaw": -160.3,
+			"on": -1
+		},
+		{
+			"gate": "ZKG",
+			"pos": [
+				14.616,
+				0.0,
+				-6.4844
+			],
+			"yaw": 179.7,
+			"on": -1
+		},
+		{
+			"gate": "ZKG",
+			"pos": [
+				12.6066,
+				0.0,
+				-1.0698
+			],
+			"yaw": 89.7,
+			"on": -1
+		},
+		{
+			"gate": "ZKXT",
+			"pos": [
+				6.282,
+				0.0,
+				-4.029
+			],
+			"yaw": -0.3,
+			"on": -1
+		},
+		{
+			"gate": "ZKXT",
+			"pos": [
+				6.373,
+				0.0,
+				-9.7586
+			],
+			"yaw": -0.3,
+			"on": -1
+		},
+		{
+			"gate": "ZKX",
+			"pos": [
+				1.2524,
+				2.474,
+				-9.6534
+			],
+			"yaw": -90.3,
+			"on": 9
+		},
+		{
+			"gate": "ZKXTI",
+			"pos": [
+				12.9352,
+				0.0,
+				-17.2223
+			],
+			"yaw": -0.3,
+			"on": -1
+		},
+		{
+			"gate": "ZKXT",
+			"pos": [
+				4.6357,
+				0.0,
+				7.6665
+			],
+			"yaw": -0.3,
+			"on": -1
+		}
+	],
+	"route": [
+		{
+			"item": 0,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 1,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 2,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 3,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 5,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 6,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 1,
+			"opening": 0,
+			"flip": true
+		},
+		{
+			"item": 8,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 9,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 10,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 16,
+			"mark": "left"
+		},
+		{
+			"item": 17,
+			"mark": "left"
+		},
+		{
+			"item": 9,
+			"opening": 0,
+			"flip": true
+		},
+		{
+			"item": 18,
+			"mark": "left"
+		},
+		{
+			"item": 12,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 19,
+			"mark": "right"
+		},
+		{
+			"item": 13,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 14,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 15,
+			"opening": 0,
+			"flip": false
+		}
+	],
+	"run_up": [
+		{
+			"item": 20,
+			"mark": "left"
+		}
+	],
+	"spawn": {
+		"pos": [
+			-9.336,
+			0.3,
+			9.8794
+		],
+		"yaw": -90.3,
+		"auto": false
+	},
+	"class": "5inch"
+}

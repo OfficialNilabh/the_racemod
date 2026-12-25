@@ -1,0 +1,34 @@
+{
+ "name": "RaceGOW3 Track6 (designed by Nightwing, sponsored by BetaFPV)",
+ "series": "RaceGOW 2024",
+ "organiser": "IGOW: International Game of Whoop / RaceGOW (FPV Skittles)",
+ "year": 2024,
+ "class": "whoop",
+ "source_urls": [
+  "https://www.racegow.com/racegow5/racegow3",
+  "https://www.youtube.com/watch?v=dHl4ri_A-hQ",
+  "https://www.racegow.com/"
+ ],
+ "year_evidence": "Official track video dHl4ri_A-hQ on the 'IGOW: International Game of WHOOP' YouTube channel, published 2024-12-06; listed on https://www.racegow.com/racegow5/racegow3.",
+ "units": "ft",
+ "field_size": [
+  4,
+  6
+ ],
+ "room_height": 6,
+ "laps": 3,
+ "frame": "RaceGOW lattice: every pipe is one edge of a cubic grid whose spacing is the gate size (24 in minimum, all gates the same size, whole track scaled with it); at 24 in a track fits a 4 ft x 6 ft rectangle and stands up to 6 ft. No floor coordinates are published.",
+ "elements": [],
+ "files": [
+  "youtube_dHl4ri_A-hQ_maxres1.jpg",
+  "youtube_dHl4ri_A-hQ_maxres2.jpg",
+  "youtube_dHl4ri_A-hQ_maxres3.jpg"
+ ],
+ "how_positions_were_obtained": "NOT TRANSCRIBED. The track diagrams that were embedded on the season page are broken today ('#BAD_URL' images on racegow.com, old Google Sites image links return 403, and the Internet Archive did not keep the images). The only surviving official material is the track video; youtube_*.jpg are the stills YouTube publishes for it (thumbnail + 25/50/75 % frames), logo-only frames dropped.",
+ "confidence": "very low (not transcribed; no diagram survives, video stills only)",
+ "gaps": [
+  "elements empty: flight sequence and structure not transcribed (separate calibration pipeline).",
+  "No official diagram saved. The flight line is shown only in the video https://www.youtube.com/watch?v=dHl4ri_A-hQ and (seasons 5-6) in the VelociDrone track 'RaceGOW3 Track6'.",
+  "Rules: fastest 3 consecutive laps. RaceGOW3 PVC set (video description): 20 sections of PVC (24 in minimum gate size centre to centre, all gates the same size, whole track scaled up equally), 4 elbows, 6 tees, 2 four-way, 4 five-way connectors."
+ ]
+}

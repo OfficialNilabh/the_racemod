@@ -1,0 +1,314 @@
+﻿Table of Contents
+
+
+Table of Contents        1
+Pilot Quick Reference Check List        2
+Arriving to Dallas by air        2
+Car Rental Options        2
+Lodging        3
+Dallas Activities        3
+Schedule of Events        3
+Group Selection        4
+A Main Practice and Practice        4
+Venue General Information        4
+Smoking, drinking, firearms        5
+Product Sales        5
+Registration        5
+On-Site Vendor Presence        5
+Emergency Contact Information        6
+HELP! I NEED INFORMATION!        6
+Rules        6
+Pilot Queuing Area, Introducing ZippyQ        6
+Qualifying        7
+One Quad per Heat        7
+Radio Settings        7
+VTX Setting and Track Usage.        7
+Event VRX Pro        8
+Antennas        8
+Goggle Modules WiFi Use        8
+Live Streaming & Social Media        8
+Competition Rules        9
+Format        9
+Open Class specifications:        9
+Start Blocks        9
+Finals        10
+Chase the Ace Race Format for Final        10
+Ironman Clause        11
+Pilot Quick Reference Check List
+
+
+* 25 mW VTX MAX 
+* HDZero Offset 0
+* Crossfire and other 900mHz Control                 @ 100mW MAX, Telemetry Off 
+* Ghost,Tracer, ExpressLRS set to                 100mW output
+* LHCP & RHCP Antennas and ability                 to switch
+* Pilot Name used in registration                 on OSD
+* VTX Power and Channel on OSD
+* AMA/MAAC Membership        
+* Update VTX’s for use of Low Band
+* Update Goggles to use the Event                 VRX Pro Groundstation
+* WiFi HotSpot must be turned off
+* Goggles, Modules, and Transmitter                 modules must have the Wi-Fi turned         off
+* LED’s are required for NIGHT                 RACING.  This would be the A Main                 and E Main.
+* Max Battery Voltage 4.35V/cell
+* Official Communications will be on                 Discord
+* SMS messages also through the                 Racesync app
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+RaceSync App Apple
+	RaceSync Android
+	Discord Link
+	  
+
+	  
+
+	  
+
+	Qualification Standings
+	Pilot Handbook
+	Pilot Qualifying and Race DVR
+	  
+
+	  
+
+	  
+
+	
+
+	
+
+	
+
+	Arriving to Dallas by air
+The Dallas Drone Racing field is located in between Dallas Forth Worth (DFW) and Dallas Love (DAL) field.  Either airport would provide easy access to the site and local hotels.  
+
+
+Car Rental Options
+Dallas has many car rentals available at the airport along with the availability of many of the ride share companies.  Please or your favorite rental car company’s website for more information.
+Lodging
+We have some hotels with discounted rates for our MultiGP Pilots and friends.  We highly encourage you to stay at one of these hotels if possible as the Tourism Board is sponsoring the event.  Please visit the discount website, it already has the hotels sorted by closest to the venue!
+https://www.lucidtravel.com/event/25070
+
+
+Dallas Activities
+While you’re in the Dallas–Fort Worth area, take some time to explore everything North Texas has to offer! Experience incredible views from Reunion Tower, explore Dallas’ museums, restaurants, shopping, and entertainment, or head west to experience the legendary Fort Worth Stockyards and authentic Texas culture. The area offers something for everyone, from arts and history to great food, nightlife, outdoor attractions, and family activities.
+Visit Dallas – Things to Do 
+Visit Fort Worth
+Schedule of Events
+The schedule of events can be found on the MultiGP website.  Please be aware that the schedule MAY change due to weather and other issues, so please make sure you are in the Discord, or check your email you use in Racesync!
+
+
+
+
+
+
+Wednesday
+4:00 PM-7:00 PM Registration Group A and Group B
+
+
+Thursday
+8:30 AM – 9:00 AM-Registration  Group A/B
+9:00 AM – 9:30 AM Pilot Briefing Group A
+9:30 AM – 3:30 PM Qualifying Group A
+1:30 PM - 3:00 PM Registration
+3:00 PM – 3:30 PM Pilot Briefing Group B
+3:30 PM - 9:30  PM Qualifying Group B
+
+
+Friday
+9:30 AM – 1:30 PM Qualifying Group A
+1:30 PM – 5:30 PM Qualifying Group B
+5:30 PM – 7:00 PM Practice Group A/B
+7:00 PM – 7:30 PM E Main Pilot Briefing
+7:30 PM – 9:30 PM E Main Bracket
+9:30 PM -10:00 PM A Main Night Practice-or completion of E Main.
+
+
+Saturday
+Oct 17
+9:00 AM – 9:30 AM D Main Pilot Briefing
+9:30 AM – 11:30 AM D Main Bracket
+12:00 PM – 12:30 PM C Main Pilot Briefing
+12:30 PM – 2:30 PM C Main Bracket
+3:00 PM – 3:30 PM B Main Pilot Briefing
+3:30 PM – 5:30 PM B Main Bracket
+6:30 PM – 7:00 PM A Main Pilot Briefing
+7:00 PM -10:00 PM A Main Top 16
+
+
+*The Live stream for the brackets starts 30 minutes at the listed start time on this schedule. That affords time for the warmup pack.
+Group Selection
+This year there will be 2 groups for practice.  Each group will get the same number of ZippyQ packs.  We have limited each group to 35 pilots for your enjoyment!  To sign up or check your group status please visit, Group Selection.
+
+
+A Main Practice and Practice
+This year we have added 2 new “sessions” in the schedule.  We have a general “practice” on Friday from 5:30-7:00pm.  This time will be an open practice for any group to fly.  Lap times during this period will NOT count for ranking.  We may adjust or have extended down times for track maintenance if needed during this time.
+The other practice time is Friday night after the E Main.  The top 12 pilots that qualified in the A Main are invited to fly at night and get familiar with the night environment at the track. The A Main is planned to fly all at night! 
+
+
+Venue General Information
+This year’s championship will be held at 
+ Dallas Drone Racing Field
+2304-2312 Sandy Lake Rd, Carrollton, TX 75006
+The facility has on site bathrooms, porta potties.  We will have onsite power for charging.  The pilot pits will be under tents and there will be a dedicated spectator area if you want to stay and watch the other groups practice or watch racing during the event.  Spectators are welcome and free.  Parking will be available as well. 
+
+
+Smoking, drinking, firearms
+The AMA prohibits operating a vehicle while under the influence of drugs or alcohol. All pilots and guests must obey local container laws and also refrain from using glass bottles.  Controlled Substances and Firearms are not permitted on the property.  There is ABSOLUTELY NO smoking or vaping in the tents, pilot pits OR the flying area.
+
+
+Product Sales
+Sponsors and entities leasing space in the Vendor area are allowed to sell products. Aside from pilot-to-pilot exchanges for cash, barter or otherwise, directly or through a gear swap, there is to be absolutely no other sales of product on the property.  This policy will be zero tolerance and strictly enforced.  Contact sales@MultiGP.com for vendor opportunities.
+
+
+Registration 
+Registration will be on site at the times listed below.  
+* Wed- 4pm-7pm
+* Thursday 8:30am-9:30am
+* Thursday 1:30pm-3:30pm
+At Registration there may be Tech Inspection in addition to Check-in.  
+Please be prepared for:
+* Crossfire / other 900mHz control check (if applicable) - 100mW, No Telemetry, should be a blue LED on the module.
+* Tracer, Ghost and ExpressLRS Transmitter module set to 100mW
+* Video Transmitter  Power  25mW Maximum
+* Name on OSD / Camera OSD
+* VTX Power and Channel on OSD
+* AMA Number
+
+
+On-Site Vendor Presence  
+We will have several vendors on site.  Currently we know 533 will be onsite with products including RTF Kits, frames, motors and batteries.  Checkout fly533.com for more information.
+LongXL will also be onsite selling hot noodle bowls!  Need a quick snack on site, check out his tent in vendor village.
+
+
+Emergency Contact Information
+If any emergency situations arise during the event please use these contact numbers according to the situation:
+Serious Emergency (Injury, Fire, etc.) - 911
+Event Concerns - MultiGP - 682-552-6494
+HELP! I NEED INFORMATION!
+We are here to help, and you have many ways to get your question answered: 
+1. First check www.MultiGP.com for links to results, schedule updates, and event updates
+2. The official communication platform will be Discord for the event, https://discord.gg/wzvaSWaw9Q
+3. The official 2026 Rulebook. 
+4. Consult this Pilot Manual
+5. Ask a member of our Volunteer Crew 
+6. Ask a Track Leader (Race Director/Scoring person of each track)
+7. Ask a member of the MultiGP Corporate Team
+Rules
+
+
+Pilot Queuing Area, Introducing ZippyQ
+One magic component of MultiGP Events is the queuing system, ZippyQ.  This idea has matured greatly over the years with the help of lead MultiGP Director of Development, Roger Bess, aka Focus.  This easy to use system will be used at the track and can even be used at your home field!  Visit ZippyQ for more info. 
+ZippyQ is a tablet system that lets pilots pick their frequency and when they want to fly.  It's very easy to use!  Find the Kiosk on the track then pick your channel then scan your QR code.  The QR code can be found on your lanyard, Racesync Apple App, or on your pilot page at multigp.com.  You will then be put in queue for that track.  You can also queue via your phone!  However you queue, if you have the most current version of Racesync on your phone, you will receive push notifications 1 race before you are up!  You will be able to queue in for 2 race times.
+
+Race Sync Links:
+App Store: https://apps.apple.com/ca/app/racesync/id1491110680
+Play Store: https://play.google.com/store/apps/details?id=com.multigp.racesync
+If you decide not to fly, please tell the race director so they can remove you from the queue and let other pilots fill that seat!  Please follow the antenna polarity noted on each track when you sign up for a channel.
+
+
+Qualifying
+Every heat during qualifying will be logged as valid.   If you know your time is false (i.e.missed a gate, or did not fly course properly), please notify the person at the timing computer after your heat so that this can be corrected.  You should be able to monitor your lap times via the result pages at Livetime and at the local tracks.  We will be reviewing all the qualifying heats to make sure a pilot's best time is accurate.
+
+
+One Quad per Heat
+Pilots may bring multiple quads to the launch area and may substitute a backup quad prior to launch if their primary quad experiences a boot-up, start-up, arming, or other technical issue.
+Regardless of the event format, race type, or heat designation, each pilot is permitted to launch only one (1) quad per heat. Once a quad has launched, the pilot may not launch a replacement or backup quad during that same heat.
+
+
+Radio Settings
+To maximize the enjoyment of all the pilots we have some required settings that you should set your radio to.  These settings have been tested thoroughly at MGP events such as Mayhem, IO and Champs and known to provide the best compromise of performance, range and interference free flying.  If your radio protocol is not listed below, then you do not need to adjust anything as these radios are usually locked at a specific power that works well.
+* Crossfire-Crossfire and other 900mHz Control @ 100mW MAX, Forced 150 Hz.  You should have a blue LED on the back of your transmitter.
+* Ghost- Ghost should be set to TX power of 100mW and the mode should be set to Purerace.
+* TBS Tracer- Tracer should be set to 100mW .
+* ExpressLRS- Set to 100 mW
+VTX Setting and Track Usage.
+VTX settings are the most important settings to make an amazing event for you and other pilots.  Please follow the rules below...or fear the wrath of the hammer!   Certain channels may be assigned if a problem is noted on the other tracks. We will have HDzero Event VTX’s to record both digital and analog for DVR reviews of flights.  All analog and digital VTX’s MUST be set to 25 mW.  It is highly recommended to have smart audio/telemetry connected.
+
+
+* Sharkbyte/HDZero - 25 mW
+* LOW BAND Unlocked on your VTX’s
+* Hdzero Offset set to 0
+This year we MAY use low band frequencies.  It may be to your advantage to enable low band on your video transmitters.  Instructions for HDzero are listed below, please check your VTX manufactures website for the most up to date information:
+
+* Download Unlock_Lowband.zip from www.hd-zero.com/document.
+* Unzip and flash as  the firmware update to your VTX.
+* Power on VTX, BLUE LED flashes 5 times and then goes out, unlock has been  completed.
+* Flash the latest release firmware to your VTX. When you switch channels in the VTX menu you will see additional channels from L1 to L8.
+
+
+        Event VRX Pro
+The HDzero Event VRX PRO will be used this year for DVR review, livestream and pilot ground stations.    We will have multiple receivers around the field to provide the pilots with the finest, lowest latency video available!  
+* HDZero Goggle 1, Rev 20250319
+* HDZero Goggle 2, Rev 20250715
+* HDZero Box Pro, Rev 20250715
+        Antennas
+To maximize the effectiveness of the Event VRX PRO you can use left or right handed antenna.  Goggle Modules WiFi Use
+Many of the goggle modules, goggles and radio transmitters now include WI-FI capabilities.  These have the potential to interfere with video signals of the pilots in this very congested area.  We request that you turn off all Wi-Fi capabilities, including streaming directly from your goggles.
+NEW!!! Onsite DVR Review
+This year we will have an onsite DVR review available for pilots to review every run of qualifying and each heat in a race after the race is complete!  We will provide a QR code with the link for access and this link can be used off site as well to access the heats offsite!
+DVR Review Link
+
+
+Live Streaming & Social Media 
+Help us to tell the story of the 2026 MultiGP Championship  by using our official hashtags:  #MultiGP #MultigpChamps on all of your social media posts and don’t forget to TAG @multigp in your stories and reels!.
+All official broadcasts will be published and hosted on MultiGP official Youtube Channel and links can be found on the MultiGP Champs page.
+Competition Rules
+The hierarchy of officiating is -> DVR Review/Judges/Line Judge -> Track Leader -> Race Director -> MultiGP Commissioner (Chris Thomas). Any appeals will be limited. 
+
+
+Format
+
+
+Open Class specifications:
+* Frame: Max distance of 305mm between diagonal motors
+* Weight: 800g AUW Max
+* Battery: Max Charge of 4.35V per cell
+* LEDS: Required for Night Racing, brackets (encouraged for qualifying)
+Start Blocks 
+Per the 2026 Rules and Regulations, if MultiGP is providing the start blocks, these must be used and unmodified for starts.  You may NOT add parts to the start blocks.
+Regulated VTX power output is integral to providing a successful RF environment.  Random Power Testing will also be performed.  Do not exceed 25mW, and immediately comply with any direction of the Flight Line Manager if they direct you to fix an issue. Warnings will be limited, if at all.
+In addition, any and all registered pilots must adhere to the MultiGP Code of Conduct - https://www.multigp.com/terms-of-use/
+MultiGP retains the right to remove any participant or spectator from the property for not adhering to the rules at any time.
+Finals
+This event will each have 5 mains with 16 pilots.  Only the A Main will include a Chase the Ace finish, all other brackets will end at race 14.  
+The top 4 pilots from each of the E, D, C and B mains will bump up.  This number may change depending on the number of final participants, and will be announced during qualifying, but the B and C are planned to have 4.
+When competing in this format, please follow along by listening to the Race Director that will announce something similar to: “BobbyFPV and Clark_Crash go to Race #6, no channel changes, GeorgioLOS and PilotBilly go to Race #5.  GeorgioLOS you’ll be moving to Raceband 8, same antenna”  It is the responsibility of you, your spotter, your coach, your friends or your family members to capture this information.  DO NOT ASK THE RACE DIRECTOR YOUR NEXT HEAT AND CHANNEL!!!  You may follow the heat sheets on the Livetime Page provided at the start of the race by hitting “refresh”... it SHOULD (wifi permitting) show you your next heat/channel.  You may ask the Flight Line Director (thumbs up/tablet) or a person they designate for your heat information if you are unable to find it.  Do not leave the flightline until you know your next heat, channel and antenna polarity.
+ 
+Chase the Ace Race Format for Final
+The Final 4 start with a clean slate, with the winner being the first pilot to earn two Wins (perhaps it is done in 2, but it could go 5/9 races!)  Not all races will end in Chase the Ace, and it will be clear in the pilot briefing.  The rest of the podium is decided by their combined finish positions with the lowest total, (i.e. 1, 2, 3 [6] would beat 2, 2, 3 [7]), with the tiebreaker being motocross style - meaning the ranking of the last race determines the ranking (i.e. 2, 2, 2 [6] would beat 1, 2, 3 [6]).  If no pilots finish the heat, an ACE is not awarded.
+
+
+Ironman Clause
+ If the Top Qualifier wins each of their races through the brackets to the Final 4, they will automatically win the bracket if they win the first race in the Final 4.
+Even if Chase the Ace is scheduled for a given race, it may be removed by the Track Leader/Race Director/or Chase the Ace Winner himself!
+
+
+Thank you for taking the time to at least browse through this manual!  It takes a lot of time to put this together!  I am giving out good luck Hi Five’s to anyone that says they read the manual at Champs! 
+Thank you and see you soon!
+Mark
+Aka 2dogrc.

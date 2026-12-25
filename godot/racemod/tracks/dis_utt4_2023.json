@@ -1,0 +1,200 @@
+{
+	"version": 2,
+	"id": "builtin_dis_utt4_2023",
+	"name": "Drones in School Universal Time Trial Track 4 - February 2023 virtual race",
+	"zone": "takraw",
+	"laps": 5,
+	"author": "Drones in School (MultiGP STEM Alliance)",
+	"series": "Drones in School 2023",
+	"source": "Drones in School (MultiGP STEM Alliance) 2023. https://www.dronesinschool.com/virtual; https://irp.cdn-website.com/e4c557cb/files/uploaded/UTT-Track-4.pdf",
+	"drone": {
+		"vehicle": "65mm_freestyle"
+	},
+	"items": [
+		{
+			"gate": "ZWP",
+			"pos": [
+				0.4405,
+				0.0,
+				-3.7991
+			],
+			"yaw": -93.9,
+			"on": -1
+		},
+		{
+			"gate": "ZWP",
+			"pos": [
+				0.4405,
+				1.016,
+				-3.7991
+			],
+			"yaw": -93.9,
+			"on": 0
+		},
+		{
+			"gate": "ZWP",
+			"pos": [
+				0.031,
+				0.0,
+				2.207
+			],
+			"yaw": 176.1,
+			"on": -1
+		},
+		{
+			"gate": "ZWP",
+			"pos": [
+				-8.8937,
+				0.0,
+				7.6325
+			],
+			"yaw": -3.9,
+			"on": -1
+		},
+		{
+			"gate": "ZWP",
+			"pos": [
+				-9.3961,
+				0.0,
+				1.5643
+			],
+			"yaw": -3.9,
+			"on": -1
+		},
+		{
+			"gate": "ZWN",
+			"pos": [
+				0.5668,
+				0.0,
+				2.2435
+			],
+			"yaw": -93.9,
+			"on": -1
+		},
+		{
+			"gate": "ZWNI",
+			"pos": [
+				-4.1716,
+				0.0,
+				5.5869
+			],
+			"yaw": -93.9,
+			"on": -1
+		},
+		{
+			"gate": "ZWN",
+			"pos": [
+				-5.7476,
+				0.0,
+				1.813
+			],
+			"yaw": 87.1,
+			"on": -1
+		}
+	],
+	"route": [
+		{
+			"item": 0,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 1,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 2,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 5,
+			"mark": "left",
+			"arc": false
+		},
+		{
+			"item": 2,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 6,
+			"mark": "right"
+		},
+		{
+			"item": 7,
+			"mark": "left"
+		},
+		{
+			"item": 3,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 4,
+			"opening": 0,
+			"flip": false
+		}
+	],
+	"spawn": {
+		"pos": [
+			-8.9867,
+			0.3,
+			-4.4418
+		],
+		"yaw": -93.9,
+		"auto": false
+	},
+	"line_shape": [
+		{
+			"after": 2,
+			"pos": [
+				0.1681,
+				0.57,
+				2.8277
+			]
+		},
+		{
+			"after": 2,
+			"pos": [
+				0.7767,
+				0.57,
+				2.8692
+			]
+		},
+		{
+			"after": 2,
+			"pos": [
+				1.1873,
+				0.57,
+				2.2858
+			]
+		},
+		{
+			"after": 3,
+			"pos": [
+				0.9794,
+				0.57,
+				1.6602
+			]
+		},
+		{
+			"after": 3,
+			"pos": [
+				0.4787,
+				0.57,
+				1.5058
+			]
+		},
+		{
+			"after": 3,
+			"pos": [
+				0.0804,
+				0.58,
+				1.9096
+			]
+		}
+	],
+	"class": "micro"
+}

@@ -1,0 +1,144 @@
+{
+	"version": 2,
+	"id": "builtin_dis_utt8_2024",
+	"name": "Drones in School Universal Time Trial Track 8 (2024-25 season track 1, October 2024)",
+	"zone": "three",
+	"laps": 3,
+	"author": "Drones in School (MultiGP STEM Alliance)",
+	"series": "Drones in School 2024",
+	"source": "Drones in School (MultiGP STEM Alliance) 2024. https://www.dronesinschool.com/virtual; https://irp.cdn-website.com/e4c557cb/files/uploaded/UTT-Track-8.pdf",
+	"drone": {
+		"vehicle": "65mm_freestyle"
+	},
+	"items": [
+		{
+			"gate": "ZNP",
+			"pos": [
+				0.635,
+				0.0,
+				1.3372
+			],
+			"yaw": -3.9,
+			"on": -1
+		},
+		{
+			"gate": "ZNP",
+			"pos": [
+				3.4862,
+				0.0,
+				-3.5101
+			],
+			"yaw": 176.1,
+			"on": -1
+		},
+		{
+			"gate": "ZNP",
+			"pos": [
+				-1.1723,
+				0.0,
+				-0.1612
+			],
+			"yaw": -3.9,
+			"on": -1
+		},
+		{
+			"gate": "ZNP",
+			"pos": [
+				-3.495,
+				0.0,
+				3.6517
+			],
+			"yaw": -3.9,
+			"on": -1
+		},
+		{
+			"gate": "ZNP",
+			"pos": [
+				-3.495,
+				1.016,
+				3.6517
+			],
+			"yaw": -3.9,
+			"on": 3
+		},
+		{
+			"gate": "ZNN",
+			"pos": [
+				3.2634,
+				0.0,
+				-0.2407
+			],
+			"yaw": 176.1,
+			"on": -1
+		},
+		{
+			"gate": "ZNNI",
+			"pos": [
+				3.0405,
+				0.0,
+				3.0288
+			],
+			"yaw": -3.9,
+			"on": -1
+		},
+		{
+			"gate": "ZNN",
+			"pos": [
+				-0.5611,
+				0.0,
+				4.3108
+			],
+			"yaw": -3.9,
+			"on": -1
+		}
+	],
+	"route": [
+		{
+			"item": 0,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 1,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 5,
+			"mark": "left"
+		},
+		{
+			"item": 6,
+			"mark": "right"
+		},
+		{
+			"item": 2,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 3,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 4,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 7,
+			"mark": "left"
+		}
+	],
+	"spawn": {
+		"pos": [
+			0.4276,
+			0.3,
+			4.3782
+		],
+		"yaw": -3.9,
+		"auto": false
+	},
+	"class": "micro"
+}

@@ -1,0 +1,12 @@
+; Race mod asset project for The Zone FPV (Godot 4.7.2). Only res://racemod/ is shipped (tools/build_pck.py).
+config_version=5
+
+[application]
+
+config/name="ZoneRaceMod"
+config/features=PackedStringArray("4.7", "Forward Plus")
+
+[rendering]
+
+textures/vram_compression/import_s3tc_bptc=true
+textures/vram_compression/import_etc2_astc=false

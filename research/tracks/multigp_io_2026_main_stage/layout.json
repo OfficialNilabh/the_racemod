@@ -1,0 +1,306 @@
+{
+ "name": "2026 MultiGP International Open - Main Stage / World Cup final track (Ayyykayyy)",
+ "series": "MultiGP 2026",
+ "organiser": "MultiGP",
+ "year": 2026,
+ "class": "5inch",
+ "source_urls": [
+  "https://www.multigp.com/io26/tracks/",
+  "https://www.multigp.com/wp-content/uploads/2026/05/2026_IO_WCFinal.webp"
+ ],
+ "year_evidence": "IO 2026 tracks page lists 'main stage - Designed by Ayyykayyy'; render uploaded 2026/05 as 2026_IO_WCFinal (World Cup final = Main Stage).",
+ "units": "ft",
+ "field_size": [
+  125.3,
+  113.3
+ ],
+ "laps": 3,
+ "frame": "Origin = bottom-left corner of the white track-boundary rectangle drawn in the render (image px given in each element's notes); +x along the bottom boundary to the image right, +y toward the image top; the boundary is 125.3 x 113.3 ft at the assumed scale. Pixel -> ground by a homography from the 4 boundary corners (perspective of the render removed), then scaled from gate widths. Compass orientation of the real field not published.",
+ "elements": [
+  {
+   "n": null,
+   "type": "launch",
+   "label": "start pads (SE)",
+   "x": 117.1,
+   "y": 10.8,
+   "heading_deg": 180,
+   "size": null,
+   "height": null,
+   "notes": "launch run west to the start gate (px 1172,725)"
+  },
+  {
+   "n": 1,
+   "type": "start",
+   "label": "start/finish gate (edge-on, S)",
+   "x": 77.9,
+   "y": 10.0,
+   "heading_deg": 180,
+   "size": "7x6 (assumed MultiGP standard)",
+   "height": null,
+   "notes": "timing gate inferred (px 918,730)"
+  },
+  {
+   "n": 2,
+   "type": "gate",
+   "label": "south row gate 3 (east)",
+   "x": 39.2,
+   "y": 29.8,
+   "heading_deg": 90,
+   "size": "7x6 (assumed MultiGP standard)",
+   "height": null,
+   "notes": "row of 3 gates flown as a weave (alternating directions) - assumed (px 668,600)"
+  },
+  {
+   "n": 3,
+   "type": "gate",
+   "label": "south row gate 2",
+   "x": 25.2,
+   "y": 29.8,
+   "heading_deg": 270,
+   "size": "7x6 (assumed MultiGP standard)",
+   "height": null,
+   "notes": "(px 578,600)"
+  },
+  {
+   "n": 4,
+   "type": "gate",
+   "label": "south row gate 1 (west)",
+   "x": 17.3,
+   "y": 29.8,
+   "heading_deg": 90,
+   "size": "7x6 (assumed MultiGP standard)",
+   "height": null,
+   "notes": "(px 527,600)"
+  },
+  {
+   "n": 5,
+   "type": "flag",
+   "label": "flag SW (loop)",
+   "x": 0.9,
+   "y": 29.8,
+   "heading_deg": null,
+   "size": null,
+   "height": null,
+   "notes": "(px 422,600)",
+   "pass": "left"
+  },
+  {
+   "n": 6,
+   "type": "flag",
+   "label": "flag W",
+   "x": 8.3,
+   "y": 61.8,
+   "heading_deg": null,
+   "size": null,
+   "height": null,
+   "notes": "(px 475,395). 2026-12-17: the reference draws a full circle round this flag before the gate (orbit)",
+   "pass": "right",
+   "orbit": true
+  },
+  {
+   "n": 7,
+   "type": "dive",
+   "label": "blue banner square gate W (tilted)",
+   "x": 18.7,
+   "y": 58.6,
+   "heading_deg": 0,
+   "size": "banner square gate",
+   "height": null,
+   "notes": "(px 540,415)"
+  },
+  {
+   "n": 8,
+   "type": "gate",
+   "label": "flag centre-west",
+   "x": 42.2,
+   "y": 58.6,
+   "heading_deg": 0,
+   "size": null,
+   "height": null,
+   "notes": "(px 683,415) [recheck 2026-12-19: a gate seen edge-on, not a flag]"
+  },
+  {
+   "n": 9,
+   "type": "gate",
+   "label": "edge-on gate centre-north (lower)",
+   "x": 63.2,
+   "y": 76.2,
+   "heading_deg": 0,
+   "size": "7x6 (assumed MultiGP standard)",
+   "height": null,
+   "notes": "uncertain (px 822,305)"
+  },
+  {
+   "n": 10,
+   "type": "ladder",
+   "label": "tall stacked frame (ladder) NW",
+   "x": 32.6,
+   "y": 73.7,
+   "heading_deg": 0,
+   "size": "7x6 (assumed MultiGP standard)",
+   "height": null,
+   "notes": "dark frames px 588-650,120-320: a ~3-gate-high stack seen in strong perspective (top leans out up-left ~200 px, three times a single gate); base px ~630,320. The bottom frame is narrow across the projection, so the plane is about N-S (flown E/W, heading 0 assumed). The line spirals through it with 2-3 loops - passes and levels not readable. Type other -> ladder (other is not built); was placed at the middle of the projection px 620,210",
+   "level": null
+  },
+  {
+   "n": 11,
+   "type": "flag",
+   "label": "white flag SW of the blue banner gate N",
+   "x": 32.7,
+   "y": 100.2,
+   "heading_deg": null,
+   "size": null,
+   "height": null,
+   "notes": "white feather px 618-638,105-145 leaning out NW, base px ~633,157, about 11 ft from the gate (stand-alone). The line runs E along px y ~100 just N of its base into the gate: flag on the right. Was missing. 2026-12-17: the reference draws a full circle round this flag before the gate (orbit)",
+   "pass": "right",
+   "orbit": true
+  },
+  {
+   "n": 12,
+   "type": "gate",
+   "label": "blue banner gate N (with flag)",
+   "x": 35.0,
+   "y": 111.0,
+   "heading_deg": 90,
+   "size": "7x6 (assumed MultiGP standard)",
+   "height": null,
+   "notes": "flag at px 630,115 beside it (px 648,92)"
+  },
+  {
+   "n": 13,
+   "type": "gate",
+   "label": "edge-on gate N-centre (loop round it)",
+   "x": 63.2,
+   "y": 94.0,
+   "heading_deg": 0,
+   "size": "7x6 (assumed MultiGP standard)",
+   "height": null,
+   "notes": "(px 822,195)"
+  },
+  {
+   "n": 14,
+   "type": "side2",
+   "label": "2 gates NE",
+   "x": 87.4,
+   "y": 100.6,
+   "heading_deg": 90,
+   "size": "7x6 (assumed MultiGP standard)",
+   "height": null,
+   "notes": "opening unknown (px 972,155) [recheck 2026-12-19: its plane runs east-west]",
+   "opening": 0
+  },
+  {
+   "n": 15,
+   "type": "dive",
+   "label": "blue banner square gate NE (tilted)",
+   "x": 98.6,
+   "y": 96.5,
+   "heading_deg": 180,
+   "size": "banner square gate",
+   "height": null,
+   "notes": "(px 1042,180) [recheck 2026-12-19: medium confidence]"
+  },
+  {
+   "n": 16,
+   "type": "flag",
+   "x": 90.3,
+   "y": 100.4,
+   "pass": "left",
+   "label": "flag after the dive gate",
+   "notes": "render: flag passed on the left after n15 [recheck 2026-12-19: added]"
+  },
+  {
+   "n": 17,
+   "type": "side3",
+   "label": "E row of 3 gates, east gate (flown S)",
+   "x": 94.2,
+   "y": 46.1,
+   "heading_deg": 270,
+   "size": "7x6 (assumed MultiGP standard)",
+   "height": null,
+   "notes": "3 gates in an E-W row, bars px 920-975 | 1000-1060 | 1065-1120 at y ~495 (plane E-W). The line from the NE comes down the east side and crosses the EAST gate at px ~1110 heading S = opening 0 looking south. Was one gate at px 1050,498",
+   "opening": 0
+  },
+  {
+   "n": 18,
+   "type": "side3",
+   "label": "E row, middle gate (flown N)",
+   "x": 94.2,
+   "y": 46.1,
+   "heading_deg": 90,
+   "size": "7x6 (assumed MultiGP standard)",
+   "height": null,
+   "notes": "after the bottom turn (px 1070,585) the line crosses the MIDDLE gate at px ~1030 heading N",
+   "opening": 1
+  },
+  {
+   "n": 19,
+   "type": "side3",
+   "label": "E row, west gate (flown S)",
+   "x": 94.2,
+   "y": 46.1,
+   "heading_deg": 270,
+   "size": "7x6 (assumed MultiGP standard)",
+   "height": null,
+   "notes": "the line comes down the west side and crosses the WEST gate at px ~940 heading S = opening 2 looking south, then runs SE to the SE flag",
+   "opening": 2
+  },
+  {
+   "n": 20,
+   "type": "flag",
+   "label": "flag just S of the E row (between its west and middle gates)",
+   "x": 91.8,
+   "y": 43.4,
+   "heading_deg": null,
+   "size": null,
+   "height": null,
+   "notes": "small white object px 990-1020,500-520 (feather flag, base px ~1005,512), ~0.5 m S of the row - stand-alone (not on an upright). The inner yellow circle (px 945-1020,467-530) goes round it; read counter-clockwise after the N pass: left (direction of this circle is a best reading). 2026-12-17: the inner circle is middle gate N -> over the top -> west gate S -> under this flag (flag on the left) -> SE: the flag is rounded AFTER the west gate, so it is numbered after it [recheck 2026-12-19: render: full loop round this flag (was n19)]",
+   "pass": "left",
+   "orbit": true
+  },
+  {
+   "n": 21,
+   "type": "flag",
+   "label": "flag SE",
+   "x": 102.2,
+   "y": 13.8,
+   "heading_deg": null,
+   "size": null,
+   "height": null,
+   "notes": "(px 1075,705)",
+   "pass": "right"
+  }
+ ],
+ "how_positions_were_obtained": "Measured on the official VelociDrone top-down render (racing line + guide dots) published by MultiGP: element ground positions read off zoomed crops (gate leg feet / shadow bases where visible, else the top bar), rectified with a homography from the boundary rectangle corners, aspect ratio taken from the render (camera assumed near-vertical). SCALE ASSUMED: no dimension is printed; the plain grey gates are taken as the MultiGP standard 7 ft wide gate (7x6 ft opening) and the blue banner hurdle as 10 ft. scale from 3 gate/hurdle widths: W estimates [125.3, 125.3, 135.4] ft (median 125.3); aspect H/W=0.904",
+ "confidence": "low: scale assumed (7 ft gates), positions +/-3 ft; order low in the NW quarter and the south row, medium elsewhere",
+ "gaps": [
+  "No dimensions, gate numbers or arrows published; scale assumed.",
+  "Order and direction in the NW quarter (n9-n12) and the weave through the south row (n2-n4) are best readings of an overlapping line.",
+  "The large MultiGP logo decal on the ground hides part of the centre.",
+  "NW ladder: passes/levels of the spiral through it are not readable; one pass, heading 0 (from its plane), level unknown.",
+  "E row: inner circle round the small flag between the middle and west gates - direction is a best reading.",
+  "South row weave (n2-n4) not re-decoded; the line crosses the row ~8 times (loops round the SW flag).",
+  "Coloured guide dots (blue N-centre, green NE, magenta SE, red NW) are not explained; not built. Timing gate inferred."
+ ],
+ "laps_evidence": "LiveFPV 'World Cup Finals' (mgp.livefpv.com event 506429, Jun 13 2026, linked from multigp.com/io26/results/ as World Cup Top 64 Finals): all 32 Main Events races 'Length: 3 Laps' (e.g. M1 Race #32 winner 3/59.461). The race-formats page: World Cup on the '2026 MultiGP IO Finals Track', 'Best to X Laps (X will be decided during the event)'.",
+ "audit": {
+  "date": "2026-12-16",
+  "checked_against": [
+   "2026_IO_WCFinal.png (enhanced yellow-line crops, work/audit_B/yline.py)",
+   "https://www.multigp.com/io26/race-formats/ (page text)",
+   "https://mgp.livefpv.com/results/?p=view_event&id=506429 (race lengths)"
+  ],
+  "changes": [
+   "NW 'slanted corridor' (type other, not built) -> ladder at its base (it is a ~3-gate-high stack seen in perspective), heading 90 -> 0 (plane N-S).",
+   "Added the stand-alone white flag before the N blue banner gate (pass right).",
+   "E 'gate with flag' -> a row of 3 gates (side3) flown S east gate, N middle, S west gate, with the small flag S of the row circled between (left).",
+   "laps null -> 3 (LiveFPV World Cup Finals)."
+  ],
+  "remaining_doubts": [
+   "NW ladder passes/levels/heading",
+   "south row weave",
+   "E-row flag circle direction",
+   "scale +-15 %"
+  ]
+ }
+}

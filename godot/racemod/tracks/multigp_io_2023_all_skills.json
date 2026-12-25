@@ -1,0 +1,235 @@
+{
+	"version": 2,
+	"id": "builtin_multigp_io_2023_all_skills",
+	"name": "2023 MultiGP International Open - Five33 All Skills Track (Groovy 2021 GQ design, championship-size gates)",
+	"zone": "large",
+	"laps": 3,
+	"author": "MultiGP",
+	"series": "MultiGP 2023",
+	"source": "MultiGP 2023. https://www.multigp.com/io23/tracks/all-skills-track/; https://www.multigp.com/wp-content/uploads/2023/06/All-Skills-Overhead-Shot.png",
+	"drone": {
+		"vehicle": "5in_racer"
+	},
+	"items": [
+		{
+			"gate": "ZKS",
+			"pos": [
+				24.0554,
+				0.0,
+				9.1562
+			],
+			"yaw": 0.0,
+			"on": -1
+		},
+		{
+			"gate": "ZKG",
+			"pos": [
+				6.7434,
+				0.0,
+				11.4122
+			],
+			"yaw": 121.0,
+			"on": -1
+		},
+		{
+			"gate": "ZKG",
+			"pos": [
+				-10.0206,
+				0.0,
+				6.2302
+			],
+			"yaw": -95.0,
+			"on": -1
+		},
+		{
+			"gate": "ZKM",
+			"pos": [
+				-9.7466,
+				0.0,
+				0.2872
+			],
+			"yaw": 90.0,
+			"on": -1
+		},
+		{
+			"gate": "ZKG",
+			"pos": [
+				-9.7466,
+				2.471,
+				0.2872
+			],
+			"yaw": 90.0,
+			"on": 3
+		},
+		{
+			"gate": "ZKG",
+			"pos": [
+				-28.3396,
+				0.0,
+				-0.5668
+			],
+			"yaw": -100.0,
+			"on": -1
+		},
+		{
+			"gate": "ZKM",
+			"pos": [
+				-4.8696,
+				0.0,
+				-16.1118
+			],
+			"yaw": -180.0,
+			"on": -1
+		},
+		{
+			"gate": "ZKG",
+			"pos": [
+				-4.8696,
+				2.471,
+				-16.1118
+			],
+			"yaw": -180.0,
+			"on": 6
+		},
+		{
+			"gate": "ZKG",
+			"pos": [
+				1.1344,
+				0.0,
+				-16.3858
+			],
+			"yaw": -180.0,
+			"on": -1
+		},
+		{
+			"gate": "ZKG",
+			"pos": [
+				11.0714,
+				0.0,
+				-9.3148
+			],
+			"yaw": -6.0,
+			"on": -1
+		},
+		{
+			"gate": "ZKG",
+			"pos": [
+				21.6174,
+				0.0,
+				-18.8848
+			],
+			"yaw": -90.0,
+			"on": -1
+		},
+		{
+			"gate": "ZKG",
+			"pos": [
+				28.1404,
+				0.0,
+				-10.2898
+			],
+			"yaw": 173.0,
+			"on": -1
+		},
+		{
+			"gate": "ZKXTI",
+			"pos": [
+				-15.2026,
+				0.0,
+				13.3932
+			],
+			"yaw": -150.4,
+			"on": -1
+		},
+		{
+			"gate": "ZKXTI",
+			"pos": [
+				-13.4346,
+				0.0,
+				-11.4478
+			],
+			"yaw": 158.0,
+			"on": -1
+		}
+	],
+	"route": [
+		{
+			"item": 0,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 1,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 12,
+			"mark": "right"
+		},
+		{
+			"item": 2,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 4,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 5,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 3,
+			"opening": 0,
+			"flip": true
+		},
+		{
+			"item": 13,
+			"mark": "right"
+		},
+		{
+			"item": 7,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 6,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 8,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 9,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 10,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 11,
+			"opening": 0,
+			"flip": false
+		}
+	],
+	"spawn": {
+		"pos": [
+			16.3444,
+			0.3,
+			19.8852
+		],
+		"yaw": -30.0,
+		"auto": false
+	},
+	"class": "5inch"
+}

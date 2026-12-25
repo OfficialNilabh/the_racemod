@@ -1,0 +1,1018 @@
+{
+ "version": 2,
+ "map": {
+  "min": [
+   -300.0,
+   -4.0,
+   -205.0
+  ],
+  "max": [
+   245.0,
+   92.0,
+   155.0
+  ]
+ },
+ "zones": {
+  "large": {
+   "label": "Football pitch",
+   "title": "Football pitch",
+   "drone_class": "5inch",
+   "grid": 3.048,
+   "fine_grid": 1.524,
+   "bounds": {
+    "min": [
+     -35.975,
+     16.625,
+     -60.629
+    ],
+    "max": [
+     65.825,
+     46.625,
+     5.171
+    ]
+   },
+   "yaw": 0.0,
+   "half": [
+    50.9,
+    32.9
+   ],
+   "ground_y": 16.625,
+   "mirror": "court",
+   "camera": {
+    "pos": [
+     14.925,
+     72.299,
+     48.799
+    ],
+    "look_at": [
+     14.925,
+     16.625,
+     -27.829
+    ],
+    "fov": 55.0
+   },
+   "spawn": {
+    "pos": [
+     -29.275,
+     16.625,
+     -27.729
+    ],
+    "yaw": -90.0
+   },
+   "lights": [],
+   "board": {
+    "pos": [
+     40.025,
+     22.39,
+     -62.129
+    ],
+    "yaw": 0.0,
+    "width": 11.0,
+    "post": true
+   }
+  },
+  "medium": {
+   "label": "Futsal court",
+   "title": "Futsal court",
+   "drone_class": "micro",
+   "grid": 1.524,
+   "fine_grid": 0.762,
+   "bounds": {
+    "min": [
+     -66.098,
+     16.225,
+     104.754
+    ],
+    "max": [
+     -24.626,
+     46.225,
+     130.421
+    ]
+   },
+   "yaw": -3.9,
+   "half": [
+    20.0,
+    11.5
+   ],
+   "ground_y": 16.225,
+   "mirror": "court",
+   "camera": {
+    "pos": [
+     -47.179,
+     37.839,
+     147.181
+    ],
+    "look_at": [
+     -45.156,
+     16.225,
+     117.502
+    ],
+    "fov": 55.0
+   },
+   "spawn": {
+    "pos": [
+     -59.33,
+     16.225,
+     116.636
+    ],
+    "yaw": -93.9
+   },
+   "lights": [],
+   "board": {
+    "pos": [
+     -29.161,
+     22.105,
+     105.662
+    ],
+    "yaw": -3.9,
+    "width": 4.5,
+    "post": true
+   }
+  },
+  "small": {
+   "label": "Pearl Hall",
+   "title": "Pearl Hall",
+   "drone_class": "whoop",
+   "grid": 0.3048,
+   "fine_grid": 0.1524,
+   "bounds": {
+    "min": [
+     -185.135,
+     17.73,
+     -57.473
+    ],
+    "max": [
+     -127.935,
+     26.73,
+     -0.273
+    ]
+   },
+   "yaw": 0.0,
+   "half": [
+    28.6,
+    28.6
+   ],
+   "ground_y": 17.73,
+   "mirror": "court",
+   "camera": {
+    "pos": [
+     -181.135,
+     7.03,
+     -53.573
+    ],
+    "look_at": [
+     -156.535,
+     18.73,
+     -28.973
+    ],
+    "fov": 80.0
+   },
+   "spawn": {
+    "pos": [
+     -179.135,
+     17.73,
+     -28.873
+    ],
+    "yaw": -90.0
+   },
+   "lights": [],
+   "ceiling": 26.73,
+   "board": {
+    "pos": [
+     -156.535,
+     24.33,
+     -0.573
+    ],
+    "yaw": -180.0,
+    "width": 8.0,
+    "post": false
+   }
+  },
+  "track": {
+   "label": "Running track",
+   "title": "Running track",
+   "drone_class": "5inch",
+   "grid": 3.048,
+   "fine_grid": 1.524,
+   "bounds": {
+    "min": [
+     97.128,
+     7.325,
+     -160.866
+    ],
+    "max": [
+     238.893,
+     37.325,
+     26.797
+    ]
+   },
+   "yaw": 67.7,
+   "half": [
+    84.15,
+    42.1
+   ],
+   "ground_y": 7.325,
+   "mirror": "court",
+   "camera": {
+    "pos": [
+     57.279,
+     94.279,
+     -112.449
+    ],
+    "look_at": [
+     168.01,
+     7.325,
+     -67.035
+    ],
+    "fov": 55.0
+   },
+   "spawn": {
+    "pos": [
+     138.413,
+     7.325,
+     5.131
+    ],
+    "yaw": -22.3
+   },
+   "lights": [],
+   "board": {
+    "pos": [
+     215.629,
+     12.89,
+     -69.295
+    ],
+    "yaw": -112.3,
+    "width": 11.0,
+    "post": true
+   }
+  },
+  "field3": {
+   "label": "South pitch",
+   "title": "South pitch",
+   "drone_class": "5inch",
+   "grid": 3.048,
+   "fine_grid": 1.524,
+   "bounds": {
+    "min": [
+     -57.173,
+     16.625,
+     13.307
+    ],
+    "max": [
+     46.582,
+     46.625,
+     74.204
+    ]
+   },
+   "yaw": -3.9,
+   "half": [
+    50.15,
+    27.1
+   ],
+   "ground_y": 16.625,
+   "mirror": "court",
+   "camera": {
+    "pos": [
+     -10.058,
+     69.489,
+     116.561
+    ],
+    "look_at": [
+     -5.11,
+     16.625,
+     43.969
+    ],
+    "fov": 55.0
+   },
+   "spawn": {
+    "pos": [
+     -49.194,
+     16.625,
+     40.763
+    ],
+    "yaw": -93.9
+   },
+   "lights": [],
+   "board": {
+    "pos": [
+     -3.323,
+     22.39,
+     14.823
+    ],
+    "yaw": -3.9,
+    "width": 11.0,
+    "post": true
+   }
+  },
+  "tennis1": {
+   "label": "Tennis courts",
+   "title": "Tennis courts",
+   "drone_class": "5inch",
+   "grid": 3.048,
+   "fine_grid": 1.524,
+   "bounds": {
+    "min": [
+     -234.533,
+     26.525,
+     -17.444
+    ],
+    "max": [
+     -199.652,
+     56.525,
+     55.635
+    ]
+   },
+   "yaw": 89.7,
+   "half": [
+    36.45,
+    17.25
+   ],
+   "ground_y": 26.525,
+   "mirror": "track",
+   "camera": {
+    "pos": [
+     -217.33,
+     71.67,
+     64.34
+    ],
+    "look_at": [
+     -217.093,
+     26.525,
+     19.196
+    ],
+    "fov": 55.0
+   },
+   "spawn": {
+    "pos": [
+     -217.254,
+     26.525,
+     49.895
+    ],
+    "yaw": -0.3
+   },
+   "lights": [],
+   "board": {
+    "pos": [
+     -216.895,
+     32.541,
+     -18.704
+    ],
+    "yaw": -0.3,
+    "width": 8.1,
+    "post": true
+   }
+  },
+  "tennis2": {
+   "label": "Upper tennis courts",
+   "title": "Upper tennis courts",
+   "drone_class": "5inch",
+   "grid": 3.048,
+   "fine_grid": 1.524,
+   "bounds": {
+    "min": [
+     -277.102,
+     35.725,
+     -6.45
+    ],
+    "max": [
+     -242.874,
+     65.725,
+     55.284
+    ]
+   },
+   "yaw": 89.6,
+   "half": [
+    30.75,
+    16.9
+   ],
+   "ground_y": 35.725,
+   "mirror": "court",
+   "camera": {
+    "pos": [
+     -299.367,
+     75.105,
+     24.142
+    ],
+    "look_at": [
+     -259.988,
+     35.725,
+     24.417
+    ],
+    "fov": 55.0
+   },
+   "spawn": {
+    "pos": [
+     -260.163,
+     35.725,
+     49.416
+    ],
+    "yaw": -0.4
+   },
+   "lights": [],
+   "board": {
+    "pos": [
+     -241.737,
+     41.178,
+     17.104
+    ],
+    "yaw": -90.4,
+    "width": 6.8,
+    "post": true
+   }
+  },
+  "basket": {
+   "label": "Basketball courts",
+   "title": "Basketball courts",
+   "drone_class": "micro",
+   "grid": 1.524,
+   "fine_grid": 0.762,
+   "bounds": {
+    "min": [
+     -144.148,
+     15.925,
+     97.528
+    ],
+    "max": [
+     -78.329,
+     45.925,
+     124.079
+    ]
+   },
+   "yaw": -6.9,
+   "half": [
+    32.0,
+    9.5
+   ],
+   "ground_y": 15.925,
+   "mirror": "court",
+   "camera": {
+    "pos": [
+     -88.82,
+     47.124,
+     74.113
+    ],
+    "look_at": [
+     -111.512,
+     15.925,
+     110.569
+    ],
+    "fov": 55.0
+   },
+   "spawn": {
+    "pos": [
+     -137.646,
+     15.925,
+     107.608
+    ],
+    "yaw": -96.9
+   },
+   "lights": [],
+   "board": {
+    "pos": [
+     -144.794,
+     21.761,
+     106.743
+    ],
+    "yaw": 83.1,
+    "width": 7.1,
+    "post": true
+   }
+  },
+  "rink": {
+   "label": "Roller rink",
+   "title": "Roller rink",
+   "drone_class": "micro",
+   "grid": 1.524,
+   "fine_grid": 0.762,
+   "bounds": {
+    "min": [
+     85.333,
+     10.825,
+     7.122
+    ],
+    "max": [
+     111.301,
+     40.825,
+     54.524
+    ]
+   },
+   "yaw": -83.4,
+   "half": [
+    22.65,
+    10.45
+   ],
+   "ground_y": 10.825,
+   "mirror": "court",
+   "camera": {
+    "pos": [
+     68.131,
+     33.032,
+     34.114
+    ],
+    "look_at": [
+     98.493,
+     10.825,
+     30.601
+    ],
+    "fov": 55.0
+   },
+   "spawn": {
+    "pos": [
+     96.478,
+     10.825,
+     14.929
+    ],
+    "yaw": -173.4
+   },
+   "lights": [],
+   "pale": true,
+   "board": {
+    "pos": [
+     109.641,
+     14.591,
+     29.513
+    ],
+    "yaw": -83.4,
+    "width": 4.8,
+    "post": true
+   }
+  },
+  "volley": {
+   "label": "Volleyball courts",
+   "title": "Volleyball courts",
+   "drone_class": "micro",
+   "grid": 1.524,
+   "fine_grid": 0.762,
+   "bounds": {
+    "min": [
+     -23.231,
+     16.225,
+     107.206
+    ],
+    "max": [
+     9.33,
+     46.225,
+     133.259
+    ]
+   },
+   "yaw": -3.9,
+   "half": [
+    15.5,
+    12.0
+   ],
+   "ground_y": 16.225,
+   "mirror": "track",
+   "camera": {
+    "pos": [
+     -7.997,
+     36.512,
+     147.346
+    ],
+    "look_at": [
+     -6.098,
+     16.225,
+     119.488
+    ],
+    "fov": 55.0
+   },
+   "spawn": {
+    "pos": [
+     -18.863,
+     16.225,
+     119.42
+    ],
+    "yaw": -93.9
+   },
+   "lights": [],
+   "board": {
+    "pos": [
+     -5.985,
+     20.005,
+     106.065
+    ],
+    "yaw": -3.9,
+    "width": 4.5,
+    "post": true
+   }
+  },
+  "three": {
+   "label": "3x3 courts",
+   "title": "3x3 courts",
+   "drone_class": "micro",
+   "grid": 1.524,
+   "fine_grid": 0.762,
+   "bounds": {
+    "min": [
+     -30.298,
+     16.225,
+     76.621
+    ],
+    "max": [
+     -3.066,
+     46.225,
+     97.345
+    ]
+   },
+   "yaw": -3.9,
+   "half": [
+    13.0,
+    9.5
+   ],
+   "ground_y": 16.225,
+   "mirror": "track",
+   "camera": {
+    "pos": [
+     -18.138,
+     31.78,
+     108.343
+    ],
+    "look_at": [
+     -16.682,
+     16.225,
+     86.983
+    ],
+    "fov": 55.0
+   },
+   "spawn": {
+    "pos": [
+     -26.11,
+     16.225,
+     86.34
+    ],
+    "yaw": -93.9
+   },
+   "lights": [],
+   "pale": true,
+   "board": {
+    "pos": [
+     -15.92,
+     20.005,
+     75.809
+    ],
+    "yaw": -3.9,
+    "width": 4.5,
+    "post": true
+   }
+  },
+  "pickle": {
+   "label": "Pickleball courts",
+   "title": "Pickleball courts",
+   "drone_class": "micro",
+   "grid": 1.524,
+   "fine_grid": 0.762,
+   "bounds": {
+    "min": [
+     9.517,
+     16.225,
+     106.465
+    ],
+    "max": [
+     29.638,
+     46.225,
+     135.047
+    ]
+   },
+   "yaw": 86.1,
+   "half": [
+    13.7,
+    9.15
+   ],
+   "ground_y": 16.225,
+   "mirror": "track",
+   "camera": {
+    "pos": [
+     40.621,
+     31.659,
+     122.191
+    ],
+    "look_at": [
+     19.427,
+     16.225,
+     120.746
+    ],
+    "fov": 55.0
+   },
+   "spawn": {
+    "pos": [
+     18.92,
+     16.225,
+     130.394
+    ],
+    "yaw": -3.9
+   },
+   "lights": [],
+   "pale": true,
+   "board": {
+    "pos": [
+     8.902,
+     20.005,
+     120.028
+    ],
+    "yaw": 86.1,
+    "width": 4.5,
+    "post": true
+   }
+  },
+  "takraw": {
+   "label": "Sepak takraw courts",
+   "title": "Sepak takraw courts",
+   "drone_class": "micro",
+   "grid": 1.524,
+   "fine_grid": 0.762,
+   "bounds": {
+    "min": [
+     -2.013,
+     16.225,
+     78.483
+    ],
+    "max": [
+     20.381,
+     46.225,
+     101.062
+    ]
+   },
+   "yaw": -3.9,
+   "half": [
+    10.5,
+    10.6
+   ],
+   "ground_y": 16.225,
+   "mirror": "track",
+   "camera": {
+    "pos": [
+     7.836,
+     30.628,
+     109.551
+    ],
+    "look_at": [
+     9.184,
+     16.225,
+     89.772
+    ],
+    "fov": 55.0
+   },
+   "spawn": {
+    "pos": [
+     1.502,
+     16.225,
+     89.249
+    ],
+    "yaw": -93.9
+   },
+   "lights": [],
+   "board": {
+    "pos": [
+     12.648,
+     20.005,
+     77.78
+    ],
+    "yaw": -3.9,
+    "width": 4.5,
+    "post": true
+   }
+  },
+  "bowls": {
+   "label": "Skate bowls",
+   "title": "Skate bowls",
+   "drone_class": "micro",
+   "grid": 1.524,
+   "fine_grid": 0.762,
+   "bounds": {
+    "min": [
+     -145.228,
+     15.905,
+     25.098
+    ],
+    "max": [
+     -74.211,
+     45.905,
+     96.114
+    ]
+   },
+   "yaw": 54.4,
+   "half": [
+    25.45,
+    25.45
+   ],
+   "ground_y": 15.905,
+   "mirror": "track",
+   "camera": {
+    "pos": [
+     -149.285,
+     51.259,
+     32.28
+    ],
+    "look_at": [
+     -109.72,
+     15.905,
+     60.606
+    ],
+    "fov": 55.0
+   },
+   "spawn": {
+    "pos": [
+     -121.944,
+     15.905,
+     77.681
+    ],
+    "yaw": -35.6
+   },
+   "lights": [],
+   "pale": true,
+   "board": {
+    "pos": [
+     -79.115,
+     19.923,
+     74.547
+    ],
+    "yaw": -125.6,
+    "width": 5.9,
+    "post": true
+   }
+  },
+  "climb": {
+   "label": "Climbing arena",
+   "title": "Climbing arena",
+   "drone_class": "micro",
+   "grid": 1.524,
+   "fine_grid": 0.762,
+   "bounds": {
+    "min": [
+     -84.493,
+     13.0,
+     -123.564
+    ],
+    "max": [
+     -40.493,
+     43.0,
+     -95.827
+    ]
+   },
+   "yaw": -9.9,
+   "half": [
+    20.5,
+    10.5
+   ],
+   "ground_y": 13.0,
+   "mirror": "track",
+   "camera": {
+    "pos": [
+     -67.97,
+     37.237,
+     -78.31
+    ],
+    "look_at": [
+     -62.235,
+     13.0,
+     -111.173
+    ],
+    "fov": 55.0
+   },
+   "spawn": {
+    "pos": [
+     -79.239,
+     13.0,
+     -112.618
+    ],
+    "yaw": -99.9
+   },
+   "lights": [],
+   "roof": 20.5,
+   "pale": true,
+   "board": {
+    "pos": [
+     -70.166,
+     16.667,
+     -97.838
+    ],
+    "yaw": 170.1,
+    "width": 5.1,
+    "post": true
+   }
+  },
+  "padel": {
+   "label": "Padel courts",
+   "title": "Padel courts",
+   "drone_class": "whoop",
+   "grid": 0.3048,
+   "fine_grid": 0.1524,
+   "bounds": {
+    "min": [
+     -278.827,
+     30.525,
+     -38.995
+    ],
+    "max": [
+     -255.694,
+     60.525,
+     -13.375
+    ]
+   },
+   "yaw": 89.7,
+   "half": [
+    12.75,
+    11.5
+   ],
+   "ground_y": 30.525,
+   "mirror": "track",
+   "camera": {
+    "pos": [
+     -290.155,
+     47.159,
+     -26.305
+    ],
+    "look_at": [
+     -267.261,
+     30.525,
+     -26.185
+    ],
+    "fov": 55.0
+   },
+   "spawn": {
+    "pos": [
+     -267.308,
+     30.525,
+     -17.085
+    ],
+    "yaw": -0.3
+   },
+   "lights": [],
+   "board": {
+    "pos": [
+     -253.661,
+     35.03,
+     -26.114
+    ],
+    "yaw": -90.3,
+    "width": 4.5,
+    "post": true
+   }
+  },
+  "tables": {
+   "label": "Table tennis pavilion",
+   "title": "Table tennis pavilion",
+   "drone_class": "whoop",
+   "grid": 0.3048,
+   "fine_grid": 0.1524,
+   "bounds": {
+    "min": [
+     155.821,
+     4.725,
+     72.745
+    ],
+    "max": [
+     176.409,
+     8.125,
+     110.73
+    ]
+   },
+   "yaw": -79.9,
+   "half": [
+    18.0,
+    7.25
+   ],
+   "ground_y": 4.725,
+   "mirror": "track",
+   "camera": {
+    "pos": [
+     156.716,
+     2.425,
+     118.806
+    ],
+    "look_at": [
+     166.115,
+     5.725,
+     91.738
+    ],
+    "fov": 70.0
+   },
+   "spawn": {
+    "pos": [
+     163.66,
+     4.725,
+     77.955
+    ],
+    "yaw": -169.9
+   },
+   "lights": [],
+   "ceiling": 8.125,
+   "board": {
+    "pos": [
+     176.157,
+     8.23,
+     89.949
+    ],
+    "yaw": -79.9,
+    "width": 4.5,
+    "post": true
+   }
+  }
+ },
+ "notes": {
+  "coords": "metres, x east, y up, z south; a place's bounds are the box round its turned court",
+  "yaw": "degrees about +Y; the court's long side runs along its own x",
+  "mirror": "court: a mirrored track is mirrored about the middle of the court; track: about its own middle",
+  "ceiling": "height of the roof tracks stay under",
+  "source": "Kowloon Tsai Park, laid out after OpenStreetMap, (c) OpenStreetMap contributors"
+ }
+}

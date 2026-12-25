@@ -1,0 +1,270 @@
+{
+	"version": 2,
+	"id": "builtin_style_whoop_4",
+	"name": "Whoop Gates 4 - Hard",
+	"zone": "climb",
+	"class": "whoop",
+	"laps": 3,
+	"author": "The Zone race mod",
+	"series": "AI",
+	"style": "whoop",
+	"level": 4,
+	"source": "Original track for the race mod: 25 in whoop PVC gates of one colour set and their doubles; in the whoop room.",
+	"variant": 77,
+	"drone": {
+		"vehicle": "65mm_freestyle"
+	},
+	"items": [
+		{
+			"gate": "ZYWS",
+			"pos": [
+				7.2055,
+				0.0,
+				9.6385
+			],
+			"yaw": 80.1,
+			"on": -1
+		},
+		{
+			"gate": "ZYWE",
+			"pos": [
+				6.0924,
+				0.0,
+				9.4442
+			],
+			"yaw": 80.1,
+			"on": -1
+		},
+		{
+			"gate": "ZYW",
+			"pos": [
+				6.0125,
+				0.0,
+				7.9187
+			],
+			"yaw": -99.9,
+			"on": -1
+		},
+		{
+			"gate": "ZYW",
+			"pos": [
+				6.4511,
+				0.0,
+				6.836
+			],
+			"yaw": 80.1,
+			"on": -1
+		},
+		{
+			"gate": "ZYWE",
+			"pos": [
+				5.7635,
+				0.0,
+				6.716
+			],
+			"yaw": 80.1,
+			"on": -1
+		},
+		{
+			"gate": "ZYNI",
+			"pos": [
+				6.1776,
+				0.0,
+				5.0819
+			],
+			"yaw": 80.1,
+			"on": -1
+		},
+		{
+			"gate": "ZYN",
+			"pos": [
+				6.8278,
+				0.0,
+				5.1954
+			],
+			"yaw": -99.9,
+			"on": -1
+		},
+		{
+			"gate": "ZYNI",
+			"pos": [
+				7.478,
+				0.0,
+				5.3089
+			],
+			"yaw": 80.1,
+			"on": -1
+		},
+		{
+			"gate": "ZYN",
+			"pos": [
+				8.1282,
+				0.0,
+				5.4223
+			],
+			"yaw": -99.9,
+			"on": -1
+		},
+		{
+			"gate": "ZYW",
+			"pos": [
+				8.9832,
+				0.0,
+				7.0201
+			],
+			"yaw": 80.1,
+			"on": -1
+		},
+		{
+			"gate": "ZYW",
+			"pos": [
+				8.8443,
+				0.0,
+				7.8161
+			],
+			"yaw": 80.1,
+			"on": -1,
+			"beside": 9
+		},
+		{
+			"gate": "ZYW",
+			"pos": [
+				8.7055,
+				0.0,
+				8.6111
+			],
+			"yaw": 80.1,
+			"on": -1,
+			"beside": 9
+		},
+		{
+			"gate": "ZYNI",
+			"pos": [
+				4.9023,
+				0.0,
+				8.9167
+			],
+			"yaw": -144.9,
+			"on": -1
+		},
+		{
+			"gate": "ZYN",
+			"pos": [
+				7.4622,
+				0.0,
+				7.5921
+			],
+			"yaw": 90.2,
+			"on": -1
+		},
+		{
+			"gate": "ZYNI",
+			"pos": [
+				5.2576,
+				0.0,
+				5.1477
+			],
+			"yaw": 125.1,
+			"on": -1
+		},
+		{
+			"gate": "ZYNI",
+			"pos": [
+				8.9705,
+				0.0,
+				5.7957
+			],
+			"yaw": 35.1,
+			"on": -1
+		}
+	],
+	"route": [
+		{
+			"item": 0,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 1,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 1,
+			"opening": 1,
+			"flip": false
+		},
+		{
+			"item": 12,
+			"mark": "right",
+			"orbit": true
+		},
+		{
+			"item": 2,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 13,
+			"mark": "left"
+		},
+		{
+			"item": 3,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 4,
+			"opening": 1,
+			"flip": false
+		},
+		{
+			"item": 14,
+			"mark": "right"
+		},
+		{
+			"item": 5,
+			"mark": "right"
+		},
+		{
+			"item": 6,
+			"mark": "left"
+		},
+		{
+			"item": 7,
+			"mark": "right"
+		},
+		{
+			"item": 8,
+			"mark": "left"
+		},
+		{
+			"item": 15,
+			"mark": "right"
+		},
+		{
+			"item": 9,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 10,
+			"opening": 0,
+			"flip": true
+		},
+		{
+			"item": 11,
+			"opening": 0,
+			"flip": false
+		}
+	],
+	"spawn": {
+		"pos": [
+			7.9936,
+			0.3,
+			9.776
+		],
+		"yaw": 80.1,
+		"auto": false
+	}
+}

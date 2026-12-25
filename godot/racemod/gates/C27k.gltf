@@ -1,0 +1,173 @@
+{
+ "asset": {
+  "generator": "Khronos glTF Blender I/O v5.3.43",
+  "version": "2.0"
+ },
+ "scene": 0,
+ "scenes": [
+  {
+   "name": "Scene",
+   "nodes": [
+    0
+   ]
+  }
+ ],
+ "nodes": [
+  {
+   "mesh": 0,
+   "name": "Mesh"
+  }
+ ],
+ "meshes": [
+  {
+   "name": "C27k",
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2,
+      "TANGENT": 3
+     },
+     "indices": 4,
+     "material": 0
+    }
+   ]
+  }
+ ],
+ "accessors": [
+  {
+   "bufferView": 0,
+   "componentType": 5126,
+   "count": 22370,
+   "max": [
+    1.1863014698028564,
+    2.0503625869750977,
+    1.1858831644058228
+   ],
+   "min": [
+    -1.18451988697052,
+    0.06826245784759521,
+    -1.18503999710083
+   ],
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 1,
+   "componentType": 5126,
+   "count": 22370,
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 2,
+   "componentType": 5126,
+   "count": 22370,
+   "type": "VEC2"
+  },
+  {
+   "bufferView": 3,
+   "componentType": 5126,
+   "count": 22370,
+   "type": "VEC4"
+  },
+  {
+   "bufferView": 4,
+   "componentType": 5123,
+   "count": 84132,
+   "type": "SCALAR"
+  }
+ ],
+ "bufferViews": [
+  {
+   "buffer": 0,
+   "byteLength": 268440,
+   "byteOffset": 0,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteLength": 268440,
+   "byteOffset": 268440,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteLength": 178960,
+   "byteOffset": 536880,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteLength": 357920,
+   "byteOffset": 715840,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteLength": 168264,
+   "byteOffset": 1073760,
+   "target": 34963
+  }
+ ],
+ "buffers": [
+  {
+   "byteLength": 1242024,
+   "uri": "C27k.bin"
+  }
+ ],
+ "images": [
+  {
+   "uri": "C27k_BaseColor.png",
+   "name": "C27k_BaseColor"
+  },
+  {
+   "uri": "C27k_Normal.png",
+   "name": "C27k_Normal"
+  },
+  {
+   "uri": "C27k_ORM.png",
+   "name": "C27k_ORM"
+  }
+ ],
+ "samplers": [
+  {
+   "magFilter": 9729,
+   "minFilter": 9987,
+   "wrapS": 10497,
+   "wrapT": 10497
+  }
+ ],
+ "textures": [
+  {
+   "sampler": 0,
+   "source": 0
+  },
+  {
+   "sampler": 0,
+   "source": 1
+  },
+  {
+   "sampler": 0,
+   "source": 2
+  }
+ ],
+ "materials": [
+  {
+   "name": "PBR_C27k",
+   "doubleSided": false,
+   "pbrMetallicRoughness": {
+    "baseColorTexture": {
+     "index": 0
+    },
+    "metallicRoughnessTexture": {
+     "index": 2
+    },
+    "metallicFactor": 1.0,
+    "roughnessFactor": 1.0
+   },
+   "normalTexture": {
+    "index": 1
+   }
+  }
+ ]
+}

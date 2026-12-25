@@ -1,0 +1,286 @@
+{
+	"version": 2,
+	"id": "builtin_multigp_io_2025_all_skills",
+	"name": "2025 MultiGP International Open - ORQA All Skills track (AyyyKayyy)",
+	"zone": "tennis2",
+	"laps": 3,
+	"author": "MultiGP",
+	"series": "MultiGP 2025",
+	"source": "MultiGP 2025. https://www.multigp.com/io25/tracks/allskills/; https://www.multigp.com/wp-content/uploads/2025/05/IO25-All_Skills_Line.webp",
+	"drone": {
+		"vehicle": "5in_racer"
+	},
+	"items": [
+		{
+			"gate": "ZCS",
+			"pos": [
+				12.8513,
+				0.0,
+				-1.6004
+			],
+			"yaw": -0.4,
+			"on": -1
+		},
+		{
+			"gate": "ZCG",
+			"pos": [
+				12.7713,
+				0.0,
+				-20.6514
+			],
+			"yaw": -0.4,
+			"on": -1
+		},
+		{
+			"gate": "ZCG",
+			"pos": [
+				-0.9811,
+				0.0,
+				-11.1762
+			],
+			"yaw": 89.6,
+			"on": -1
+		},
+		{
+			"gate": "ZCG",
+			"pos": [
+				0.9821,
+				0.0,
+				-8.4804
+			],
+			"yaw": 179.6,
+			"on": -1
+		},
+		{
+			"gate": "ZCG",
+			"pos": [
+				4.212,
+				0.0,
+				-8.4579
+			],
+			"yaw": -0.4,
+			"on": -1
+		},
+		{
+			"gate": "ZCG",
+			"pos": [
+				4.0195,
+				0.0,
+				-20.1335
+			],
+			"yaw": -0.4,
+			"on": -1
+		},
+		{
+			"gate": "ZCG",
+			"pos": [
+				-4.5322,
+				0.0,
+				-8.8849
+			],
+			"yaw": 179.6,
+			"on": -1
+		},
+		{
+			"gate": "ZCD",
+			"pos": [
+				-6.3605,
+				0.0,
+				17.2239
+			],
+			"yaw": -135.4,
+			"on": -1
+		},
+		{
+			"gate": "ZCG",
+			"pos": [
+				4.8728,
+				0.0,
+				23.5205
+			],
+			"yaw": -90.4,
+			"on": -1
+		},
+		{
+			"gate": "ZCX",
+			"pos": [
+				5.5235,
+				2.474,
+				-20.123
+			],
+			"yaw": -0.4,
+			"on": 5
+		},
+		{
+			"gate": "ZCXTI",
+			"pos": [
+				6.071,
+				0.0,
+				-12.743
+			],
+			"yaw": -90.4,
+			"on": -1
+		},
+		{
+			"gate": "ZCXT",
+			"pos": [
+				-2.9203,
+				0.0,
+				-25.9121
+			],
+			"yaw": 112.4,
+			"on": -1
+		},
+		{
+			"gate": "ZCXT",
+			"pos": [
+				-5.1072,
+				0.0,
+				3.5774
+			],
+			"yaw": 170.0,
+			"on": -1
+		},
+		{
+			"gate": "ZCXTI",
+			"pos": [
+				-1.0961,
+				0.0,
+				14.0306
+			],
+			"yaw": -90.4,
+			"on": -1
+		},
+		{
+			"gate": "ZCXTI",
+			"pos": [
+				7.104,
+				0.0,
+				13.9049
+			],
+			"yaw": 163.3,
+			"on": -1
+		}
+	],
+	"route": [
+		{
+			"item": 0,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 1,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 9,
+			"mark": "left"
+		},
+		{
+			"item": 1,
+			"opening": 0,
+			"flip": true
+		},
+		{
+			"item": 10,
+			"mark": "right"
+		},
+		{
+			"item": 2,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 3,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 4,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 5,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 11,
+			"mark": "left",
+			"orbit": true
+		},
+		{
+			"item": 6,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 12,
+			"mark": "left"
+		},
+		{
+			"item": 13,
+			"mark": "right"
+		},
+		{
+			"item": 7,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 8,
+			"opening": 0,
+			"flip": false
+		},
+		{
+			"item": 14,
+			"mark": "right"
+		}
+	],
+	"spawn": {
+		"pos": [
+			12.4905,
+			0.3,
+			23.8787
+		],
+		"yaw": -0.4,
+		"auto": false
+	},
+	"line_shape": [
+		{
+			"after": 1,
+			"pos": [
+				9.0016,
+				0.92,
+				-26.0079
+			]
+		},
+		{
+			"after": 1,
+			"pos": [
+				6.7941,
+				0.92,
+				-24.9332
+			]
+		},
+		{
+			"after": 2,
+			"pos": [
+				7.5896,
+				0.92,
+				-19.9876
+			]
+		},
+		{
+			"after": 2,
+			"pos": [
+				10.6444,
+				0.92,
+				-22.0963
+			]
+		}
+	],
+	"class": "5inch"
+}
