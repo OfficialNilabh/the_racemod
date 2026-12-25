@@ -1,12 +1,12 @@
 extends Node
 # Line review session (owner 2026-12-17: "send me a ref ... open it in the game in edit mode so i can make the change,
 # after i make the change ill type done and we move on to the next track"). Loads the race mod's map, then whenever
-# user://racemod/review_open.txt names another track it opens that track in the editor (as its "_Edit" copy, line tool
+# user://racemod/data/review_open.txt names another track it opens that track in the editor (as its "_Edit" copy, line tool
 # selected). It never saves anything itself; an unsaved editor is never closed. State goes to review_state.json.
 # Installed for one launch by tools/review_session.ps1 (which puts override.cfg back as soon as this has loaded).
 
-const OPEN: String = "user://racemod/review_open.txt"
-const STATE: String = "user://racemod/review_state.json"
+const OPEN: String = "user://racemod/data/review_open.txt"
+const STATE: String = "user://racemod/data/review_state.json"
 
 var _mod: Node
 var _gs: Node

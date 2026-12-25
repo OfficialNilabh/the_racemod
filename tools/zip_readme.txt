@@ -34,12 +34,16 @@ Set these in the game's settings BEFORE you open the map, the most useful first:
 High looks exactly like before; every step below it is lighter.
 
 SHARE A TRACK
-Copy a share code in the builder, or Export the track to a file. The file runs with and without the race mod:
-   with the mod      put it into the tracks folder (button on the Racing page)
+Every track you make is a file with its name in the My Tracks folder. Share (Racing page or builder) shows it: send it.
+A file someone sent you:
+   with the mod      put it into your My Tracks folder (folder button on the Racing page); it shows up under "My tracks"
    without the mod   put it into mods\races (needs The_Zone_Mambo_Races.zip)
 
-YOUR TRACKS AND TIMES are kept in
-   %APPDATA%\Godot\app_userdata\The Zone\racemod
+Or copy a share code in the builder and paste it in chat.
+Tracks from players are for practice; leaderboards belong to the tracks that ship with the mod.
+
+YOUR TRACKS are kept in
+   %APPDATA%\Godot\app_userdata\The Zone\racemod\My Tracks
 Updating or removing the mod does not touch them.
 
 THE MAP

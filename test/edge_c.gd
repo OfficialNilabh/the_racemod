@@ -207,7 +207,7 @@ func _code(form: Variant) -> String:
 
 func _hang() -> void:
 	# The player's tracks folder as it is (the import below is deleted again before anything else).
-	var before: PackedStringArray = DirAccess.get_files_at("user://racemod/tracks")
+	var before: PackedStringArray = DirAccess.get_files_at("user://racemod/My Tracks")
 	var form: Dictionary = {"version": 2, "name": "edge self-on", "zone": "large", "laps": 3,
 		"items": [{"gate": "ZOG", "pos": [0.0, 0.0, 0.0], "yaw": 0.0, "on": 0}, {"gate": "ZOG", "pos": [12.0, 0.0, -10.0], "yaw": 90.0, "on": -1}],
 		"route": [{"item": 0, "opening": 0, "flip": false}, {"item": 1, "opening": 0, "flip": false}],
@@ -221,10 +221,10 @@ func _hang() -> void:
 	mod.call("open_editor", false, str(id))
 	await _wait(1.0)
 	tracks.call("delete_user_track", str(id))
-	for f: String in DirAccess.get_files_at("user://racemod/tracks"):
+	for f: String in DirAccess.get_files_at("user://racemod/My Tracks"):
 		if not before.has(f):
-			DirAccess.remove_absolute(ProjectSettings.globalize_path("user://racemod/tracks/" + f))
-	_log("import deleted again; tracks folder %d files (was %d)" % [DirAccess.get_files_at("user://racemod/tracks").size(), before.size()])
+			DirAccess.remove_absolute(ProjectSettings.globalize_path("user://racemod/My Tracks/" + f))
+	_log("import deleted again; tracks folder %d files (was %d)" % [DirAccess.get_files_at("user://racemod/My Tracks").size(), before.size()])
 	var t: Dictionary = editor.get("track")
 	_log("edit copy item 0: %s" % str(t["items"][0]))
 	editor.set("selected", 0)

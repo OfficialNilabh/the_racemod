@@ -107,12 +107,14 @@ You need [The Zone FPV on Steam](https://store.steampowered.com/app/3491280/) an
 | | How |
 |---|---|
 | **Share code** | Builder > Share > Copy share code. The other player pastes it on the Racing page. |
-| **File** | Export, on the Racing page or in the builder. **The same file runs with and without the race mod.** |
+| **File** | Share, on the Racing page or in the builder. It shows the track's file: send that one. **The same file runs with and without the race mod.** |
 
-Where an exported file goes:
+Where a file someone sent you goes:
 
-- **With the mod:** the tracks folder. The Racing page and the builder both open it for you.
+- **With the mod:** the *My Tracks* folder. The Racing page and the builder both open it for you. The track shows up under *My tracks* by itself, no restart needed.
 - **Without the mod:** `mods\races` in the game folder, once *The_Zone_Mambo_Races.zip* is installed. The track shows up on the game's own Racing page and uses the game's own gates.
+
+Tracks from players are for practice. Leaderboards belong to the tracks that ship with the mod, and no file in *My Tracks* can replace one of those.
 
 <p align="center">
   <img src="docs/img/vanilla.jpg" alt="The same track in the game without the mod, with the game's own gates" width="100%">

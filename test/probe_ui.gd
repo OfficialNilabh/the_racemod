@@ -49,8 +49,8 @@ func _run() -> void:
 		_log("FAIL mod not loaded")
 		get_tree().quit()
 		return
-	var prefs_text: String = FileAccess.get_file_as_string("user://racemod/prefs.json")
-	var tracks_before: PackedStringArray = DirAccess.get_files_at("user://racemod/tracks")
+	var prefs_text: String = FileAccess.get_file_as_string("user://racemod/data/prefs.json")
+	var tracks_before: PackedStringArray = DirAccess.get_files_at("user://racemod/My Tracks")
 	gs.set("selected_map_id", "5")
 	gs.set("selected_custom_map_name", "the_racemod")
 	gs.set("selected_level", null)
@@ -101,12 +101,12 @@ func _run() -> void:
 	editor.set("dirty", false)
 	mod.call("close_editor", "", false)
 	await _wait(1.0)
-	var f: FileAccess = FileAccess.open("user://racemod/prefs.json", FileAccess.WRITE)
+	var f: FileAccess = FileAccess.open("user://racemod/data/prefs.json", FileAccess.WRITE)
 	f.store_string(prefs_text)
 	f.close()
-	for fn: String in DirAccess.get_files_at("user://racemod/tracks"):
+	for fn: String in DirAccess.get_files_at("user://racemod/My Tracks"):
 		if not tracks_before.has(fn):
-			DirAccess.remove_absolute("user://racemod/tracks/" + fn)
+			DirAccess.remove_absolute("user://racemod/My Tracks/" + fn)
 			_log("removed new track file " + fn)
 	_log("DONE fails %d" % _fails)
 	get_tree().quit()

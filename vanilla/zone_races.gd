@@ -5,7 +5,7 @@ extends Node
 # from its server, this just adds the files to that list. Your times on them stay on this PC. override.cfg starts it:
 #     [autoload]
 #     ZRaces="*res://mods/zone_races.gd"
-# With the full race mod installed it does nothing: put exported tracks into the mod's tracks folder there.
+# With the full race mod installed it does nothing: put track files into the mod's My Tracks folder there.
 
 const FOLDER: String = "mods/races"
 const TIMES: String = "user://zone_races_times.json"

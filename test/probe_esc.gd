@@ -27,7 +27,7 @@ func _esc() -> void:
 		await get_tree().process_frame
 
 func _run() -> void:
-	var prefs: String = "user://racemod/prefs.json"
+	var prefs: String = "user://racemod/data/prefs.json"
 	var had: bool = FileAccess.file_exists(prefs)
 	await _wait(2.0)
 	var gs: Node = get_tree().root.get_node("ZGamestate")

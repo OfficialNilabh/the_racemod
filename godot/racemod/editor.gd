@@ -147,7 +147,7 @@ const HELP: Array = [
 		["", "Select one piece to type its X / Z (metres from the middle of the place) and turn; gates on their own also take a tilt, and pieces without the tower slider a height."],
 		["", "Select one or more pieces for Copy, Paste, Save piece (your own palette piece), Mirror and Repeat (copies in a row)."],
 		["", "The play button on a piece's Order line flies the track from that gate. In that flight: R starts again, B comes back here."],
-		["", "Select nothing to see the track tabs: Order (drag rows, Reverse), Checks, Info (author), Share (share code, folders) and Views (saved views, pilot's eye)."],
+		["", "Select nothing to see the track tabs: Order (drag rows, Reverse), Checks, Info (author), Share (share code, file) and Views (saved views, pilot's eye)."],
 		["", "Pieces palette: pick the kind of piece, its size, then the colour and the print style; the half-filled circle swaps the two colours. Every piece is in the list once, in what you picked."],
 		["", "Select placed set gates or flags to change their colour, style or swap in the panel on the right (box select a whole track to change it all)."],
 		["", "Search finds pieces by name, size or colour (\"flag red\"). Right-click a piece to star it; the star button shows your starred and saved pieces."],
@@ -8936,7 +8936,7 @@ func _set_tilt(index: int, degrees: float) -> void:
 const HOME_TABS: Array = [["order", "list", "Race order: every pass in flying order (drag a row, or the arrows, to move it)", "Order"],
 		["checks", "warning", "Checks: pieces in each other, gates left out of the race order", "Checks"],
 		["info", "info", "Track details: author and what it is based on", "Info"],
-		["share", "share", "Share: export the file, copy a share code, open the tracks folder", "Share"],
+		["share", "share", "Share: the file to send, a share code, the My Tracks folder", "Share"],
 		["views", "camera", "Camera: saved views, the pilot's eye and the preview shot for the Racing menu", "Views"]]
 var _home_tab: String = "order"
 
@@ -9309,38 +9309,31 @@ func _info_tab(box: VBoxContainer) -> void:
 
 
 func _share_tab(box: VBoxContainer) -> void:
-	box.add_child(_wrap_hint("Share the track as it is now (saved or not): a file (it also runs in the game without the mod), or a code to paste in chat. Paste a code on the Racing page: Track Editor, Paste a share code."))
 	var row1: HBoxContainer = HBoxContainer.new()
 	row1.add_theme_constant_override("separation", 6)
-	var code_b: Button = UI.icon_text_button("copy", "Copy share code", true, Vector2(0, 38), 18)
+	var file_b: Button = UI.icon_text_button("export", "Share file", true, Vector2(0, 38), 18)
+	file_b.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	file_b.tooltip_text = "Saves the track and shows its file in My Tracks. With the mod it goes into the My Tracks folder, without the mod into mods\\races"
+	file_b.pressed.connect(func() -> void:
+		if save():
+			main.show_file(str(track.get("id")))
+			_set_status("Saved: send this file"))
+	row1.add_child(file_b)
+	var code_b: Button = UI.icon_text_button("copy", "Copy share code", false, Vector2(0, 38), 18)
 	code_b.size_flags_horizontal = Control.SIZE_EXPAND_FILL
-	code_b.tooltip_text = "The whole track packed into one line of text, copied to the clipboard"
+	code_b.tooltip_text = "The whole track packed into one line of text, copied to the clipboard. To take one in: Racing page, Track Editor, Paste a share code"
 	code_b.pressed.connect(func() -> void:
 		var code: String = main.tracks.share_code(track)
 		DisplayServer.clipboard_set(code)
 		_set_status("Share code copied (%d characters)" % code.length()))
 	row1.add_child(code_b)
-	var file_b: Button = UI.icon_text_button("export", "Export file", false, Vector2(0, 38), 18)
-	file_b.size_flags_horizontal = Control.SIZE_EXPAND_FILL
-	file_b.tooltip_text = "Writes the track as a .json file into the exports folder. With the mod: put it into the tracks folder. Without the mod: into mods\\races"
-	file_b.pressed.connect(func() -> void:
-		var path: String = main.export_track(track)
-		_set_status("Exported: " + path if path != "" else "Could not write the file"))
-	row1.add_child(file_b)
 	box.add_child(row1)
-	var row2: HBoxContainer = HBoxContainer.new()
-	row2.add_theme_constant_override("separation", 6)
-	for spec: Array in [["Exports folder", "exports"], ["Tracks folder", "tracks"]]:
-		var b: Button = UI.icon_text_button("folder", str(spec[0]), false, Vector2(0, 36), 18)
-		b.size_flags_horizontal = Control.SIZE_EXPAND_FILL
-		b.tooltip_text = "Open the folder in Explorer (tracks dropped into the tracks folder show up by themselves)"
-		var which: String = str(spec[1])
-		b.pressed.connect(func() -> void:
-			var dir: String = main.tracks.exports_folder() if which == "exports" else main.tracks.tracks_folder()
-			DirAccess.make_dir_recursive_absolute(dir)
-			OS.shell_open(dir))
-		row2.add_child(b)
-	box.add_child(row2)
+	box.add_child(_wrap_hint("Send the file: in another player's My Tracks folder it is on their Racing page at once. It also runs in the game without the mod."))
+	var b: Button = UI.icon_text_button("folder", "My Tracks folder", false, Vector2(0, 36), 18)
+	b.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	b.tooltip_text = "Open the folder in Explorer. A track file from someone else put in there shows up by itself"
+	b.pressed.connect(func() -> void: main.open_tracks_folder())
+	box.add_child(b)
 
 
 # ---- camera (owner 2026-12-21: no camera bookmarks, no pilot's view)
@@ -9461,8 +9454,8 @@ func pilot_eye(slot: int) -> void:
 # Owner 2026-12-21 (builder review): copy and paste between tracks, your own saved pieces (a group of gates kept to
 # place again on any track), mirror and array tools.
 
-const CLIP_PATH: String = "user://racemod/clipboard.json"
-const PIECES_DIR: String = "user://racemod/pieces"
+const CLIP_PATH: String = "user://racemod/data/clipboard.json"
+const PIECES_DIR: String = "user://racemod/data/pieces"
 var _clip: Dictionary = {}
 var _group_tool: String = ""
 var _piece_name_focus: bool = false
@@ -10032,8 +10025,8 @@ func fly_from(slot: int) -> void:
 const AUTOSAVE_S: float = 20.0
 # One draft per track (a crash while editing track A must not be lost by opening and closing track B), plus the single
 # draft file of the first version, still read.
-const DRAFTS_DIR: String = "user://racemod/drafts/"
-const DRAFT_PATH: String = "user://racemod/editor_draft.json"
+const DRAFTS_DIR: String = "user://racemod/data/drafts/"
+const DRAFT_PATH: String = "user://racemod/data/editor_draft.json"
 var _autosave_wait: float = AUTOSAVE_S
 # Undo history per track for this session: leaving the editor and coming back to the same track keeps it.
 var _histories: Dictionary = {}

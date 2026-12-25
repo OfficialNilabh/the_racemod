@@ -98,6 +98,7 @@ func _ready() -> void:
 	process_mode = Node.PROCESS_MODE_ALWAYS
 	_map_load = MapLoad.new()
 	GLTFDocument.register_gltf_document_extension(_map_load, true)
+	Game.tidy_user_folder()
 	print("[racemod] race mod %s ready; active on the custom map \"%s\"" % [VERSION, Game.MAP_NAME])
 
 
@@ -225,6 +226,7 @@ func _attach() -> bool:
 	# The level side.
 	course = Course.new()
 	course.setup(catalog, tracks)
+	tracks.game_fields = Callable(course, "game_fields")
 	map.add_child(course)
 	ghost = Ghost.new()
 	ghost.setup(self)
@@ -421,6 +423,8 @@ func _update() -> void:
 		_scan_at = Time.get_ticks_msec() + 1500
 		if tracks.scan_user():
 			_library_changed()
+			if tracks.news != "":
+				page.call("_show_toast", tracks.news, tracks.news_good)
 	if on_page and not editing:
 		_warm_up()
 	_enforce_drone(paused)
@@ -1044,25 +1048,33 @@ func _library_changed() -> void:
 		_show(current)
 	frame_zone(false)
 	page.refresh()
-	page.show_status("Tracks folder read again")
 
 
-# One file for both: the mod's track and, next to it, the same track as a race of the game itself.
-func export_track(t: Dictionary) -> String:
-	return tracks.export_track(t, course.game_fields(t)) if not t.is_empty() else ""
-
-
+# The file of the player's own track, shown in My Tracks: the one to send. (A track saved by an earlier version gets what the
+# game without the mod needs first.)
 func export_selected() -> void:
 	var t: Dictionary = tracks.get_track(track_id)
-	var path: String = export_track(t)
-	if path == "":
-		page.show_status("Could not write the export file")
+	if t.is_empty() or bool(t.get("builtin", false)):
 		return
-	page.show_status("Exported: " + path)
-	OS.shell_show_in_file_manager(path)
+	if not tracks.save_user_track(t.duplicate(true)):
+		page.show_status("Could not write the track's file")
+		return
+	show_file(track_id)
+
+
+func show_file(id: String) -> void:
+	var path: String = str(tracks.get_track(id).get("_file", ""))
+	if path != "":
+		OS.shell_show_in_file_manager(ProjectSettings.globalize_path(path))
+
+
+# A track as the file that runs in both games, anywhere (the tools' way to the tracks for the game without the mod).
+func export_track(t: Dictionary, to: String) -> bool:
+	return Game.write_json(to, tracks.file_of(t))
 
 
 func open_tracks_folder() -> void:
+	DirAccess.make_dir_recursive_absolute(tracks.USER_DIR)
 	OS.shell_open(tracks.tracks_folder())
 
 

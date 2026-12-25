@@ -7,7 +7,7 @@ extends Node
 # The course file is put into the tracks folder for the run and removed again.
 
 const OUT: String = "D:/ClaudeProjects/zone-racemod/test/linedemo/"
-const DEMO: String = "user://racemod/tracks/zz_line_demo.json"
+const DEMO: String = "user://racemod/My Tracks/zz_line_demo.json"
 const FPS: float = 30.0
 const SPEED: float = 13.0
 

@@ -407,8 +407,8 @@ func _reset() -> void:
 	ed.set("flag_choice", "")
 	ed.set("_flag_kind", 0)
 	ed.set("_group_tool", "")
-	if FileAccess.file_exists("user://racemod/clipboard.json"):
-		DirAccess.remove_absolute(ProjectSettings.globalize_path("user://racemod/clipboard.json"))
+	if FileAccess.file_exists("user://racemod/data/clipboard.json"):
+		DirAccess.remove_absolute(ProjectSettings.globalize_path("user://racemod/data/clipboard.json"))
 	ed.call("open", _initial.duplicate(true))
 	ed.call("set_tool", "move")
 	_calm()

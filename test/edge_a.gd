@@ -46,16 +46,16 @@ func _shot(label: String) -> void:
 
 
 func _backup() -> void:
-	_before_tracks = DirAccess.get_files_at("user://racemod/tracks")
-	_had_prefs = FileAccess.file_exists("user://racemod/prefs.json")
+	_before_tracks = DirAccess.get_files_at("user://racemod/My Tracks")
+	_had_prefs = FileAccess.file_exists("user://racemod/data/prefs.json")
 	if _had_prefs:
-		_prefs_bytes = FileAccess.get_file_as_bytes("user://racemod/prefs.json")
-	_had_clip = FileAccess.file_exists("user://racemod/clipboard.json")
+		_prefs_bytes = FileAccess.get_file_as_bytes("user://racemod/data/prefs.json")
+	_had_clip = FileAccess.file_exists("user://racemod/data/clipboard.json")
 	if _had_clip:
-		_clip_bytes = FileAccess.get_file_as_bytes("user://racemod/clipboard.json")
-	_had_ai_lines = DirAccess.dir_exists_absolute("user://racemod/ai_lines")
-	if DirAccess.dir_exists_absolute("user://racemod/drafts"):
-		_before_drafts = DirAccess.get_files_at("user://racemod/drafts")
+		_clip_bytes = FileAccess.get_file_as_bytes("user://racemod/data/clipboard.json")
+	_had_ai_lines = DirAccess.dir_exists_absolute("user://racemod/data/ai_lines")
+	if DirAccess.dir_exists_absolute("user://racemod/data/drafts"):
+		_before_drafts = DirAccess.get_files_at("user://racemod/data/drafts")
 
 
 func _write_bytes(path: String, b: PackedByteArray) -> void:
@@ -67,24 +67,24 @@ func _write_bytes(path: String, b: PackedByteArray) -> void:
 
 func _restore_files() -> void:
 	var n: int = 0
-	for f: String in DirAccess.get_files_at("user://racemod/tracks"):
+	for f: String in DirAccess.get_files_at("user://racemod/My Tracks"):
 		if not _before_tracks.has(f):
-			DirAccess.remove_absolute(ProjectSettings.globalize_path("user://racemod/tracks/" + f))
+			DirAccess.remove_absolute(ProjectSettings.globalize_path("user://racemod/My Tracks/" + f))
 			n += 1
 	if _had_prefs:
-		_write_bytes("user://racemod/prefs.json", _prefs_bytes)
+		_write_bytes("user://racemod/data/prefs.json", _prefs_bytes)
 	if _had_clip:
-		_write_bytes("user://racemod/clipboard.json", _clip_bytes)
-	elif FileAccess.file_exists("user://racemod/clipboard.json"):
-		DirAccess.remove_absolute(ProjectSettings.globalize_path("user://racemod/clipboard.json"))
-	if DirAccess.dir_exists_absolute("user://racemod/drafts"):
-		for f: String in DirAccess.get_files_at("user://racemod/drafts"):
+		_write_bytes("user://racemod/data/clipboard.json", _clip_bytes)
+	elif FileAccess.file_exists("user://racemod/data/clipboard.json"):
+		DirAccess.remove_absolute(ProjectSettings.globalize_path("user://racemod/data/clipboard.json"))
+	if DirAccess.dir_exists_absolute("user://racemod/data/drafts"):
+		for f: String in DirAccess.get_files_at("user://racemod/data/drafts"):
 			if not _before_drafts.has(f):
-				DirAccess.remove_absolute(ProjectSettings.globalize_path("user://racemod/drafts/" + f))
-	if not _had_ai_lines and DirAccess.dir_exists_absolute("user://racemod/ai_lines"):
-		for f: String in DirAccess.get_files_at("user://racemod/ai_lines"):
-			DirAccess.remove_absolute(ProjectSettings.globalize_path("user://racemod/ai_lines/" + f))
-		DirAccess.remove_absolute(ProjectSettings.globalize_path("user://racemod/ai_lines"))
+				DirAccess.remove_absolute(ProjectSettings.globalize_path("user://racemod/data/drafts/" + f))
+	if not _had_ai_lines and DirAccess.dir_exists_absolute("user://racemod/data/ai_lines"):
+		for f: String in DirAccess.get_files_at("user://racemod/data/ai_lines"):
+			DirAccess.remove_absolute(ProjectSettings.globalize_path("user://racemod/data/ai_lines/" + f))
+		DirAccess.remove_absolute(ProjectSettings.globalize_path("user://racemod/data/ai_lines"))
 	_log("restore: %d new track files removed, prefs/clipboard/drafts put back" % n)
 
 

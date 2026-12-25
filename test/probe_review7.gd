@@ -76,8 +76,8 @@ func _gates_of(editor: Control) -> String:
 
 
 func _run() -> void:
-	_keep("user://racemod/times.json")
-	_keep("user://racemod/prefs.json")
+	_keep("user://racemod/data/times.json")
+	_keep("user://racemod/data/prefs.json")
 	await _wait(2.0)
 	DisplayServer.window_set_mode(DisplayServer.WINDOW_MODE_WINDOWED)
 	DisplayServer.window_set_current_screen(DisplayServer.get_primary_screen())

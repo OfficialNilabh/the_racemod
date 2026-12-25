@@ -245,6 +245,34 @@ static func read_json(path: String) -> Variant:
 	return JSON.parse_string(text)
 
 
+# The mod's folder of the player, user://racemod: "My Tracks" is all there is to see in it, one file a track. Times, settings,
+# ghosts and drafts are in the hidden folder beside it (owner 2026-12-25: "only show the my tracks folder and hide everything
+# else"). What an earlier version kept in other places moves there once.
+const USER_ROOT: String = "user://racemod"
+const TRACKS_DIR: String = "user://racemod/My Tracks"
+const DATA_DIR: String = "user://racemod/data"
+
+
+static func tidy_user_folder() -> void:
+	for dir: String in [TRACKS_DIR, DATA_DIR]:
+		DirAccess.make_dir_recursive_absolute(dir)
+	FileAccess.set_hidden_attribute(DATA_DIR, true)
+	var old: String = USER_ROOT.path_join("tracks")
+	for file: String in DirAccess.get_files_at(old) if DirAccess.dir_exists_absolute(old) else PackedStringArray():
+		_move(old.path_join(file), TRACKS_DIR.path_join(file))
+	for gone: String in [old, USER_ROOT.path_join("exports")]:      # empty: not needed any more
+		if DirAccess.dir_exists_absolute(gone) and DirAccess.get_files_at(gone).is_empty() and DirAccess.get_directories_at(gone).is_empty():
+			DirAccess.remove_absolute(gone)
+	for part: String in DirAccess.get_files_at(USER_ROOT) + DirAccess.get_directories_at(USER_ROOT):
+		if part != TRACKS_DIR.get_file() and part != DATA_DIR.get_file():
+			_move(USER_ROOT.path_join(part), DATA_DIR.path_join(part))
+
+
+static func _move(from: String, to: String) -> void:
+	if not FileAccess.file_exists(to) and not DirAccess.dir_exists_absolute(to):
+		DirAccess.rename_absolute(from, to)
+
+
 static func write_json(path: String, data: Variant) -> bool:
 	DirAccess.make_dir_recursive_absolute(path.get_base_dir())
 	var f: FileAccess = FileAccess.open(path, FileAccess.WRITE)

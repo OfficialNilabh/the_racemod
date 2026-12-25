@@ -24,7 +24,7 @@ func _run() -> void:
 	await _wait(0.3)
 	DisplayServer.window_set_mode(DisplayServer.WINDOW_MODE_FULLSCREEN)
 	await _wait(1.0)
-	var prefs: String = "user://racemod/prefs.json"
+	var prefs: String = "user://racemod/data/prefs.json"
 	var saved: PackedByteArray = FileAccess.get_file_as_bytes(prefs) if FileAccess.file_exists(prefs) else PackedByteArray()
 	var gs: Node = get_tree().root.get_node("ZGamestate")
 	var mod: Node = get_tree().root.get_node("ZRaceMod/Mod")

@@ -82,7 +82,7 @@ func _run() -> void:
 	# 3. update of a shipped track archives its times
 	var x: String = ""
 	for id: String in ids:
-		if tr.records(id).is_empty() and not FileAccess.file_exists("user://racemod/ghosts/%s.ghost" % id):
+		if tr.records(id).is_empty() and not FileAccess.file_exists("user://racemod/data/ghosts/%s.ghost" % id):
 			x = id
 			break
 	var times_bak: Dictionary = (tr.get("_times") as Dictionary).duplicate(true)
@@ -107,8 +107,8 @@ func _run() -> void:
 	_log("gate moved back: records %d mirror %d (archive restored)" % [tr.records(x).size(), tr.records(x + "~mirror").size()])
 	tr.set("_times", times_bak)
 	tr.set("_layouts", layouts_bak)
-	Game_write("user://racemod/times.json", times_bak)
-	Game_write("user://racemod/layouts.json", layouts_bak)
+	Game_write("user://racemod/data/times.json", times_bak)
+	Game_write("user://racemod/data/layouts.json", layouts_bak)
 	_log("restored")
 	# 4. browser shot (series list)
 	_log("series: %s" % str(tr.series_list()))

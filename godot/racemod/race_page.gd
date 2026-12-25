@@ -270,10 +270,10 @@ func build(p_main: Node) -> void:
 		close_drawer()
 		main.open_editor(true))
 	foot.add_child(new_button)
-	_export = UI.icon_button("export", "Export: save a copy of the selected track as a file to share. It runs with and without the race mod", 38)
+	_export = UI.icon_button("export", "Share: shows the file of this track in My Tracks. Send it: whoever puts it into their own My Tracks folder has the track. It also runs in the game without the race mod", 38)
 	_export.pressed.connect(func() -> void: main.export_selected())
 	foot.add_child(_export)
-	var folder: Button = UI.icon_button("folder", "Tracks folder: open the folder tracks are read from. Any track file put there shows up here by itself.", 38)
+	var folder: Button = UI.icon_button("folder", "My Tracks folder: put a track file from someone else in there and it shows up here by itself", 38)
 	folder.pressed.connect(func() -> void: main.open_tracks_folder())
 	foot.add_child(folder)
 	_delete = UI.icon_button("delete", "Delete the selected track (your own tracks only)", 38)
@@ -728,12 +728,16 @@ static func _describe(track: Dictionary, tracks: RefCounted) -> String:
 	# One total of the obstacles on the track, cones left out (owner 2026-12-19: "dont divide it by gate types or flag
 	# types").
 	var n: int = int(tracks.call("obstacle_count", track)) if tracks.has_method("obstacle_count") else counts.x + counts.y
-	var parts: Array = [Game.vehicle_name(str(drone.get("vehicle"))), "%d laps" % int(track.get("laps", 3)),
+	var parts: Array = [Game.vehicle_name(str(drone.get("vehicle"))), _laps_text(int(track.get("laps", 3))),
 			"%d obstacle%s" % [n, "" if n == 1 else "s"], origin]
 	var based: Variant = track.get("based_on")
 	if based is Dictionary and str(based.get("name", "")) != "" and not bool(track.get("builtin", false)):
 		parts.append("based on " + str(based["name"]))
 	return "  ·  ".join(parts)
+
+
+static func _laps_text(n: int) -> String:
+	return "%d lap%s" % [n, "" if n == 1 else "s"]
 
 
 # Gates flown through (x) and flags gone round (y) in a track's race order: the words the editor uses as well.
@@ -1191,7 +1195,7 @@ func refresh_selection() -> void:
 	_start.add_theme_constant_override("icon_max_width", 22)
 	_start.tooltip_text = "Start this race over from the start pad. Resume race and End race are in the side bar." if racing else "Timed laps. Fly (side bar) is free flight on this track."
 	_delete.visible = has and not bool(track.get("builtin", false))
-	_export.disabled = not has
+	_export.visible = _delete.visible
 	refresh_board()
 
 
@@ -1280,7 +1284,7 @@ func refresh_board() -> void:
 		_board_drone.text = ""
 		_splits_panel.visible = false
 		return
-	_board_title.text = "%s  ·  %d laps" % [str(track.get("name", "Track")), int(track.get("laps", 3))]
+	_board_title.text = "%s  ·  %s" % [str(track.get("name", "Track")), _laps_text(int(track.get("laps", 3)))]
 	var drone: Dictionary = main.tracks.drone_of(track)
 	var specs: Dictionary = drone.get("specs", {})
 	# One short line (owner 2026-12-17: "no need for a huge description"); the values are in its tooltip.
@@ -1331,7 +1335,7 @@ func _refresh_laps(id: String, track: Dictionary) -> void:
 		_laps_session.text = "This session: no laps yet"
 	else:
 		var c3: Array = laps.session_best_consecutive(3)
-		_laps_session.text = "This session: %d laps  ·  best %s%s" % [sess.size(), UI.time_text(laps.session_best_lap()),
+		_laps_session.text = "This session: %s  ·  best %s%s" % [_laps_text(sess.size()), UI.time_text(laps.session_best_lap()),
 				("  ·  3 in a row " + UI.time_text(int(c3[0]))) if not c3.is_empty() else ""]
 	var n: int = main.course.checkpoints().size()
 	_sec_from.max_value = maxi(n, 1)

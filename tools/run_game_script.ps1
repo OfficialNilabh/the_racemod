@@ -23,6 +23,8 @@ try {
   if (-not $Graphics) { $a += '--headless' }
   if ($QuitAfter -gt 0) { $a += @('--quit-after',"$QuitAfter") }
   if ($Gpu -ge 0) { $a += @('--gpu-index',"$Gpu") }
+  # More engine options, '|' between them (tools/clean_run.py --movie).
+  if ($env:ZR_ENGINE_ARGS) { $a += $env:ZR_ENGINE_ARGS.Split('|') }
   if ($UserArgs.Count) { $a += '--'; $a += $UserArgs }
   if ($Show -or -not $Graphics) {
     $run=Start-Process -FilePath (Join-Path $game 'thezone.exe') -ArgumentList $a -WorkingDirectory $game -PassThru -Wait

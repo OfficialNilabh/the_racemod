@@ -1,13 +1,13 @@
 extends Node
 # Lap times, practice tools and the replay link of the race mod (owner 2026-12-19: "can do 3, 4, 7, 8 integrate the
 # already existing replay system to include the race mods stuff"):
-#   3 - best lap and best 3 consecutive laps (kept per track and layout in user://racemod/laps.json, Ranked only),
+#   3 - best lap and best 3 consecutive laps (kept per track and layout in user://racemod/data/laps.json, Ranked only),
 #   4 - the lap history of this session (HUD panel in flight, Laps panel on the race page),
 #   7 - practice tools: G puts the drone back in the last gate passed (that run is no longer timed), and section
 #       practice flies gates A..B over and over with its own timer (race page, Laps panel); B ends a test flight
 #       started in the builder and goes back there (main.back_to_builder),
 #   8 - the game's replay (Space): every race run is logged with the wall clock the game's replay recorder stamps
-#       on its samples (user://racemod/race_log.json), so a replay - live or opened from a saved file - shows the
+#       on its samples (user://racemod/data/race_log.json), so a replay - live or opened from a saved file - shows the
 #       track it was flown on, the gate that was next, the racing line ahead, the timer, splits, laps and ghost of
 #       that moment. The live race is never touched: the replay lights its own copy of the gates.
 # Follows the game's TrackHandler by reading it (no game file is changed). The last pass of a run is taken from the
@@ -17,8 +17,8 @@ const Game = preload("res://racemod/game.gd")
 const Checkpoint = preload("res://racemod/checkpoint.gd")
 const Guide = preload("res://racemod/guide.gd")
 
-const LAPS_PATH: String = "user://racemod/laps.json"
-const LOG_PATH: String = "user://racemod/race_log.json"
+const LAPS_PATH: String = "user://racemod/data/laps.json"
+const LOG_PATH: String = "user://racemod/data/race_log.json"
 const LOG_KEEP_S: float = 14.0 * 86400.0     # runs older than this leave the log
 const LOG_MAX: int = 600
 const SESSION_MAX: int = 200

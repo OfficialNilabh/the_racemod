@@ -5,7 +5,7 @@ extends RefCounted
 #
 # Tracks are JSON files. Built-in ones ship in the pack (res://racemod/tracks, listed in index.json); the
 # player's own, and any file somebody else exported, live in the TRACKS FOLDER:
-#     %APPDATA%\Godot\app_userdata\The Zone\racemod\tracks        (user://racemod/tracks)
+#     %APPDATA%\Godot\app_userdata\The Zone\racemod\My Tracks     (user://racemod/My Tracks)
 # Every .json dropped into that folder is picked up by itself (scan_user, polled while the menu is open).
 # "Export" writes a copy to ...\racemod\exports for sharing. It also carries the fields of the game's own races ("map_id", "vehicle_id",
 # "author_time_ms", "data" with the game's gates: course.gd game_fields), so the same file runs without the mod too: the game reads
@@ -40,12 +40,11 @@ const Game = preload("res://racemod/game.gd")
 const ZONE_ORDER: Array = ["large", "medium", "small"]
 const ZONES_FILE: String = "res://racemod/map/zones.json"
 const BUILTIN_DIR: String = "res://racemod/tracks"
-const USER_DIR: String = "user://racemod/tracks"
-const EXPORT_DIR: String = "user://racemod/exports"
-const TIMES_PATH: String = "user://racemod/times.json"
+const USER_DIR: String = "user://racemod/My Tracks"      # = game.gd TRACKS_DIR
+const TIMES_PATH: String = "user://racemod/data/times.json"
 # Per track (and its ~mirror): the layout the stored times and ghost were flown on (see layout_hash).
-const LAYOUTS_PATH: String = "user://racemod/layouts.json"
-const PREFS_PATH: String = "user://racemod/prefs.json"
+const LAYOUTS_PATH: String = "user://racemod/data/layouts.json"
+const PREFS_PATH: String = "user://racemod/data/prefs.json"
 const MAX_RECORDS: int = 20
 # The fields of an exported file that only the game without the mod reads.
 const GAME_KEYS: Array = ["map_id", "vehicle_id", "author_time_ms", "data"]
@@ -59,6 +58,13 @@ var prefs: Dictionary = {"line": true, "cones": true, "ghost": true, "mirror": f
 
 var _catalog: RefCounted
 var _builtin: Dictionary = {}
+# What the last reading of My Tracks found, for the page to say: a new track, or a file that is none.
+var news: String = ""
+var news_good: bool = true
+var _quiet: bool = true                      # the mod itself changed the folder: nothing to tell
+var _files: Dictionary = {}                  # file -> when it was written, as last read
+# course.game_fields: a track as the game's own race (file_of).
+var game_fields: Callable = Callable()
 var _user: Dictionary = {}
 var _times: Dictionary = {}
 var _layouts: Dictionary = {}
@@ -98,9 +104,9 @@ func setup(catalog: RefCounted) -> bool:
 	if layouts is Dictionary:
 		_layouts = layouts
 	DirAccess.make_dir_recursive_absolute(USER_DIR)
-	DirAccess.make_dir_recursive_absolute(EXPORT_DIR)
 	_load_builtin()
 	scan_user()
+	_quiet = false
 	check_layouts()
 	return true
 
@@ -707,37 +713,88 @@ func scan_user() -> bool:
 			continue
 		var path: String = USER_DIR.path_join(file)
 		files.append(path)
-		parts.append("%s:%d" % [file, FileAccess.get_modified_time(path)])
+		parts.append("%s:%d:%d" % [file, FileAccess.get_modified_time(path), FileAccess.get_size(path)])
 	var signature: String = "|".join(parts)
 	if signature == _signature:
 		return false
 	_signature = signature
+	news = ""
+	var before: Dictionary = _files
+	_files = {}
 	_user.clear()
 	call_deferred("check_layouts")
 	for path: String in files:
 		var track: Dictionary = _read(path)
+		_files[path] = FileAccess.get_modified_time(path)
 		if track.is_empty():
+			if not _quiet and before.get(path) != _files[path]:
+				news = "%s is not a track of this map" % path.get_file()
+				news_good = false
 			continue
-		var id: String = str(track["id"])
-		# Two files with one id (a copied file, a built-in exported and dropped back in): both stay usable.
+		if not _quiet and not before.has(path):
+			news = "New in My tracks: %s" % str(track["name"])
+			news_good = true
+		var id: String = _own_id(str(track["id"]))
+		# Two files with one id (a copied file): both stay usable.
 		while _user.has(id) or _builtin.has(id):
 			id += "_2"
 		track["id"] = id
 		track["builtin"] = false
 		track["_file"] = path
 		_user[id] = track
+	_quiet = false
 	return true
+
+
+# A track from a file is never taken for a shipped one: not by its id, nor by the id of a shipped track's mirrored twin or
+# its older layouts ("<id>~mirror", "<id>@<layout>"), which have times of their own (owner 2026-12-25: "the player might try to
+# replace official tracks to get their map into the leader board").
+static func _own_id(id: String) -> String:
+	if id.begins_with("builtin_") or id.contains(MIRROR_SUFFIX) or id.contains("@") or id.contains("|"):
+		return "file_" + id.md5_text().left(12)
+	return id
+
+
+# The name of the track's file: the track's own name, so a file someone sends says what it is.
+func _file_for(track: Dictionary) -> String:
+	var now: String = str(track.get("_file", "")).replace("user://racemod/tracks/", USER_DIR + "/")
+	if not now.begins_with(USER_DIR + "/"):
+		now = ""
+	var want: String = _safe_name(str(track.get("name", "track")))
+	if now != "":
+		var base: String = now.get_file().get_basename()
+		if base == want or (base.begins_with(want + " (") and base.trim_prefix(want + " (").trim_suffix(")").is_valid_int()):
+			return now
+	var path: String = USER_DIR.path_join(want + ".json")
+	var n: int = 2
+	while FileAccess.file_exists(path):
+		path = USER_DIR.path_join("%s (%d).json" % [want, n])
+		n += 1
+	return path
+
+
+# A track as it is written to a file: the mod's own fields and, next to them, the same track as a race of the game itself. One
+# file runs in the game with and without the mod; each leaves out what it does not know (owner 2026-12-25).
+func file_of(track: Dictionary) -> Dictionary:
+	var form: Dictionary = _file_form(track)
+	if game_fields.is_valid():
+		form.merge(game_fields.call(track), true)
+	return form
 
 
 func save_user_track(track: Dictionary) -> bool:
 	track["builtin"] = false
 	track["created"] = true
 	var id: String = str(track.get("id"))
-	var path: String = str(track.get("_file", USER_DIR.path_join(id + ".json")))
+	var was: String = str(track.get("_file", ""))
+	var path: String = _file_for(track)
+	var ok: bool = Game.write_json(path, file_of(track))
+	if ok and was != path and was.begins_with(USER_DIR + "/") and FileAccess.file_exists(was):
+		DirAccess.remove_absolute(ProjectSettings.globalize_path(was))      # renamed: the file goes with it
 	track["_file"] = path
 	_user[id] = track.duplicate(true)
-	var ok: bool = Game.write_json(path, _file_form(track))
-	_signature = ""
+	_signature = "?"
+	_quiet = true
 	scan_user()
 	check_layouts()
 	return ok
@@ -746,23 +803,12 @@ func save_user_track(track: Dictionary) -> bool:
 func delete_user_track(id: String) -> void:
 	if not _user.has(id):
 		return
-	var path: String = str(_user[id].get("_file", USER_DIR.path_join(id + ".json")))
+	var path: String = str(_user[id].get("_file", ""))
 	_user.erase(id)
 	DirAccess.remove_absolute(ProjectSettings.globalize_path(path))
-	_signature = ""
+	_signature = "?"
+	_quiet = true
 	scan_user()
-
-
-# Writes a shareable copy into the exports folder and returns its full path ("" on failure).
-func export_track(track: Dictionary, game_fields: Dictionary = {}) -> String:
-	if track.is_empty():
-		return ""
-	var path: String = EXPORT_DIR.path_join(_safe_name(str(track.get("name", "track"))) + ".json")
-	var form: Dictionary = _file_form(track)
-	form.merge(game_fields, true)
-	if not Game.write_json(path, form):
-		return ""
-	return ProjectSettings.globalize_path(path)
 
 
 # Share codes (owner 2026-12-21, the builder review: sharing was a file in a folder only): the track file packed into
@@ -802,19 +848,16 @@ func import_code(text: String) -> String:
 		return ""
 	var id: String = _new_id()
 	(data as Dictionary)["id"] = id
-	var path: String = USER_DIR.path_join(id + ".json")
+	var path: String = _file_for({"name": str((data as Dictionary).get("name", "track"))})
 	if not Game.write_json(path, data):
 		return ""
 	if _read(path).is_empty():
 		DirAccess.remove_absolute(ProjectSettings.globalize_path(path))
 		return ""
-	_signature = ""
+	_signature = "?"
+	_quiet = true
 	scan_user()
 	return id if _user.has(id) else ""
-
-
-func exports_folder() -> String:
-	return ProjectSettings.globalize_path(EXPORT_DIR)
 
 
 func tracks_folder() -> String:
@@ -1042,7 +1085,7 @@ func mirrored(track: Dictionary, catalog: RefCounted) -> Dictionary:
 
 # ---------------------------------------------------------------------------------------------------- ghosts
 
-const GHOST_DIR: String = "user://racemod/ghosts"
+const GHOST_DIR: String = "user://racemod/data/ghosts"
 
 
 static func _ghost_path(id: String) -> String:

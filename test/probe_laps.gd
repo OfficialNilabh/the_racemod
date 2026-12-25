@@ -140,7 +140,7 @@ func _run() -> void:
 	var log_runs: Array = laps.get("_log")
 	_log("race log runs: %d, last two: %s" % [log_runs.size(), str(log_runs.slice(maxi(0, log_runs.size() - 2)).map(func(r: Dictionary) -> String: return "%s %d passes carry=%s" % [r.get("end"), (r.get("passes") as Array).size(), str(r.get("carry"))]))])
 	_check(log_runs.size() >= 2 and str((log_runs[-2] as Dictionary).get("end")) == "finish" and str((log_runs[-1] as Dictionary).get("end")) == "reset", "race log: a finished run then the carried-on run ended by the respawn")
-	_check(FileAccess.file_exists("user://racemod/race_log.json"), "race log written")
+	_check(FileAccess.file_exists("user://racemod/data/race_log.json"), "race log written")
 
 	# --- 2: back to the last gate (G) makes the run practice
 	_mod.call("start_race")

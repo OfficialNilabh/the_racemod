@@ -41,14 +41,14 @@ func _wait(seconds: float) -> void:
 func _backup() -> void:
 	for f: String in DirAccess.get_files_at("user://racemod/"):
 		_root_backup["user://racemod/" + f] = FileAccess.get_file_as_bytes("user://racemod/" + f)
-	_before_tracks = DirAccess.get_files_at("user://racemod/tracks")
-	_had_drafts_dir = DirAccess.dir_exists_absolute("user://racemod/drafts")
+	_before_tracks = DirAccess.get_files_at("user://racemod/My Tracks")
+	_had_drafts_dir = DirAccess.dir_exists_absolute("user://racemod/data/drafts")
 	if _had_drafts_dir:
-		_before_drafts = DirAccess.get_files_at("user://racemod/drafts")
-	_had_pieces_dir = DirAccess.dir_exists_absolute("user://racemod/pieces")
+		_before_drafts = DirAccess.get_files_at("user://racemod/data/drafts")
+	_had_pieces_dir = DirAccess.dir_exists_absolute("user://racemod/data/pieces")
 	if _had_pieces_dir:
-		_before_pieces = DirAccess.get_files_at("user://racemod/pieces")
-	_had_ai_lines = DirAccess.dir_exists_absolute("user://racemod/ai_lines")
+		_before_pieces = DirAccess.get_files_at("user://racemod/data/pieces")
+	_had_ai_lines = DirAccess.dir_exists_absolute("user://racemod/data/ai_lines")
 
 
 func _rm(path: String) -> void:
@@ -57,9 +57,9 @@ func _rm(path: String) -> void:
 
 func _restore_files() -> void:
 	var n: int = 0
-	for f: String in DirAccess.get_files_at("user://racemod/tracks"):
+	for f: String in DirAccess.get_files_at("user://racemod/My Tracks"):
 		if not _before_tracks.has(f):
-			_rm("user://racemod/tracks/" + f)
+			_rm("user://racemod/My Tracks/" + f)
 			n += 1
 	for f: String in DirAccess.get_files_at("user://racemod/"):
 		if not _root_backup.has("user://racemod/" + f):
@@ -71,22 +71,22 @@ func _restore_files() -> void:
 			fa.store_buffer(_root_backup[p])
 			fa.close()
 			_log("  put back " + p)
-	if DirAccess.dir_exists_absolute("user://racemod/drafts"):
-		for f: String in DirAccess.get_files_at("user://racemod/drafts"):
+	if DirAccess.dir_exists_absolute("user://racemod/data/drafts"):
+		for f: String in DirAccess.get_files_at("user://racemod/data/drafts"):
 			if not _before_drafts.has(f):
-				_rm("user://racemod/drafts/" + f)
+				_rm("user://racemod/data/drafts/" + f)
 		if not _had_drafts_dir:
-			_rm("user://racemod/drafts")
-	if DirAccess.dir_exists_absolute("user://racemod/pieces"):
-		for f: String in DirAccess.get_files_at("user://racemod/pieces"):
+			_rm("user://racemod/data/drafts")
+	if DirAccess.dir_exists_absolute("user://racemod/data/pieces"):
+		for f: String in DirAccess.get_files_at("user://racemod/data/pieces"):
 			if not _before_pieces.has(f):
-				_rm("user://racemod/pieces/" + f)
+				_rm("user://racemod/data/pieces/" + f)
 		if not _had_pieces_dir:
-			_rm("user://racemod/pieces")
-	if not _had_ai_lines and DirAccess.dir_exists_absolute("user://racemod/ai_lines"):
-		for f: String in DirAccess.get_files_at("user://racemod/ai_lines"):
-			_rm("user://racemod/ai_lines/" + f)
-		_rm("user://racemod/ai_lines")
+			_rm("user://racemod/data/pieces")
+	if not _had_ai_lines and DirAccess.dir_exists_absolute("user://racemod/data/ai_lines"):
+		for f: String in DirAccess.get_files_at("user://racemod/data/ai_lines"):
+			_rm("user://racemod/data/ai_lines/" + f)
+		_rm("user://racemod/data/ai_lines")
 	if DirAccess.dir_exists_absolute("user://racemod/edge_tmp"):
 		for f: String in DirAccess.get_files_at("user://racemod/edge_tmp"):
 			_rm("user://racemod/edge_tmp/" + f)
@@ -222,7 +222,7 @@ func _typed_one_by_one() -> void:
 	var dtext: String = FileAccess.get_file_as_string(dpath)
 	var at: int = dtext.find("\"pos\"")
 	_log("  autosave draft %s: first pos in file: %s" % [dpath, dtext.substr(at, 60).replace("\n", " ").replace("\t", "")])
-	var dcopy: String = "user://racemod/drafts/edge_nan_copy.json"
+	var dcopy: String = "user://racemod/data/drafts/edge_nan_copy.json"
 	var fa: FileAccess = FileAccess.open(dcopy, FileAccess.WRITE)
 	fa.store_string(dtext.replace(str(t.get("id")), "edge_nan_copy"))
 	fa.close()
@@ -260,10 +260,10 @@ func _code(form: Variant) -> String:
 
 
 func _try(label: String, code: String) -> String:
-	var n0: int = DirAccess.get_files_at("user://racemod/tracks").size()
+	var n0: int = DirAccess.get_files_at("user://racemod/My Tracks").size()
 	print("[edge] BEGIN import ", label)
 	var id: Variant = tracks.call("import_code", code)
-	var n1: int = DirAccess.get_files_at("user://racemod/tracks").size()
+	var n1: int = DirAccess.get_files_at("user://racemod/My Tracks").size()
 	_log("  [%s] import -> %s ; files in tracks folder %d -> %d%s" % [label, "'" + str(id) + "'" if id is String else "ERROR(" + str(id) + ")", n0, n1, "  LEFT A FILE BEHIND" if n1 > n0 and str(id) == "" else ""])
 	return str(id) if id is String else ""
 
@@ -368,8 +368,8 @@ func _share_codes() -> void:
 			_log("    kept items[0..2]: %s" % str((tr["items"] as Array).slice(0, 3).map(func(x: Dictionary) -> String: return "%s pos %s on %s" % [str(x.get("gate")), str(x.get("pos")), str(x.get("on"))])))
 			await _exercise(label, id)
 			tracks.call("delete_user_track", id)
-	_log("  tracks folder now %d files (was %d)" % [DirAccess.get_files_at("user://racemod/tracks").size(), _before_tracks.size()])
-	for f: String in DirAccess.get_files_at("user://racemod/tracks"):
+	_log("  tracks folder now %d files (was %d)" % [DirAccess.get_files_at("user://racemod/My Tracks").size(), _before_tracks.size()])
+	for f: String in DirAccess.get_files_at("user://racemod/My Tracks"):
 		if not _before_tracks.has(f):
 			_log("    leftover file: %s" % f)
 
@@ -386,7 +386,7 @@ func _drafts() -> void:
 	_log("=== DRAFTS ===")
 	await _close_editor()
 	var good_item: Dictionary = _item("ZOG", Vector3.ZERO, 0.0)
-	var b1: String = "user://racemod/drafts/edge_bad_items.json"
+	var b1: String = "user://racemod/data/drafts/edge_bad_items.json"
 	_write(b1, {"name": "edge bad", "at": 1, "track": {"id": "edge_bad_items", "name": "edge bad", "zone": "large", "items": ["x", 5, good_item], "route": [{"item": 99, "opening": 0}, {"item": 2, "opening": 0}], "spawn": {"pos": [0, 0, 0], "yaw": 0, "auto": true}}})
 	print("[edge] BEGIN open_draft bad items")
 	mod.call("open_draft", b1)
@@ -394,7 +394,7 @@ func _drafts() -> void:
 	_log("  bad-items draft: editor visible %s, items %s" % [str(editor.get("visible")), str((editor.get("track") as Dictionary).get("items"))])
 	await _close_editor()
 	_rm(b1)
-	var b2: String = "user://racemod/drafts/edge_gone_zone.json"
+	var b2: String = "user://racemod/data/drafts/edge_gone_zone.json"
 	_write(b2, {"name": "edge gone", "at": 2, "track": {"id": "edge_gone_zone", "name": "edge gone", "zone": "atlantis", "laps": 3, "items": [good_item, _item("ZOG", Vector3(12, 0, -10), 90.0)], "route": [{"item": 0, "opening": 0, "flip": false}, {"item": 1, "opening": 0, "flip": false}], "spawn": {"pos": [0, 0, 5], "yaw": 0, "auto": false}}})
 	print("[edge] BEGIN open_draft gone zone")
 	mod.call("open_draft", b2)
@@ -411,7 +411,7 @@ func _drafts() -> void:
 	await _close_editor()
 	_rm(b2)
 	# A draft whose route points past the items.
-	var b3: String = "user://racemod/drafts/edge_bad_route.json"
+	var b3: String = "user://racemod/data/drafts/edge_bad_route.json"
 	_write(b3, {"name": "edge route", "at": 3, "track": {"id": "edge_bad_route", "name": "edge route", "zone": "large", "items": [good_item], "route": [{"item": 0, "opening": 0}, {"item": 7, "mark": "left"}, {"item": -3, "opening": 0}], "line_shape": [{"after": 50, "pos": [0, 1, 0]}], "spawn": {"pos": [0, 0, 5], "yaw": 0, "auto": true}}})
 	print("[edge] BEGIN open_draft bad route")
 	mod.call("open_draft", b3)
@@ -431,31 +431,31 @@ func _drafts() -> void:
 func _clipboard() -> void:
 	_log("=== CLIPBOARD / PIECES ===")
 	await _fresh_two()
-	_write("user://racemod/clipboard.json", {"items": [1, "x"]})
+	_write("user://racemod/data/clipboard.json", {"items": [1, "x"]})
 	editor.set("_clip", {})
 	print("[edge] BEGIN paste bad clipboard")
 	editor.call("paste_clip")
 	_log("  bad clipboard pasted: items now %d" % ((editor.get("track") as Dictionary)["items"] as Array).size())
 	editor.call("_cancel_drag")
-	_write("user://racemod/clipboard.json", {"items": [{"gate": "ZOG", "pos": [0, 0, 0], "on": 0, "beside": 0}, {"gate": "ZOG", "pos": [0, 2.5, 0], "on": 0}, {"gate": "ZOG", "pos": "far", "yaw": "x"}]})
+	_write("user://racemod/data/clipboard.json", {"items": [{"gate": "ZOG", "pos": [0, 0, 0], "on": 0, "beside": 0}, {"gate": "ZOG", "pos": [0, 2.5, 0], "on": 0}, {"gate": "ZOG", "pos": "far", "yaw": "x"}]})
 	editor.set("_clip", {})
 	print("[edge] BEGIN paste self-on clipboard")
 	editor.call("paste_clip")
 	_log("  self-on clipboard pasted: items now %d: %s" % [((editor.get("track") as Dictionary)["items"] as Array).size(), str(((editor.get("track") as Dictionary)["items"] as Array).slice(2))])
 	editor.call("_cancel_drag")
-	_write("user://racemod/pieces/edge_piece.json", {"name": "edge piece", "items": "nope"})
+	_write("user://racemod/data/pieces/edge_piece.json", {"name": "edge piece", "items": "nope"})
 	print("[edge] BEGIN pieces list")
 	var pcs: Variant = editor.call("_pieces")
 	_log("  _pieces() with a piece whose items is a string: %s" % (str((pcs as Array).size()) + " pieces" if pcs is Array else "ERROR"))
-	_write("user://racemod/pieces/edge_piece.json", {"name": "edge piece", "items": [{"gate": "ZOG"}, 3]})
+	_write("user://racemod/data/pieces/edge_piece.json", {"name": "edge piece", "items": [{"gate": "ZOG"}, 3]})
 	editor.call("_set_class_filter", "fav")
 	await get_tree().process_frame
 	print("[edge] BEGIN place bad piece")
-	var piece: Variant = Game_read("user://racemod/pieces/edge_piece.json")
+	var piece: Variant = Game_read("user://racemod/data/pieces/edge_piece.json")
 	editor.call("_place_group", piece, "edge piece")
 	_log("  bad piece placed: items now %d" % ((editor.get("track") as Dictionary)["items"] as Array).size())
 	editor.call("_cancel_drag")
-	_rm("user://racemod/pieces/edge_piece.json")
+	_rm("user://racemod/data/pieces/edge_piece.json")
 
 
 func Game_read(path: String) -> Variant:

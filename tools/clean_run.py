@@ -19,7 +19,27 @@ def link(src, dst):
     os.link(src, dst)
 
 
-def prepare(no_mod=False, glb='', maps=(), races=''):
+MOVIE_SETTINGS = '''[general]
+
+FPS_DEBUG=false
+audio_volume=0.25
+display_mode=0
+DISPLAY_RESOLUTION="native"
+texture_quality="100"
+RENDER_RESOLUTION="100"
+SHADOWS=true
+ENABLE_NEW_LIGHTING=true
+ASPECT_RATIO="16_9"
+PHYSICS_FPS=500
+use_arm_switch=false
+[radio_profile_0]
+
+controller_setup_completed=true
+CONTROLLER_SETUP_V2_COMPLETED=true
+'''
+
+
+def prepare(no_mod=False, glb='', maps=(), races='', movie=False):
     os.makedirs(GAME + 'mods', exist_ok=True)
     os.makedirs(DATA, exist_ok=True)
     for f in os.listdir(q.GAME):
@@ -44,7 +64,11 @@ def prepare(no_mod=False, glb='', maps=(), races=''):
         for f in os.listdir(m):
             link(m.rstrip('/') + '/' + f, GAME + 'custom_maps/' + os.path.basename(m.rstrip('/')) + '/' + f)
     with open(GAME + 'override.cfg', 'w') as f:
-        f.write('config_version=5\n\n[autoload]\n' + ('' if no_mod else '\nZRaceMod="*res://mods/zracemod_boot.gd"\n') + ('\nZRaces="*res://mods/zone_races.gd"\n' if races else ''))
+        f.write('config_version=5\n\n[autoload]\n' + ('' if no_mod else '\nZRaceMod="*res://mods/zracemod_boot.gd"\n') + ('\nZRaces="*res://mods/zone_races.gd"\n' if races else '')
+                + ('\n[editor]\n\nmovie_writer/mjpeg_quality=0.96\nmovie_writer/video_quality=0.96\n\n[display]\n\nwindow/size/mode=0\nwindow/size/viewport_width=1920\nwindow/size/viewport_height=1080\n' if movie else ''))
+    if movie:
+        with open(DATA + '/Godot/app_userdata/The Zone/settings.cfg', 'w') as f:
+            f.write(MOVIE_SETTINGS)
 
 
 def main():
@@ -60,6 +84,7 @@ def main():
     ap.add_argument('--races', default='', help='folder of exported tracks for the game without the mod (starter: vanilla/zone_races.gd)')
     ap.add_argument('--map', action='append', default=[], help='one more map folder for custom_maps')
     ap.add_argument('--glb', default='', help='another map file under the race map\'s name')
+    ap.add_argument('--movie', default='', help='write the run as a film with sound to this .avi (1920x1080, 60 pictures a second, every picture)')
     a = ap.parse_args()
     out = q.QA + a.run + '/'
     os.makedirs(out, exist_ok=True)
@@ -73,8 +98,11 @@ def main():
     try:
         if q.game_pids():
             sys.exit('The Zone FPV is running: not starting another game')
-        prepare(a.no_mod, a.glb, a.map, a.races)
+        prepare(a.no_mod, a.glb, a.map, a.races, bool(a.movie))
         env = dict(os.environ, ZR_QA_CFG=cfg_path, APPDATA=DATA.replace('/', '\\'))
+        if a.movie:
+            os.makedirs(os.path.dirname(a.movie), exist_ok=True)
+            env['ZR_ENGINE_ARGS'] = '|'.join(['--write-movie', a.movie, '--fixed-fps', '60', '--disable-vsync', '--windowed', '--resolution', '1920x1080'])
         cmd = ['powershell', '-ExecutionPolicy', 'Bypass', '-File', q.ROOT + 'tools/run_game_script.ps1', '-Script', q.ROOT + a.script, '-Graphics',
                '-QuitAfter', '0', '-Log', out + 'game_%s.log' % a.mode, '-Game', GAME.rstrip('/').replace('/', '\\')]
         if a.gpu >= 0:

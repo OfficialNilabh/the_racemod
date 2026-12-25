@@ -20,7 +20,7 @@ Then keep your file (do not replace it) and add this line under [autoload]:
    ZRaces="*res://mods/zone_races.gd"
 
 MORE TRACKS
-Put any track exported from the race mod into mods\races. It shows up on the Racing page of the map.
+Put any track file from the race mod (Share, or its My Tracks folder) into mods\races. It shows up on the Racing page of the map.
 
 GOOD TO KNOW
 The game only loads races from its server, so one small script (mods\zone_races.gd) adds these files to its list.

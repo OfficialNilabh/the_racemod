@@ -1,6 +1,6 @@
 extends Node3D
 # Personal-best ghost: records the drone through every timed run and keeps the fastest one per track
-# (user://racemod/ghosts); in the next runs a see-through copy of the drone flies that run alongside the player.
+# (user://racemod/data/ghosts); in the next runs a see-through copy of the drone flies that run alongside the player.
 
 const Game = preload("res://racemod/game.gd")
 

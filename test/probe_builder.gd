@@ -131,24 +131,24 @@ func _check(ok: bool, what: String) -> void:
 
 
 func _backup() -> void:
-	_before_tracks = DirAccess.get_files_at("user://racemod/tracks")
-	_prefs_text = FileAccess.get_file_as_string("user://racemod/prefs.json")
-	_clip_existed = FileAccess.file_exists("user://racemod/clipboard.json")
+	_before_tracks = DirAccess.get_files_at("user://racemod/My Tracks")
+	_prefs_text = FileAccess.get_file_as_string("user://racemod/data/prefs.json")
+	_clip_existed = FileAccess.file_exists("user://racemod/data/clipboard.json")
 
 
 func _restore(mod: Node) -> void:
 	var n: int = 0
-	for f: String in DirAccess.get_files_at("user://racemod/tracks"):
+	for f: String in DirAccess.get_files_at("user://racemod/My Tracks"):
 		if not _before_tracks.has(f):
-			DirAccess.remove_absolute(ProjectSettings.globalize_path("user://racemod/tracks/" + f))
+			DirAccess.remove_absolute(ProjectSettings.globalize_path("user://racemod/My Tracks/" + f))
 			n += 1
 	if _prefs_text != "":
-		var fa: FileAccess = FileAccess.open("user://racemod/prefs.json", FileAccess.WRITE)
+		var fa: FileAccess = FileAccess.open("user://racemod/data/prefs.json", FileAccess.WRITE)
 		fa.store_string(_prefs_text)
 		fa.close()
-	if not _clip_existed and FileAccess.file_exists("user://racemod/clipboard.json"):
-		DirAccess.remove_absolute(ProjectSettings.globalize_path("user://racemod/clipboard.json"))
-	var piece: String = "user://racemod/pieces/Probe piece.json"
+	if not _clip_existed and FileAccess.file_exists("user://racemod/data/clipboard.json"):
+		DirAccess.remove_absolute(ProjectSettings.globalize_path("user://racemod/data/clipboard.json"))
+	var piece: String = "user://racemod/data/pieces/Probe piece.json"
 	if FileAccess.file_exists(piece):
 		DirAccess.remove_absolute(ProjectSettings.globalize_path(piece))
 	for dp: String in _drafts_made:
@@ -202,7 +202,7 @@ func _features(mod: Node, editor: Control, page: Control, overview: Control) -> 
 	editor.set("selected", sel)
 	editor.set("_multi", [])
 	editor.call("copy_selection")
-	_check(FileAccess.file_exists("user://racemod/clipboard.json"), "copy writes the clipboard")
+	_check(FileAccess.file_exists("user://racemod/data/clipboard.json"), "copy writes the clipboard")
 	editor.call("paste_clip")
 	await _wait(0.3)
 	_check(not (editor.get("_drag") as Dictionary).is_empty(), "paste picks the copy up to place")
@@ -210,7 +210,7 @@ func _features(mod: Node, editor: Control, page: Control, overview: Control) -> 
 	editor.call("undo")
 	editor.set("selected", sel)
 	editor.call("save_piece", "Probe piece")
-	_check(FileAccess.file_exists("user://racemod/pieces/Probe piece.json"), "saved as a piece")
+	_check(FileAccess.file_exists("user://racemod/data/pieces/Probe piece.json"), "saved as a piece")
 	editor.call("_set_class_filter", "fav")
 	await _wait(0.5)
 	await _shot("palette_mine")

@@ -33,7 +33,8 @@ powershell -ExecutionPolicy Bypass -File tools\install.ps1 -Action status
 Install copies the pack and loader into `<game>\mods`, the map into `<game>\custom_maps\the_racemod`, and adds one
 line to `<game>\override.cfg` (`ZRaceMod="*res://mods/zracemod_boot.gd"` under `[autoload]`; the file as it was is
 kept as `override.cfg.before_racemod`). An empty file `<game>\mods\RACEMOD_DISABLED` switches the mod off.
-The player's tracks and times are in `%APPDATA%\Godot\app_userdata\The Zone\racemod\`.
+The player's tracks are in `%APPDATA%\Godot\app_userdata\The Zone\racemod\My Tracks\`, everything else (times, ghosts, settings, drafts) next to it
+in the hidden folder `data` (`Game.tidy_user_folder()` moves the files of earlier versions there).
 
 ## Rebuild
 
@@ -145,8 +146,10 @@ Checks: `test/probe_export.gd` (every built-in track out and back in), `test/pro
 
 ## Track file
 
-`user://racemod/tracks/<id>.json`: `zone`, `laps`, `spawn {pos, yaw, auto}`, `items [{gate, pos, yaw, on}]`,
-`route [{item, opening, flip}]`. World coordinates in metres, yaw in degrees.
+`user://racemod/My Tracks/<name>.json`, read again whenever the folder changes: `zone`, `laps`, `spawn {pos, yaw, auto}`, `items [{gate, pos, yaw, on}]`,
+`route [{item, opening, flip}]`. World coordinates in metres, yaw in degrees. Next to them `map_id`, `vehicle_id`, `data {spawn_point, gates}`: the
+same track as a race of the game itself. A file is always the player's own: ids that belong to shipped tracks get a new one (`Tracks._own_id`), and
+only tracks from the pack have a leaderboard (`Tracks.ranked`). Test: `tools/clean_run.py --mode share --script test/probe_share.gd`.
 
 ## Built-in tracks (real layouts, 2025 and 2026 only)
 

@@ -73,9 +73,9 @@ func _restore() -> void:
 
 
 func _run() -> void:
-	_keep("user://racemod/times.json")
-	_keep("user://racemod/prefs.json")
-	_ghosts_before = Array(DirAccess.get_files_at("user://racemod/ghosts")) if DirAccess.dir_exists_absolute("user://racemod/ghosts") else []
+	_keep("user://racemod/data/times.json")
+	_keep("user://racemod/data/prefs.json")
+	_ghosts_before = Array(DirAccess.get_files_at("user://racemod/data/ghosts")) if DirAccess.dir_exists_absolute("user://racemod/data/ghosts") else []
 	await _wait(2.0)
 	# Landscape main monitor, whatever the game last used.
 	DisplayServer.window_set_mode(DisplayServer.WINDOW_MODE_WINDOWED)
@@ -156,7 +156,7 @@ func _run() -> void:
 	await _wait(1.5)
 	await _shot("after_stepping")
 	var exported: String = tracks.export_track(tracks.get_track(str(mod.get("track_id"))))
-	var dropped: String = ProjectSettings.globalize_path("user://racemod/tracks/_probe_import.json")
+	var dropped: String = ProjectSettings.globalize_path("user://racemod/My Tracks/_probe_import.json")
 	var count_before: int = tracks.all_tracks().size()
 	DirAccess.copy_absolute(exported, dropped)
 	await _wait(2.5)
@@ -368,7 +368,7 @@ func _run() -> void:
 	var recs: Array = tracks.records(shown)
 	_log("splits of the best run: %d values" % ((recs[0] as Dictionary).get("splits", []) as Array).size() if not recs.is_empty() else "no records")
 	var ghost: Node3D = mod.get("ghost")
-	_log("ghost saved: %d floats, file=%s" % [(ghost.get("_play") as PackedFloat32Array).size(), str(FileAccess.file_exists("user://racemod/ghosts/" + shown.validate_filename() + ".ghost"))])
+	_log("ghost saved: %d floats, file=%s" % [(ghost.get("_play") as PackedFloat32Array).size(), str(FileAccess.file_exists("user://racemod/data/ghosts/" + shown.validate_filename() + ".ghost"))])
 	var board3d: Node3D = mod.get("board")
 	_log("board in level: visible=%s at %s" % [str(board3d.visible), str(board3d.global_position)])
 	var bpos: Vector3 = board3d.global_position
@@ -386,9 +386,9 @@ func _run() -> void:
 	mod.call("set_pref", "mirror", false)
 	await _wait(1.0)
 	_restore()
-	for f: String in DirAccess.get_files_at("user://racemod/ghosts"):
+	for f: String in DirAccess.get_files_at("user://racemod/data/ghosts"):
 		if not _ghosts_before.has(f):
-			DirAccess.remove_absolute(ProjectSettings.globalize_path("user://racemod/ghosts/" + f))
+			DirAccess.remove_absolute(ProjectSettings.globalize_path("user://racemod/data/ghosts/" + f))
 	_log("DONE")
 	get_tree().quit()
 
