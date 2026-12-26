@@ -53,8 +53,33 @@ class Api extends z_api:
 		callback.call(null, ours)
 		super(map_id, include_hidden, func(err: Variant, list: Variant) -> void:
 			if err == null and list is Array and not (list as Array).is_empty():
-				callback.call(null, ours + list))
+				callback.call(null, merged(ours, list)))
 		return OK
+
+	# A race that is on the server too shows up once, as the server's: that one has the online leaderboard.
+	static func merged(ours: Array, list: Array) -> Array:
+		var rest: Array = list.duplicate()
+		var out: Array = []
+		for r: Dictionary in ours:
+			var twin: Array = rest.filter(func(s: Variant) -> bool: return _same(r, s))
+			out.append(r if twin.is_empty() else twin[0])
+			if not twin.is_empty():
+				rest.erase(twin[0])
+		return out + rest
+
+	static func _same(a: Dictionary, b: Variant) -> bool:
+		if not (b is Dictionary) or str(b.get("name")) != a["name"] or not (b.get("data") is Dictionary) or not (b["data"].get("gates") is Array) \
+				or int(b.get("laps", 0)) != int(a["laps"]) or (b["data"]["gates"] as Array).size() != (a["data"]["gates"] as Array).size():
+			return false
+		for i: int in (a["data"]["gates"] as Array).size():
+			var g: Dictionary = a["data"]["gates"][i]
+			var h: Variant = b["data"]["gates"][i]
+			if not (h is Dictionary) or h.get("type") != g["type"] or not (h.get("transform") is Array) or (h["transform"] as Array).size() != 9:
+				return false
+			for k: int in 9:
+				if absf(float(g["transform"][k]) - float(h["transform"][k])) > 0.02:
+					return false
+		return true
 
 	func get_leaderboard(track_id: int, run_type: String, callback: Callable):
 		var r: Dictionary = _ours(track_id)
@@ -108,7 +133,7 @@ func _list(map_id: String) -> Array:
 				_races.append(r)
 	if map_id == "":
 		return _races
-	# A map from the game's map list has its number behind the name: the_racemod-1049.
+	# A map from the game's map list has its number behind the name: the_racemod-1071.
 	return _races.filter(func(r: Dictionary) -> bool: return map_id == r["map_id"] or map_id.begins_with(str(r["map_id"]) + "-"))
 
 

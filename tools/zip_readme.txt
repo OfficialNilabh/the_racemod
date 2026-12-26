@@ -7,7 +7,10 @@ INSTALL
    Usually C:\Program Files (x86)\Steam, or for example D:\SteamLibrary.
    (To find it: Steam > right click The Zone FPV > Manage > Browse local files, then go three folders up.)
    Say yes when Windows asks to merge folders.
-3. Start the game, open the custom maps and pick "the_racemod". Pause > Racing.
+3. Start the game, open Offline and pick "the_racemod-1071". Pause > Racing.
+
+The map lies where the game keeps its online maps, so the online version of it does not have to be downloaded again.
+You installed an older copy, with the map in custom_maps\the_racemod? Delete that folder, it is not used any more.
 
 You already use another mod that has its own "override.cfg" in the game folder?
 Then keep your file (do not replace it) and add this line under [autoload]:
@@ -17,7 +20,7 @@ REMOVE
 In the game folder delete:
    mods\thezone_racemod.pck
    mods\zracemod_boot.gd
-   custom_maps\the_racemod
+   custom_maps\the_racemod-1071
    override.cfg   (or only the ZRaceMod line, if other mods use the file)
 Only switch it off: put an empty file named RACEMOD_DISABLED into "mods".
 

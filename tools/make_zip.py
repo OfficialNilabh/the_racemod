@@ -4,14 +4,17 @@ With --vanilla: the RaceGOW 6 tracks for the game WITHOUT the mod (map, vanilla/
   map_kowloon/.venv/Scripts/python.exe tools/make_zip.py [--vanilla] [out.zip]
 
 Takes dist/ (pack, loader, map) and adds override.cfg (the one line that starts the mod) and a short text.
+The map goes into the folder the game itself would download it to (the_racemod-<number>, MAP_ID in online.gd): the online map then
+counts as downloaded, and the game's own Racing page finds the online races. The game compares the size, so this must be the uploaded file.
 Then reads the zip back and compares every file with dist/. Plain zip, every file under 4 GB: Windows unpacks it by itself.
 """
-import hashlib, os, sys, time, zipfile
+import hashlib, os, re, sys, time, zipfile
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__))).replace('\\', '/')
 GAME = 'steamapps/common/The Zone FPV/'
 VANILLA = '--vanilla' in sys.argv; ARGS = [a for a in sys.argv[1:] if a != '--vanilla']
 OUT = ARGS[0] if ARGS else ROOT + '/dist/' + ('The_Zone_RaceGOW_6_Races.zip' if VANILLA else 'The_Zone_Race_Mod.zip')
+MAP = re.search(r'MAP_ID: String = "(the_racemod-\d+)"', open(ROOT + '/godot/racemod/online.gd', encoding='utf8').read()).group(1)
 OVERRIDE = 'config_version=5\r\n\r\n[autoload]\r\n\r\n' + ('ZRaces="*res://mods/zone_races.gd"' if VANILLA else 'ZRaceMod="*res://mods/zracemod_boot.gd"') + '\r\n'
 TEXT = open(ROOT + ('/vanilla/read_me.txt' if VANILLA else '/tools/zip_readme.txt'), encoding='utf8').read().replace('\r\n', '\n').replace('\n', '\r\n')
 
@@ -27,9 +30,10 @@ def main():
     files = {}
     for dp, dn, fn in os.walk(ROOT + '/dist/custom_maps/the_racemod'):
         for f in fn:
-            files[GAME + 'custom_maps/the_racemod/' + os.path.relpath(dp + '/' + f, ROOT + '/dist/custom_maps/the_racemod').replace('\\', '/')] = dp + '/' + f
+            to = MAP + '.glb' if f == 'the_racemod.glb' else os.path.relpath(dp + '/' + f, ROOT + '/dist/custom_maps/the_racemod').replace('\\', '/')
+            files[GAME + 'custom_maps/' + MAP + '/' + to] = dp + '/' + f
     if VANILLA:
-        files.pop(GAME + 'custom_maps/the_racemod/racemod_zones.json')               # only the mod reads it
+        files.pop(GAME + 'custom_maps/' + MAP + '/racemod_zones.json')               # only the mod reads it
         files[GAME + 'mods/zone_races.gd'] = ROOT + '/vanilla/zone_races.gd'
         for f in os.listdir(ROOT + '/vanilla/races'):
             files[GAME + 'mods/races/' + f] = ROOT + '/vanilla/races/' + f

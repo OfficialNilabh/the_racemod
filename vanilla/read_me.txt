@@ -11,7 +11,10 @@ INSTALL
    Usually C:\Program Files (x86)\Steam, or for example D:\SteamLibrary.
    (To find it: Steam > right click The Zone FPV > Manage > Browse local files, then go three folders up.)
    Say yes when Windows asks to merge folders.
-3. Start the game, open the custom maps and pick "the_racemod". Pause > Racing.
+3. Start the game, open Offline and pick "the_racemod-1071". Pause > Racing.
+
+The map lies where the game keeps its online maps, so the online version of it does not have to be downloaded again.
+You installed an older copy, with the map in custom_maps\the_racemod? Delete that folder, it is not used any more.
 
 You have the race mod already? Then you do not need this: the six tracks are in it, with their real frames.
 You use another mod that has its own "override.cfg" in the game folder?
@@ -23,15 +26,14 @@ Put any track file from the race mod (Share, or its My Tracks folder) into mods\
 
 GOOD TO KNOW
 The game only loads races from its server, so one small script (mods\zone_races.gd) adds these files to its list.
-Your times on these files stay on this PC.
-The same races are also online: open "the_racemod" from the game's own custom map list and look at Pause > Racing.
-Those come from the game's server and have its online leaderboard. They need no download from here.
+With a connection the Racing page shows every online race of this map, 70 of them, these six first. All of those have the
+game's online leaderboard. Without a connection you see the six from this zip, and your times on them stay on this PC.
 
 REMOVE
 In the game folder delete:
    mods\zone_races.gd
    mods\races
-   custom_maps\the_racemod
+   custom_maps\the_racemod-1071
    override.cfg   (or only the ZRaces line, if other mods use the file)
 
 THE MAP

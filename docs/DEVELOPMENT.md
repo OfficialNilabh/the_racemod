@@ -13,7 +13,7 @@ its nodes to the running level. Timing, laps, sounds and the OSD are the game's 
 | Mod scripts (GDScript) | `godot/racemod/*.gd`, `*.gdshader` |
 | 543 gates, flags, cones and building parts (made in Blender; the model sources are not in this repo) | `godot/racemod/gates/` + `catalog.json`, icons in `godot/racemod/icons/` |
 | Map: Kowloon Tsai Park since 2026-12-25 (`map/` holds the old, self-built one) | `map_kowloon/` -> `dist/custom_maps/the_racemod/` (GLB, occluder, `racemod_zones.json`, `manifest.json`) |
-| Zip for other players | `tools/make_zip.py` -> `dist/The_Zone_Race_Mod.zip` |
+| Zip for other players | `tools/make_zip.py` -> `dist/The_Zone_Race_Mod.zip`. In the zip the map is `custom_maps/the_racemod-1071/the_racemod-1071.glb` (`MAP_ID`), the place the game downloads it to: same name and size = "Play" in the online list. After a new upload the zips have to be made again |
 | Test of the zip | `tools/install_test.py`: unpacks it into a mock Steam library (links to the game, empty user data) and plays it |
 | Map upload | `test/upload_map.gd` (the game's own upload page; only on the owner's word). Uploaded 2026-12-26 as `the_racemod-1071`; an upload makes a new map id, then `MAP_ID` in `godot/racemod/online.gd` has to follow |
 | Online leaderboards | `godot/racemod/online.gd`: every built-in track is also a race of the uploaded map on the game's server, found by its name; Ranked runs are posted the way the game posts its own, nothing else is. `ZR_NO_ONLINE=1` switches it off (test runs set it). Check: `test/probe_online.gd` |

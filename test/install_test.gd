@@ -41,8 +41,22 @@ func _items(node: Node, out: Array) -> Array:
 		_items(c, out)
 	return out
 
+# The map in the game's own ONLINE list, with the server's own record of it: does the game take the unpacked map as downloaded? Asks no server.
+func _online_card() -> void:
+	var rec: Dictionary = (JSON.parse_string(FileAccess.get_file_as_string("D:/ClaudeProjects/zone-racemod/test/line_qa/online/done_look.json")) as Dictionary)["map"][1]
+	var card: Node = (load("res://menus/server_browser_item2.tscn") as PackedScene).instantiate()
+	card.call("set_lobby", {"id": "x", "name": "the_racemod by MAMBO", "type": "custom", "map_type": "custom", "map_id": rec["id"], "host": "", "players_online": 0, "thumbnail_url": "", "map": rec})
+	get_tree().root.add_child(card)
+	await _wait(0.5)
+	var acts: Array = card.get("_actions")
+	var one: Dictionary = acts[0] if not acts.is_empty() else {}
+	_log("%s online the game offers %s for %s: %s" % ["ok  " if one.get("action") == Callable(card, "_play") else "FAIL",
+			"PLAY" if one.get("action") == Callable(card, "_play") else "a download of " + str(one.get("text", "?")), card.get("map_name"), DirAccess.get_directories_at(OS.get_executable_path().get_base_dir().path_join("custom_maps"))])
+	card.queue_free()
+
 func _run() -> void:
 	await _wait(5.0)
+	await _online_card()
 	_log("game folder %s, user data %s" % [OS.get_executable_path().get_base_dir(), OS.get_user_data_dir()])
 	await _shot("1_first_start")
 	DisplayServer.window_set_mode(DisplayServer.WINDOW_MODE_FULLSCREEN)
@@ -57,7 +71,7 @@ func _run() -> void:
 	for it: Node in _items(get_tree().root, []):
 		var map: Variant = it.get("_custom_map")
 		_log("listed: %s" % str(map.name))
-		if str(map.name) == "the_racemod":
+		if str(map.name).begins_with("the_racemod"):
 			item = it
 	if item == null:
 		_finish({"error": "the map is not in the list"})

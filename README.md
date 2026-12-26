@@ -78,10 +78,14 @@ You need [The Zone FPV on Steam](https://store.steampowered.com/app/3491280/) an
 
 1. Close the game.
 2. Unpack the zip inside your Steam library folder, the one that holds `steamapps`. Say yes when Windows asks to merge folders.
-3. Start the game, open the custom maps and pick **the_racemod**.
+3. Start the game, open **Offline** and pick **the_racemod-1071**.
 4. Press pause and open **Racing**.
 
 > **Where is that folder?** In Steam, right-click The Zone FPV > Manage > Browse local files, then go three folders up.
+
+> **Online:** The zip puts the map where the game keeps its online maps, so the online version of this map does not have to be downloaded again.
+
+> **You installed the mod before 27 December 2026?** Unpack the new zip, then delete the old map folder `custom_maps\the_racemod` in the game folder.
 
 > **You already use another mod with its own `override.cfg`?** Keep your file and add this line under `[autoload]`:
 > `ZRaceMod="*res://mods/zracemod_boot.gd"`

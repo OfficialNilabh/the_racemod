@@ -4,6 +4,8 @@
 
 --vanilla: dist/The_Zone_RaceGOW_6_Races.zip instead, flown without the mod by test/probe_vanilla.gd.  Result: test/line_qa/install_vanilla/.
 
+--downloaded: the map is not the zip's but the one the game downloaded from its online list (links to custom_maps/the_racemod-<number> of the real game).
+
 A mock Steam library in work/library (the game's own files are hard links and junctions to the real ones, no other mods,
 no other custom maps), the zip unpacked into it with Windows' own unpacker, empty user data (APPDATA set for this run only).
 test/install_test.gd then goes from the title screen into the map and flies a track.  Result: test/line_qa/install/.
@@ -49,6 +51,13 @@ def main():
     t0 = time.time()
     ps("Expand-Archive -LiteralPath '%s' -DestinationPath '%s'" % (zip_path, LIB))
     print('unpacked in %.0f s' % (time.time() - t0))
+    if '--downloaded' in sys.argv:
+        shutil.rmtree(GAME + 'custom_maps')
+        for d in os.listdir(q.GAME + 'custom_maps'):
+            if d.startswith('the_racemod-'):
+                os.makedirs(GAME + 'custom_maps/' + d)
+                for f in os.listdir(q.GAME + 'custom_maps/' + d):
+                    os.link(q.GAME + 'custom_maps/' + d + '/' + f, GAME + 'custom_maps/' + d + '/' + f)
     for rel, full in sorted(q.files_under(LIB).items()):
         if '/maps2/' not in rel and '/library/' not in rel.split('The Zone FPV')[1]:
             print('  %12d %s' % (os.path.getsize(full), rel))

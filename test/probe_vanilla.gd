@@ -45,8 +45,34 @@ func _shot(label: String, view: Viewport = null) -> void:
 func _v(a: Variant) -> Vector3:
 	return Vector3(a[0], a[1], a[2])
 
+# The map in the game's own ONLINE list, with the server's own record of it: does the game take the unpacked map as downloaded? Asks no server.
+func _online_card() -> void:
+	var rec: Dictionary = (JSON.parse_string(FileAccess.get_file_as_string("D:/ClaudeProjects/zone-racemod/test/line_qa/online/done_look.json")) as Dictionary)["map"][1]
+	var card: Node = (load("res://menus/server_browser_item2.tscn") as PackedScene).instantiate()
+	card.call("set_lobby", {"id": "x", "name": "the_racemod by MAMBO", "type": "custom", "map_type": "custom", "map_id": rec["id"], "host": "", "players_online": 0, "thumbnail_url": "", "map": rec})
+	get_tree().root.add_child(card)
+	await _wait(0.5)
+	var acts: Array = card.get("_actions")
+	var one: Dictionary = acts[0] if not acts.is_empty() else {}
+	_check(one.get("action") == Callable(card, "_play"), "online the game offers %s for %s: %s" % [
+			"PLAY" if one.get("action") == Callable(card, "_play") else "a download of " + str(one.get("text", "?")), card.get("map_name"), DirAccess.get_directories_at(OS.get_executable_path().get_base_dir().path_join("custom_maps"))])
+	card.queue_free()
+
+# With a connection the game's list has the 70 online races of the map: ours must not stand in it a second time.
+func _once(starter: Node) -> void:
+	var online: Array = (JSON.parse_string(FileAccess.get_file_as_string("D:/ClaudeProjects/zone-racemod/test/line_qa/online/done_look.json")) as Dictionary)["races the_racemod-1071"][1]
+	var ours: Array = starter.call("_list", "the_racemod-1071")
+	var all: Array = starter.get_script().Api.merged(ours, online)
+	var names: Dictionary = {}
+	for r: Dictionary in all:
+		names[r["name"]] = true
+	_check(all.size() == online.size() and names.size() == all.size() and all.slice(0, ours.size()).all(func(r: Dictionary) -> bool: return int(r["id"]) > 0 and str(r["name"]).begins_with("RaceGOW 6")),
+			"with a connection: %d races, each once, the %d of the zip first and with the online leaderboard" % [all.size(), ours.size()])
+	_check(starter.get_script().Api.merged(ours, [{"name": ours[0]["name"], "laps": 1, "data": {}}]).size() == ours.size() + 1, "a different race of the same name stays")
+
 func _run() -> void:
 	await _wait(2.0)
+	await _online_card()
 	DisplayServer.window_set_mode(DisplayServer.WINDOW_MODE_FULLSCREEN)
 	_check(get_tree().root.get_node_or_null("ZRaceMod") == null, "the race mod is not loaded")
 	DirAccess.remove_absolute(ProjectSettings.globalize_path("user://zone_races_times.json"))
@@ -55,7 +81,13 @@ func _run() -> void:
 	starter.set("_seen", "")
 	var gs: Node = get_tree().root.get_node("ZGamestate")
 	gs.set("selected_map_id", "5")
-	gs.set("selected_custom_map_name", cfg["set"].get("map", "the_racemod"))
+	var folder: String = "the_racemod"
+	for d: String in DirAccess.get_directories_at(OS.get_executable_path().get_base_dir().path_join("custom_maps")):
+		if d.begins_with("the_racemod"):
+			folder = d
+	gs.set("selected_custom_map_name", cfg["set"].get("map", folder))
+	_once(starter)
+	_check(gs.call("race_track_map_id") == "the_racemod-1071", "the game asks its server for the races of %s" % gs.call("race_track_map_id"))
 	gs.set("selected_level", null)
 	get_tree().change_scene_to_file.call_deferred("res://ingame/ingame_main.tscn")
 	while get_tree().root.get_node_or_null("IngameMain/TrackHandler") == null or get_tree().root.find_child("hp1_hoop*", true, false) == null:
