@@ -18,9 +18,7 @@
   <a href="docs/DEVELOPMENT.md">For developers</a>
 </p>
 
-<p align="center">
-  <img src="docs/img/hero.jpg" alt="Gates and flags of a race track on the big field, with the racing line through them" width="100%">
-</p>
+https://github.com/user-attachments/assets/d31faa75-6353-45ea-8488-8ce5f15ccc9e
 
 <img src="docs/img/strip.png" alt="" width="100%">
 
@@ -56,6 +54,10 @@
 **The map**
 - Kowloon Tsai Park in Hong Kong, with 17 courts from the big football field down to the table tennis tables.
 
+<p align="center">
+  <img src="docs/img/hero.jpg" alt="Gates and flags of a race track on the big field, with the racing line through them" width="100%">
+</p>
+
 <img src="docs/img/strip.png" alt="" width="100%">
 
 ## Download
@@ -68,7 +70,7 @@
 | **[The_Zone_RaceGOW_6_Races.zip](https://github.com/OfficialNilabh/the_racemod/releases/download/v1.0/The_Zone_RaceGOW_6_Races.zip)** | RaceGOW 6, Track 1 to 6, and the map, for the game without the mod |
 | **[Install guide (PDF)](docs/Install_Guide.pdf)** | Install, update, switch off, remove |
 | **[Track builder guide (PDF)](docs/Track_Builder_Guide.pdf)** | Build your first track in five steps, then everything else |
-| **[Showcase video](https://github.com/OfficialNilabh/the_racemod/releases/download/v1.0/The_Zone_Race_Mod_Showcase_no_music.mp4)** | The whole mod in two minutes |
+| **[Showcase video](https://github.com/OfficialNilabh/the_racemod/releases/download/v1.0/The_Zone_Race_Mod_Showcase_no_music.mp4)** | The video above in full quality |
 
 You need [The Zone FPV on Steam](https://store.steampowered.com/app/3491280/) and Windows.
 
