@@ -7,13 +7,13 @@ tracks ill add them myself", "the Mambo category will be shipped with the mod").
 Reads the saved track (never changes it), writes godot/racemod/tracks/mambo_<slug>.json with "series": "Mambo" and the
 id builtin_mambo_<slug>, and puts it first in index.json. The same slug again replaces the shipped copy (an update).
 Then rebuild and install: python tools/build_pck.py, powershell -File tools/install.ps1 -Action install (game closed).
-make_tracks.py and make_style_tracks.py keep mambo_*.json and their index entries.
+make_tracks.py keeps mambo_*.json and their index entries.
 """
 import json, os, re, sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, 'godot', 'racemod', 'tracks')
-USER = os.path.join(os.environ.get('APPDATA', ''), 'Godot', 'app_userdata', 'The Zone', 'racemod', 'tracks')
+USER = os.path.join(os.environ.get('APPDATA', ''), 'Godot', 'app_userdata', 'The Zone', 'racemod', 'My Tracks')
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
 
@@ -60,13 +60,17 @@ def main():
     slug = re.sub(r'[^a-z0-9]+', '_', str(track.get('name', 'track')).lower()).strip('_') or 'track'
     track['id'] = 'builtin_mambo_' + slug
     track['series'] = 'Mambo'
+    # the builder's size group goes with the drone the track is locked to (a 5 inch track begun on a whoop court)
+    sizes = {'5in_racer': '5inch', '2.5in_freestyle': 'micro', '65mm_freestyle': 'whoop'}
+    track['class'] = sizes.get(str((track.get('drone') or {}).get('vehicle')), track.get('class', '5inch'))
     track.setdefault('author', 'Mambo')
-    for key in ('_file', 'builtin', 'created', 'order', 'based_on'):
+    # what is written into a saved file for the game without the mod is made again by the export
+    for key in ('_file', 'builtin', 'created', 'order', 'based_on', 'map_id', 'vehicle_id', 'author_time_ms', 'data'):
         track.pop(key, None)
     fname = 'mambo_%s.json' % slug
     json.dump(track, open(os.path.join(OUT, fname), 'w', encoding='utf8'), indent='\t')
-    import make_style_tracks
-    n = make_style_tracks.merge_index()
+    import track_index
+    n = track_index.merge_index()
     print('shipped %s as %s (%s); index now %d tracks. Rebuild the pck and install to see it in game.'
           % (os.path.basename(path), fname, track['name'], n))
 

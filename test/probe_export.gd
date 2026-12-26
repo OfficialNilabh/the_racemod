@@ -1,7 +1,7 @@
 extends Node
 # One export file for the game with and without the mod (owner 2026-12-25). In the game WITH the mod: every track is exported the way the button does it,
 # read back by the mod and compared with the original (nothing lost, the game's fields gone again).  The files and the racing lines stay in
-# test/line_qa/export/ for test/probe_vanilla.gd; the three Mambo tracks also go to vanilla/races/ for the zip (tools/make_zip.py --vanilla).
+# test/line_qa/export/ for test/probe_vanilla.gd; the Mambo tracks also go to vanilla/races/ for the zip (tools/make_zip.py --vanilla).
 #   python tools/qa_line_run.py --run export --mode export --script test/probe_export.gd
 var cfg: Dictionary = {}
 var OUT: String = ""
@@ -97,7 +97,7 @@ func _run() -> void:
 		lines[str(file["name"])] = {"id": id, "run": _points(guide.get("run_points")), "loop": _points(guide.get("loop_points"))}
 		if id.begins_with("builtin_mambo_"):
 			DirAccess.make_dir_recursive_absolute("D:/ClaudeProjects/zone-racemod/vanilla/races")
-			_write("D:/ClaudeProjects/zone-racemod/vanilla/races/%s.json" % str(file["name"]), text)
+			_write("D:/ClaudeProjects/zone-racemod/vanilla/races/%s.json" % str(file["name"]).validate_filename(), text)
 		n += 1
 	_check(bad == 0, "%d tracks exported and read back by the mod, %d not the same" % [n, bad])
 	_check(lines.size() == n, "%d different names" % lines.size())

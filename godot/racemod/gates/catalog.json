@@ -444,30 +444,6 @@
      ],
      "shape": "rect",
      "depth": 0.041
-    },
-    {
-     "center": [
-      0.0,
-      0.75,
-      0.0
-     ],
-     "normal": [
-      0.0,
-      0.0,
-      -1.0
-     ],
-     "up": [
-      0.0,
-      1.0,
-      0.0
-     ],
-     "size": [
-      2.05,
-      1.51
-     ],
-     "shape": "rect",
-     "depth": 0.1,
-     "more": true
     }
    ],
    "stack": null,
@@ -531,30 +507,6 @@
      ],
      "shape": "rect",
      "depth": 0.002
-    },
-    {
-     "center": [
-      0.01,
-      0.89,
-      0.0001
-     ],
-     "normal": [
-      0.0,
-      0.0,
-      -1.0
-     ],
-     "up": [
-      0.0,
-      1.0,
-      0.0
-     ],
-     "size": [
-      2.97,
-      1.79
-     ],
-     "shape": "rect",
-     "depth": 0.1,
-     "more": true
     }
    ],
    "stack": null,
@@ -1663,30 +1615,6 @@
      ],
      "shape": "rect",
      "depth": 0.002
-    },
-    {
-     "center": [
-      0.01,
-      0.89,
-      0.0002
-     ],
-     "normal": [
-      0.0,
-      0.0,
-      -1.0
-     ],
-     "up": [
-      0.0,
-      1.0,
-      0.0
-     ],
-     "size": [
-      2.95,
-      1.81
-     ],
-     "shape": "rect",
-     "depth": 0.1,
-     "more": true
     }
    ],
    "stack": null,
@@ -6501,30 +6429,6 @@
      ],
      "shape": "rect",
      "depth": 0.28
-    },
-    {
-     "center": [
-      0.0,
-      0.43,
-      0.0
-     ],
-     "normal": [
-      0.0,
-      0.0,
-      -1.0
-     ],
-     "up": [
-      0.0,
-      1.0,
-      0.0
-     ],
-     "size": [
-      2.01,
-      0.85
-     ],
-     "shape": "rect",
-     "depth": 0.1,
-     "more": true
     }
    ],
    "stack": null,
@@ -21272,7 +21176,7 @@
    "kind": "gate",
    "scene": "res://racemod/gates/ZPT.gltf",
    "icon": "res://racemod/icons/ZPT.png",
-   "tris": 1912,
+   "tris": 2848,
    "aabb": [
     -1.5249,
     -5.2,
@@ -21340,7 +21244,7 @@
    "kind": "gate",
    "scene": "res://racemod/gates/ZCT.gltf",
    "icon": "res://racemod/icons/ZCT.png",
-   "tris": 1912,
+   "tris": 2848,
    "aabb": [
     -1.5249,
     -5.2,
@@ -21408,7 +21312,7 @@
    "kind": "gate",
    "scene": "res://racemod/gates/ZWT.gltf",
    "icon": "res://racemod/icons/ZWT.png",
-   "tris": 1912,
+   "tris": 2848,
    "aabb": [
     -1.5249,
     -5.2,
@@ -21476,7 +21380,7 @@
    "kind": "gate",
    "scene": "res://racemod/gates/ZRT.gltf",
    "icon": "res://racemod/icons/ZRT.png",
-   "tris": 1912,
+   "tris": 2848,
    "aabb": [
     -1.5249,
     -5.2,
@@ -21544,7 +21448,7 @@
    "kind": "gate",
    "scene": "res://racemod/gates/ZNT.gltf",
    "icon": "res://racemod/icons/ZNT.png",
-   "tris": 1912,
+   "tris": 2848,
    "aabb": [
     -1.5249,
     -5.2,
@@ -21612,7 +21516,7 @@
    "kind": "gate",
    "scene": "res://racemod/gates/ZKT.gltf",
    "icon": "res://racemod/icons/ZKT.png",
-   "tris": 1912,
+   "tris": 2848,
    "aabb": [
     -1.5249,
     -5.2,
@@ -21680,7 +21584,7 @@
    "kind": "gate",
    "scene": "res://racemod/gates/ZYT.gltf",
    "icon": "res://racemod/icons/ZYT.png",
-   "tris": 1912,
+   "tris": 2848,
    "aabb": [
     -1.5249,
     -5.2,
@@ -21748,7 +21652,7 @@
    "kind": "gate",
    "scene": "res://racemod/gates/ZOT.gltf",
    "icon": "res://racemod/icons/ZOT.png",
-   "tris": 1912,
+   "tris": 2848,
    "aabb": [
     -1.5249,
     -5.2,
@@ -21816,7 +21720,7 @@
    "kind": "gate",
    "scene": "res://racemod/gates/ZLT.gltf",
    "icon": "res://racemod/icons/ZLT.png",
-   "tris": 1912,
+   "tris": 2848,
    "aabb": [
     -1.5249,
     -5.2,
@@ -21912,7 +21816,7 @@
    "kind": "gate",
    "scene": "res://racemod/gates/ZPTM.gltf",
    "icon": "res://racemod/icons/ZPTM.png",
-   "tris": 2028,
+   "tris": 3080,
    "aabb": [
     -1.5249,
     -5.2,
@@ -21980,7 +21884,7 @@
    "kind": "gate",
    "scene": "res://racemod/gates/ZCTM.gltf",
    "icon": "res://racemod/icons/ZCTM.png",
-   "tris": 2028,
+   "tris": 3080,
    "aabb": [
     -1.5249,
     -5.2,
@@ -22048,7 +21952,7 @@
    "kind": "gate",
    "scene": "res://racemod/gates/ZWTM.gltf",
    "icon": "res://racemod/icons/ZWTM.png",
-   "tris": 2028,
+   "tris": 3080,
    "aabb": [
     -1.5249,
     -5.2,
@@ -22116,7 +22020,7 @@
    "kind": "gate",
    "scene": "res://racemod/gates/ZRTM.gltf",
    "icon": "res://racemod/icons/ZRTM.png",
-   "tris": 2028,
+   "tris": 3080,
    "aabb": [
     -1.5249,
     -5.2,
@@ -22184,7 +22088,7 @@
    "kind": "gate",
    "scene": "res://racemod/gates/ZNTM.gltf",
    "icon": "res://racemod/icons/ZNTM.png",
-   "tris": 2028,
+   "tris": 3080,
    "aabb": [
     -1.5249,
     -5.2,
@@ -22252,7 +22156,7 @@
    "kind": "gate",
    "scene": "res://racemod/gates/ZKTM.gltf",
    "icon": "res://racemod/icons/ZKTM.png",
-   "tris": 2028,
+   "tris": 3080,
    "aabb": [
     -1.5249,
     -5.2,
@@ -22320,7 +22224,7 @@
    "kind": "gate",
    "scene": "res://racemod/gates/ZYTM.gltf",
    "icon": "res://racemod/icons/ZYTM.png",
-   "tris": 2028,
+   "tris": 3080,
    "aabb": [
     -1.5249,
     -5.2,
@@ -22388,7 +22292,7 @@
    "kind": "gate",
    "scene": "res://racemod/gates/ZOTM.gltf",
    "icon": "res://racemod/icons/ZOTM.png",
-   "tris": 2028,
+   "tris": 3080,
    "aabb": [
     -1.5249,
     -5.2,
@@ -22456,7 +22360,7 @@
    "kind": "gate",
    "scene": "res://racemod/gates/ZLTM.gltf",
    "icon": "res://racemod/icons/ZLTM.png",
-   "tris": 2028,
+   "tris": 3080,
    "aabb": [
     -1.5249,
     -5.2,
@@ -23575,7 +23479,7 @@
    "kind": "gate",
    "scene": "res://racemod/gates/ZPT2.gltf",
    "icon": "res://racemod/icons/ZPT2.png",
-   "tris": 1912,
+   "tris": 2848,
    "aabb": [
     -1.5249,
     -5.2,
@@ -23643,7 +23547,7 @@
    "kind": "gate",
    "scene": "res://racemod/gates/ZPTM2.gltf",
    "icon": "res://racemod/icons/ZPTM2.png",
-   "tris": 2028,
+   "tris": 3080,
    "aabb": [
     -1.5249,
     -5.2,
@@ -23915,7 +23819,7 @@
    "kind": "gate",
    "scene": "res://racemod/gates/ZCT2.gltf",
    "icon": "res://racemod/icons/ZCT2.png",
-   "tris": 1912,
+   "tris": 2848,
    "aabb": [
     -1.5249,
     -5.2,
@@ -23983,7 +23887,7 @@
    "kind": "gate",
    "scene": "res://racemod/gates/ZCTM2.gltf",
    "icon": "res://racemod/icons/ZCTM2.png",
-   "tris": 2028,
+   "tris": 3080,
    "aabb": [
     -1.5249,
     -5.2,
@@ -24255,7 +24159,7 @@
    "kind": "gate",
    "scene": "res://racemod/gates/ZWT2.gltf",
    "icon": "res://racemod/icons/ZWT2.png",
-   "tris": 1912,
+   "tris": 2848,
    "aabb": [
     -1.5249,
     -5.2,
@@ -24323,7 +24227,7 @@
    "kind": "gate",
    "scene": "res://racemod/gates/ZWTM2.gltf",
    "icon": "res://racemod/icons/ZWTM2.png",
-   "tris": 2028,
+   "tris": 3080,
    "aabb": [
     -1.5249,
     -5.2,
@@ -24595,7 +24499,7 @@
    "kind": "gate",
    "scene": "res://racemod/gates/ZRT2.gltf",
    "icon": "res://racemod/icons/ZRT2.png",
-   "tris": 1912,
+   "tris": 2848,
    "aabb": [
     -1.5249,
     -5.2,
@@ -24663,7 +24567,7 @@
    "kind": "gate",
    "scene": "res://racemod/gates/ZRTM2.gltf",
    "icon": "res://racemod/icons/ZRTM2.png",
-   "tris": 2028,
+   "tris": 3080,
    "aabb": [
     -1.5249,
     -5.2,
@@ -24935,7 +24839,7 @@
    "kind": "gate",
    "scene": "res://racemod/gates/ZNT2.gltf",
    "icon": "res://racemod/icons/ZNT2.png",
-   "tris": 1912,
+   "tris": 2848,
    "aabb": [
     -1.5249,
     -5.2,
@@ -25003,7 +24907,7 @@
    "kind": "gate",
    "scene": "res://racemod/gates/ZNTM2.gltf",
    "icon": "res://racemod/icons/ZNTM2.png",
-   "tris": 2028,
+   "tris": 3080,
    "aabb": [
     -1.5249,
     -5.2,
@@ -25275,7 +25179,7 @@
    "kind": "gate",
    "scene": "res://racemod/gates/ZKT2.gltf",
    "icon": "res://racemod/icons/ZKT2.png",
-   "tris": 1912,
+   "tris": 2848,
    "aabb": [
     -1.5249,
     -5.2,
@@ -25343,7 +25247,7 @@
    "kind": "gate",
    "scene": "res://racemod/gates/ZKTM2.gltf",
    "icon": "res://racemod/icons/ZKTM2.png",
-   "tris": 2028,
+   "tris": 3080,
    "aabb": [
     -1.5249,
     -5.2,
@@ -25615,7 +25519,7 @@
    "kind": "gate",
    "scene": "res://racemod/gates/ZYT2.gltf",
    "icon": "res://racemod/icons/ZYT2.png",
-   "tris": 1912,
+   "tris": 2848,
    "aabb": [
     -1.5249,
     -5.2,
@@ -25683,7 +25587,7 @@
    "kind": "gate",
    "scene": "res://racemod/gates/ZYTM2.gltf",
    "icon": "res://racemod/icons/ZYTM2.png",
-   "tris": 2028,
+   "tris": 3080,
    "aabb": [
     -1.5249,
     -5.2,
@@ -25955,7 +25859,7 @@
    "kind": "gate",
    "scene": "res://racemod/gates/ZOT2.gltf",
    "icon": "res://racemod/icons/ZOT2.png",
-   "tris": 1912,
+   "tris": 2848,
    "aabb": [
     -1.5249,
     -5.2,
@@ -26023,7 +25927,7 @@
    "kind": "gate",
    "scene": "res://racemod/gates/ZOTM2.gltf",
    "icon": "res://racemod/icons/ZOTM2.png",
-   "tris": 2028,
+   "tris": 3080,
    "aabb": [
     -1.5249,
     -5.2,
@@ -26295,7 +26199,7 @@
    "kind": "gate",
    "scene": "res://racemod/gates/ZLT2.gltf",
    "icon": "res://racemod/icons/ZLT2.png",
-   "tris": 1912,
+   "tris": 2848,
    "aabb": [
     -1.5249,
     -5.2,
@@ -26363,7 +26267,7 @@
    "kind": "gate",
    "scene": "res://racemod/gates/ZLTM2.gltf",
    "icon": "res://racemod/icons/ZLTM2.png",
-   "tris": 2028,
+   "tris": 3080,
    "aabb": [
     -1.5249,
     -5.2,
@@ -32918,30 +32822,6 @@
      ],
      "shape": "rect",
      "depth": 0.4
-    },
-    {
-     "center": [
-      0.02,
-      1.52,
-      0.0
-     ],
-     "normal": [
-      0.0,
-      0.0,
-      -1.0
-     ],
-     "up": [
-      0.0,
-      1.0,
-      0.0
-     ],
-     "size": [
-      2.39,
-      2.99
-     ],
-     "shape": "rect",
-     "depth": 0.1,
-     "more": true
     }
    ],
    "stack": null,

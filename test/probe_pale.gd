@@ -1,7 +1,7 @@
 extends Node
 # The racing line on the courts with a light floor, in the bright and in the dusk sky: menu picture and the drone's view in an AI replay.
 #   python tools/qa_line_run.py --run pale --mode pale --script test/probe_pale.gd
-const TRACKS: Array = ["builtin_style_micro_2", "builtin_style_led_4", "builtin_style_led_3", "builtin_style_led_5", "builtin_style_popup_5"]
+const TRACKS: Array = ["builtin_dis_utt15_2026", "builtin_racegow_2025_s5t3", "builtin_racegow_2025_s5t5", "builtin_racegow_2026_s5t7", "builtin_dis_utt8_2024"]
 var cfg: Dictionary = {}
 
 func _ready() -> void:

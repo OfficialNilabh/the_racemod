@@ -5,7 +5,7 @@
 <h3 align="center">A racing overhaul for The Zone FPV drone simulator</h3>
 
 <p align="center">
-  142 tracks on 17 courts, a full track builder and leaderboards that stand in the level.
+  70 tracks on 17 courts, a full track builder and leaderboards that stand in the level.
 </p>
 
 <p align="center">
@@ -32,16 +32,16 @@
     <td width="50%"><img src="docs/img/racing_page.jpg" alt="The Racing page with a track seen from above"></td>
   </tr>
   <tr>
-    <td valign="top"><b>Race</b><br>Real layouts from MultiGP, RaceGOW, FAI, JDL, Drones in School, CDRA and A2RL, 75 more made for the mod, and Mambo's own. For 5 inch, 3 inch and whoop.</td>
+    <td valign="top"><b>Race</b><br>Real layouts from MultiGP, RaceGOW, FAI, JDL, Drones in School, CDRA and A2RL, and six tracks by Mambo. For 5 inch, 3 inch and whoop.</td>
     <td valign="top"><b>See the track before you fly it</b><br>The menu flies over the level and shows every track where it stands, with its racing line. Sort by series, favorites or your own categories.</td>
   </tr>
   <tr>
     <td width="50%"><img src="docs/img/builder.jpg" alt="The track builder with a gate selected"></td>
-    <td width="50%"><img src="docs/img/board.jpg" alt="The leaderboard beside the big field, with sample times"></td>
+    <td width="50%"><img src="docs/img/board.jpg" alt="The leaderboard beside the big field"></td>
   </tr>
   <tr>
     <td valign="top"><b>Build</b><br>543 pieces you drag into place. The racing line draws itself through your gates, and you can bend it by hand.</td>
-    <td valign="top"><b>Leaderboards in the level</b><br>Every court has its own board with a lamp clock. It shows the best times of the track you picked. <i>(Sample times in the picture.)</i></td>
+    <td valign="top"><b>Leaderboards in the level</b><br>Every court has its own board with a lamp clock. It shows the best times of the track you picked.</td>
   </tr>
 </table>
 
@@ -64,7 +64,7 @@
 | | For | Status |
 |---|---|---|
 | **The_Zone_Race_Mod.zip** | The full race mod with the map | *coming soon* |
-| **The_Zone_Mambo_Races.zip** | Three races and the map, for the game without the mod | *coming soon* |
+| **The_Zone_Mambo_Races.zip** | Six races and the map, for the game without the mod | *coming soon* |
 
 You need [The Zone FPV on Steam](https://store.steampowered.com/app/3491280/) and Windows.
 
@@ -93,13 +93,15 @@ You need [The Zone FPV on Steam](https://store.steampowered.com/app/3491280/) an
 
 - Gates, stacks, towers, dives, cubes, flags, rings, tunnels, truss, light and inflatable gates, in real sizes.
 - Pick size, colour and print style once; change them later for the whole track.
-- Every opening of a stack, ladder or cube can be a gate of its own: click its plus.
+- Every opening of a stack, ladder, cube or pipe frame can be a gate of its own: click its plus.
+- Click an arrow on a selected piece to add the next one on that side: gates, cubes and RaceGOW pipes work the same way.
+- Pull the blue arrow on a gate to raise it on its poles, up to three gates high.
 - Snapping, undo, copy and paste, mirror, repeat, and your own saved pieces.
 - Test from any gate and press <kbd>B</kbd> to come straight back to the builder.
 - Press <kbd>?</kbd> for the list of all keys.
 
 <p align="center">
-  <img src="docs/img/builder_piece.jpg" alt="A three-gate tower selected in the builder, each opening with its number" width="100%">
+  <img src="docs/img/builder_piece.jpg" alt="A gate in the builder, pulled up on its poles to 4.94 m with the blue arrow" width="100%">
 </p>
 
 ## Share a track

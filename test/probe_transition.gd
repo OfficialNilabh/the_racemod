@@ -2,7 +2,7 @@ extends Node
 # How the menu camera feels when a player steps through the tracks with the arrow button (owner 2026-12-25: "work on the transition
 # speed its too slow and there feels like a delay").  Every step: how long the click blocks, when the picture starts to move, when it
 # is 90 % there, when it stands, the slowest frames on the way, and that it goes through nothing.  Then hasty clicking.
-#   python tools/qa_line_run.py --run trans0 --mode trans --script test/probe_transition.gd [--from 0 --to 139]
+#   python tools/qa_line_run.py --run trans0 --mode trans --script test/probe_transition.gd [--from 0 --to 70]
 var cfg: Dictionary = {}
 var OUT: String = ""
 var _t0: int = 0
@@ -117,7 +117,7 @@ func _run() -> void:
 	var guide: Node3D = course.get("guide")
 	var rows: Array = []
 	var only: String = str(cfg.get("only", ""))
-	var n: int = 0 if only.contains("hasty") else mini(int(cfg.get("to", 139)), 139) - int(cfg.get("from", 0))
+	var n: int = 0 if only.contains("hasty") else mini(int(cfg.get("to", 70)), 70) - int(cfg.get("from", 0))
 	if only.contains("noai"):
 		(mod.get("tracks").get("prefs") as Dictionary)["ai_line"] = false
 	if only.contains("nonav"):

@@ -108,7 +108,7 @@ func _run() -> void:
 			await _wait(1.0)
 			await _save(v[0], sub)
 		# tracks of the other courts: the camera of the menu, without the menu
-		for id: String in ["builtin_multigp_gq_2025_spring", "builtin_racegow_2025_s5t8", "builtin_multigp_champs_2025", "builtin_style_whoop_1"]:
+		for id: String in ["builtin_multigp_gq_2025_spring", "builtin_racegow_2025_s5t8", "builtin_multigp_champs_2025", "builtin_racegow_2026_s6t3"]:
 			mod.call("select_track", id)
 			await _wait(4.0)
 			var ov: Control = mod.get("overview")

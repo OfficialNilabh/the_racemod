@@ -180,12 +180,13 @@ func _run() -> void:
 	await _shot("2_mambo")
 	var mambo: Array = (page.call("step_pool") as Array).map(func(t: Dictionary) -> String: return str(t.get("name")))
 	_log("      Mambo: %s" % [mambo])
-	_check(mambo.size() == 3, "three Mambo tracks")
+	_check(mambo.size() == 6, "six Mambo tracks")
 	page.call("_open_popup", null)
 
 	# ---- the Mambo tracks
 	mod.call("set_pref", "leaderboards", true)
-	for id: String in ["builtin_mambo_two_towers_beginner", "builtin_mambo_sabbath_slalom_beginner", "builtin_mambo_left_or_right_intermediate"]:
+	for id: String in ["builtin_mambo_two_towers_beginner", "builtin_mambo_sabbath_slalom_beginner", "builtin_mambo_left_or_right_intermediate",
+			"builtin_mambo_training_beginner", "builtin_mambo_gotta_go_fast_intermediate", "builtin_mambo_out_of_ideas_already_intermediate"]:
 		mod.call("select_track", id)
 		await _wait(2.5)
 		var t: Dictionary = tracks.call("get_track", id)

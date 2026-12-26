@@ -111,7 +111,7 @@ func _run() -> void:
 	await _wait(0.5)
 	_log("favorites empty: " + _popup_rect(page))
 	await _shot("favorites_empty")
-	prefs["favorites"] = ["builtin_racegow_2026_s6t1", "builtin_style_mck_5"]
+	prefs["favorites"] = ["builtin_racegow_2026_s6t1", "builtin_multigp_gq_2026"]
 	page.call("refresh")
 	await _wait(0.5)
 	_log("favorites two: rows %s  %s" % [(page.get("_rows") as Dictionary).keys(), _popup_rect(page)])
@@ -124,7 +124,7 @@ func _run() -> void:
 	await _wait(0.4)
 	page.call("close_drawer")
 	# A look at a few of the new tracks.
-	for id: String in ["builtin_style_sprint_2", "builtin_style_popup_1", "builtin_style_mck_3", "builtin_style_whoop_1", "builtin_style_raceset_1"]:
+	for id: String in ["builtin_mambo_two_towers_beginner", "builtin_racegow_2026_s6t3", "builtin_multigp_gq_2025_spring", "builtin_racegow_2025_s5t1", "builtin_multigp_gq_2026"]:
 		mod.call("select_track", id)
 		await _wait(2.5)
 		var g: Node3D = (mod.get("course") as Node3D).get("guide")

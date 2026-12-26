@@ -46,6 +46,9 @@ in the hidden folder `data` (`Game.tidy_user_folder()` moves the files of earlie
     `gate_same.py <backup>` compares every gate's colours with a backup.
   - `gate_mips.py` makes the smaller sizes of the sheets piece by piece and packs the colour blocks on visible edges again. Without it a thin light line
     shows in the headers from about 5 m away (owner, 2026-12-25).
+- `tools/tower_cloth.py` puts the cloth of a full gate under the raised gates (tower gates and their modules); `tools/smooth_pipes.py` shades the pipes of
+  the RaceGOW frames round (up to 50 degrees; the dent where two pipes meet stays an edge). Both change the `.gltf`/`.bin` in place and may run again;
+  then `bash work/pack.sh`. `render_icons.py --game ID ...` draws the tile of a piece from that file.
 - Boards with the best times: `drone-gates/build/gk_board.py` + `board_prints.py` (Blender, bakes LB1 = banner of the big field, LB2 = board of a court)
   -> `godot/racemod/board/` -> `bash work/pack.sh`. `board.gd` prints the list in the game (`board_print.gdshader`) and drives the lamp clock (`board_led.gdshader`).
   One stands on every court all the time (17): the one in use shows the track in use, the others the shipped track last picked there. Places:
@@ -124,9 +127,16 @@ rmdir before deleting the folder.
 
 - **Ranked** (built-in tracks only): the track's drone is locked and times go to the board. **Practice**: any drone, no times, on every track; it comes
   before the drone lock. Own and edited tracks are always practice (`tracks.gd`: `ranked`, `race_locked`).
+- Shipped are the owner's Mambo tracks and the tracks of real events, 70 in all; `tools/track_index.py` keeps their order in `index.json`.
 - Tracks for everyone come only from the pack (owner: `tools/add_mambo_track.py`). A share code only adds a track to the receiver's own list.
 - "Fly from here" in the builder: B (or the button on the Racing page) leads back to the builder, same view and selection. The drone chosen in the
   builder is always the one flown.
+- A selected gate, stack or tower gate has a blue arrow that points up: dragging it sets the height (steps of 25 cm and whole gates, Ctrl = free).
+  A raised gate keeps at least 65 cm under it (`LIFT_LEAST`). Only the gate itself can be raced: the room under a raised gate is no opening. Test: `test/probe_lift.gd`.
+- Frames of pipes (RaceGOW lattices, MCK cubes) work like gates: every square with pipes on three sides or more is an opening (`editor.gd` `_frame_faces()`).
+  A selected frame shows arrows that add the next pipe or cube on that side and a plus on every opening that is not in the race yet; raced openings have
+  the pink outline and their number, and the order list names them by place ("Level 1, flown north"). Taking a pipe out keeps the passes of the squares
+  that still stand. Tests: `test/probe_kit.gd`, `test/probe_frames.gd`.
 - Own categories in the track list are stored per player with the settings.
 - There is no AI pilot in the mod. Some tests look for one in `test/ai/`; it is not in this repo.
 

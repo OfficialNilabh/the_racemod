@@ -434,7 +434,12 @@ func clear() -> void:
 	rebuild()
 
 
+# Counts the times the pieces were laid out anew (the editor keeps what it worked out from them until then).
+var stamp: int = 0
+
+
 func rebuild() -> void:
+	stamp += 1
 	for child: Node in _items.get_children():
 		_items.remove_child(child)
 		child.queue_free()

@@ -1,0 +1,207 @@
+{
+	"author": "MAMBO",
+	"class": "5inch",
+	"drone": {
+		"specs": {
+			"pid_authority_pitch": 20000.0,
+			"pid_authority_roll": 20000.0,
+			"pid_authority_yaw": 10000.0,
+			"surface_area_x_multi": 100.0,
+			"surface_area_y_multi": 100.0,
+			"surface_area_z_multi": 100.0,
+			"thrust": 6000.0,
+			"top_speed": 200.0,
+			"weight": 505.0
+		},
+		"vehicle": "5in_racer"
+	},
+	"id": "builtin_mambo_gotta_go_fast_intermediate",
+	"items": [
+		{
+			"gate": "ZWS",
+			"on": -1,
+			"pos": [
+				0.0143,
+				0.0,
+				0.4922
+			],
+			"yaw": -22.3
+		},
+		{
+			"gate": "ZWX",
+			"on": 0,
+			"pos": [
+				1.4063,
+				2.4743,
+				1.0631
+			],
+			"yaw": 157.7
+		},
+		{
+			"gate": "C27f",
+			"on": -1,
+			"pos": [
+				3.0879,
+				0.0,
+				-7.002
+			],
+			"yaw": -22.3
+		},
+		{
+			"gate": "C27g",
+			"on": -1,
+			"pos": [
+				-0.2007,
+				0.0,
+				-13.2145
+			],
+			"yaw": -22.3
+		},
+		{
+			"beside": 2,
+			"gate": "ZWG",
+			"on": -1,
+			"pos": [
+				5.6143,
+				0.0,
+				-5.9658
+			],
+			"yaw": -22.3
+		},
+		{
+			"gate": "ZWG",
+			"on": -1,
+			"pos": [
+				-3.1347,
+				0.0,
+				-13.1762
+			],
+			"yaw": -22.3
+		},
+		{
+			"gate": "ZWG",
+			"on": -1,
+			"pos": [
+				-6.6823,
+				0.0,
+				-7.2047
+			],
+			"yaw": -112.3
+		},
+		{
+			"beside": 6,
+			"gate": "ZWG",
+			"on": -1,
+			"pos": [
+				-7.8472,
+				0.0,
+				-4.3645
+			],
+			"yaw": -112.3
+		}
+	],
+	"laps": 1,
+	"line_shape": [],
+	"name": "Gotta Go Fast - Intermediate",
+	"route": [
+		{
+			"auto": [
+				"dir",
+				"entry",
+				"exit"
+			],
+			"flip": false,
+			"item": 0,
+			"opening": 0
+		},
+		{
+			"flip": false,
+			"item": 2,
+			"opening": 0
+		},
+		{
+			"flip": false,
+			"item": 2,
+			"opening": 1
+		},
+		{
+			"flip": false,
+			"item": 2,
+			"opening": 2
+		},
+		{
+			"auto": [
+				"entry",
+				"exit"
+			],
+			"flip": false,
+			"item": 4,
+			"opening": 0,
+			"split_s": true
+		},
+		{
+			"flip": true,
+			"item": 3,
+			"opening": 12
+		},
+		{
+			"auto": [
+				"dir"
+			],
+			"flip": false,
+			"item": 3,
+			"opening": 11
+		},
+		{
+			"flip": false,
+			"item": 3,
+			"opening": 8
+		},
+		{
+			"auto": [
+				"dir",
+				"entry",
+				"exit"
+			],
+			"flip": false,
+			"item": 3,
+			"opening": 4
+		},
+		{
+			"auto": [
+				"entry",
+				"exit"
+			],
+			"flip": false,
+			"item": 5,
+			"loop_over": true,
+			"opening": 0
+		},
+		{
+			"auto": [
+				"entry"
+			],
+			"flip": true,
+			"item": 6,
+			"loop_over": true,
+			"opening": 0
+		},
+		{
+			"flip": true,
+			"item": 7,
+			"opening": 0
+		}
+	],
+	"spawn": {
+		"auto": true,
+		"pos": [
+			-2.6417,
+			0.2,
+			6.9685
+		],
+		"yaw": -22.3
+	},
+	"version": 2,
+	"zone": "track",
+	"series": "Mambo"
+}

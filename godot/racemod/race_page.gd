@@ -1051,6 +1051,10 @@ func refresh() -> void:
 	if not orgs.has(PINNED_SERIES):
 		orgs[PINNED_SERIES] = []
 		org_counts[PINNED_SERIES] = 0
+	# Always there, empty too: it is where a friend's file turns up.
+	if not orgs.has(OWN_SERIES):
+		orgs[OWN_SERIES] = []
+		org_counts[OWN_SERIES] = 0
 	if _series.begins_with(CATEGORY):
 		if _category(_series.substr(1)).is_empty():
 			_series = ""
@@ -1122,9 +1126,13 @@ func refresh() -> void:
 			empty = "No favorites yet. Star a track in the list (the star on its left)."
 		elif _series == PINNED_SERIES:
 			empty = "No tracks in Mambo yet."
+		elif _series == OWN_SERIES:
+			empty = "Nothing here yet. Make a track with New track, or put a friend's track file into the My Tracks folder (the folder button below)."
 		elif _series.begins_with(CATEGORY):
 			empty = "Nothing in this category yet. Open All tracks and press the folder button on a track to put it in."
-		_list.add_child(UI.label(empty, &"HintLabel", 15))
+		var note: Label = UI.label(empty, &"HintLabel", 15)
+		note.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
+		_list.add_child(note)
 	_styled = -1
 	refresh_selection()
 

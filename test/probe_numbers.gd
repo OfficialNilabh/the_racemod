@@ -61,7 +61,7 @@ func _run() -> void:
 		waited += 0.5
 	await _wait(2.0)
 	var overview: Control = mod.get("overview")
-	for tid: String in ["builtin_multigp_io_2026_main_stage", "builtin_style_mck_5"]:
+	for tid: String in ["builtin_multigp_io_2026_main_stage", "builtin_multigp_gq_2026"]:
 		mod.call("open_editor", false, tid)
 		await _wait(2.5)
 		var editor: Control = mod.get("editor")

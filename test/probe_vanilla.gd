@@ -88,7 +88,8 @@ func _run() -> void:
 	if str(cfg["mode"]) == "sweep":
 		await _sweep(th, player, lines, space)
 		return
-	for i: int in 3:
+	var many: int = DirAccess.get_files_at("D:/ClaudeProjects/zone-racemod/vanilla/races").size()
+	for i: int in many:
 		gs.call("set_paused", true)
 		await _wait(0.5)
 		nav.pressed.emit()
@@ -96,7 +97,7 @@ func _run() -> void:
 		await _wait(1.0)
 		var rows: Array = page.get_node("%TracksContainer").get_children()
 		if i == 0:
-			_check(rows.size() == 3, "%d races in the list" % rows.size())
+			_check(rows.size() == many, "%d races in the list" % rows.size())
 			await _shot("page_list")
 		(rows[i].get_node("PanelContainer") as Control).grab_focus()
 		rows[i].emit_signal("clicked")

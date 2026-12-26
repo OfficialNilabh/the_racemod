@@ -118,8 +118,8 @@ func setup(c: Dictionary) -> void:
 			if str(nd.get("kind", "gate")) != "gate" or absf(d.y) > 0.5:
 				fields.erase("entry")
 				fields.erase("exit")
-			# Dive and launch gates are flown one way only; plane passes (RaceGOW cells) keep their face.
-			if absf(d.y) > 0.5 or entry.get("plane") is Dictionary:
+			# Dive and launch gates are flown one way only.
+			if absf(d.y) > 0.5:
 				fields.erase("dir")
 		if not fields.is_empty():
 			slots.append(sl)

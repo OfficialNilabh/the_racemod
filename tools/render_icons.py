@@ -4,6 +4,10 @@
 
 Writes work/icons_src/<ID>.png (384 px, RGBA); tools/build_catalog.py crops and scales them to godot/racemod/icons.
 
+  ... --python tools/render_icons.py -- --game ID ...
+The same picture of the model the game has (godot/racemod/gates/<ID>.gltf), for the ones changed after the bake
+(tools/smooth_pipes.py, tools/tower_cloth.py).
+
   ... --python tools/render_icons.py -- --combos work/combo_icons.json [KEY ...]
 
 Picker combos (owner 2026-12-18: "make it an actual stack image. no cheats"): side by side and stacked entries are
@@ -19,7 +23,8 @@ os.makedirs(OUT, exist_ok=True)
 ONLY = sys.argv[sys.argv.index('--') + 1:] if '--' in sys.argv else []
 GPU = '--gpu' in ONLY                           # the graphics card instead of the processor (same picture, game closed)
 SKIP = '--new' in ONLY                          # only pictures older than the baked file
-ONLY = [a for a in ONLY if a not in ('--gpu', '--new')]
+GAME = '--game' in ONLY
+ONLY = [a for a in ONLY if a not in ('--gpu', '--new', '--game')]
 COMBOS = None
 if '--combos' in ONLY:
     import json
@@ -74,6 +79,14 @@ for c in bpy.data.collections:
     vis = [o for o in c.objects if o.type == 'MESH' and not o.hide_viewport and not o.hide_render]
     if roots and len(vis) == 1:
         gates.append((c.name.split('_')[0], c, vis[0]))
+if GAME:
+    for i, (gid, c, o) in enumerate(gates):
+        if gid in ONLY:
+            had = set(bpy.data.objects)
+            bpy.ops.import_scene.gltf(filepath='D:/ClaudeProjects/zone-racemod/godot/racemod/gates/%s.gltf' % gid)
+            new = [x for x in bpy.data.objects if x not in had and x.type == 'MESH']
+            assert len(new) == 1, (gid, len(new))
+            gates[i] = (gid, c, new[0])
 keep = set(g[2].name for g in gates)
 for o in bpy.data.objects:                      # ground, labels, lights, anything else
     if o.name not in keep:
@@ -94,7 +107,7 @@ def shoot(gid, objs, path):
     if SKIP and os.path.exists(path) and os.path.getmtime(path) > os.path.getmtime(bpy.data.filepath):
         return
     pts = [o.matrix_world @ Vector(b) for o in objs for b in o.bound_box]
-    lo = Vector((min(p.x for p in pts), min(p.y for p in pts), max(0.0, min(p.z for p in pts))))
+    lo = Vector((min(p.x for p in pts), min(p.y for p in pts), min(p.z for p in pts) if GAME else max(0.0, min(p.z for p in pts))))
     hi = Vector((max(p.x for p in pts), max(p.y for p in pts), max(p.z for p in pts)))
     ctr = (lo + hi) / 2
     flat = (hi.z - lo.z) < 0.25 * max(hi.x - lo.x, hi.y - lo.y)

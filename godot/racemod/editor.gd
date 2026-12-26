@@ -54,6 +54,7 @@ const STACK_TOP: Dictionary = {"C27h": "C27i", "C27j": "C27k", "RGC": "RGCT", "C
 var TOWER_OF: Dictionary = Sets.towers()
 const TOWER_BASE: String = "ZTB"
 const LIFT_MAX: float = 2.0 * 2.471            # two stack pitches: the gate's top at three gates high
+const LIFT_LEAST: float = 0.65                 # the banner under a raised gate (tools/tower_cloth.py) just clears the grass
 const MAX_STACK: int = 20                      # gates in one column (owner: "make the max stackable to 20")
 const STACK_BASE: Dictionary = {"C27i": "C27h", "C27k": "C27j", "RGCT": "RGC", "C27l": "C27a"}
 # RaceGOW lattice cells (24 in PVC cubes on the whoop room's grid): every face is an opening to fly through.
@@ -93,6 +94,7 @@ const HELP: Array = [
 		["click", "select a piece (a gate or flag picks the gate tool, the racing line the Line tool)"],
 		["1 or 2 / 3", "Move and turn tool / Line tool"],
 		["drag the arrows / the gold ring", "move the selected piece along its sides / turn it (the sweep shows by how much)"],
+		["drag the blue up arrow", "a gate's height: from the normal gate up to a tower three gates high"],
 		["Q / E", "turn the selected piece (several selected: they turn together round their centre)"],
 		["R", "turn it a quarter turn (90 degrees)"],
 		["wheel while dragging", "turn the piece you are placing or dragging"],
@@ -622,6 +624,7 @@ func open(p_track: Dictionary) -> void:
 	track["class"] = main.tracks.class_of(track)
 	_set_class_filter(str(track["class"]))
 	main.course.show_track(track)
+	_home_planes([])
 	if bool((track.get("spawn", {}) as Dictionary).get("auto", true)):
 		main.course.auto_spawn()
 		main.course.refresh_route()
@@ -1108,106 +1111,6 @@ func _real_combo_icon(gid: String, across: int, up: int, ppm: float) -> Texture2
 	return ImageTexture.create_from_image(out)
 
 
-# A RaceGOW lattice cell: its passes (which face, which way) and a face picker. Each face of the cube is an opening;
-# a pass flies into the cell through it or out of the cell through it. Faces go by the compass of the room.
-func _lattice_panel(slots: Array) -> void:
-	var item: Dictionary = _items()[selected]
-	var gid: String = str(item.get("gate"))
-	var ops: Array = main.catalog.openings(gid)
-	var xf: Transform3D = Course.item_transform(item)
-	var mid: Vector3 = main.catalog.aabb(gid).get_center()
-	for slot: int in slots:
-		var entry: Dictionary = _route()[slot]
-		var line: HBoxContainer = HBoxContainer.new()
-		line.add_theme_constant_override("separation", 6)
-		var o: int = int(entry.get("opening", 0))
-		var title: Label = UI.label("%s  ·  %s" % [_order_text(slot), _face_pass_name(ops, o, bool(entry.get("flip", false)), xf, mid)], &"", 15)
-		title.size_flags_horizontal = Control.SIZE_EXPAND_FILL
-		title.clip_text = true
-		title.text_overrun_behavior = TextServer.OVERRUN_TRIM_ELLIPSIS
-		line.add_child(title)
-		_order_buttons(line, slot, 34)
-		var drop: Button = UI.icon_button("remove_circle", "Take this pass out of the race order", 34, 18)
-		drop.pressed.connect(func() -> void:
-			_route().remove_at(slot)
-			_after_edit(false))
-		line.add_child(drop)
-		_sel_box.add_child(line)
-	var hint: Label = UI.label("Fly through a face: adds the next gate of the race", &"HintLabel", 14)
-	hint.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
-	_sel_box.add_child(hint)
-	var grid: GridContainer = GridContainer.new()
-	grid.columns = 3
-	grid.add_theme_constant_override("h_separation", 6)
-	grid.add_theme_constant_override("v_separation", 4)
-	_sel_box.add_child(grid)
-	var order: Array = []
-	for o: int in ops.size():
-		order.append(o)
-	order.sort_custom(func(a: int, b: int) -> bool: return _face_rank(ops, a, xf) < _face_rank(ops, b, xf))
-	for o: int in order:
-		var name_label: Label = UI.label(_face_name(ops, o, xf), &"", 15)
-		name_label.size_flags_horizontal = Control.SIZE_EXPAND_FILL
-		grid.add_child(name_label)
-		for way: String in ["in", "out"]:
-			var b: Button = UI.button("Fly %s" % way, false, Vector2(84, 32))
-			b.pressed.connect(add_face_pass.bind(_face_name(ops, o, xf), way))
-			grid.add_child(b)
-
-
-# Adds a pass through the selected lattice cell's face ("Top", "North", ...) going "in" or "out" of the cell.
-func add_face_pass(face: String, way: String) -> bool:
-	if selected < 0:
-		return false
-	var item: Dictionary = _items()[selected]
-	var gid: String = str(item.get("gate"))
-	var ops: Array = main.catalog.openings(gid)
-	var xf: Transform3D = Course.item_transform(item)
-	var mid: Vector3 = main.catalog.aabb(gid).get_center()
-	for o: int in ops.size():
-		if _face_name(ops, o, xf) != face:
-			continue
-		var op: Dictionary = ops[o]
-		var n: Vector3 = (xf.basis * Game.vec3(op.get("normal"), Vector3.FORWARD)).normalized()
-		var c: Vector3 = xf * Game.vec3(op.get("center"), Vector3.ZERO)
-		var inward: bool = n.dot(xf * mid - c) > 0.0
-		_route().append({"item": selected, "opening": o, "flip": inward != (way == "in"), "auto": ["entry", "exit"]})
-		_after_edit(false)
-		return true
-	return false
-
-
-func _face_dir(ops: Array, o: int, xf: Transform3D) -> Vector3:
-	var op: Dictionary = ops[o]
-	var c: Vector3 = Game.vec3(op.get("center"), Vector3.ZERO)
-	var mid: Vector3 = main.catalog.aabb(str(_items()[selected].get("gate"))).get_center()
-	return (xf.basis * (c - mid)).normalized()
-
-
-func _face_rank(ops: Array, o: int, xf: Transform3D) -> int:
-	return ["Top", "North", "East", "South", "West", "Bottom"].find(_face_name(ops, o, xf))
-
-
-func _face_name(ops: Array, o: int, xf: Transform3D) -> String:
-	var d: Vector3 = _face_dir(ops, o, xf)
-	if absf(d.y) >= maxf(absf(d.x), absf(d.z)):
-		return "Top" if d.y > 0.0 else "Bottom"
-	if absf(d.x) > absf(d.z):
-		return "East" if d.x > 0.0 else "West"
-	return "North" if d.z < 0.0 else "South"
-
-
-func _face_pass_name(ops: Array, o: int, flip: bool, xf: Transform3D, mid: Vector3) -> String:
-	if o < 0 or o >= ops.size():
-		return "?"
-	var op: Dictionary = ops[o]
-	var n: Vector3 = (xf.basis * Game.vec3(op.get("normal"), Vector3.FORWARD)).normalized()
-	if flip:
-		n = -n
-	var c: Vector3 = xf * Game.vec3(op.get("center"), Vector3.ZERO)
-	return "%s face, %s" % [_face_name(ops, o, xf), "in" if n.dot(xf * mid - c) > 0.0 else "out"]
-
-
 # ---------------------------------------------------------------------------------------------------- helpers
 
 func _zone() -> String:
@@ -1337,7 +1240,11 @@ func _ray_item(origin: Vector3, dir: Vector3, candidates: Array, extra_up: float
 		var o: Vector3 = inv * origin
 		var d: Vector3 = inv.basis * dir
 		var box: AABB = main.catalog.aabb(str(item.get("gate")))
-		box.position.y = maxf(box.position.y, 0.0)
+		# Not what is under the ground; of a raised gate the gate and the banner under it, not its poles.
+		var low: float = -minf(float(item.get("lift", 0.0)), LIFT_LEAST)
+		if box.position.y < low:
+			box.size.y += box.position.y - low
+			box.position.y = low
 		box = box.grow(pad)
 		box.size.y += extra_up
 		var t: float = -1.0
@@ -1558,7 +1465,7 @@ static func _block_edge(a: Vector3, b: Vector3) -> String:
 	return (ka + "|" + kb) if ka < kb else (kb + "|" + ka)
 
 
-# The frame built so far from RaceGOW pieces: {"nodes": {key: Vector3}, "edges": {key: true}}.
+# The frame built so far from RaceGOW pieces: {"nodes": {key: Vector3}, "edges": {key: [end, end, piece]}}.
 func _block_world(skip: Array) -> Dictionary:
 	var nodes: Dictionary = {}
 	var edges: Dictionary = {}
@@ -1579,7 +1486,7 @@ func _block_world(skip: Array) -> Dictionary:
 			var b: Vector3 = xf * lb
 			nodes[_block_key(a)] = a
 			nodes[_block_key(b)] = b
-			edges[_block_edge(a, b)] = true
+			edges[_block_edge(a, b)] = [a, b, i]
 	return {"nodes": nodes, "edges": edges}
 
 
@@ -1813,6 +1720,9 @@ func _update_drag() -> void:
 	if str(_drag.get("mode")) == "pad_gizmo":
 		_update_pad_gizmo()
 		return
+	if str(_drag.get("mode")) == "lift":
+		_update_lift()
+		return
 	if not bool(_drag["moved"]) and _local_mouse().distance_to(_press_pos) > DRAG_START_PIXELS:
 		_drag["moved"] = true
 	var over_ui: bool = _over_ui()
@@ -1874,7 +1784,7 @@ func _cancel_drag() -> void:
 		_ghost.queue_free()
 	_ghost = null
 	_arrow = null
-	if not _drag.is_empty() and str(_drag.get("mode")) == "move":
+	if not _drag.is_empty() and str(_drag.get("mode")) in ["move", "lift"]:
 		main.course.hide_items([])
 	_drag = {}
 
@@ -1890,6 +1800,17 @@ func _drop() -> void:
 		if main.has_method("pad_changed"):
 			main.call("pad_changed")
 		_refresh_selection()
+		return
+	if mode == "lift":
+		var lifted: int = int(_drag["item"])
+		var to_h: float = float(_drag["lift"])
+		var changed: bool = absf(to_h - float(_drag["start_lift"])) > 0.0005
+		_cancel_drag()
+		_drop_ms = Time.get_ticks_msec()
+		if changed:
+			set_lift(lifted, to_h)
+		else:
+			_refresh_selection()
 		return
 	if not bool(_drag["valid"]) or _ghost == null or not _ghost.visible:
 		if mode == "move":
@@ -2091,6 +2012,7 @@ func delete_selected() -> void:
 	if not _drag.is_empty():
 		_cancel_drag()
 	sel.sort()
+	_home_planes(sel)
 	for k: int in range(sel.size() - 1, -1, -1):
 		_delete_one(int(sel[k]))
 	_multi.clear()
@@ -2269,9 +2191,6 @@ func _shift_route(slot: int, by: int) -> void:
 	var route: Array = _route()
 	var to: int = slot + by
 	if slot < 0 or to < 0 or slot >= route.size() or to >= route.size():
-		return
-	if (route[slot] as Dictionary).get("plane") is Dictionary or (route[to] as Dictionary).get("plane") is Dictionary:
-		_set_status("A structure's passes keep their fixed order")
 		return
 	var first: Variant = route[0]
 	var entry: Variant = route[slot]
@@ -2701,7 +2620,7 @@ func _add_on_top(index: int, gate_id: String = "") -> int:
 		var p: Vector3 = Game.vec3(items[i].get("pos"))
 		items[i]["pos"] = Game.arr3(p + Vector3.UP * top_h)
 		items[i]["on"] = top_index
-	if flown:
+	if flown and main.catalog.openings(top_gid).size() == 1:
 		_route().insert(slot, {"item": top_index, "opening": 0, "flip": flip2})
 	return top_index
 
@@ -2788,8 +2707,9 @@ func _marker_material(color: Color) -> StandardMaterial3D:
 	return mat
 
 
-# A slot marker: a square (flag slot) or a triangle (gate slot), always facing the camera, drawn over everything.
-func _make_marker(kind: String, pos: Vector3, size: float) -> MeshInstance3D:
+# A slot marker: a square (flag slot) or a plus (an opening) facing the camera, or an arrowhead pointing where the next
+# piece goes, drawn over everything.
+func _make_marker(kind: String, pos: Vector3, size: float, dir: Vector3 = Vector3.UP) -> MeshInstance3D:
 	var mi: MeshInstance3D = MeshInstance3D.new()
 	var mat: StandardMaterial3D = _marker_material(SLOT_FLAG if kind == "flag" else SLOT_GATE)
 	mat.billboard_mode = BaseMaterial3D.BILLBOARD_ENABLED
@@ -2812,14 +2732,35 @@ func _make_marker(kind: String, pos: Vector3, size: float) -> MeshInstance3D:
 		box.size = Vector3(size, size, size * 0.1)
 		mi.mesh = box
 	else:
-		var prism: PrismMesh = PrismMesh.new()
-		prism.size = Vector3(size * 1.15, size, size * 0.1)
-		mi.mesh = prism
+		mat.billboard_mode = BaseMaterial3D.BILLBOARD_DISABLED
+		mi.mesh = _cone(size * 0.58, size)
+		var ref_up: Vector3 = Vector3.UP if absf(dir.y) < 0.9 else Vector3.BACK
+		var across: Vector3 = dir.cross(ref_up).normalized()
+		mi.basis = Basis(across, dir, across.cross(dir))
+		# (a dark rim, as the plus has)
+		var edge: MeshInstance3D = MeshInstance3D.new()
+		edge.mesh = _cone(size * 0.68, size * 1.26)
+		edge.position = Vector3(0, size * 0.04, 0)
+		var ink: StandardMaterial3D = _marker_material(Color(0.02, 0.02, 0.03, 0.9))
+		ink.render_priority = 9
+		edge.material_override = ink
+		edge.cast_shadow = GeometryInstance3D.SHADOW_CASTING_SETTING_OFF
+		mi.add_child(edge)
 	mi.material_override = mat
 	mi.cast_shadow = GeometryInstance3D.SHADOW_CASTING_SETTING_OFF
 	mi.position = pos
 	_handles.add_child(mi)
 	return mi
+
+
+static func _cone(radius: float, height: float) -> CylinderMesh:
+	var m: CylinderMesh = CylinderMesh.new()
+	m.top_radius = 0.0
+	m.bottom_radius = radius
+	m.height = height
+	m.radial_segments = 24
+	m.rings = 1
+	return m
 
 
 # A plus sign in the XY plane (the marker turns to the camera), grown by `rim` all round.
@@ -2865,11 +2806,11 @@ func _refresh_handles() -> void:
 	var top_gid: String = str(top_item.get("gate"))
 	var bottom_gid: String = str(bottom_item.get("gate"))
 	var marker: float = clampf(hint * 0.13, 0.06, 0.28)
-	var fixed: bool = false
-	for entry: Variant in _route():
-		if int(entry.get("item", -1)) == bottom and entry.get("plane") is Dictionary:
-			fixed = true
-	if catalog.kind(bottom_gid) == "gate" and not catalog.openings(bottom_gid).is_empty() and not fixed:
+	var gid: String = str((items[selected] as Dictionary).get("gate"))
+	var cube: bool = CUBES.has(gid)
+	if cube:
+		_cube_markers(selected, marker)
+	if (catalog.kind(bottom_gid) == "gate" or LATTICE.has(bottom_gid)) and not catalog.openings(bottom_gid).is_empty():
 		# Squares: flag slots on the top corners of the column's top gate.
 		var top_xf: Transform3D = Course.item_transform(top_item)
 		for m: Variant in catalog.flag_mounts(top_gid):
@@ -2883,7 +2824,7 @@ func _refresh_handles() -> void:
 				_slots.append({"kind": "flag", "item": top, "arg": Game.vec3(m), "pos": world + Vector3.UP * marker * 0.9,
 						"node": _make_marker("flag", world + Vector3.UP * marker * 0.9, marker)})
 		# Triangle on top: one more level.
-		if _module_for(top_gid) != "" or TOP_UPGRADE.has(top_gid):
+		if (_module_for(top_gid) != "" or TOP_UPGRADE.has(top_gid)) and top_gid != "RGG":
 			var above: Vector3 = top_xf * Vector3(0.0, catalog.aabb(top_gid).end.y + marker * 1.4, 0.0)
 			_slots.append({"kind": "top", "item": top, "arg": 0, "pos": above, "node": _make_marker("top", above, marker * 1.2)})
 		# Triangles at the sides: a gate beside it, unless one stands there already.
@@ -2892,7 +2833,7 @@ func _refresh_handles() -> void:
 		var width: float = _side_spacing(bottom_gid)
 		var openings: Array = catalog.openings(bottom_gid)
 		var mid_y: float = Game.vec3(openings[0].get("center")).y
-		for side: int in [-1, 1]:
+		for side: int in ([-1, 1] if not cube else []):
 			var taken_side: bool = false
 			for i: int in items.size():
 				if i == bottom or int(items[i].get("on", -1)) >= 0:
@@ -2903,14 +2844,17 @@ func _refresh_handles() -> void:
 			if taken_side:
 				continue
 			var at: Vector3 = bottom_xf * Vector3(float(side) * (width * 0.5 + marker * 1.6), mid_y, 0.0)
-			_slots.append({"kind": "side", "item": bottom, "arg": side, "pos": at, "node": _make_marker("side", at, marker * 1.2)})
-	# A plus in every opening of a piece with several that is not in the race order yet.
-	var picks: Array = _item_openings(selected)
-	if picks.size() > 1 and not LATTICE.has(str((items[selected] as Dictionary).get("gate"))) and not fixed and not catalog.one_sided(str((items[selected] as Dictionary).get("gate"))):
-		for o: int in picks.size():
+			_slots.append({"kind": "side", "item": bottom, "arg": side, "pos": at, "node": _make_marker("side", at, marker * 1.2, (bottom_xf.basis.x * float(side)).normalized())})
+	# A plus in every opening of the piece that is not in the race order yet, and in every square of pipes round it.
+	if not catalog.one_sided(gid):
+		var flown: Array = _pass_frames()
+		for o: int in _item_openings(selected).size():
 			var fr: Dictionary = main.course.checkpoint_frame({"item": selected, "opening": o})
-			if not fr.is_empty() and _opening_slots(selected, o).is_empty():
+			if not fr.is_empty() and not _in_order(fr, flown):
 				_slots.append({"kind": "open", "item": selected, "arg": o, "pos": fr["pos"], "node": _make_marker("open", fr["pos"], marker * 1.3)})
+	if LATTICE_SNAP.has(gid):
+		for face: Dictionary in _free_faces(selected):
+			_slots.append({"kind": "face", "item": selected, "arg": face, "pos": face["pos"], "node": _make_marker("open", face["pos"], marker * 1.3)})
 	_build_gizmo(bottom)
 
 
@@ -2940,31 +2884,17 @@ func _build_gizmo(index: int, at: Vector3 = Vector3.ZERO, yaw_deg: float = 0.0, 
 	var specs: Array = [["x", yaw_basis.x, AXIS_X], ["y", -yaw_basis.z, AXIS_Y]]
 	if target == "point":
 		specs.append(["z", Vector3.UP, AXIS_Z])     # a line point also goes up and down
+	elif target == "item" and _can_lift(gid):
+		# Owner 2026-12-26: "the variable height tower needs a Z axis Arrow for easy Height Adjustment".
+		specs.append(["lift", Vector3.UP, AXIS_Z])
 	for spec: Array in specs:
 		var dir: Vector3 = spec[1]
-		var ref_up: Vector3 = Vector3.UP if absf(dir.y) < 0.9 else Vector3.BACK
+		# The height arrow is longer, thicker and black-edged: it stands in the opening, in front of anything.
+		var tall: bool = str(spec[0]) == "lift"
 		var mat2: StandardMaterial3D = _marker_material(spec[2])
-		var shaft: MeshInstance3D = MeshInstance3D.new()
-		var bm: BoxMesh = BoxMesh.new()
-		bm.size = Vector3(0.035, 0.035, 0.72)
-		shaft.mesh = bm
-		shaft.material_override = mat2
-		shaft.cast_shadow = GeometryInstance3D.SHADOW_CASTING_SETTING_OFF
-		shaft.transform = Transform3D(Basis.looking_at(dir, ref_up), dir * 0.52)
-		_gizmo_root.add_child(shaft)
-		var tip: MeshInstance3D = MeshInstance3D.new()
-		var cone: CylinderMesh = CylinderMesh.new()
-		cone.top_radius = 0.0
-		cone.bottom_radius = 0.075
-		cone.height = 0.22
-		tip.mesh = cone
-		tip.material_override = mat2
-		tip.cast_shadow = GeometryInstance3D.SHADOW_CASTING_SETTING_OFF
-		var side_axis: Vector3 = dir.cross(ref_up).normalized()
-		tip.transform = Transform3D(Basis(side_axis, dir, side_axis.cross(dir)), dir * 0.99)
-		_gizmo_root.add_child(tip)
+		_gizmo_root.add_child(_arrow_stick(dir, 0.16, 1.62 if tall else 1.1, 0.055 if tall else 0.035, 0.11 if tall else 0.075, 0.3 if tall else 0.22, mat2, tall))
 		mats[spec[0]] = [mat2, spec[2]]
-		axes.append({"key": spec[0], "dir": dir})
+		axes.append({"key": spec[0], "dir": dir, "reach": 1.64 if tall else 1.12})
 	var free: MeshInstance3D = MeshInstance3D.new()
 	free.mesh = _annulus(0.15, 0.19, 40)
 	var fmat: StandardMaterial3D = _marker_material(Color(1, 1, 1, 0.9))
@@ -2976,6 +2906,35 @@ func _build_gizmo(index: int, at: Vector3 = Vector3.ZERO, yaw_deg: float = 0.0, 
 	mats["free"] = [fmat, Color(1, 1, 1, 0.9)]
 	_gizmo = {"item": index, "target": target, "centre": centre, "radius": 1.0, "axes": axes, "rings": rings, "mats": mats}
 	_place_gizmo()
+
+
+# An arrow along `dir` from `a` to `b` (a square shaft and a cone), with a black edge round it if wanted.
+func _arrow_stick(dir: Vector3, a: float, b: float, thick: float, wide: float, head: float, mat: StandardMaterial3D, edge: bool) -> Node3D:
+	var out: Node3D = Node3D.new()
+	var ref_up: Vector3 = Vector3.UP if absf(dir.y) < 0.9 else Vector3.BACK
+	var side_axis: Vector3 = dir.cross(ref_up).normalized()
+	for grow: float in [thick * 0.42, 0.0] if edge else [0.0]:
+		var m: StandardMaterial3D = mat
+		if grow > 0.0:
+			m = _marker_material(Color(0.02, 0.03, 0.06, 0.95))
+			m.render_priority = 9
+		var shaft: MeshInstance3D = MeshInstance3D.new()
+		var bm: BoxMesh = BoxMesh.new()
+		bm.size = Vector3(thick + grow * 2.0, thick + grow * 2.0, b - head - a + grow)
+		shaft.mesh = bm
+		shaft.transform = Transform3D(Basis.looking_at(dir, ref_up), dir * (a + b - head) * 0.5)
+		var tip: MeshInstance3D = MeshInstance3D.new()
+		var cone: CylinderMesh = CylinderMesh.new()
+		cone.top_radius = 0.0
+		cone.bottom_radius = wide + grow * 1.6
+		cone.height = head + grow * 3.4
+		tip.mesh = cone
+		tip.transform = Transform3D(Basis(side_axis, dir, side_axis.cross(dir)), dir * (b - head * 0.5 + grow * 0.7))
+		for part: MeshInstance3D in [shaft, tip]:
+			part.material_override = m
+			part.cast_shadow = GeometryInstance3D.SHADOW_CASTING_SETTING_OFF
+			out.add_child(part)
+	return out
 
 
 # The turning ring (owner 2026-12-21: "use a better gizmo for rotation"): a broad band outside the move arrows, tick
@@ -3185,7 +3144,7 @@ func _handle_at_pointer() -> Dictionary:
 		return {"kind": "free", "key": "free"}
 	for axis: Dictionary in _gizmo["axes"]:
 		var a3: Vector3 = centre + (axis["dir"] as Vector3) * radius * 0.15
-		var b3: Vector3 = centre + (axis["dir"] as Vector3) * radius * 1.12
+		var b3: Vector3 = centre + (axis["dir"] as Vector3) * radius * float(axis.get("reach", 1.12))
 		if overview.is_behind(a3) or overview.is_behind(b3):
 			continue
 		var r2: Array = _segment_distance(mouse, overview.unproject(a3), overview.unproject(b3))
@@ -3229,6 +3188,16 @@ func _use_handle(handle: Dictionary) -> void:
 			if str(slot["kind"]) == "open":
 				_add_opening(int(slot["item"]), int(slot["arg"]))
 				return
+			if str(slot["kind"]) == "face":
+				_add_face(int(slot["item"]), slot["arg"])
+				return
+			if str(slot["kind"]) == "piece":
+				# The new piece is the selected one: the next click goes on from there.
+				_items().append((slot["arg"] as Dictionary).duplicate(true))
+				selected = _items().size() - 1
+				_after_edit(true)
+				_set_status("%s added: click one of its arrows to go on" % str(main.catalog.info(str(slot["arg"]["gate"])).get("name", "Piece")))
+				return
 			match str(slot["kind"]):
 				"flag":
 					made = _add_flag(int(slot["item"]), slot["arg"])
@@ -3243,6 +3212,9 @@ func _use_handle(handle: Dictionary) -> void:
 			_set_status({"flag": "Flag added on the corner", "top": "Gate added on top", "side": "Gate added beside it"}.get(str(slot["kind"]), ""))
 		"axis":
 			var index: int = int(_gizmo["item"])
+			if str(handle.get("key")) == "lift":
+				_begin_lift(index)
+				return
 			var start_pos: Vector3 = Game.vec3(_items()[index].get("pos"))
 			_begin_move(index)
 			_drag["axis"] = handle["axis"]
@@ -3353,7 +3325,10 @@ func _plane_hit(y: float) -> Vector3:
 
 
 func _update_gizmo_drag() -> void:
-	var start: Vector3 = _drag["start_pos"]
+	# A tower gate stands `lift` over its spot: the spot is what moves (_drop adds the lift again; turned in place a
+	# tower climbed by its own height).
+	var up: Vector3 = Vector3(0, float(_drag.get("lift", 0.0)), 0)
+	var start: Vector3 = (_drag["start_pos"] as Vector3) - up
 	var pos: Vector3 = start
 	var yaw: float = float(_drag["yaw"])
 	if _drag.has("axis"):
@@ -3403,7 +3378,7 @@ func _update_gizmo_drag() -> void:
 		on_now = -1
 	_drag["on"] = on_now
 	_ghost.visible = true
-	_ghost.transform = Transform3D(Basis(Vector3.UP, deg_to_rad(yaw)) * Basis(Vector3.RIGHT, deg_to_rad(float(_drag.get("pitch", 0.0)))), pos)
+	_ghost.transform = Transform3D(Basis(Vector3.UP, deg_to_rad(yaw)) * Basis(Vector3.RIGHT, deg_to_rad(float(_drag.get("pitch", 0.0)))), pos + up)
 	var color: Color = GHOST_OK if inside else GHOST_BAD
 	if color != _ghost_color and not bool(_drag.get("solid", false)):
 		_ghost_color = color
@@ -3484,9 +3459,14 @@ func _show_turn(turn_deg: float) -> void:
 		stick.cast_shadow = GeometryInstance3D.SHADOW_CASTING_SETTING_OFF
 		stick.transform = Transform3D(Basis.looking_at(arm[0], Vector3.UP), c + (arm[0] as Vector3) * r * 0.5)
 		_turn_fx.add_child(stick)
+	_turn_fx.add_child(_fx_label("%+d°" % int(turn_deg) if absf(turn_deg) >= 0.5 else "0°", c + now * r * 1.18))
+
+
+# The big figures beside a drag: the angle turned, the height.
+func _fx_label(text: String, at: Vector3) -> Label3D:
 	var lab: Label3D = Label3D.new()
-	lab.text = "%+d°" % int(turn_deg) if absf(turn_deg) >= 0.5 else "0°"
-	lab.position = c + now * r * 1.18
+	lab.text = text
+	lab.position = at
 	lab.billboard = BaseMaterial3D.BILLBOARD_ENABLED
 	lab.fixed_size = true
 	lab.no_depth_test = true
@@ -3497,7 +3477,7 @@ func _show_turn(turn_deg: float) -> void:
 	lab.outline_modulate = Color(0, 0, 0)
 	lab.render_priority = 12
 	lab.outline_render_priority = 11
-	_turn_fx.add_child(lab)
+	return lab
 
 
 func _update_hover() -> void:
@@ -3519,8 +3499,20 @@ func _set_hover(index: int) -> void:
 	_hover_slot = index
 	if index >= 0:
 		(_slots[index]["node"] as Node3D).scale = Vector3.ONE * 1.4
-		_set_status({"flag": "Click: a flag on this corner", "top": "Click: a gate on top (double / triple stack)", "side": "Click: a gate beside it",
-				"open": "Click: %s becomes the next gate of the race" % _opening_name(int(_slots[index]["item"]), int(_slots[index]["arg"])).to_lower() if str(_slots[index]["kind"]) == "open" else ""}.get(str(_slots[index]["kind"]), ""))
+		var what: Dictionary = _slots[index]
+		match str(what["kind"]):
+			"flag":
+				_set_status("Click: a flag on this corner")
+			"top":
+				_set_status("Click: another one on top")
+			"side":
+				_set_status("Click: a gate beside it")
+			"piece":
+				_set_status("Click: another %s here" % str(main.catalog.info(str((what["arg"] as Dictionary).get("gate"))).get("name", "piece")))
+			"face":
+				_set_status("Click: this square becomes the next gate of the race")
+			"open":
+				_set_status("Click: it becomes the next gate of the race" if _item_openings(int(what["item"])).size() == 1 else "Click: %s becomes the next gate of the race" % _opening_name(int(what["item"]), int(what["arg"])).to_lower())
 
 
 func set_tool(mode: String) -> void:
@@ -4148,10 +4140,10 @@ func _refresh_selection() -> void:
 	for slot: int in slots:
 		if _route()[slot].get("plane") is Dictionary:
 			fixed = true
-	if LATTICE.has(gate_id) and not fixed:
-		_lattice_panel(slots)
-	elif fixed:
-		var note: Label = UI.label("%d passes through this structure, in a fixed order (passes %d to %d of %d). Move or turn the structure and they follow." % [slots.size(), int(slots[0]) + 1, int(slots[slots.size() - 1]) + 1, _route().size()], &"HintLabel", 14)
+	if LATTICE_SNAP.has(gate_id) and not LATTICE.has(gate_id):
+		_frame_panel()
+	elif fixed and not LATTICE.has(gate_id):
+		var note: Label = UI.label("%d gates of the race are squares of this structure, outlined on the map (numbers %d to %d of %d). They move and turn with it; change their order in the race order list." % [slots.size(), int(slots[0]) + 1, int(slots[slots.size() - 1]) + 1, _route().size()], &"HintLabel", 14)
 		note.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
 		_sel_box.add_child(note)
 	elif openings == 0 or slots.any(func(sl: Variant) -> bool: return (_route()[int(sl)] as Dictionary).has("mark")) \
@@ -4248,9 +4240,13 @@ static func opening_names(ops: Array, xf: Transform3D) -> Array:
 				at = k
 		level_of.append(at)
 	var out: Array = []
+	var flat: Array = range(ops.size()).filter(func(k: int) -> bool: return not upright[k])
 	for o: int in ops.size():
 		if not upright[o]:
-			out.append("Open top")
+			# (A cell of pipes is open above and below.)
+			var y0: float = Game.vec3((ops[o] as Dictionary).get("center")).y
+			var low: bool = flat.any(func(k: int) -> bool: return Game.vec3((ops[k] as Dictionary).get("center")).y > y0 + 0.1)
+			out.append("Open top" if flat.size() == 1 else ("Bottom" if low else "Top"))
 			continue
 		var words: Array = []
 		if levels.size() > 1:
@@ -4279,7 +4275,7 @@ func _opening_name(index: int, o: int) -> String:
 func _opening_slots(index: int, o: int) -> Array:
 	return _route_slots(index).filter(func(sl: Variant) -> bool:
 		var e: Dictionary = _route()[int(sl)]
-		return not e.has("mark") and int(e.get("opening", 0)) == o)
+		return not e.has("mark") and not e.has("plane") and int(e.get("opening", 0)) == o)
 
 
 func _add_opening(index: int, o: int) -> void:
@@ -4338,34 +4334,54 @@ func _openings_panel(slots: Array) -> void:
 			line2.add_child(pick)
 		_sel_box.add_child(line2)
 	for slot: int in slots:
-		var o: int = clampi(int((_route()[slot] as Dictionary).get("opening", 0)), 0, ops.size() - 1)
-		_sel_box.add_child(UI.label("%d  ·  %s" % [slot + 1, names[o]], &"", 16))
-		var line: HBoxContainer = HBoxContainer.new()
-		line.add_theme_constant_override("separation", 6)
-		for spec: Array in [["play", "Fly from here: saves, then flies the race from a few metres before this gate to the finish, over and over (R starts again)", fly_from.bind(slot)],
-				["flip", "Flip direction: fly through it the other way", _flip_slot.bind(slot)],
-				["repeat_add", "Fly it again later: adds another pass through this opening at the end of the race order", _add_opening.bind(selected, o)],
-				["start_flag", "Make it gate 1: the start and finish gate", _make_first.bind(slot)]]:
-			var b: Button = UI.icon_button(str(spec[0]), str(spec[1]), 34, 19)
-			b.pressed.connect(spec[2])
-			b.disabled = str(spec[0]) == "start_flag" and slot == 0
-			line.add_child(b)
-		_order_buttons(line, slot, 34)
-		var drop: Button = UI.icon_button("remove_circle", "Take this pass out of the race order (the piece stays on the map)", 34, 19)
-		drop.pressed.connect(func() -> void:
-			_route().remove_at(slot)
-			_after_edit(false))
-		line.add_child(drop)
-		_sel_box.add_child(line)
-		if _moves_open:
-			_pass_moves(slot)
-	if not slots.is_empty() and not _moves_open:
-		var more: Button = UI.button("Advanced: direction, entry, exit", false, Vector2(0, 32))
-		more.tooltip_text = "Set the moves yourself instead of leaving them to the auto line"
-		more.pressed.connect(func() -> void:
-			_moves_open = true
-			_refresh_selection())
-		_sel_box.add_child(more)
+		_pass_row(slot, names[clampi(int((_route()[slot] as Dictionary).get("opening", 0)), 0, ops.size() - 1)])
+	_more_moves(slots)
+
+
+# One pass of a piece that has several: its number and name, and its buttons.
+func _pass_row(slot: int, title: String) -> void:
+	_sel_box.add_child(UI.label("%d  ·  %s" % [slot + 1, title], &"", 16))
+	var line: HBoxContainer = HBoxContainer.new()
+	line.add_theme_constant_override("separation", 6)
+	for spec: Array in [["play", "Fly from here: saves, then flies the race from a few metres before this gate to the finish, over and over (R starts again)", fly_from.bind(slot)],
+			["flip", "Flip direction: fly through it the other way", _flip_slot.bind(slot)],
+			["repeat_add", "Fly it again later: adds another pass through this opening at the end of the race order", _pass_again.bind(slot)],
+			["start_flag", "Make it gate 1: the start and finish gate", _make_first.bind(slot)]]:
+		var b: Button = UI.icon_button(str(spec[0]), str(spec[1]), 34, 19)
+		b.pressed.connect(spec[2])
+		b.disabled = str(spec[0]) == "start_flag" and slot == 0
+		line.add_child(b)
+	_order_buttons(line, slot, 34)
+	var drop: Button = UI.icon_button("remove_circle", "Take this pass out of the race order (the piece stays on the map)", 34, 19)
+	drop.pressed.connect(func() -> void:
+		_route().remove_at(slot)
+		_after_edit(false))
+	line.add_child(drop)
+	_sel_box.add_child(line)
+	if _moves_open:
+		_pass_moves(slot)
+
+
+func _more_moves(slots: Array) -> void:
+	if slots.is_empty() or _moves_open:
+		return
+	var more: Button = UI.button("Advanced: direction, entry, exit", false, Vector2(0, 32))
+	more.tooltip_text = "Set the moves yourself instead of leaving them to the auto line"
+	more.pressed.connect(func() -> void:
+		_moves_open = true
+		_refresh_selection())
+	_sel_box.add_child(more)
+
+
+# Another pass through the same opening, at the end of the race order.
+func _pass_again(slot: int) -> void:
+	var was: Dictionary = _route()[slot]
+	var entry: Dictionary = {"item": int(was["item"]), "opening": int(was.get("opening", 0)), "flip": false, "auto": AUTO_GATE.duplicate()}
+	if was.get("plane") is Dictionary:
+		entry["plane"] = (was["plane"] as Dictionary).duplicate(true)
+	_route().append(entry)
+	_after_edit(false)
+	_set_status("Race order %d: through it again" % _route().size())
 
 
 static func _side_rank(title: String) -> int:
@@ -4377,19 +4393,20 @@ static func _side_rank(title: String) -> int:
 
 # The opening a button of the panel stands for, outlined on the map while the pointer is on the button.
 func _show_opening(o: int, on: bool) -> void:
+	_mark_frame(main.course.checkpoint_frame({"item": selected, "opening": o}) if on and selected >= 0 else {})
+
+
+func _mark_frame(f: Dictionary) -> void:
 	if _open_mark != null and is_instance_valid(_open_mark):
 		_open_mark.queue_free()
 	_open_mark = null
-	if not on or _handles == null or selected < 0:
-		return
-	var f: Dictionary = main.course.checkpoint_frame({"item": selected, "opening": o})
-	if f.is_empty():
+	if f.is_empty() or _handles == null:
 		return
 	_open_mark = Node3D.new()
 	_open_mark.transform = f["xf"]
 	var half: Vector2 = (f["size"] as Vector2) * 0.5
 	var t: float = clampf(minf(half.x, half.y) * 0.07, 0.015, 0.06)
-	var mat: StandardMaterial3D = _marker_material(SLOT_GATE)
+	var mat: StandardMaterial3D = _marker_material(RING_COLOR)
 	for bar: Array in [[Vector3(0, half.y, 0), Vector3(half.x * 2.0 + t, t, t)], [Vector3(0, -half.y, 0), Vector3(half.x * 2.0 + t, t, t)],
 			[Vector3(half.x, 0, 0), Vector3(t, half.y * 2.0, t)], [Vector3(-half.x, 0, 0), Vector3(t, half.y * 2.0, t)]]:
 		var mi: MeshInstance3D = MeshInstance3D.new()
@@ -4404,6 +4421,451 @@ func _show_opening(o: int, on: bool) -> void:
 
 
 var _open_mark: Node3D = null
+
+
+# ---------------------------------------------------------------------------------------------------- frames of pipes
+# Owner 2026-12-26: "there are no indicators for click and extending the gates + the race line and gate order is hard to
+# understand. do it like the gates and flags same for the MCK keep consistency across". RaceGOW pipes are gates by the
+# squares they make: every square of the frame with pipes on three sides or more is one, whichever pieces the pipes came
+# from. It has a plus while it is not in the race order; a number, an outline and an arrow once it is; a dot in the Line
+# tool; and it moves in the order like any gate. Every piece of a frame has an arrow wherever the next one can go.
+
+const FACE_SIZE: float = 0.5796                # a 24 in square, inside its pipes (as the shipped RaceGOW tracks have it)
+var _faces_at: int = -1
+var _faces: Array = []
+
+
+static func _cell_find(table: Dictionary, p: Vector3) -> int:
+	for dx: float in [-0.02, 0.02]:
+		for dy: float in [-0.02, 0.02]:
+			for dz: float in [-0.02, 0.02]:
+				var k: Vector3i = Vector3i(((p + Vector3(dx, dy, dz)) / 0.2).floor())
+				if table.has(k):
+					return int(table[k])
+	return -1
+
+
+# Every square the pipes on the map make: {"pos", "n" (its normal), "up", "items" (the pieces its pipes belong to)}.
+# Squares that are a piece's own opening (a RaceGOW gate, a cell) are left out: that opening stands for them.
+func _frame_faces() -> Array:
+	if _faces_at == main.course.stamp:
+		return _faces
+	_faces_at = main.course.stamp
+	_faces = []
+	var pipes: Array = (_block_world([])["edges"] as Dictionary).values()
+	if pipes.is_empty():
+		return _faces
+	var items: Array = _items()
+	var cells: Dictionary = {}
+	var ends: Dictionary = {}
+	var count: int = 0
+	for e: Array in pipes:
+		var pair: Array = []
+		for k: int in 2:
+			var id: int = _cell_find(cells, e[k])
+			if id < 0:
+				id = count
+				count += 1
+				cells[Vector3i(((e[k] as Vector3) / 0.2).floor())] = id
+			pair.append(id)
+		ends[Vector2i(mini(pair[0], pair[1]), maxi(pair[0], pair[1]))] = int(e[2])
+	var own: Array = []
+	for i: int in items.size():
+		if LATTICE_SNAP.has(str((items[i] as Dictionary).get("gate"))):
+			for o: int in _item_openings(i).size():
+				own.append(main.course.checkpoint_frame({"item": i, "opening": o}))
+	var seen: Dictionary = {}
+	for e: Array in pipes:
+		var a: Vector3 = e[0]
+		var b: Vector3 = e[1]
+		var d: Vector3 = (b - a).normalized()
+		var basis: Basis = Course.item_transform(items[int(e[2])]).basis
+		for ax: Vector3 in [basis.x, basis.y, basis.z]:
+			if absf(ax.dot(d)) > 0.5:
+				continue
+			for s: float in [1.0, -1.0]:
+				var step: Vector3 = ax * s * a.distance_to(b)
+				var ids: Array = [_cell_find(cells, a), _cell_find(cells, b), _cell_find(cells, b + step), _cell_find(cells, a + step)]
+				if ids.has(-1):
+					continue
+				var by: Array = []
+				for k: int in 4:
+					var side: Vector2i = Vector2i(mini(ids[k], ids[(k + 1) % 4]), maxi(ids[k], ids[(k + 1) % 4]))
+					if ends.has(side):
+						by.append(ends[side])
+				if by.size() < 3:
+					continue
+				ids.sort()
+				if seen.has(ids):
+					continue
+				seen[ids] = true
+				var n: Vector3 = d.cross(ax).normalized()
+				var face: Dictionary = {"pos": (a + b + step) * 0.5, "n": n, "up": Vector3.UP if absf(n.y) < 0.7 else ax, "items": by}
+				if not _in_order({"pos": face["pos"], "dir": n}, own):
+					_faces.append(face)
+	return _faces
+
+
+# The openings of the race order, as they stand (disconnected ones too: they keep their number).
+func _pass_frames() -> Array:
+	var out: Array = []
+	for e: Variant in _route():
+		if e is Dictionary and not (e as Dictionary).has("mark"):
+			var f: Dictionary = main.course.checkpoint_frame(e)
+			if not f.is_empty():
+				out.append(f)
+	return out
+
+
+# Is this opening one of these (or does it lie in one of them)? Two cubes side by side share a wall: one opening.
+static func _in_order(f: Dictionary, frames: Array) -> bool:
+	for g: Dictionary in frames:
+		if g.is_empty() or absf((g["dir"] as Vector3).dot(f["dir"])) < 0.9:
+			continue
+		var d: Vector3 = (f["pos"] as Vector3) - (g["pos"] as Vector3)
+		var size: Vector2 = g["size"]
+		if absf(d.dot(g["dir"])) < 0.08 and d.length() < minf(size.x, size.y) * 0.55:
+			return true
+	return false
+
+
+# The squares that are not in the race order; index >= 0: only the ones that piece is a side of.
+func _free_faces(index: int = -1) -> Array:
+	var flown: Array = _pass_frames()
+	return _frame_faces().filter(func(face: Dictionary) -> bool:
+		return (index < 0 or (face["items"] as Array).has(index)) and not _in_order({"pos": face["pos"], "dir": face["n"]}, flown))
+
+
+# A square as a route entry's own plane, in the frame of the piece that holds it.
+func _face_plane(at: Vector3, n: Vector3, up: Vector3, size: Array, owner_index: int) -> Dictionary:
+	var item: Dictionary = _items()[owner_index]
+	var inv: Transform3D = Course.item_transform(item).affine_inverse()
+	var c: Vector3 = inv * at
+	var nl: Vector3 = inv.basis * n
+	var ul: Vector3 = inv.basis * up
+	if bool(item.get("mirror", false)):
+		c.x = -c.x
+		nl.x = -nl.x
+		ul.x = -ul.x
+	return {"center": Game.arr3(c), "normal": Game.arr3(nl), "up": Game.arr3(ul), "size": size, "shape": "rect"}
+
+
+func _add_face(index: int, face: Dictionary) -> void:
+	_route().append({"item": index, "opening": 0, "flip": false, "auto": AUTO_GATE.duplicate(),
+			"plane": _face_plane(face["pos"], face["n"], face["up"], [FACE_SIZE, FACE_SIZE], index)})
+	var at: int = _route().size()
+	_after_edit(false)
+	_set_status("Race order %d: the square at %s" % [at, _plane_name(_route()[at - 1])])
+
+
+# "level 2, flown north": where a square of pipes is and which way the race goes through it.
+func _plane_name(entry: Dictionary) -> String:
+	var f: Dictionary = main.course.checkpoint_frame(entry)
+	if f.is_empty():
+		return "?"
+	var p: Vector3 = f["pos"]
+	# (The level its lower edge is on: a square of two levels counts by the first.)
+	var foot: float = p.y - main.course.ground_at(p, p.y) - (absf((f["xf"] as Transform3D).basis.y.y) * (f["size"] as Vector2).y * 0.5)
+	var level: int = 1 + maxi(0, roundi(foot / 0.6096))
+	var d: Vector3 = f["dir"]
+	if absf(d.y) > 0.7:
+		return "on level %d, flown %s" % [maxi(1, level - 1), "up" if d.y > 0.0 else "down"]
+	return "level %d, flown %s" % [level, _compass(d).to_lower()]
+
+
+static func _compass(d: Vector3) -> String:
+	return ["North", "East", "South", "West"][posmod(roundi((atan2(d.x, -d.z) + 0.02) / (PI * 0.5)), 4)]
+
+
+# Is this piece one of the sides of an opening?
+func _borders(index: int, f: Dictionary) -> bool:
+	var xf: Transform3D = Course.item_transform(_items()[index])
+	var inv: Transform3D = (f["xf"] as Transform3D).affine_inverse()
+	var half: Vector2 = (f["size"] as Vector2) * 0.5
+	for sg: Array in _block_segs(str((_items()[index] as Dictionary).get("gate"))):
+		var m: Vector3 = inv * (xf * (((sg[0] as Vector3) + (sg[1] as Vector3)) * 0.5))
+		if absf(m.z) < 0.06 and absf(m.x) < half.x + 0.06 and absf(m.y) < half.y + 0.06 and (absf(m.x) > half.x - 0.06 or absf(m.y) > half.y - 0.06):
+			return true
+	return false
+
+
+# A pass through a square of pipes is kept with one of the square's own pipes (the shipped tracks keep them all with one
+# pole: deleting that one took the whole race with it, and moving it moved every gate). doomed: pieces about to be
+# deleted, which can not keep any. The step before in the undo history is told the same, so the racing line's points
+# still know their gates.
+func _home_planes(doomed: Array) -> void:
+	var items: Array = _items()
+	var before: Array = (_history[_history_at] as Dictionary).get("route", []) if _history_at >= 0 and _history_at < _history.size() else []
+	var route: Array = _route()
+	for slot: int in route.size():
+		var e: Dictionary = route[slot]
+		var at: int = int(e.get("item", -1))
+		if not (e.get("plane") is Dictionary) or at < 0 or at >= items.size() or not LATTICE_SNAP.has(str((items[at] as Dictionary).get("gate"))):
+			continue
+		var f: Dictionary = main.course.checkpoint_frame(e)
+		if f.is_empty():
+			continue
+		# The pipes round it; one the race flies free of any pipe (a turn in the air) goes with the nearest piece.
+		var round_it: Array = []
+		var near: int = -1
+		var near_d: float = INF
+		for i: int in items.size():
+			if not LATTICE_SNAP.has(str((items[i] as Dictionary).get("gate"))):
+				continue
+			if _borders(i, f):
+				round_it.append(i)
+			var d: float = _frame_middle(i).distance_to(f["pos"])
+			if not doomed.has(i) and d < near_d:
+				near_d = d
+				near = i
+		if round_it.has(at) and not doomed.has(at):
+			continue
+		var to: int = near if round_it.is_empty() else -1
+		for i: int in round_it:
+			if not doomed.has(i):
+				to = i
+				break
+		if to < 0 or to == at:
+			continue
+		var way: Vector3 = f["dir"]
+		var plane: Dictionary = _face_plane(f["pos"], -way if bool(e.get("flip", false)) else way, (f["xf"] as Transform3D).basis.y, [(f["size"] as Vector2).x, (f["size"] as Vector2).y], to)
+		plane["shape"] = str((e["plane"] as Dictionary).get("shape", "rect"))
+		if before.size() == route.size() and int((before[slot] as Dictionary).get("item", -1)) == at:
+			before[slot]["item"] = to
+			before[slot]["plane"] = plane.duplicate(true)
+		e["item"] = to
+		e["plane"] = plane
+
+
+# Does this pass go through the opening (or round the flag) a dot stands for?
+func _passes_dot(e: Dictionary, dot: Dictionary) -> bool:
+	if bool(dot.get("mark", false)) != e.has("mark"):
+		return false
+	if e.get("plane") is Dictionary or dot.get("plane") is Dictionary:
+		if not (e.get("plane") is Dictionary and dot.get("plane") is Dictionary):
+			return false
+		var f: Dictionary = main.course.checkpoint_frame(e)
+		return not f.is_empty() and (f["pos"] as Vector3).distance_to(dot["pos"]) < 0.06 and absf((f["dir"] as Vector3).dot(dot["dir"])) > 0.9
+	if int(e.get("item", -1)) != int(dot.get("item", NONE)):
+		return false
+	return e.has("mark") or int(e.get("opening", 0)) == int(dot.get("opening", 0))
+
+
+# The Line tool's dots of the squares: the ones in the race order, and the ones that could be.
+func _frame_dots() -> Array:
+	var out: Array = []
+	for e: Variant in _route():
+		if not (e is Dictionary) or not ((e as Dictionary).get("plane") is Dictionary):
+			continue
+		var f: Dictionary = main.course.checkpoint_frame(e)
+		if f.is_empty():
+			continue
+		var on: bool = not Course.is_off(e)
+		var twice: bool = false
+		for d: Dictionary in out:
+			if (d["pos"] as Vector3).distance_to(f["pos"]) < 0.06:
+				d["routed"] = bool(d["routed"]) or on
+				twice = true
+		if not twice:
+			out.append({"item": int(e["item"]), "opening": 0, "plane": e["plane"], "pos": f["pos"], "centre": f["pos"], "dir": f["dir"], "routed": on})
+	for face: Dictionary in _free_faces():
+		var by: int = int((face["items"] as Array)[0])
+		out.append({"item": by, "opening": 0, "plane": _face_plane(face["pos"], face["n"], face["up"], [FACE_SIZE, FACE_SIZE], by),
+				"pos": face["pos"], "centre": face["pos"], "dir": face["n"], "routed": false})
+	return out
+
+
+# Cubes that share a wall have an opening each there: one dot for both, the one that is flown.
+func _one_dot_each(dots: Array) -> Array:
+	var walls: Array = []
+	var out: Array = []
+	for d: Dictionary in dots:
+		if bool(d.get("mark", false)) or not CUBES.has(str((_items()[int(d["item"])] as Dictionary).get("gate"))):
+			out.append(d)
+			continue
+		var same: int = -1
+		for k: int in walls.size():
+			var w: Vector3 = walls[k]["pos"]
+			if absf(w.x - (d["pos"] as Vector3).x) < 0.08 and w.distance_to(d["pos"]) < 0.08:
+				same = k
+				break
+		if same < 0:
+			walls.append(d)
+		elif bool(d["routed"]) and not bool(walls[same]["routed"]):
+			walls[same] = d
+	out.append_array(walls)
+	return out
+
+
+# Where the next piece can go: an arrow on every side of a cube, at both ends of a pole and round a RaceGOW gate.
+func _cube_markers(index: int, marker: float) -> void:
+	var items: Array = _items()
+	var item: Dictionary = items[index]
+	var gid: String = str(item.get("gate"))
+	var xf: Transform3D = Course.item_transform(item)
+	var width: float = _side_spacing(gid)
+	var lo: Vector3 = main.tracks.map_min()
+	var hi: Vector3 = main.tracks.map_max()
+	var put: Callable = func(piece: Dictionary, at: Vector3, dir: Vector3) -> void:
+		var p: Vector3 = Game.vec3(piece["pos"])
+		if p.x < lo.x or p.x > hi.x or p.z < lo.z or p.z > hi.z:
+			return
+		_slots.append({"kind": "piece", "item": index, "arg": piece, "pos": at, "node": _make_marker("side", at, marker * 1.2, dir)})
+	if gid == "RGV":
+		var kit: Dictionary = (main.catalog.lattice.get("kits", {}) as Dictionary).get("rg", {})
+		var pipes: Dictionary = _block_world([])["edges"]
+		var sg: Array = _block_segs(gid)[0]
+		var ends: Array = [xf * (sg[0] as Vector3), xf * (sg[1] as Vector3)]
+		var along: Vector3 = ((ends[1] as Vector3) - (ends[0] as Vector3)).normalized()
+		for k: int in 2:
+			var from: Vector3 = ends[k]
+			for ax: Vector3 in [xf.basis.x.normalized(), xf.basis.y.normalized(), xf.basis.z.normalized()]:
+				for s: float in [1.0, -1.0]:
+					var dir: Vector3 = ax * s
+					if dir.dot(along) * (1.0 if k == 0 else -1.0) > 0.5:
+						continue                    # (back along the pole itself)
+					var to: Vector3 = from + dir * width
+					if to.y < main.course.ground_at(to, maxf(to.y, from.y) + 0.3) + float(kit.get("z0", 0.0138)) - 0.01 or _pipe_there(pipes, from, to):
+						continue
+					var spot: Dictionary = _pole_spot(from, dir, float(item.get("yaw", 0.0)))
+					if not spot.is_empty():
+						put.call(spot, from + dir * width * 0.42, dir)
+		return
+	var ops: Array = _item_openings(index)
+	var mid_y: float = Game.vec3((ops[0] as Dictionary).get("center")).y if not ops.is_empty() else main.catalog.aabb(gid).get_center().y
+	# (A RaceGOW gate is the front of its cell: it goes on beside itself and on top.)
+	var gate_z: float = -width * 0.5 if gid == "RGG" else 0.0
+	var ways: Array = [Vector3(1, 0, 0), Vector3(-1, 0, 0), Vector3(0, 1, 0)] if gid == "RGG" \
+			else [Vector3(1, 0, 0), Vector3(-1, 0, 0), Vector3(0, 0, 1), Vector3(0, 0, -1)]
+	for way: Vector3 in ways:
+		var at2: Vector3 = xf * (way * width)
+		var there: bool = false
+		for i: int in items.size():
+			var other: String = str((items[i] as Dictionary).get("gate"))
+			if i != index and (other == gid or (CUBES.has(other) and not (other in ["RGV", "RGG"]) and gid != "RGG")) \
+					and Game.vec3(items[i].get("pos")).distance_to(at2) < width * 0.3:
+				there = true
+		if there:
+			continue
+		var next: Dictionary = {"gate": str(STACK_BASE.get(gid, gid)), "pos": Game.arr3(at2), "yaw": float(item.get("yaw", 0.0)), "on": -1, "beside": index}
+		if float(item.get("pitch", 0.0)) != 0.0:
+			next["pitch"] = float(item["pitch"])
+		put.call(next, xf * (Vector3(0.0, mid_y, gate_z) + way * (width * 0.5 + marker * 1.6)), (xf.basis * way).normalized())
+
+
+static func _pipe_there(pipes: Dictionary, a: Vector3, b: Vector3) -> bool:
+	var m: Vector3 = (a + b) * 0.5
+	for e: Array in pipes.values():
+		if (((e[0] as Vector3) + (e[1] as Vector3)) * 0.5).distance_to(m) < 0.03:
+			return true
+	return false
+
+
+# A pole that starts at this node of the frame and runs one step along dir.
+func _pole_spot(from: Vector3, dir: Vector3, yaw: float) -> Dictionary:
+	var sg: Array = _block_segs("RGV")[0]
+	for pitch: float in BLOCK_PITCHES:
+		for turn: float in BLOCK_YAWS:
+			var b: Basis = Basis(Vector3.UP, deg_to_rad(yaw + turn)) * Basis(Vector3.RIGHT, deg_to_rad(pitch))
+			if (b * ((sg[1] as Vector3) - (sg[0] as Vector3))).normalized().dot(dir) > 0.99:
+				var out: Dictionary = {"gate": "RGV", "pos": Game.arr3(from - b * (sg[0] as Vector3)), "yaw": snappedf(wrapf(yaw + turn, -180.0, 180.0), 0.01), "on": -1}
+				if pitch != 0.0:
+					out["pitch"] = pitch
+				return out
+	return {}
+
+
+# The middle of a piece's pipes.
+func _frame_middle(index: int) -> Vector3:
+	var mid: Vector3 = Vector3.ZERO
+	var segs: Array = _block_segs(str((_items()[index] as Dictionary).get("gate")))
+	for sg: Array in segs:
+		mid += Course.item_transform(_items()[index]) * (((sg[0] as Vector3) + (sg[1] as Vector3)) * 0.5) / float(segs.size())
+	return mid
+
+
+# The panel of a RaceGOW pole or gate: the squares of pipes it is a side of, as buttons, and its passes.
+func _frame_panel() -> void:
+	var mid: Vector3 = _frame_middle(selected)
+	var side: Callable = func(at: Vector3) -> String:
+		var d: Vector3 = at - mid
+		if d.length() < 0.1:
+			return "This gate"
+		if absf(d.y) > maxf(absf(d.x), absf(d.z)):
+			return "Above" if d.y > 0.0 else "Below"
+		return _compass(d)
+	var passes: Array = []
+	for slot: int in _route().size():
+		var e: Dictionary = _route()[slot]
+		var f: Dictionary = main.course.checkpoint_frame(e) if not e.has("mark") else {}
+		if not f.is_empty() and (int(e.get("item", -1)) == selected or (e.has("plane") and _borders(selected, f))):
+			passes.append([slot, side.call(f["pos"])])
+	var picks: Array = []
+	var flown: Array = _pass_frames()
+	for o: int in _item_openings(selected).size():
+		var fr: Dictionary = main.course.checkpoint_frame({"item": selected, "opening": o})
+		if not _in_order(fr, flown):
+			picks.append([side.call(fr["pos"]), _add_opening.bind(selected, o), fr])
+	for face: Dictionary in _free_faces(selected):
+		var up: Vector3 = face["up"]
+		var n: Vector3 = face["n"]
+		picks.append([side.call(face["pos"]), _add_face.bind(selected, face), {"xf": Transform3D(Basis(up.cross(n), up, n), face["pos"]), "size": Vector2(FACE_SIZE, FACE_SIZE)}])
+	var hint: String = "A pipe of a RaceGOW frame. Click an arrow on the map: the next pipe goes there. A square with pipes on three sides or more is a gate."
+	if not picks.is_empty():
+		hint = "Click a square here, or its plus on the map: it becomes the next gate of the race. The arrows add the next piece."
+	elif not passes.is_empty():
+		hint = "The arrows on the map add the next piece."
+	_sel_box.add_child(_wrap_hint(hint))
+	if not picks.is_empty():
+		var grid: GridContainer = GridContainer.new()
+		grid.columns = 4
+		grid.add_theme_constant_override("h_separation", 4)
+		grid.add_theme_constant_override("v_separation", 4)
+		_sel_box.add_child(grid)
+		picks.sort_custom(func(a: Array, b: Array) -> bool: return _side_rank(a[0]) < _side_rank(b[0]))
+		for p: Array in picks:
+			var where: String = str(p[0])
+			var b: Button = UI.button(where, false, Vector2(0, 34))
+			b.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+			b.add_theme_font_size_override("font_size", 14)
+			b.tooltip_text = "Add it to the race order" if where == "This gate" else "The square of pipes %s: add it to the race order" % (where.to_lower() + " it" if where in ["Above", "Below"] else "to its " + where.to_lower())
+			b.pressed.connect(p[1])
+			b.mouse_entered.connect(_mark_frame.bind(p[2]))
+			b.mouse_exited.connect(_mark_frame.bind({}))
+			grid.add_child(b)
+	for row: Array in passes:
+		_pass_row(int(row[0]), "%s, %s" % [row[1], _plane_name(_route()[int(row[0])])])
+	_more_moves(passes)
+
+
+# An opening of the race that has no cloth or frame of its own to tell it by (one of several in a piece, a square of
+# pipes) is outlined like a flag's, and lightly filled, so the order can be read off the map.
+func _needs_outline(entry: Dictionary) -> bool:
+	var index: int = int(entry.get("item", -1))
+	return entry.get("plane") is Dictionary or _item_openings(index).size() > 1 or CUBES.has(str((_items()[index] as Dictionary).get("gate")))
+
+
+func _outline_pass(xf: Transform3D, half: Vector2, col: Color, r: float, fill: bool) -> void:
+	var c: Array = [xf * Vector3(-half.x, -half.y, 0), xf * Vector3(half.x, -half.y, 0), xf * Vector3(half.x, half.y, 0), xf * Vector3(-half.x, half.y, 0)]
+	for tone: Color in [col, Color(col, 0.12)]:
+		if not _outline_mats.has(tone.to_html()):
+			var om: StandardMaterial3D = _marker_material(tone)
+			om.no_depth_test = false
+			om.render_priority = 0
+			_outline_mats[tone.to_html()] = om
+	for k: int in 4:
+		var stick: MeshInstance3D = _line_stick(c[k], c[(k + 1) % 4], r, col)
+		stick.material_override = _outline_mats[col.to_html()]
+		_arrow_root.add_child(stick)
+	if fill:
+		var pane: MeshInstance3D = MeshInstance3D.new()
+		var quad: QuadMesh = QuadMesh.new()
+		quad.size = half * 2.0
+		pane.mesh = quad
+		pane.transform = xf
+		pane.material_override = _outline_mats[Color(col, 0.12).to_html()]
+		pane.cast_shadow = GeometryInstance3D.SHADOW_CASTING_SETTING_OFF
+		_arrow_root.add_child(pane)
 
 
 # ---------------------------------------------------------------------------------------------------- tower gates
@@ -4449,9 +4911,11 @@ func set_lift(index: int, height: float) -> void:
 	if not _can_lift(gid):
 		return
 	var h: float = clampf(snappedf(height, 0.001), 0.0, LIFT_MAX)
+	var old: float = float(item.get("lift", 0.0))
 	if h < 0.02:
 		h = 0.0
-	var old: float = float(item.get("lift", 0.0))
+	elif h < LIFT_LEAST:
+		h = LIFT_LEAST if h > old else 0.0
 	var dy: float = h - old
 	var was: String = gid
 	if h > 0.0:
@@ -4488,6 +4952,108 @@ func restyle(indices: Array, key: String, style: int = 0, swap: int = -1) -> voi
 		_after_edit(true)
 
 
+# The blue up arrow of the gizmo (owner 2026-12-26): the gate follows the pointer up and down on its shaft, its stand
+# stays on the ground, what stands on it goes along; the height is written beside it. Let go to keep it.
+func _begin_lift(index: int) -> void:
+	_cancel_drag()
+	var item: Dictionary = _items()[index]
+	var gid: String = str(item.get("gate"))
+	var lift: float = float(item.get("lift", 0.0))
+	var mirrored: bool = bool(item.get("mirror", false))
+	_clear_handles()
+	_drag = {"mode": "lift", "item": index, "gate": gid, "moved": true, "valid": true, "solid": true, "start_lift": lift, "lift": lift}
+	var xf: Transform3D = Course.item_transform(item)
+	_ghost = Node3D.new()
+	_ghost.name = "LiftGhost"
+	_ghost.transform = Transform3D(xf.basis, xf.origin - Vector3(0, lift, 0))
+	main.course.add_child(_ghost)
+	var up: Node3D = Node3D.new()
+	up.name = "Up"
+	_ghost.add_child(up)
+	var normal: String = gid if TOWER_OF.has(gid) else _normal_of(gid)
+	var plain: Node3D = main.catalog.instantiate(normal, mirrored)
+	plain.name = "Plain"
+	up.add_child(plain)
+	var tower: Node3D = main.catalog.instantiate(str(TOWER_OF.get(gid, gid)), mirrored)
+	tower.name = "Tower"
+	up.add_child(tower)
+	if int(item.get("on", -1)) < 0:
+		var stand: Node3D = main.catalog.instantiate(TOWER_BASE, mirrored)
+		stand.name = "TowerStand"
+		_ghost.add_child(stand)
+	var hidden: Array = [index]
+	var inv: Transform3D = xf.affine_inverse()
+	for i: int in _on_chain(index):
+		var d: Dictionary = _items()[i]
+		var g: Node3D = main.catalog.instantiate(str(d.get("gate")), bool(d.get("mirror", false)))
+		g.transform = inv * Course.item_transform(d)
+		up.add_child(g)
+		hidden.append(i)
+	main.course.hide_items(hidden)
+	_drag["grab"] = _pointer_height(_ghost.position) - lift
+	_show_lift()
+
+
+# How high over the point `at` the pointer is, on the upright line through it (NAN seen from straight above).
+func _pointer_height(at: Vector3) -> float:
+	var ray: Array = main.overview.ray(main.overview.pointer())
+	var o: Vector3 = ray[0]
+	var d: Vector3 = (ray[1] as Vector3).normalized()
+	var flat: float = 1.0 - d.y * d.y
+	if flat < 0.03:
+		return NAN
+	var w: Vector3 = o - at
+	return w.y - d.y * (w.dot(d) - d.y * w.y) / flat
+
+
+func _update_lift() -> void:
+	var y: float = _pointer_height(_ghost.position)
+	if is_nan(y):
+		return
+	if is_nan(float(_drag["grab"])):
+		_drag["grab"] = y - float(_drag["lift"])
+	var h: float = clampf(y - float(_drag["grab"]), 0.0, LIFT_MAX)
+	if _snap_active():
+		# A quarter metre at a time, and exactly one, two or three gates high.
+		var pitch: float = LIFT_MAX * 0.5
+		var level: float = roundf(h / pitch) * pitch
+		h = level if absf(h - level) < 0.13 else minf(roundf(h / 0.25) * 0.25, LIFT_MAX)
+	else:
+		h = snappedf(h, 0.01)
+	if h < LIFT_LEAST:
+		h = 0.0 if h < LIFT_LEAST * 0.5 else LIFT_LEAST
+	if absf(h - float(_drag["lift"])) < 0.0005:
+		return
+	_drag["lift"] = h
+	_show_lift()
+
+
+func _show_lift() -> void:
+	var h: float = float(_drag["lift"])
+	var up: Node3D = _ghost.get_node("Up")
+	up.position = Vector3(0, h, 0)
+	(up.get_node("Plain") as Node3D).visible = h <= 0.0
+	(up.get_node("Tower") as Node3D).visible = h > 0.0
+	var stand: Node3D = _ghost.get_node_or_null("TowerStand")
+	if stand != null:
+		stand.visible = h > 0.0
+	var text: String = "%.2f m" % h if h > 0.0 else "Normal gate"
+	_set_status("Height %.2f m, %s gates high" % [h, String.num(1.0 + h / (LIFT_MAX * 0.5), 1)] if h > 0.0 else text)
+	# The arrow it hangs on, from the ground to a little over the gate's foot, and the height in big figures.
+	_clear_turn()
+	_turn_fx = Node3D.new()
+	_turn_fx.name = "EditorLiftArrow"
+	main.course.add_child(_turn_fx)
+	var box: AABB = main.catalog.aabb(str(_drag["gate"]))
+	var foot: Vector3 = _ghost.transform * Vector3(box.get_center().x, 0.0, box.get_center().z)
+	var s: float = float(main.overview.world_per_pixel(foot + Vector3(0, h, 0))) * GIZMO_PX
+	var reach: float = h + s * 1.62
+	var stick: Node3D = _arrow_stick(Vector3.UP, 0.0, reach, s * 0.055, s * 0.11, s * 0.3, _marker_material(AXIS_Z), true)
+	stick.position = foot
+	_turn_fx.add_child(stick)
+	_turn_fx.add_child(_fx_label(text, foot + Vector3(0, reach + s * 0.34, 0)))
+
+
 var _lift_dragging: bool = false
 
 
@@ -4506,7 +5072,7 @@ func _lift_panel(index: int) -> void:
 	for spec: Array in [["-", "Lower it by a quarter metre", -0.25], ["+", "Raise it by a quarter metre (a tower gate)", 0.25]]:
 		var b: Button = UI.button(str(spec[0]), false, Vector2(40, 34))
 		b.tooltip_text = str(spec[1])
-		b.pressed.connect(func() -> void: set_lift(index, lift + float(spec[2])))
+		b.pressed.connect(func() -> void: set_lift(index, snappedf(lift + float(spec[2]), 0.25)))
 		head.add_child(b)
 	var top: Button = UI.button("3 high", false, Vector2(0, 34))
 	top.tooltip_text = "Tower gate at three gates high"
@@ -4553,7 +5119,7 @@ func _refresh_line_marks() -> void:
 	if not _line_root.visible:
 		return
 	var hint: float = main.course.scale_hint()
-	var radius: float = clampf(hint * 0.06, 0.035, 0.18)
+	var radius: float = clampf(hint * 0.06, 0.02, 0.18)
 	var shape: Array = _shape()
 	if _line_sel < 0 or _line_sel >= shape.size():
 		_line_multi.clear()
@@ -4815,7 +5381,7 @@ func _connect_dots(from: Variant = null) -> Array:
 	var items: Array = _items()
 	var routed: Dictionary = {}
 	for entry: Variant in _route():
-		if entry is Dictionary and not Course.is_off(entry):
+		if entry is Dictionary and not Course.is_off(entry) and not (entry as Dictionary).has("plane"):
 			var e: Dictionary = entry
 			routed["%d/%s" % [int(e.get("item", -1)), "m" if e.has("mark") else str(int(e.get("opening", 0)))]] = true
 	var r: float = maxf(main.course.scale_hint() * 0.35, 0.15)
@@ -4848,6 +5414,8 @@ func _connect_dots(from: Variant = null) -> Array:
 		lat = lat.normalized() if lat.length() > 1e-3 else Vector3.RIGHT
 		for side: float in [1.0, -1.0]:
 			out.append({"item": i, "mark": true, "pos": mid + lat * r * side, "centre": mid, "routed": routed.has("%d/m" % i)})
+	out = _one_dot_each(out)
+	out.append_array(_frame_dots())
 	var spawn: Transform3D = main.course.spawn_transform()
 	out.append({"pad": true, "item": PAD, "pos": spawn.origin + Vector3.UP * 0.3, "centre": spawn.origin + Vector3.UP * 0.3, "routed": true})
 	return out
@@ -4856,6 +5424,8 @@ func _connect_dots(from: Variant = null) -> Array:
 static func _same_dot(a: Dictionary, b: Dictionary) -> bool:
 	if a.is_empty() or b.is_empty():
 		return false
+	if a.has("plane") or b.has("plane"):
+		return a.has("plane") and b.has("plane") and (a["pos"] as Vector3).distance_to(b["pos"]) < 0.06
 	if int(a.get("item", NONE)) != int(b.get("item", NONE)):
 		return false
 	if bool(a.get("mark", false)) != bool(b.get("mark", false)):
@@ -4923,11 +5493,7 @@ func _dot_slot(dot: Dictionary, last: bool) -> int:
 	var found: int = -1
 	for slot: int in route.size():
 		var e: Dictionary = route[slot]
-		if int(e.get("item", -1)) != int(dot.get("item", NONE)) or Course.is_off(e):
-			continue
-		if bool(dot.get("mark", false)) != e.has("mark"):
-			continue
-		if not e.has("mark") and int(e.get("opening", 0)) != int(dot.get("opening", 0)):
+		if Course.is_off(e) or not _passes_dot(e, dot):
 			continue
 		found = slot
 		if not last:
@@ -4941,11 +5507,7 @@ func _dot_slot_way(dot: Dictionary, way: Vector3, last: bool) -> int:
 	var all_slots: Array = []
 	for slot: int in route.size():
 		var e: Dictionary = route[slot]
-		if int(e.get("item", -1)) != int(dot.get("item", NONE)) or Course.is_off(e):
-			continue
-		if bool(dot.get("mark", false)) != e.has("mark"):
-			continue
-		if not e.has("mark") and int(e.get("opening", 0)) != int(dot.get("opening", 0)):
+		if Course.is_off(e) or not _passes_dot(e, dot):
 			continue
 		all_slots.append(slot)
 	if all_slots.size() <= 1 or bool(dot.get("mark", false)) or way.length() < 1e-4:
@@ -4980,7 +5542,7 @@ func _connect_update() -> void:
 	var from: Vector3 = src["centre"]
 	var dst: Dictionary = _connect_dot_at_pointer(from, src)
 	var hint: float = main.course.scale_hint()
-	var radius: float = clampf(hint * 0.06, 0.035, 0.18)
+	var radius: float = clampf(hint * 0.06, 0.02, 0.18)
 	var end: Vector3 = dst["pos"] if not dst.is_empty() else _plane_hit(from.y)
 	_connect_preview.add_child(_line_stick(from, end, radius * 0.25, Color(RING_COLOR, 0.9)))
 	_connect_preview.add_child(_dot_ball(end, radius * 1.2, RING_COLOR))
@@ -5115,9 +5677,7 @@ func _drop_placeholders(dot: Dictionary) -> void:
 	var route: Array = _route()
 	for slot: int in range(route.size() - 1, -1, -1):
 		var e: Dictionary = route[slot]
-		if not Course.is_off(e) or int(e.get("item", -1)) != int(dot.get("item", NONE)):
-			continue
-		if bool(dot.get("mark", false)) == e.has("mark") and (e.has("mark") or int(e.get("opening", 0)) == int(dot.get("opening", 0))):
+		if Course.is_off(e) and _passes_dot(e, dot):
 			route.remove_at(slot)
 
 
@@ -5168,9 +5728,7 @@ func _line_merge(k: int, start: Vector3, dot: Dictionary) -> void:
 	var left_at: int = -1
 	for slot: int in range(route.size() - 1, -1, -1):
 		var e: Dictionary = route[slot]
-		if int(e.get("item", -1)) != int(dot["item"]) or bool(dot.get("mark", false)) != e.has("mark"):
-			continue
-		if not e.has("mark") and int(e.get("opening", 0)) != int(dot.get("opening", 0)):
+		if not _passes_dot(e, dot):
 			continue
 		if entry.is_empty() and not Course.is_off(e):
 			entry = e
@@ -5259,7 +5817,10 @@ func _line_merge(k: int, start: Vector3, dot: Dictionary) -> void:
 func _new_entry(dot: Dictionary) -> Dictionary:
 	if bool(dot.get("mark", false)):
 		return {"item": int(dot["item"]), "mark": "left", "auto": AUTO_FLAG.duplicate()}
-	return {"item": int(dot["item"]), "opening": int(dot.get("opening", 0)), "flip": false, "auto": AUTO_GATE.duplicate()}
+	var entry: Dictionary = {"item": int(dot["item"]), "opening": int(dot.get("opening", 0)), "flip": false, "auto": AUTO_GATE.duplicate()}
+	if dot.get("plane") is Dictionary:
+		entry["plane"] = (dot["plane"] as Dictionary).duplicate(true)
+	return entry
 
 
 func _flip_slot(slot: int) -> void:
@@ -7713,6 +8274,7 @@ func _refresh_pass_arrows() -> void:
 	for child: Node in _arrow_root.get_children():
 		_arrow_root.remove_child(child)
 		child.queue_free()
+	var r: float = clampf(main.course.scale_hint() * 0.012, 0.008, 0.03)
 	for entry: Variant in _route():
 		if not (entry is Dictionary) or (entry as Dictionary).has("mark"):
 			continue
@@ -7724,8 +8286,11 @@ func _refresh_pass_arrows() -> void:
 		var base: Vector3 = xf.origin - xf.basis.y * (sz.y * 0.5) + xf.basis.y * 0.03
 		if absf(xf.basis.z.y) < 0.5:
 			base.y = maxf(base.y, main.course.ground_at(base, base.y + 0.5) + 0.03)
-		var length: float = clampf(minf(sz.x, sz.y) * 0.6, 0.25, 2.2)
+		var framed: bool = _needs_outline(entry)
+		var length: float = clampf(minf(sz.x, sz.y) * (0.45 if framed else 0.6), 0.25, 2.2)
 		var off: bool = Course.is_off(entry)
+		if framed:
+			_outline_pass(xf, sz * 0.5, Color(1, 1, 1, 0.3) if off else SLOT_GATE, r, not off)
 		_arrow_root.add_child(_arrow_mesh(base, xf.basis.z, xf.basis.x, length, Color(1, 1, 1, 0.35) if off else SLOT_GATE))
 	# A flag's opening has no frame of its own: its outline shows where it is (beside the cloth), in the race order's
 	# colour once it is flown, faint while it is not.
@@ -7734,26 +8299,13 @@ func _refresh_pass_arrows() -> void:
 		if entry2 is Dictionary and not (entry2 as Dictionary).has("mark") and not Course.is_off(entry2):
 			flown[int((entry2 as Dictionary).get("item", -1))] = true
 	var items: Array = _items()
-	var r: float = clampf(main.course.scale_hint() * 0.012, 0.008, 0.03)
 	for i: int in items.size():
 		if not main.catalog.one_sided(str((items[i] as Dictionary).get("gate"))) or _item_openings(i).is_empty():
 			continue
 		var fo: Dictionary = main.course.checkpoint_frame({"item": i, "opening": 0})
 		if fo.is_empty():
 			continue
-		var oxf: Transform3D = fo["xf"]
-		var half: Vector2 = (fo["size"] as Vector2) * 0.5
-		var col: Color = SLOT_GATE if flown.has(i) else Color(1, 1, 1, 0.3)
-		var c: Array = [oxf * Vector3(-half.x, -half.y, 0), oxf * Vector3(half.x, -half.y, 0), oxf * Vector3(half.x, half.y, 0), oxf * Vector3(-half.x, half.y, 0)]
-		if not _outline_mats.has(col.to_html()):
-			var om: StandardMaterial3D = _marker_material(col)
-			om.no_depth_test = false
-			om.render_priority = 0
-			_outline_mats[col.to_html()] = om
-		for k: int in 4:
-			var stick: MeshInstance3D = _line_stick(c[k], c[(k + 1) % 4], r, col)
-			stick.material_override = _outline_mats[col.to_html()]
-			_arrow_root.add_child(stick)
+		_outline_pass(fo["xf"], (fo["size"] as Vector2) * 0.5, SLOT_GATE if flown.has(i) else Color(1, 1, 1, 0.3), r, false)
 
 
 func show_help(on: bool) -> void:
@@ -7899,8 +8451,8 @@ func _refresh_order_numbers() -> void:
 		lab.pixel_size = NUM_PIXEL * (_num_scale if _num_scale > 0.0 else 1.0)
 		lab.font_size = 56
 		lab.outline_size = 16
-		lab.render_priority = 10
-		lab.outline_render_priority = 9
+		lab.render_priority = 12
+		lab.outline_render_priority = 11
 		lab.modulate = Color(1, 1, 1, 0.45) if spot["off"] else Color(1, 1, 1)
 		lab.outline_modulate = Color(0, 0, 0, 0.5) if spot["off"] else Color(0, 0, 0)
 		_num_root.add_child(lab)
@@ -8006,7 +8558,7 @@ func _show_merge_target(onto: Dictionary) -> void:
 		child.queue_free()
 	if onto.is_empty():
 		return
-	var radius: float = clampf(main.course.scale_hint() * 0.06, 0.035, 0.18)
+	var radius: float = clampf(main.course.scale_hint() * 0.06, 0.02, 0.18)
 	_connect_preview.add_child(_dot_ball(onto["pos"], radius * 1.9, Color(RING_COLOR, 0.45)))
 	var slot: int = _dot_slot(onto, false)
 	if bool(onto.get("mark", false)):
@@ -9031,10 +9583,10 @@ func _slot_title(slot: int) -> String:
 	if e.has("mark"):
 		name_text += "  ·  on its %s" % str(e["mark"])
 	elif e.get("plane") is Dictionary:
-		name_text += "  ·  face"
+		name_text = _plane_name(e).substr(0, 1).to_upper() + _plane_name(e).substr(1) + "  ·  RaceGOW"
 	elif _item_openings(idx).size() > 1:
-		name_text += "  ·  " + _opening_name(idx, int(e.get("opening", 0))).to_lower()
-	if bool(e.get("flip", false)) and not e.has("mark"):
+		name_text = _opening_name(idx, int(e.get("opening", 0))) + "  ·  " + name_text      # (what tells it apart first: long rows are cut off)
+	if bool(e.get("flip", false)) and not e.has("mark") and not (e.get("plane") is Dictionary):
 		name_text += "  ·  flipped"
 	if Course.is_off(e):
 		name_text += "  ·  not connected"
@@ -9076,7 +9628,6 @@ func _order_tab(box: VBoxContainer) -> void:
 		row.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 		if Course.is_off(route[slot]):
 			row.modulate = Color(1, 1, 1, 0.5)
-		var fixed: bool = (route[slot] as Dictionary).get("plane") is Dictionary
 		row.pressed.connect(func() -> void:
 			var idx: int = int((_route()[slot] as Dictionary).get("item", -1))
 			if idx >= 0 and idx < _items().size():
@@ -9086,27 +9637,24 @@ func _order_tab(box: VBoxContainer) -> void:
 				focus_selected())
 		row.set_drag_forwarding(
 			func(_at: Vector2) -> Variant:
-				if fixed:
-					return null
 				var ghost: Label = UI.label("%d   %s" % [slot + 1, _slot_title(slot)], &"", 15)
 				row.set_drag_preview(ghost)
 				return {"zr_slot": slot},
-			func(_at: Vector2, data: Variant) -> bool: return not fixed and data is Dictionary and (data as Dictionary).has("zr_slot"),
+			func(_at: Vector2, data: Variant) -> bool: return data is Dictionary and (data as Dictionary).has("zr_slot"),
 			func(_at: Vector2, data: Variant) -> void: _move_route(int((data as Dictionary)["zr_slot"]), slot))
 		line.add_child(row)
-		if fixed:
-			row.tooltip_text = "A pass through a structure: its passes keep their fixed order (move or turn the structure)"
-		else:
-			_order_buttons(line, slot, 34.0)
+		# (outlined on the map while the pointer is on its row)
+		row.mouse_entered.connect(func() -> void:
+			var pass_entry: Dictionary = _route()[slot]
+			_mark_frame(main.course.checkpoint_frame(pass_entry) if not pass_entry.has("mark") else {}))
+		row.mouse_exited.connect(_mark_frame.bind({}))
+		_order_buttons(line, slot, 34.0)
 		list.add_child(line)
 
 
 func _move_route(from: int, to: int) -> void:
 	var route: Array = _route()
 	if from == to or from < 0 or to < 0 or from >= route.size() or to >= route.size():
-		return
-	if (route[from] as Dictionary).get("plane") is Dictionary or (route[to] as Dictionary).get("plane") is Dictionary:
-		_set_status("A structure's passes keep their fixed order")
 		return
 	var first: Variant = route[0]
 	var entry: Variant = route.pop_at(from)

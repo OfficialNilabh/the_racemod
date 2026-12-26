@@ -685,8 +685,8 @@ def main():
     zones = json.load(open(ZONES, encoding='utf8'))['zones']
     os.makedirs(OUT, exist_ok=True)
     for f in os.listdir(OUT):
-        # style_*: tools/make_style_tracks.py; mambo_*: the owner's own shipped tracks (tools/add_mambo_track.py)
-        if f.endswith('.json') and not f.startswith('style_') and not f.startswith('mambo_'):
+        # mambo_*: the owner's own shipped tracks (tools/add_mambo_track.py)
+        if f.endswith('.json') and not f.startswith('mambo_'):
             os.remove(OUT + '/' + f)
     index = []
     for number, spec in enumerate(TRACKS):
@@ -701,8 +701,8 @@ def main():
     import rg_lattice_track
     sys.argv = [sys.argv[0]]
     rg_lattice_track.main()
-    import make_style_tracks
-    print('index with the style tracks: %d' % make_style_tracks.merge_index())
+    import track_index
+    print('index with the Mambo tracks: %d' % track_index.merge_index())
 
 
 if __name__ == '__main__':

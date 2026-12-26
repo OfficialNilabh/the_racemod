@@ -341,7 +341,7 @@ func _run() -> void:
 	_check((page.call("step_pool") as Array).size() == 1, "one taken out")
 	page.call("delete_category", "Night set")
 	await _wait(0.3)
-	_check((page.call("step_pool") as Array).size() > 100, "deleted: all tracks again (%d)" % (page.call("step_pool") as Array).size())
+	_check((page.call("step_pool") as Array).size() >= 70, "deleted: all tracks again (%d)" % (page.call("step_pool") as Array).size())
 	await _shot("11_all_again")
 	mod.call("set_pref", "leaderboards", true)
 	_log("DONE, %d failed" % fails)

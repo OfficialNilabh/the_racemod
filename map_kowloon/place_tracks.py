@@ -35,6 +35,6 @@ if __name__ == '__main__':
         if b:
             y = math.radians(b['yaw']); v = W - np.array(b['pos']); x = np.abs(v[:, 0] * math.cos(y) - v[:, 2] * math.sin(y)) - b['width'] / 2; dz = np.abs(v[:, 0] * math.sin(y) + v[:, 2] * math.cos(y)); near = np.sqrt(np.maximum(x, 0) ** 2 + dz ** 2 + np.maximum(np.abs(v[:, 1]) - b['width'] * .29, 0) ** 2).min()
             if near < 1.2: low.append((i, m['zone'], round(float(near), 2)))
-        if '--write' in sys.argv:
+        if '--write' in sys.argv and not t['_file'].startswith('style_'):       # the generated ones are not shipped any more
             f = OUT + t['_file']; s = json.dumps(m, indent='\t', ensure_ascii=False); open(f, 'w', encoding='utf8', newline='\n').write(s + '\n'); n += 1
     print('written', n, '| pieces outside the court lines:', bad, '| old line near the scoreboard:', low)

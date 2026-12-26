@@ -6,7 +6,7 @@ extends Node
 # layouts, prefs, laps, race log, the test track's ghost) are copied aside first and put back at the end.
 # Log + shots in test/shots_laps/.
 const OUT: String = "D:/ClaudeProjects/zone-racemod/test/shots_laps/"
-const TRACK: String = "builtin_style_sprint_1"
+const TRACK: String = "builtin_mambo_sabbath_slalom_beginner"
 const KEEP: Array = ["times.json", "layouts.json", "prefs.json", "laps.json", "race_log.json"]
 var _lines: PackedStringArray = PackedStringArray()
 var _fails: int = 0
