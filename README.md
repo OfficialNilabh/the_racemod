@@ -125,7 +125,7 @@ Where a file someone sent you goes:
 Tracks from players are for practice. Leaderboards belong to the tracks that ship with the mod, and no file in *My Tracks* can replace one of those.
 
 <p align="center">
-  <img src="docs/img/vanilla.jpg" alt="RaceGOW 6 Track 1 in the game without the mod, with the game's own gates" width="100%">
+  <img src="docs/img/vanilla.jpg" alt="A 5 inch track in the game without the mod, on the game's own gates" width="100%">
 </p>
 
 <img src="docs/img/strip.png" alt="" width="100%">
