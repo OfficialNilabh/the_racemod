@@ -231,6 +231,7 @@ func _attach() -> bool:
 
 	# The level side.
 	course = Course.new()
+	course.physics_interpolation_mode = Node.PHYSICS_INTERPOLATION_MODE_OFF       # a piece dragged in the builder stays under the pointer
 	course.setup(catalog, tracks)
 	tracks.game_fields = Callable(course, "game_fields")
 	map.add_child(course)

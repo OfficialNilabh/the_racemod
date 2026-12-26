@@ -71,6 +71,7 @@ func _init() -> void:
 	camera.near = 0.08
 	camera.far = 4000.0
 	camera.current = true
+	camera.physics_interpolation_mode = Node.PHYSICS_INTERPOLATION_MODE_OFF      # moved picture by picture: drawn between two physics steps it stutters
 	viewport.add_child(camera)
 	visible = false
 

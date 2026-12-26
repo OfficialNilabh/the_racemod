@@ -19,6 +19,7 @@ def link(src, dst):
     os.link(src, dst)
 
 
+# 480 physics steps a second: exactly 8 for every picture of a 60 fps film. With 500 it is 8, 8, 9: a flight then shakes 20 times a second.
 MOVIE_SETTINGS = '''[general]
 
 FPS_DEBUG=false
@@ -30,7 +31,7 @@ RENDER_RESOLUTION="100"
 SHADOWS=true
 ENABLE_NEW_LIGHTING=true
 ASPECT_RATIO="16_9"
-PHYSICS_FPS=500
+PHYSICS_FPS=480
 use_arm_switch=false
 [radio_profile_0]
 
