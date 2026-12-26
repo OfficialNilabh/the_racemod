@@ -111,8 +111,10 @@ func _run() -> void:
 		_check(th.call("has_track") and not gs.get("is_paused"), "\"Start race\" loads it")
 		_check(player.global_position.distance_to(_v(tr["data"]["spawn_point"])) < 1.0, "the drone stands at the start, %.2f m off, looking along the course" % player.global_position.distance_to(_v(tr["data"]["spawn_point"])))
 		await _shot("%d_start" % i)
-		var hit: String = _touch(L["loop"], player, space)
-		_check(hit == "", "a 0.4 m drone on the race line touches nothing %s" % hit)
+		# RaceGOW is flown with whoops 10 to 12 cm wide, its pipes stand a hand above the floor: a 5 inch does not fit there.
+		var wide: float = 0.14 if str(tr["name"]).contains("RaceGOW") else 0.4
+		var hit: String = _touch(L["loop"], player, space, wide * 0.5)
+		_check(hit == "", "a %.2f m drone on the race line touches nothing %s" % [wide, hit])
 		# fly it
 		var path: PackedVector3Array = PackedVector3Array()
 		for p: Array in L["run"]:
@@ -178,9 +180,9 @@ func _run() -> void:
 
 
 # What a small drone's body (0.4 m) touches on its way along the points, "" = nothing.
-func _touch(points: Array, player: Node3D, space: PhysicsDirectSpaceState3D) -> String:
+func _touch(points: Array, player: Node3D, space: PhysicsDirectSpaceState3D, radius: float = 0.2) -> String:
 	var ball: SphereShape3D = SphereShape3D.new()
-	ball.radius = 0.2
+	ball.radius = radius
 	var hits: int = 0
 	var what: Dictionary = {}
 	for p: Array in points:
