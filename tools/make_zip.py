@@ -1,5 +1,5 @@
 """The race mod as one zip that installs by unpacking it inside the Steam library folder (the folder that holds "steamapps").
-With --vanilla: the Mambo tracks for the game WITHOUT the mod (map, vanilla/zone_races.gd, vanilla/races/) -> dist/The_Zone_Mambo_Races.zip.
+With --vanilla: the RaceGOW 6 tracks for the game WITHOUT the mod (map, vanilla/zone_races.gd, vanilla/races/) -> dist/The_Zone_RaceGOW_6_Races.zip.
 
   map_kowloon/.venv/Scripts/python.exe tools/make_zip.py [--vanilla] [out.zip]
 
@@ -11,7 +11,7 @@ import hashlib, os, sys, time, zipfile
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__))).replace('\\', '/')
 GAME = 'steamapps/common/The Zone FPV/'
 VANILLA = '--vanilla' in sys.argv; ARGS = [a for a in sys.argv[1:] if a != '--vanilla']
-OUT = ARGS[0] if ARGS else ROOT + '/dist/' + ('The_Zone_Mambo_Races.zip' if VANILLA else 'The_Zone_Race_Mod.zip')
+OUT = ARGS[0] if ARGS else ROOT + '/dist/' + ('The_Zone_RaceGOW_6_Races.zip' if VANILLA else 'The_Zone_Race_Mod.zip')
 OVERRIDE = 'config_version=5\r\n\r\n[autoload]\r\n\r\n' + ('ZRaces="*res://mods/zone_races.gd"' if VANILLA else 'ZRaceMod="*res://mods/zracemod_boot.gd"') + '\r\n'
 TEXT = open(ROOT + ('/vanilla/read_me.txt' if VANILLA else '/tools/zip_readme.txt'), encoding='utf8').read().replace('\r\n', '\n').replace('\n', '\r\n')
 
@@ -36,7 +36,7 @@ def main():
     else:
         for f in ('thezone_racemod.pck', 'zracemod_boot.gd'):
             files[GAME + 'mods/' + f] = ROOT + '/dist/mods/' + f
-    texts = {GAME + 'override.cfg': OVERRIDE, GAME + 'mods/' + ('MAMBO RACES' if VANILLA else 'RACE MOD') + ' - READ ME.txt': '\ufeff' + TEXT}
+    texts = {GAME + 'override.cfg': OVERRIDE, GAME + 'mods/' + ('RACEGOW 6 RACES' if VANILLA else 'RACE MOD') + ' - READ ME.txt': '\ufeff' + TEXT}
     if os.path.exists(OUT):
         os.remove(OUT)
     with zipfile.ZipFile(OUT, 'w', zipfile.ZIP_DEFLATED, compresslevel=6) as z:

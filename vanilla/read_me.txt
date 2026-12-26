@@ -1,13 +1,9 @@
-THE ZONE FPV - MAMBO RACES
-==========================
+THE ZONE FPV - RACEGOW 6 RACES
+==============================
 
-Six races for the game WITHOUT the race mod. They use the game's own gates, laps, clock and Racing page.
-   Training - Beginner                    1 lap
-   Two Towers - Beginner                  1 lap
-   Sabbath Slalom - Beginner              3 laps
-   Left or Right - Intermediate           3 laps
-   Gotta Go Fast - Intermediate           1 lap
-   Out Of Ideas Already? - Intermediate   3 laps
+Six races for the game WITHOUT the race mod: RaceGOW 6, Track 1 to Track 6, three laps each.
+They are made of nothing but gates, so they look right without the mod. They use the game's own
+gates, laps, clock and Racing page. Fly them with a whoop.
 
 INSTALL
 1. Close the game.
@@ -17,7 +13,7 @@ INSTALL
    Say yes when Windows asks to merge folders.
 3. Start the game, open the custom maps and pick "the_racemod". Pause > Racing.
 
-You have the race mod already? Then you do not need this: the six tracks are in it.
+You have the race mod already? Then you do not need this: the six tracks are in it, with their real frames.
 You use another mod that has its own "override.cfg" in the game folder?
 Then keep your file (do not replace it) and add this line under [autoload]:
    ZRaces="*res://mods/zone_races.gd"
@@ -27,7 +23,9 @@ Put any track file from the race mod (Share, or its My Tracks folder) into mods\
 
 GOOD TO KNOW
 The game only loads races from its server, so one small script (mods\zone_races.gd) adds these files to its list.
-Your times stay on this PC. There is no online leaderboard for these races.
+Your times on these files stay on this PC.
+The same races are also online: open "the_racemod" from the game's own custom map list and look at Pause > Racing.
+Those come from the game's server and have its online leaderboard. They need no download from here.
 
 REMOVE
 In the game folder delete:

@@ -28,7 +28,7 @@
 
 <table>
   <tr>
-    <td width="50%"><img src="docs/img/race.jpg" alt="View from the drone during a race"></td>
+    <td width="50%"><img src="docs/img/race.jpg" alt="View from the drone during a race, with the splits at the top right"></td>
     <td width="50%"><img src="docs/img/racing_page.jpg" alt="The Racing page with a track seen from above"></td>
   </tr>
   <tr>
@@ -46,8 +46,9 @@
 </table>
 
 **Racing**
-- **Ranked:** everyone flies the track's own drone, and the time goes on the board.
-- **Practice:** any drone on any track, no times kept.
+- **Ranked:** everyone flies the track's own drone. Your time goes on The Zone's online leaderboard, under your Steam name.
+- **Practice:** any drone on any track. Nothing goes online.
+- Splits at every gate against your best run.
 - Racing line, path cones, a ghost of your best run and mirrored tracks, each with its own switch.
 - Fly only a section of a track, or press <kbd>G</kbd> to go back to the last gate.
 - Best lap, best three laps in a row, and replays.
@@ -59,12 +60,15 @@
 
 ## Download
 
-<!-- RELEASE LINKS: put the two zips under Releases and replace "coming soon" with the links. -->
+**[Ver 1.0: all files](https://github.com/OfficialNilabh/the_racemod/releases/tag/v1.0)**
 
-| | For | Status |
-|---|---|---|
-| **The_Zone_Race_Mod.zip** | The full race mod with the map | *coming soon* |
-| **The_Zone_Mambo_Races.zip** | Six races and the map, for the game without the mod | *coming soon* |
+| | What it is |
+|---|---|
+| **[The_Zone_Race_Mod.zip](https://github.com/OfficialNilabh/the_racemod/releases/download/v1.0/The_Zone_Race_Mod.zip)** | The full race mod with the map |
+| **[The_Zone_RaceGOW_6_Races.zip](https://github.com/OfficialNilabh/the_racemod/releases/download/v1.0/The_Zone_RaceGOW_6_Races.zip)** | RaceGOW 6, Track 1 to 6, and the map, for the game without the mod |
+| **[Install guide (PDF)](docs/Install_Guide.pdf)** | Install, update, switch off, remove |
+| **[Track builder guide (PDF)](docs/Track_Builder_Guide.pdf)** | Build your first track in five steps, then everything else |
+| **[Showcase video](https://github.com/OfficialNilabh/the_racemod/releases/download/v1.0/The_Zone_Race_Mod_Showcase_no_music.mp4)** | The whole mod in two minutes |
 
 You need [The Zone FPV on Steam](https://store.steampowered.com/app/3491280/) and Windows.
 
@@ -86,6 +90,8 @@ You need [The Zone FPV on Steam](https://store.steampowered.com/app/3491280/) an
 <img src="docs/img/strip.png" alt="" width="100%">
 
 ## Build your own track
+
+**[Track builder guide (PDF)](docs/Track_Builder_Guide.pdf)**: 12 pages with pictures, from an empty field to a track you can race and share.
 
 <p align="center">
   <img src="docs/img/gates.png" alt="Some of the pieces: cloth gates, dive gate, flag, cube, inflatable, box frame, ring, truss, light gates" width="100%">
@@ -114,12 +120,12 @@ You need [The Zone FPV on Steam](https://store.steampowered.com/app/3491280/) an
 Where a file someone sent you goes:
 
 - **With the mod:** the *My Tracks* folder. The Racing page and the builder both open it for you. The track shows up under *My tracks* by itself, no restart needed.
-- **Without the mod:** `mods\races` in the game folder, once *The_Zone_Mambo_Races.zip* is installed. The track shows up on the game's own Racing page and uses the game's own gates.
+- **Without the mod:** `mods\races` in the game folder, once *The_Zone_RaceGOW_6_Races.zip* is installed. The track shows up on the game's own Racing page and uses the game's own gates.
 
 Tracks from players are for practice. Leaderboards belong to the tracks that ship with the mod, and no file in *My Tracks* can replace one of those.
 
 <p align="center">
-  <img src="docs/img/vanilla.jpg" alt="The same track in the game without the mod, with the game's own gates" width="100%">
+  <img src="docs/img/vanilla.jpg" alt="RaceGOW 6 Track 1 in the game without the mod, with the game's own gates" width="100%">
 </p>
 
 <img src="docs/img/strip.png" alt="" width="100%">

@@ -22,9 +22,13 @@ In the game folder delete:
 Only switch it off: put an empty file named RACEMOD_DISABLED into "mods".
 
 RANKED AND PRACTICE
-Ranked: the built-in tracks with the track's own drone; the time goes on the board.
-Practice: any track with any drone, no times. Tracks you build or edit are always practice.
+Ranked: the built-in tracks with the track's own drone; your time goes on The Zone's online leaderboard,
+under your Steam name.
+Practice: any track with any drone, nothing goes online. Tracks you build or edit are always practice.
 Flying from the track builder: press B to go back to it.
+
+GUIDES (PDF)
+Install and track builder: https://github.com/OfficialNilabh/the_racemod
 
 SLOW PC
 Set these in the game's settings BEFORE you open the map, the most useful first:
@@ -37,7 +41,7 @@ SHARE A TRACK
 Every track you make is a file with its name in the My Tracks folder. Share (Racing page or builder) shows it: send it.
 A file someone sent you:
    with the mod      put it into your My Tracks folder (folder button on the Racing page); it shows up under "My tracks"
-   without the mod   put it into mods\races (needs The_Zone_Mambo_Races.zip)
+   without the mod   put it into mods\races (needs The_Zone_RaceGOW_6_Races.zip)
 
 Or copy a share code in the builder and paste it in chat.
 Tracks from players are for practice; leaderboards belong to the tracks that ship with the mod.

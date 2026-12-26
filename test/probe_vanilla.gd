@@ -1,5 +1,5 @@
 extends Node
-# The Mambo races in the game WITHOUT the mod (owner 2026-12-25: "the races should run on vanilla the zone"): through the game's own Racing page, flown
+# The RaceGOW 6 races in the game WITHOUT the mod (owner 2026-12-25: "the races should run on vanilla the zone"): through the game's own Racing page, flown
 # through its own gates, all laps.  The server address points nowhere for the test, so nothing leaves the PC.
 # mode vanilla: the three of the zip, through the menu, all laps, pictures.  mode sweep: every file in the folder, one lap each, no menu.
 #   python tools/clean_run.py --run vanilla --mode vanilla --script test/probe_vanilla.gd --no-mod --races D:/ClaudeProjects/zone-racemod/vanilla/races

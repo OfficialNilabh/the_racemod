@@ -2,7 +2,7 @@
 
   map_kowloon/.venv/Scripts/python.exe tools/install_test.py [--vanilla]
 
---vanilla: dist/The_Zone_Mambo_Races.zip instead, flown without the mod by test/probe_vanilla.gd.  Result: test/line_qa/install_vanilla/.
+--vanilla: dist/The_Zone_RaceGOW_6_Races.zip instead, flown without the mod by test/probe_vanilla.gd.  Result: test/line_qa/install_vanilla/.
 
 A mock Steam library in work/library (the game's own files are hard links and junctions to the real ones, no other mods,
 no other custom maps), the zip unpacked into it with Windows' own unpacker, empty user data (APPDATA set for this run only).
@@ -36,7 +36,7 @@ def ps(cmd, env=None, timeout=900):
 
 def main():
     args = [a for a in sys.argv[1:] if not a.startswith('--')]
-    zip_path = args[0] if args else q.ROOT + ('dist/The_Zone_Mambo_Races.zip' if VANILLA else 'dist/The_Zone_Race_Mod.zip')
+    zip_path = args[0] if args else q.ROOT + ('dist/The_Zone_RaceGOW_6_Races.zip' if VANILLA else 'dist/The_Zone_Race_Mod.zip')
     clean()
     os.makedirs(GAME)
     os.makedirs(DATA)

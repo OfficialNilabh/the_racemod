@@ -74,7 +74,7 @@ func _old_layout() -> void:
 	_clear("user://racemod/data")      # hidden: not in the list of folders
 	DirAccess.remove_absolute("user://racemod/data")
 	_clear("user://racemod")
-	var own: Dictionary = JSON.parse_string(FileAccess.get_file_as_string("D:/ClaudeProjects/zone-racemod/vanilla/races/Sabbath Slalom - Beginner.json"))
+	var own: Dictionary = JSON.parse_string(FileAccess.get_file_as_string("D:/ClaudeProjects/zone-racemod/vanilla/races/RaceGOW 6 Track 1.json"))
 	for k: String in ["data", "map_id", "vehicle_id", "author_time_ms", "series"]:
 		own.erase(k)
 	own["id"] = "user_1700000000_0001"

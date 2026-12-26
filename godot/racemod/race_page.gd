@@ -36,7 +36,7 @@ const FAVORITES: String = "Favorites"
 # this mark in front, so a category may be named like a series.
 const CATEGORY: String = "@"
 const POPUP_GAP: float = 8.0
-const RANKED_TIP: String = "On: Ranked. Every track is raced locked to its drone and values, and times go on the leaderboard.\nOff: practice. Any drone with your own tuning on every track; no times are kept."
+const RANKED_TIP: String = "On: Ranked. Every track is raced locked to its drone and values, and times go on The Zone's online leaderboard under your Steam name.\nOff: practice. Any drone with your own tuning on every track; no times are kept."
 const OWN_NOTE: String = "Your own and edited tracks are practice only: any drone, no leaderboard."
 const GOLD: Color = Color(1.0, 0.84, 0.2)
 const GOOD: Color = Color(0.35, 1.0, 0.5)
@@ -1103,7 +1103,7 @@ func refresh() -> void:
 	var list: Array = listed_tracks()
 	for track: Dictionary in list:
 		var id: String = str(track.get("id"))
-		var best: int = tracks.best_ms(id)
+		var best: int = main.best_of(track)
 		var hint: String = _describe(track, tracks)
 		hint = "%s  ·  %s" % [tracks.series_of(track), hint]
 		var row: Button = UI.row(str(track.get("name", "Track")), hint, UI.time_text(best) if best > 0 else "", 54.0)
@@ -1187,7 +1187,7 @@ func refresh_selection() -> void:
 		_sel_title.text = str(track.get("name", "Track")) + ("  (mirrored)" if mirrored else "")
 		_sel_hint.text = "%s  ·  %s" % [tracks.series_of(track), _describe(track, tracks)]
 		_selector.tooltip_text = "%s\n%s\nClick to choose another track" % [_sel_title.text, _sel_hint.text]
-		var best: int = tracks.best_ms(main.shown_id())
+		var best: int = main.best_of(track)
 		_sel_note.text = ("Best  " + UI.time_text(best)) if best > 0 else "No time yet"
 	else:
 		_sel_title.text = "No track"
@@ -1307,7 +1307,10 @@ func refresh_board() -> void:
 		_refresh_splits(id, [])
 		_refresh_laps(id, track)
 		return
-	var records: Array = main.tracks.records(id) if ranked else []
+	main.online.want(track, true)
+	var records: Array = main.board_records(track) if ranked else []
+	if ranked:
+		_board_title.text += "  ·  online" if main.online.rows(track) is Array else "  ·  on this PC"
 	for i: int in mini(records.size(), BOARD_ROWS):
 		_board_list.add_child(_board_row(records[i], i))
 	# The player always has a row: "## <name> 00:00:00" until they have a time (owner 2026-12-17).
@@ -1316,14 +1319,14 @@ func refresh_board() -> void:
 	var pilot_name: String = Game.pilot_name()
 	var own: int = -1
 	for k: int in records.size():
-		if str(records[k].get("pilot", "")) == pilot_name:
+		if main.own_record(records[k]):
 			own = k
 			break
 	if own < 0:
 		_board_list.add_child(_board_row({"pilot": pilot_name}, -1))
 	elif own >= BOARD_ROWS:
-		_board_list.add_child(_board_row(records[own], own))
-	_refresh_splits(id, records)
+		_board_list.add_child(_board_row(records[own], int(records[own].get("rank", own + 1)) - 1))
+	_refresh_splits(id, main.tracks.records(id) if ranked else [])
 	_refresh_laps(id, track)
 
 

@@ -275,11 +275,11 @@ func use(zone: String) -> void:
 		if _todo.has(zone):
 			_todo.erase(zone)
 			_todo.push_front(zone)
-	_look_over()
+	look_over()
 
 
 # Which boards show something else than they should? They are drawn again, the one in use first.
-func _look_over() -> void:
+func look_over() -> void:
 	_pilot = Game.pilot_name()
 	for zone: String in _stands:
 		_check(zone)
@@ -290,9 +290,8 @@ func _check(zone: String) -> void:
 	if stand.holder == null:
 		return
 	var track: Dictionary = _track_of(zone)
-	var records: Array = main.tracks.records(str(track.get("id", "")))
-	var key: String = "%s|%s|%d|%d|%d|%s|%s|%s" % [track.get("id", ""), track.get("name", ""), records.size(), int(records[0].get("time_ms", 0)) if not records.is_empty() else 0,
-			int(records[-1].get("time_ms", 0)) if not records.is_empty() else 0, _label(zone, track), zone == _active, _pilot]
+	main.online.want(track, zone == _active)
+	var key: String = "%s|%s|%s|%s|%s|%s" % [track.get("id", ""), track.get("name", ""), _rows(track), _label(zone, track), zone == _active, _pilot]
 	if key == stand.key:
 		return
 	stand.key = key
@@ -302,7 +301,7 @@ func _check(zone: String) -> void:
 	else:
 		_wanted.append(zone)
 		# The clock of a court nobody races on: the best time.
-		_lamps(stand, _best(records))
+		_lamps(stand, _best(main.board_records(track)))
 
 
 # The track a court's board is about: the one in use, else the shipped one last picked there, else the court's first.
@@ -376,7 +375,7 @@ func _process(_delta: float) -> void:
 		return
 	_next_update = now + 100
 	if Game.pilot_name() != _pilot:
-		_look_over()
+		look_over()
 	else:
 		_check(_active)
 	if _seen.is_on_screen():
@@ -386,18 +385,18 @@ func _process(_delta: float) -> void:
 # The rows of a print: [place, pilot, time, is the player]. An own track has none.
 func _rows(track: Dictionary) -> Array:
 	var out: Array = []
-	var records: Array = main.tracks.records(str(track.get("id", "")))
+	var records: Array = main.board_records(track)
 	var own: int = -1
 	for i: int in records.size():
-		if str(records[i].get("pilot", "")) == _pilot:
+		if main.own_record(records[i]):
 			own = i
 			break
 	for i: int in mini(records.size(), LEADER_ROWS):
-		out.append([i + 1, str(records[i].get("pilot", "Pilot")), stamp(int(records[i].get("time_ms", 0))), i == own])
+		out.append([int(records[i].get("rank", i + 1)), str(records[i].get("pilot", "Pilot")), stamp(int(records[i].get("time_ms", 0))), i == own])
 	if own < 0:
 		out.append([0, _pilot, "00:00:00", true])           # not timed yet (owner 2026-12-17)
 	elif own >= LEADER_ROWS:
-		out.append([own + 1, _pilot, stamp(int(records[own].get("time_ms", 0))), true])
+		out.append([int(records[own].get("rank", own + 1)), _pilot, stamp(int(records[own].get("time_ms", 0))), true])
 	return out
 
 
@@ -557,7 +556,7 @@ func _clock(stand: Stand, id: String, now: int) -> void:
 	var started: Variant = handler.get("_race_started_at") if racing else null
 	var records: Array = main.tracks.records(id)
 	if started == null:
-		_lamps(stand, _best(records))
+		_lamps(stand, _best(main.board_records(main.course.track)))
 		return
 	var ms: int = now - int(started)
 	var out: Array = [["%d:%04.1f" % [ms / 60000, floorf(float(ms % 60000) / 100.0) / 10.0], LAMP, 0]]

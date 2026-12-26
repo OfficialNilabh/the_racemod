@@ -12,6 +12,8 @@ $ov=Join-Path $game 'override.cfg'
 $probe=Join-Path $game 'mods\zr_probe.gd'
 if (-not $Log) { $Log = Join-Path $PSScriptRoot '..\test\probe.log' }
 $Log=[IO.Path]::GetFullPath($Log)
+# No run of a tool may put a time on the game's online leaderboards (godot/racemod/online.gd).
+$env:ZR_NO_ONLINE='1'
 $orig=[IO.File]::ReadAllBytes($ov)
 try {
   Copy-Item -LiteralPath $Script -Destination $probe -Force

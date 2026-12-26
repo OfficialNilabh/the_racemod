@@ -30,25 +30,38 @@ func _init() -> void:
 		for it: Dictionary in t["items"]:
 			var p: Vector3 = Game.vec3(it["pos"]) + c
 			var a: Array = gates[it["gate"]]["aabb"]
-			pts.append(p)
-			pts.append(p + Vector3(0, a[4], 0))
 			var b: Basis = Basis(Vector3.UP, deg_to_rad(float(it["yaw"]))) * Basis(Vector3.RIGHT, deg_to_rad(float(it.get("pitch", 0.0))))
 			boxes.append([Transform3D(b, p), AABB(Vector3(a[0], a[1], a[2]), Vector3(a[3] - a[0], a[4] - a[1], a[5] - a[2]))])
+			for k: int in 8:
+				pts.append((boxes[-1][0] as Transform3D) * (boxes[-1][1] as AABB).get_endpoint(k))
 		pts.append(Game.vec3(t["spawn"]["pos"]) + c)
+		var faces: Array = []
+		var known: Dictionary = {}
+		for r: Dictionary in t["route"]:
+			var it: Dictionary = t["items"][int(r["item"])]
+			var ops: Array = gates[it["gate"]].get("openings", [])
+			var op: Dictionary = r["plane"] if r.get("plane") is Dictionary else (ops[mini(int(r.get("opening", 0)), ops.size() - 1)] if not ops.is_empty() else {"center": [1.5, 1.8, 0], "normal": [0, 0, -1], "size": [1.7, 2.2]})
+			var xf: Transform3D = boxes[int(r["item"])][0]
+			var mid: Vector3 = xf * Game.vec3(op["center"])
+			if not known.has(mid.snapped(Vector3.ONE * 0.05)):
+				known[mid.snapped(Vector3.ONE * 0.05)] = true
+				faces.append([mid, (xf.basis * Game.vec3(op["normal"])).normalized(), Vector2(op["size"][0], op["size"][1]).length() * 0.35])
 		var side: Vector3 = Game.vec3(z["camera"]["pos"]) - Game.vec3(z["camera"]["look_at"])
 		var hint: float = {"5inch": 3.0, "micro": 1.524, "whoop": 0.3048}[t["class"]]
 		t0 = Time.get_ticks_usec()
-		var v: Dictionary = nav.best_view(pts, float(z["ground_y"]), atan2(side.x, side.z), 55.0, 16.0 / 9.0, Vector2(0.62, 0.78), 2.0 + hint * 3.0, z.has("ceiling"))
+		var v: Dictionary = nav.best_view(pts, faces, float(z["ground_y"]), atan2(side.x, side.z), 55.0, 16.0 / 9.0, Rect2(-0.68, -0.78, 1.15, 1.62), 2.0 + hint * 3.0, z.has("ceiling"), Vector3(0.3, 0.6, 0.4))
 		var ms: float = (Time.get_ticks_usec() - t0) / 1000.0
 		slow = maxi(slow, int(ms))
 		if v.is_empty():
 			print("NO VIEW ", t["id"], " ", t["zone"])
 			continue
+		var front: float = nav._front(faces, v["pos"], atan2(v["pos"].x - v["look"].x, v["pos"].z - v["look"].z), (v["pos"] - v["look"]).normalized())
 		var off: Vector3 = v["pos"] - v["look"]
 		v.merge({"id": t["id"], "zone": t["zone"], "boxes": boxes, "ms": ms, "turn": rad_to_deg(wrapf(atan2(off.x, off.z) - atan2(side.x, side.z), -PI, PI)), "lean": rad_to_deg(asin(off.y / off.length())), "dist": off.length()})
 		views.append(v)
-		if float(v["seen"]) < 1.0 or float(v["fov"]) > 70.0 or ms > 40.0:
-			print("%-42s %-8s seen %.2f fov %.0f dist %.1f turn %.0f lean %.0f room %.1f  %.1f ms" % [t["id"], t["zone"], v["seen"], v["fov"], v["dist"], v["turn"], v["lean"], nav.clear(v["pos"]), ms])
+		v["front"] = front
+		if true:
+			print("%-42s %-8s front %.2f seen %.2f fov %.0f dist %.1f turn %.0f lean %.0f room %.1f  %.1f ms" % [t["id"], t["zone"], front, v["seen"], v["fov"], v["dist"], v["turn"], v["lean"], nav.clear(v["pos"]), ms])
 	print("views ", views.size(), " slowest ", slow, " ms")
 	var worst: Array = []
 	var times: Array = []

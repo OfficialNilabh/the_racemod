@@ -15,9 +15,11 @@ its nodes to the running level. Timing, laps, sounds and the OSD are the game's 
 | Map: Kowloon Tsai Park since 2026-12-25 (`map/` holds the old, self-built one) | `map_kowloon/` -> `dist/custom_maps/the_racemod/` (GLB, occluder, `racemod_zones.json`, `manifest.json`) |
 | Zip for other players | `tools/make_zip.py` -> `dist/The_Zone_Race_Mod.zip` |
 | Test of the zip | `tools/install_test.py`: unpacks it into a mock Steam library (links to the game, empty user data) and plays it |
-| Map upload | `test/upload_map.gd` (the game's own upload page; only on the owner's word). Uploaded 2026-12-25 as `the_racemod-1049`; same name again = update |
+| Map upload | `test/upload_map.gd` (the game's own upload page; only on the owner's word). Uploaded 2026-12-26 as `the_racemod-1071`; an upload makes a new map id, then `MAP_ID` in `godot/racemod/online.gd` has to follow |
+| Online leaderboards | `godot/racemod/online.gd`: every built-in track is also a race of the uploaded map on the game's server, found by its name; Ranked runs are posted the way the game posts its own, nothing else is. `ZR_NO_ONLINE=1` switches it off (test runs set it). Check: `test/probe_online.gd` |
+| Guides | `docs/Install_Guide.pdf`, `docs/Track_Builder_Guide.pdf` |
 | Built pack and loader | `dist/mods/thezone_racemod.pck` (940 MB, not in the repo), `dist/mods/zracemod_boot.gd` |
-| Exported tracks for the game without the mod | `vanilla/zone_races.gd` (starter), `vanilla/races/` (the Mambo tracks), `tools/make_zip.py --vanilla` -> `dist/The_Zone_Mambo_Races.zip` |
+| Exported tracks for the game without the mod | `vanilla/zone_races.gd` (starter), `vanilla/races/` (the RaceGOW 6 tracks), `tools/make_zip.py --vanilla` -> `dist/The_Zone_RaceGOW_6_Races.zip` |
 | Pictures of the front page | `docs/img/`: `tools/page_art.py` (banner, strip, pieces), `test/shots_page.gd` (screenshots) |
 | Tools | `tools/` |
 | In-game test scripts and screenshots | `test/probe_racemod.gd`, `test/probe_esc.gd`, `test/shots/` |

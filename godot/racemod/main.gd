@@ -16,6 +16,7 @@ const Checkpoint = preload("res://racemod/checkpoint.gd")
 const Ghost = preload("res://racemod/ghost.gd")
 const Board = preload("res://racemod/board.gd")
 const Hud = preload("res://racemod/hud.gd")
+const Online = preload("res://racemod/online.gd")
 const Flags = preload("res://racemod/flags.gd")
 const Laps = preload("res://racemod/laps.gd")
 const MapLoad = preload("res://racemod/map_load.gd")
@@ -31,7 +32,8 @@ class CheckpointFactory extends RefCounted:
 		return node
 
 
-# Stands in for the game's web API inside TrackHandler on this map: times stay on this PC, nothing is posted.
+# Stands in for the game's web API inside TrackHandler on this map: the times are kept on this PC, and a Ranked run on a
+# track of the mod goes on to the game's server (online.gd).
 class LocalApi extends RefCounted:
 	var request_dump: Variant = null
 	var owner_mod: Node
@@ -46,6 +48,8 @@ class LocalApi extends RefCounted:
 			assisted = bool(owner_mod.laps.on_run_end(str(track_id), data))
 		if str(track_id).ends_with(Laps.SECTION_SUFFIX):
 			return OK
+		if not assisted and owner_mod.online != null and is_instance_valid(owner_mod.online):
+			owner_mod.online.send(str(track_id), data)
 		if not bool(data.get("is_dnf", false)) and not assisted:
 			var splits: Variant = data.get("gate_times_ms", [])
 			owner_mod.race_finished(str(track_id), int(data.get("time_ms", 0)), (splits as Array).duplicate() if splits is Array else [])
@@ -60,6 +64,7 @@ var board: Node3D
 var hud: CanvasLayer
 var flags: Node3D
 var laps: Node
+var online: Node
 var overview: Control
 var page: Control
 var editor: Control
@@ -219,6 +224,7 @@ func _attach() -> bool:
 		push_warning("[racemod] TrackHandler.GateTypes is missing; the race mod is not attached")
 		return false
 	gate_types[Course.CHECKPOINT_TYPE] = CheckpointFactory.new()
+	var game_api: Variant = handler.get("api")
 	var api: LocalApi = LocalApi.new()
 	api.owner_mod = self
 	handler.set("api", api)
@@ -232,6 +238,9 @@ func _attach() -> bool:
 	ghost.setup(self)
 	ghost.enabled = bool(tracks.prefs.get("ghost", true))
 	map.add_child(ghost)
+	online = Online.new()
+	online.setup(self, game_api if game_api is Object else null)
+	map.add_child(online)
 	board = Board.new()
 	board.setup(self)
 	map.add_child(board)
@@ -309,6 +318,7 @@ func _detach() -> void:
 	board = null
 	hud = null
 	laps = null
+	online = null
 	overview = null
 	page = null
 	editor = null
@@ -554,7 +564,7 @@ func frame_zone(instant: bool) -> void:
 		var side: Vector3 = pos - look
 		var wide: float = overview.size.x / maxf(overview.size.y, 1.0) if overview.size.x > 0.0 else 16.0 / 9.0
 		var hint: float = clampf(tracks.class_grid(tracks.class_of(course.track), false), 0.3, 3.0)
-		view = _nav.best_view(points, ground, atan2(side.x, side.z), fov, wide, VIEW_FILL, 2.0 + hint * 3.0, roofed)
+		view = _nav.best_view(points, _frame_faces(), ground, atan2(side.x, side.z), fov, wide, VIEW_EDITOR if editing else VIEW_PAGE, 2.0 + hint * 3.0, roofed, _sun())
 	if view.is_empty():
 		# No camera map (or no free spot at all): the place's own angle, as close as the track allows.
 		var box: AABB = AABB(points[0], Vector3.ZERO)
@@ -570,25 +580,50 @@ func frame_zone(instant: bool) -> void:
 	overview.fly_to(pos, look, fov, instant)
 
 
-# The part of the picture's width and height a track takes: the pages at both sides stay clear of it.
-const VIEW_FILL: Vector2 = Vector2(0.62, 0.78)
+# The part of the picture (-1..1 to the right and up) a track is fitted into: between the game's side bar, the panels at the
+# right and the bar at the bottom. In the builder the same room on both sides.
+const VIEW_PAGE: Rect2 = Rect2(-0.68, -0.70, 1.15, 1.52)
+const VIEW_EDITOR: Rect2 = Rect2(-0.62, -0.72, 1.24, 1.50)
 
 
-# What has to be in the picture: the track's pieces from foot to top and its start pad; round the pad alone (or the middle of
+# The openings of the race order, each once: [middle, normal, half its size].
+func _frame_faces() -> Array:
+	var out: Array = []
+	var known: Dictionary = {}
+	for f: Dictionary in course.checkpoints():
+		var key: Vector3 = (f["pos"] as Vector3).snapped(Vector3.ONE * 0.05)
+		if not known.has(key):
+			known[key] = true
+			out.append([f["pos"], f["dir"], (f["size"] as Vector2).length() * 0.35])
+	return out
+
+
+# Where the sunlight comes from.
+func _sun() -> Vector3:
+	var map: Node3D = Game.map_node()
+	var light: DirectionalLight3D = map.get_node_or_null("Environment/DirectionalLight3D") as DirectionalLight3D if map != null else null
+	return light.global_transform.basis.z if light != null else Vector3.ZERO
+
+
+# What has to be in the picture: the corners of the track's pieces and its start pad; round the pad alone (or the middle of
 # the place) while there is no track yet.
 func _frame_points(editing: bool) -> PackedVector3Array:
 	var out: PackedVector3Array = PackedVector3Array()
 	for item: Variant in course.track.get("items", []):
-		var at: Vector3 = Game.vec3((item as Dictionary).get("pos"))
-		out.append(at)
-		out.append(at + Vector3(0, catalog.aabb(str((item as Dictionary).get("gate"))).end.y, 0))
+		var box: AABB = catalog.aabb(str((item as Dictionary).get("gate")))
+		var xf: Transform3D = Course.item_transform(item)
+		for i: int in 8:
+			out.append(xf * box.get_endpoint(i))
 	var pad: Vector3 = course.spawn_transform().origin if not course.track.is_empty() else tracks.zone_center(zone_id)
 	if out.is_empty():
 		var h: Vector2 = tracks.zone_half(zone_id)
 		var r: float = minf(maxf(h.x, h.y), tracks.class_grid(tracks.class_of(course.track), false) * 6.0) if editing else maxf(h.x, h.y)
 		for side: Vector2 in [Vector2(-1, -1), Vector2(1, -1), Vector2(1, 1), Vector2(-1, 1)]:
 			out.append(pad + Vector3(side.x * r, 0, side.y * r).rotated(Vector3.UP, tracks.zone_yaw(zone_id)))
-	out.append(pad)
+	# The ring of the start pad too.
+	var ring: float = clampf(tracks.class_grid(tracks.class_of(course.track), false) * 1.2, 0.2, 1.2)
+	for side: Vector3 in [Vector3.LEFT, Vector3.RIGHT, Vector3.FORWARD, Vector3.BACK]:
+		out.append(pad + side * ring)
 	return out
 
 
@@ -853,7 +888,9 @@ func start_race() -> void:
 		return
 	Game.set_respawn(_spawn())
 	_placed_key = zone_id + "|" + track_id + "|" + JSON.stringify(course.track.get("spawn", {}))
-	handler.call("load_dynamic_track", course.dynamic_track())
+	var race: Dictionary = course.dynamic_track()
+	online.dress(race, course.track)
+	handler.call("load_dynamic_track", race)
 	ghost.prepare(str(tracks.drone_of(course.track).get("vehicle", "")) if tracks.race_locked(course.track) else Game.vehicle_id())
 	Game.set_paused(false)
 
@@ -900,6 +937,31 @@ func race_finished(id: String, time_ms: int, splits: Array = []) -> void:
 	ghost.run_finished(id, time_ms, tracks.best_ms(id))
 	tracks.add_record(id, time_ms, laps, splits)
 	_page_changed()
+
+
+# The times a board shows: the game's online leaderboard of a shipped track, or the ones kept on this PC without a connection.
+func board_records(track: Dictionary) -> Array:
+	var rows: Variant = online.rows(track) if online != null else null
+	return rows if rows is Array else tracks.records(str(track.get("id", "")))
+
+
+# The pilot's best time on a track, here or online; 0 for none.
+func best_of(track: Dictionary) -> int:
+	var here: int = tracks.best_ms(str(track.get("id", "")))
+	var there: int = online.best_ms(track) if online != null else 0
+	return mini(here, there) if here > 0 and there > 0 else maxi(here, there)
+
+
+func own_record(rec: Dictionary) -> bool:
+	return bool(rec["own"]) if rec.has("own") else str(rec.get("pilot", "")) == Game.pilot_name()
+
+
+# New rows from the game's server.
+func online_changed() -> void:
+	if board != null and is_instance_valid(board):
+		board.look_over()
+	if page != null and is_instance_valid(page) and page.is_visible_in_tree():
+		page.refresh_board()
 
 
 # The menu page builds itself anew whenever it opens; in flight nobody sees it, and its rows cost a visible hitch at the
