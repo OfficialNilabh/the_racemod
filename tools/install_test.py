@@ -1,8 +1,10 @@
 """Installs dist/The_Zone_Race_Mod.zip the way a player does and starts the game with it.
 
-  map_kowloon/.venv/Scripts/python.exe tools/install_test.py [--vanilla]
+  map_kowloon/.venv/Scripts/python.exe tools/install_test.py [--vanilla | --updated] [zip]
 
 --vanilla: dist/The_Zone_RaceGOW_6_Races.zip instead, flown without the mod by test/probe_vanilla.gd.  Result: test/line_qa/install_vanilla/.
+
+--updated: an older full zip first, then dist/The_Zone_Race_Mod_Update.zip over it, as a player does who has the mod already.
 
 --downloaded: the map is not the zip's but the one the game downloaded from its online list (links to custom_maps/the_racemod-<number> of the real game).
 
@@ -50,6 +52,8 @@ def main():
         ps("New-Item -ItemType Junction -Path '%s' -Target '%s' | Out-Null" % (GAME + j, q.GAME + j))
     t0 = time.time()
     ps("Expand-Archive -LiteralPath '%s' -DestinationPath '%s'" % (zip_path, LIB))
+    if '--updated' in sys.argv:
+        ps("Expand-Archive -Force -LiteralPath '%sdist/The_Zone_Race_Mod_Update.zip' -DestinationPath '%s'" % (q.ROOT, LIB))
     print('unpacked in %.0f s' % (time.time() - t0))
     if '--downloaded' in sys.argv:
         shutil.rmtree(GAME + 'custom_maps')

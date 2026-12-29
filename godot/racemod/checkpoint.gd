@@ -7,10 +7,14 @@ extends Node3D
 #   plus 10 when it counts in both directions, plus 100 for a flag passed like a gate (racing: its cloth's edge lights
 #   up instead of the rectangle, see course.flag_outline).
 #   Local +Z is the direction of flight.
+# A pass can have more faces than this one (course.more_faces: the L and V shaped passes of RaceGOW diagrams): in through
+# any of them and out through any of them counts, and all of them light up.
 
 const SHADER: Shader = preload("res://racemod/checkpoint.gdshader")
 
-# Same trigger geometry as the game's gates: enter the first box, then the second within half a second.
+# Same trigger geometry as the game's gates: through the first box, then into the second within half a second. The half
+# second counts from LEAVING the first box, not from entering it as in the game's gates: a pilot who cruises along just in
+# front of an opening and then turns through it (slow laps of the RaceGOW structures) is longer than that in the first box.
 const THICKNESS: float = 0.184
 const START_Z: float = -0.13
 const END_Z: float = 0.118
@@ -36,12 +40,19 @@ var _end_at: int = 0
 # respawn (G, R, T) an entry the teleport itself caused could count. Now such a checkpoint first waits until the drone
 # is clear of its plane (an entry with the drone more than CLEAR_Z off it), so only a new crossing counts.
 const CLEAR_Z: float = 0.2
+# Clear of it sideways: this far outside the opening. (0.3 m until 2026-12-29: half a cell of a RaceGOW structure, so a
+# pilot who came round the leg beside a level gate just under its height was never clear and the gate never counted.)
+const CLEAR_SIDE: float = 0.12
 const GROUP: String = "zr_checkpoint"
 var _wait_clear: bool = false
 var _clear_frames: int = 0
 var _on_passed: Callable = Callable()
 var _front: MeshInstance3D
 var _back: MeshInstance3D
+var _more: Array = []                   # [[frame seen from this one, size]]
+var _more_mesh: Array[MeshInstance3D] = []
+var _start_areas: Array[Area3D] = []
+var _end_areas: Array[Area3D] = []
 var _light: OmniLight3D
 
 
@@ -56,13 +67,21 @@ func _ready() -> void:
 
 	add_to_group(GROUP)
 	set_physics_process(false)
-	_make_area("GateStart", START_Z).body_entered.connect(_start_entered)
-	_make_area("GateEnd", END_Z).body_entered.connect(_end_entered)
+	_make_area("GateStart", START_Z, size, Transform3D.IDENTITY)
+	_make_area("GateEnd", END_Z, size, Transform3D.IDENTITY)
 
 	if flag_gate and outline == null:
 		outline = _find_outline()
-	_front = _make_face(false)
-	_back = _make_face(true)
+	_front = _make_face(false, size, Transform3D.IDENTITY)
+	_back = _make_face(true, size, Transform3D.IDENTITY)
+	var course: Node = get_tree().get_first_node_in_group("zr_course")
+	for more: Array in course.call("more_faces", global_transform) if course != null else []:
+		var xf: Transform3D = global_transform.affine_inverse() * (more[0] as Transform3D)
+		_more.append([xf, more[1]])
+		_make_area("GateStart%d" % (_more.size() + 1), START_Z, more[1], xf)
+		_make_area("GateEnd%d" % (_more.size() + 1), END_Z, more[1], xf)
+		_more_mesh.append(_make_face(false, more[1], xf))
+		_more_mesh.append(_make_face(true, more[1], xf))
 	_light = OmniLight3D.new()
 	_light.light_color = Color(0.25, 0.95, 1.0)
 	_light.light_energy = 1.6
@@ -73,40 +92,52 @@ func _ready() -> void:
 	_show(false, false)
 
 
-func _make_area(node_name: String, z: float) -> Area3D:
+func _make_area(node_name: String, z: float, face: Vector2, xf: Transform3D) -> void:
 	var area: Area3D = Area3D.new()
 	area.name = node_name
-	area.position = Vector3(0, 0, z)
+	area.transform = xf * Transform3D(Basis.IDENTITY, Vector3(0, 0, z))
 	area.monitorable = false
 	var cs: CollisionShape3D = CollisionShape3D.new()
 	var box: BoxShape3D = BoxShape3D.new()
-	box.size = Vector3(size.x, size.y, THICKNESS)
+	box.size = Vector3(face.x, face.y, THICKNESS)
 	cs.shape = box
 	area.add_child(cs)
 	add_child(area)
-	return area
+	if z < 0.0:
+		_start_areas.append(area)
+		area.body_entered.connect(_start_entered)
+		area.body_exited.connect(_start_left)
+	else:
+		_end_areas.append(area)
+		area.body_entered.connect(_end_entered)
+		area.body_exited.connect(_end_left)
 
 
-func _make_face(back: bool) -> MeshInstance3D:
+# A drone that turned round so close to the opening that it never left the trigger in front of it enters nothing new on
+# its way through (RaceGOW 5 Track 5: under the bar and straight back under it): it is in there, that is as good.
+func _inside(areas: Array[Area3D], body: Node3D) -> bool:
+	for area: Area3D in areas:
+		if area.monitoring and area.overlaps_body(body):
+			return true
+	return false
+
+
+func _make_face(back: bool, face: Vector2, xf: Transform3D) -> MeshInstance3D:
 	var mi: MeshInstance3D = MeshInstance3D.new()
 	mi.name = "Back" if back else "Front"
 	var quad: QuadMesh = QuadMesh.new()
-	quad.size = size
+	quad.size = face
 	mi.mesh = quad
 	var mat: ShaderMaterial = ShaderMaterial.new()
 	mat.shader = SHADER
-	mat.set_shader_parameter("opening", size)
+	mat.set_shader_parameter("opening", face)
 	mat.set_shader_parameter("round_shape", shape == 2)
 	mat.set_shader_parameter("arch_shape", shape == 3)
 	mat.set_shader_parameter("wrong_way", back and not both_ways)
 	mi.material_override = mat
 	mi.cast_shadow = GeometryInstance3D.SHADOW_CASTING_SETTING_OFF
 	# A QuadMesh faces +Z. The pilot comes from -Z, so the front face looks back at them.
-	if not back:
-		mi.rotation = Vector3(0, PI, 0)
-		mi.position = Vector3(0, 0, -0.01)
-	else:
-		mi.position = Vector3(0, 0, 0.01)
+	mi.transform = xf * (Transform3D(Basis(Vector3.UP, PI), Vector3(0, 0, -0.01)) if not back else Transform3D(Basis.IDENTITY, Vector3(0, 0, 0.01)))
 	add_child(mi)
 	return mi
 
@@ -134,7 +165,7 @@ func _find_outline() -> Node3D:
 func set_hold(on: bool) -> void:
 	hold = on
 	if on:
-		for mi: MeshInstance3D in [_front, _back]:
+		for mi: MeshInstance3D in [_front, _back] + _more_mesh:
 			if mi != null:
 				mi.visible = false
 		if _light != null:
@@ -154,7 +185,7 @@ func _show(active: bool, finish: bool) -> void:
 		for mi: Node in outline.get_children():
 			if mi is MeshInstance3D:
 				((mi as MeshInstance3D).material_override as ShaderMaterial).set_shader_parameter("finish", finish)
-	for mi: MeshInstance3D in [_front, _back]:
+	for mi: MeshInstance3D in [_front, _back] + _more_mesh:
 		if mi == null:
 			continue
 		mi.visible = active and (outline == null or not is_instance_valid(outline))
@@ -169,7 +200,11 @@ func _near_plane(body: Node3D) -> bool:
 	if body == null or not is_instance_valid(body) or not is_inside_tree():
 		return false
 	var q: Vector3 = global_transform.affine_inverse() * body.global_position
-	return absf(q.z) < CLEAR_Z and absf(q.x) <= size.x * 0.5 + 0.3 and absf(q.y) <= size.y * 0.5 + 0.3
+	for face: Array in [[Transform3D.IDENTITY, size]] + _more:
+		var p: Vector3 = (face[0] as Transform3D).affine_inverse() * q
+		if absf(p.z) < CLEAR_Z and absf(p.x) <= face[1].x * 0.5 + CLEAR_SIDE and absf(p.y) <= face[1].y * 0.5 + CLEAR_SIDE:
+			return true
+	return false
 
 
 # Entries are not counted while waiting for the drone to get clear (see _wait_clear); true when this one may count.
@@ -217,7 +252,7 @@ func _start_entered(body: Node3D) -> void:
 	if not _may_count(body):
 		return
 	var now: int = Time.get_ticks_msec()
-	if both_ways and _end_at != 0 and now - _end_at <= PASS_WINDOW_MS:
+	if both_ways and ((_end_at != 0 and now - _end_at <= PASS_WINDOW_MS) or _inside(_end_areas, body)):
 		_entered_at = 0
 		_end_at = 0
 		if _on_passed.is_valid():
@@ -232,7 +267,7 @@ func _end_entered(body: Node3D) -> void:
 	if not _may_count(body):
 		return
 	var now: int = Time.get_ticks_msec()
-	var ok: bool = _entered_at != 0 and now - _entered_at <= PASS_WINDOW_MS
+	var ok: bool = (_entered_at != 0 and now - _entered_at <= PASS_WINDOW_MS) or _inside(_start_areas, body)
 	_entered_at = 0
 	if ok:
 		_end_at = 0
@@ -240,6 +275,16 @@ func _end_entered(body: Node3D) -> void:
 			_on_passed.call()
 	else:
 		_end_at = now
+
+
+func _start_left(body: Node3D) -> void:
+	if body.name == "Player" and _entered_at != 0:
+		_entered_at = Time.get_ticks_msec()
+
+
+func _end_left(body: Node3D) -> void:
+	if body.name == "Player" and _end_at != 0:
+		_end_at = Time.get_ticks_msec()
 
 
 # --- the interface TrackHandler uses -------------------------------------------------------------------------

@@ -43,6 +43,7 @@ func setup(p_catalog: RefCounted, p_tracks: RefCounted) -> void:
 	_vis = Node3D.new()
 	_vis.name = "ItemsDrawn"
 	add_child(_vis)
+	add_to_group("zr_course")
 	_items = Node3D.new()
 	_items.name = "Items"
 	add_child(_items)
@@ -94,6 +95,10 @@ func checkpoint_frame(entry: Dictionary) -> Dictionary:
 		if openings.is_empty():
 			return {}
 		opening = openings[clampi(int(entry.get("opening", 0)), 0, openings.size() - 1)]
+	return _opening_frame(entry, index, item, opening)
+
+
+func _opening_frame(entry: Dictionary, index: int, item: Dictionary, opening: Dictionary) -> Dictionary:
 	var xf: Transform3D = item_transform(item)
 	var centre: Vector3 = Game.vec3(opening.get("center"))
 	var n_local: Vector3 = Game.vec3(opening.get("normal"), Vector3(0, 0, -1))
@@ -119,6 +124,23 @@ func checkpoint_frame(entry: Dictionary) -> Dictionary:
 		# + 10: the checkpoint counts whichever way it is crossed.
 		"shape": int(SHAPE_CODE.get(str(opening.get("shape", "rect")), 1)) + (10 if bool(entry.get("either", false)) else 0),
 	}
+
+
+# The other faces of the pass at this place (its plane's "also", see tracks.gd): [[frame, size]]. The checkpoint made
+# there counts a flight through any of them.
+func more_faces(at: Transform3D) -> Array:
+	var out: Array = []
+	for entry: Variant in track.get("route", []):
+		if is_mark(entry) or is_off(entry) or not ((entry as Dictionary).get("plane") is Dictionary) or not (entry["plane"].get("also") is Array):
+			continue
+		var frame: Dictionary = checkpoint_frame(entry)
+		if frame.is_empty() or (frame["pos"] as Vector3).distance_to(at.origin) > 0.01 or (frame["dir"] as Vector3).dot(at.basis.z.normalized()) < 0.99:
+			continue
+		for more: Dictionary in entry["plane"]["also"]:
+			var f: Dictionary = _opening_frame(entry, int(entry["item"]), track["items"][int(entry["item"])], more)
+			out.append([f["xf"], f["size"]])
+		break
+	return out
 
 
 static func is_mark(entry: Variant) -> bool:
@@ -181,6 +203,17 @@ func path_nodes(pure_auto: bool = false) -> Array:
 			var frame: Dictionary = checkpoint_frame(entry)
 			if not frame.is_empty():
 				frame["type"] = "cp"
+				# The line's own place in the opening: a smaller opening round it, for everything the line is laid by.
+				if entry.get("plane") is Dictionary and entry["plane"].get("line") is Array:
+					var aim: Dictionary = (entry["plane"] as Dictionary).duplicate()
+					aim["center"] = aim["line"]
+					var to: Vector3 = _opening_frame(entry, int(entry["item"]), items[int(entry["item"])], aim)["pos"]
+					var q: Vector3 = (frame["xf"] as Transform3D).affine_inverse() * to
+					var half: Vector2 = (frame["size"] as Vector2) * 0.5
+					if absf(q.x) < half.x and absf(q.y) < half.y:
+						frame["pos"] = to
+						frame["xf"] = Transform3D((frame["xf"] as Transform3D).basis, to)
+						frame["size"] = Vector2(half.x - absf(q.x), half.y - absf(q.y)) * 2.0
 				# Counts whichever way it is crossed: the racing line picks the way that suits the flow.
 				frame["either"] = bool(entry.get("either", false))
 				frame["kind"] = catalog.kind(str((track.get("items", [])[int(entry.get("item", 0))] as Dictionary).get("gate")))

@@ -43,6 +43,9 @@ func _items(node: Node, out: Array) -> Array:
 
 # The map in the game's own ONLINE list, with the server's own record of it: does the game take the unpacked map as downloaded? Asks no server.
 func _online_card() -> void:
+	if not FileAccess.file_exists("D:/ClaudeProjects/zone-racemod/test/line_qa/online/done_look.json"):
+		_log("not checked: the map in the online list (no copy of the server's record here)")
+		return
 	var rec: Dictionary = (JSON.parse_string(FileAccess.get_file_as_string("D:/ClaudeProjects/zone-racemod/test/line_qa/online/done_look.json")) as Dictionary)["map"][1]
 	var card: Node = (load("res://menus/server_browser_item2.tscn") as PackedScene).instantiate()
 	card.call("set_lobby", {"id": "x", "name": "the_racemod by MAMBO", "type": "custom", "map_type": "custom", "map_id": rec["id"], "host": "", "players_online": 0, "thumbnail_url": "", "map": rec})
@@ -95,8 +98,21 @@ func _run() -> void:
 	ingame.get_node("%PauseMenu").call("open_page", "Racing")
 	await _wait(3.0)
 	await _shot("5_racing")
+	var files: Array = []
+	for f: String in DirAccess.get_files_at(OS.get_executable_path().get_base_dir().path_join("mods")):
+		files.append(f)
+	_log("version %s, mods %s" % [(mod.get_script() as Script).get_script_constant_map().get("VERSION"), files])
+	# The track files that run are the ones in the repo.
+	var same: int = 0
+	var dir: String = "D:/ClaudeProjects/zone-racemod/godot/racemod/tracks/"
+	for f: String in DirAccess.get_files_at(dir):
+		if FileAccess.get_md5(dir + f) == FileAccess.get_md5("res://racemod/tracks/" + f):
+			same += 1
+		else:
+			_log("FAIL not the newest: " + f)
+	_log("%d track files are the newest" % same)
 	var races: Dictionary = {}
-	for id: String in ["builtin_multigp_gq_2026", "builtin_racegow_2025_s5t1"]:
+	for id: String in ["builtin_multigp_gq_2026", "builtin_racegow_2025_s5t4", "builtin_racegow_2025_s5t5"]:
 		gs.call("set_paused", true)
 		await _wait(0.5)
 		mod.call("select_track", id)

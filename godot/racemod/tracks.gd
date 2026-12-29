@@ -30,7 +30,10 @@ extends RefCounted
 #   An item may carry "mirror": true (mirror-track mode, structures only): its model is mirrored left-right.
 #   A route entry may carry its own plane instead of an opening of the gate (used for RaceGOW structures, whose
 #   lattice faces are flown in a fixed order): "plane": { "center": [x,y,z], "normal": [x,y,z], "up": [x,y,z],
-#   "size": [w,h] } in the item's own space, and "either": true when it counts in both directions.
+#   "size": [w,h] } in the item's own space, and "either": true when it counts in both directions. "also": [ planes ] in
+#   it are more faces of the same pass: flying through any one of them counts (an L or V shaped pass of a diagram); the
+#   racing line goes through the first. "line": [x,y,z] in it is where the racing line crosses, when that is not the middle
+#   (a tall opening nobody flies in the middle); the opening itself stays what it is.
 #   "line_shape": [ { "after": route index, "pos": [x,y,z] } ] (optional): the track maker's shaping points of the racing
 #   line, each passed between that route entry and the next (gates are still crossed at their centres).
 # In memory (everything the rest of the mod sees) positions are in WORLD space.
@@ -669,6 +672,11 @@ func _clean(track: Dictionary) -> Dictionary:
 
 # A pass's own plane (RaceGOW lattice faces): finite, a real normal and up, a real size.
 static func _plane_ok(plane: Dictionary) -> bool:
+	if plane.has("line") and not _vec_ok(plane["line"], 1000.0):
+		return false
+	for more: Variant in plane["also"] if plane.get("also") is Array else []:
+		if not (more is Dictionary) or (more as Dictionary).has("also") or not _plane_ok(more):
+			return false
 	if not (_vec_ok(plane.get("center"), 1000.0) and _vec_ok(plane.get("normal"), 1000.0)):
 		return false
 	var n: Vector3 = Game.vec3(plane["normal"])

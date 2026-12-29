@@ -12,6 +12,11 @@ INSTALL
 The map lies where the game keeps its online maps, so the online version of it does not have to be downloaded again.
 You installed an older copy, with the map in custom_maps\the_racemod? Delete that folder, it is not used any more.
 
+UPDATE
+You have the mod already? Download only The_Zone_Race_Mod_Update.zip (a few hundred KB) and unpack it into the same
+folder as the first time, with the game closed. Say yes to replace the files. The newest update has all changes since
+Ver 1.0 in it. The bottom of the Racing page says which version you have.
+
 You already use another mod that has its own "override.cfg" in the game folder?
 Then keep your file (do not replace it) and add this line under [autoload]:
    ZRaceMod="*res://mods/zracemod_boot.gd"
@@ -19,6 +24,7 @@ Then keep your file (do not replace it) and add this line under [autoload]:
 REMOVE
 In the game folder delete:
    mods\thezone_racemod.pck
+   mods\thezone_racemod_update.pck
    mods\zracemod_boot.gd
    custom_maps\the_racemod-1071
    override.cfg   (or only the ZRaceMod line, if other mods use the file)

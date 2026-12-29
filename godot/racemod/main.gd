@@ -21,7 +21,7 @@ const Flags = preload("res://racemod/flags.gd")
 const Laps = preload("res://racemod/laps.gd")
 const MapLoad = preload("res://racemod/map_load.gd")
 
-const VERSION: String = "1.0"
+const VERSION: String = "1.0.1"
 
 
 # Stands in for a PackedScene in TrackHandler.GateTypes.

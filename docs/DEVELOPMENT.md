@@ -14,7 +14,8 @@ its nodes to the running level. Timing, laps, sounds and the OSD are the game's 
 | 543 gates, flags, cones and building parts (made in Blender; the model sources are not in this repo) | `godot/racemod/gates/` + `catalog.json`, icons in `godot/racemod/icons/` |
 | Map: Kowloon Tsai Park since 2026-12-25 (`map/` holds the old, self-built one) | `map_kowloon/` -> `dist/custom_maps/the_racemod/` (GLB, occluder, `racemod_zones.json`, `manifest.json`) |
 | Zip for other players | `tools/make_zip.py` -> `dist/The_Zone_Race_Mod.zip`. In the zip the map is `custom_maps/the_racemod-1071/the_racemod-1071.glb` (`MAP_ID`), the place the game downloads it to: same name and size = "Play" in the online list. After a new upload the zips have to be made again |
-| Test of the zip | `tools/install_test.py`: unpacks it into a mock Steam library (links to the game, empty user data) and plays it |
+| Small update for players who have the mod | `tools/build_update.py` -> `dist/mods/thezone_racemod_update.pck`: every file that changed since the released big pack (`tools/base_files.json` lists that one). `tools/make_zip.py --update` -> `dist/The_Zone_Race_Mod_Update.zip`, a few hundred KB |
+| Test of the zip | `tools/install_test.py`: unpacks it into a mock Steam library (links to the game, empty user data) and plays it; `--updated` puts the update zip over the zip of the first release |
 | Map upload | `test/upload_map.gd` (the game's own upload page; only on the owner's word). Uploaded 2026-12-26 as `the_racemod-1071`; an upload makes a new map id, then `MAP_ID` in `godot/racemod/online.gd` has to follow |
 | Online leaderboards | `godot/racemod/online.gd`: every built-in track is also a race of the uploaded map on the game's server, found by its name; Ranked runs are posted the way the game posts its own, nothing else is. `ZR_NO_ONLINE=1` switches it off (test runs set it). Check: `test/probe_online.gd` |
 | Guides | `docs/Install_Guide.pdf`, `docs/Track_Builder_Guide.pdf` |
@@ -40,7 +41,11 @@ in the hidden folder `data` (`Game.tidy_user_folder()` moves the files of earlie
 
 ## Rebuild
 
-- Scripts only: edit `godot/racemod`, then `python tools\build_pck.py`, then install.
+- Scripts and tracks: edit `godot/racemod`, raise `VERSION` in `main.gd`, then `bash tools/go.sh`. It leaves the big pack of the release alone and builds
+  the small `thezone_racemod_update.pck` with everything that changed since; the loader mounts it first, so its files win. For a release: `tools/make_zip.py`
+  and `tools/make_zip.py --update`.
+- Many new gates or textures: `bash tools/go.sh full` builds the big pack anew and makes it the base of the next updates. Everybody downloads 1 GB again.
+  (`work/pack.sh` writes the big pack too: follow it with `tools/build_update.py --base` for a new release, or put the released pack back.)
 - Gates: `export_gates.py` (Blender) -> `render_icons.py` (Blender) -> `build_catalog.py` -> `gate_gutter.py --write` (room between the pieces of a
   texture sheet) -> `bash work/pack.sh` (`stale_scenes.py`, Godot 4.7.2 editor `--headless --path godot --import`, `relink_scenes.py`,
   `gate_mips.py`, `build_pck.py`).
@@ -180,8 +185,15 @@ RaceGOW (PVC lattices): the flight order exists only as an animated diagram. Pip
 4. `blender -b --factory-startup --python tools/rg_build_asset.py -- <ID> <pipes.json> work/racegow/asset <icon>`
    builds the structure, `python tools/rg_catalog.py ...` adds it to the gate set (run again after
    `build_catalog.py`), then editor import -> `relink_scenes.py` -> `make_tracks.py` -> `build_pck.py`.
+5. RaceGOW 5 Track 4 and 5: last, `python tools/rg_official_order.py`. Their order was read again frame by frame on 2026-12-29 (`tools/rg_official_paths.json`:
+   the organiser's flight path in space, solved from the diagram and compared with the organiser's own flights); steps 1 to 3 had two passes of each wrong
+   or undecided. The tool writes the route and lays that path as the racing line. `--check` only compares. Run it again after anything that writes
+   these two files anew.
 Route entries of these tracks carry their own `plane` (in the structure's space) and `either` where the diagram
-does not show the direction clearly.
+does not show the direction clearly. A plane may have `also` (more faces of the same pass, for the L and V shaped ones: any of them counts)
+and `line` (where the racing line crosses it, when that is not the middle).
+Does the race count every pass? `tools/clean_run.py --run passes --mode passes --script test/probe_passes.gd` carries the drone along the line of every
+built-in track and compares (`--set ids=racegow`, `--set mirror=1`).
 
 ## Known gaps of this draft
 

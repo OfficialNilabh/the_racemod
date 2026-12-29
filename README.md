@@ -67,6 +67,7 @@ https://github.com/user-attachments/assets/d31faa75-6353-45ea-8488-8ce5f15ccc9e
 | | What it is |
 |---|---|
 | **[The_Zone_Race_Mod.zip](https://github.com/OfficialNilabh/the_racemod/releases/download/v1.0/The_Zone_Race_Mod.zip)** | The full race mod with the map |
+| **[The_Zone_Race_Mod_Update.zip](https://github.com/OfficialNilabh/the_racemod/releases/download/v1.0/The_Zone_Race_Mod_Update.zip)** | You have the mod already? Only this small file (under 1 MB) brings it up to date |
 | **[The_Zone_RaceGOW_6_Races.zip](https://github.com/OfficialNilabh/the_racemod/releases/download/v1.0/The_Zone_RaceGOW_6_Races.zip)** | RaceGOW 6, Track 1 to 6, and the map, for the game without the mod |
 | **[Install guide (PDF)](docs/Install_Guide.pdf)** | Install, update, switch off, remove |
 | **[Track builder guide (PDF)](docs/Track_Builder_Guide.pdf)** | Build your first track in five steps, then everything else |
@@ -84,6 +85,8 @@ You need [The Zone FPV on Steam](https://store.steampowered.com/app/3491280/) an
 > **Where is that folder?** In Steam, right-click The Zone FPV > Manage > Browse local files, then go three folders up.
 
 > **Online:** The zip puts the map where the game keeps its online maps, so the online version of this map does not have to be downloaded again.
+
+> **Update:** Close the game and unpack [The_Zone_Race_Mod_Update.zip](https://github.com/OfficialNilabh/the_racemod/releases/download/v1.0/The_Zone_Race_Mod_Update.zip) into the same folder. Say yes to replace the files. The bottom of the Racing page then says *Ver 1.0.1*. The newest update always has everything since Ver 1.0.
 
 > **You installed the mod before 27 December 2026?** Unpack the new zip, then delete the old map folder `custom_maps\the_racemod` in the game folder.
 

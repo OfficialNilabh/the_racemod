@@ -1,6 +1,6 @@
 # Installs or removes The Zone race mod in the Steam game folder.
 #   install.ps1 -Action install | uninstall | status [-GamePath "<folder with thezone.exe>"]
-# Install copies:  mods\thezone_racemod.pck, mods\zracemod_boot.gd, custom_maps\the_racemod\  and adds one
+# Install copies:  mods\thezone_racemod.pck, mods\thezone_racemod_update.pck (if there is one), mods\zracemod_boot.gd, custom_maps\the_racemod\  and adds one
 # autoload line to override.cfg (a copy of the file as it was is kept as override.cfg.before_racemod).
 # Uninstall removes exactly those again. The player's own tracks and times live in the game's user folder
 # (%APPDATA%\Godot\app_userdata\The Zone\racemod) and are never touched.
@@ -18,6 +18,9 @@ switch ($Action) {
  'install' {
   New-Item -ItemType Directory -Force -Path $mods | Out-Null
   Copy-Item -LiteralPath (Join-Path $dist 'mods\thezone_racemod.pck') -Destination $mods -Force
+  $up=Join-Path $dist 'mods\thezone_racemod_update.pck'
+  if (Test-Path -LiteralPath $up) { Copy-Item -LiteralPath $up -Destination $mods -Force }
+  else { Remove-Item -LiteralPath (Join-Path $mods 'thezone_racemod_update.pck') -Force -ErrorAction SilentlyContinue }
   Copy-Item -LiteralPath (Join-Path $dist 'mods\zracemod_boot.gd') -Destination $mods -Force
   New-Item -ItemType Directory -Force -Path $map | Out-Null
   Copy-Item -Path (Join-Path $dist 'custom_maps\the_racemod\*') -Destination $map -Recurse -Force
@@ -31,7 +34,7 @@ switch ($Action) {
   Write-Output 'installed'
  }
  'uninstall' {
-  foreach ($f in 'thezone_racemod.pck','zracemod_boot.gd','RACEMOD_DISABLED') { Remove-Item -LiteralPath (Join-Path $mods $f) -Force -ErrorAction SilentlyContinue }
+  foreach ($f in 'thezone_racemod.pck','thezone_racemod_update.pck','zracemod_boot.gd','RACEMOD_DISABLED') { Remove-Item -LiteralPath (Join-Path $mods $f) -Force -ErrorAction SilentlyContinue }
   if (Test-Path -LiteralPath $map) { Remove-Item -LiteralPath $map -Recurse -Force }
   if (Test-Path -LiteralPath $ov) {
    $text=[IO.File]::ReadAllText($ov)
