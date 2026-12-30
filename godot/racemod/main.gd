@@ -21,7 +21,7 @@ const Flags = preload("res://racemod/flags.gd")
 const Laps = preload("res://racemod/laps.gd")
 const MapLoad = preload("res://racemod/map_load.gd")
 
-const VERSION: String = "1.0.2"
+const VERSION: String = "1.0.3"
 
 
 # Stands in for a PackedScene in TrackHandler.GateTypes.
@@ -973,7 +973,7 @@ func online_changed() -> void:
 	if board != null and is_instance_valid(board):
 		board.look_over()
 	if page != null and is_instance_valid(page) and page.is_visible_in_tree():
-		page.refresh_board()
+		page.online_changed()
 
 
 # The menu page builds itself anew whenever it opens; in flight nobody sees it, and its rows cost a visible hitch at the

@@ -5,6 +5,8 @@ extends Node
 # A Ranked run is posted exactly as the game posts its own races, with the drone the track locks; its medals, the pilot's best
 # and the record come back from there. Practice, own and edited tracks, mirrored tracks and runs flown with a practice tool
 # are never sent. No connection, no Steam or a track the server doesn't have: the times kept on this PC are shown.
+# Another number of laps than the track's own is a race of its own there, "<name> (1 lap)", where it has been put up (owner
+# 2026-12-31: the MultiGP tracks first); more of them need no change here.
 
 const Game = preload("res://racemod/game.gd")
 # The map as it was uploaded to the game's map list.
@@ -61,7 +63,7 @@ func _process(_delta: float) -> void:
 	if _list_state != "ok" and _races.is_empty():
 		return
 	while now >= _next and not _wanted.is_empty():
-		var race: Dictionary = race_of(main.tracks.get_track(_wanted.pop_front()))
+		var race: Dictionary = race_of(_track(_wanted.pop_front()))
 		if not race.is_empty() and _ask_board(int(race["id"]), false):
 			_next = now + PACE
 
@@ -88,12 +90,29 @@ func _got_list(err: Variant, list: Variant) -> void:
 	main.online_changed()
 
 
+# The shipped track raced under this id, over that id's number of laps; {} for a mirrored one.
+func _track(id: String) -> Dictionary:
+	var track: Dictionary = main.tracks.get_track(main.tracks.lap_free(id))
+	if track.is_empty():
+		return {}
+	var out: Dictionary = track.duplicate()
+	main.tracks.set_laps(out, main.tracks.laps_of(id))
+	return out
+
+
+# What a track's race is called on the server.
+func _name_there(track: Dictionary) -> String:
+	var id: String = str(track.get("id", ""))
+	var laps: int = int(track.get("laps", 3))
+	return str(track.get("name", "")) + ("" if id == main.tracks.lap_free(id) else " (%d lap%s)" % [laps, "" if laps == 1 else "s"])
+
+
 # The race on the server a track is, {} when there is none (or its gates stand elsewhere there).
 func race_of(track: Dictionary) -> Dictionary:
 	var id: String = str(track.get("id", ""))
-	if not bool(track.get("builtin", false)) or id != main.tracks.base_id(id) or not on():
+	if not bool(track.get("builtin", false)) or main.tracks.is_mirror_id(id) or not on():
 		return {}
-	var race: Dictionary = _races.get(str(track.get("name", "")), {})
+	var race: Dictionary = _races.get(_name_there(track), {})
 	if race.is_empty() or int(race.get("laps", 0)) != int(track.get("laps", 3)):
 		return {}
 	var key: String = "%s|%d" % [id, int(race["id"])]
@@ -124,7 +143,7 @@ func _gates_same(track: Dictionary, race: Dictionary) -> bool:
 # This track's board will be needed; `first`: it is the one on show.
 func want(track: Dictionary, first: bool = false) -> void:
 	var id: String = str(track.get("id", ""))
-	if not bool(track.get("builtin", false)) or id != main.tracks.base_id(id):
+	if not bool(track.get("builtin", false)) or main.tracks.is_mirror_id(id):
 		return
 	if first:
 		_wanted.erase(id)
@@ -203,7 +222,7 @@ func dress(record: Dictionary, track: Dictionary) -> void:
 
 # A Ranked run, finished or broken off, as the game itself reports one.
 func send(id: String, data: Dictionary) -> void:
-	var track: Dictionary = main.tracks.get_track(id)
+	var track: Dictionary = _track(id)
 	if not main.tracks.ranked(track):
 		return
 	var race: Dictionary = race_of(track)

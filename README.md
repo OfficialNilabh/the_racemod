@@ -47,7 +47,7 @@ https://github.com/user-attachments/assets/d31faa75-6353-45ea-8488-8ce5f15ccc9e
 **Racing**
 - **Ranked:** everyone flies the track's own drone. Your time goes on The Zone's online leaderboard, under your Steam name.
 - **Practice:** any drone on any track. Nothing goes online.
-- **1 lap or 3:** a switch beside Start race. Every length keeps its own best times and ghost; the length a track is known for has the online leaderboard.
+- **1 lap or 3:** a switch beside Start race. Every length keeps its own best times and ghost. The length a track is known for has an online leaderboard, and on the MultiGP tracks 1 lap has one too.
 - Splits at every gate against your best run.
 - Racing line, path cones, a ghost of your best run and mirrored tracks, each with its own switch.
 - Fly only a section of a track, or press <kbd>G</kbd> to go back to the last gate.
@@ -65,7 +65,7 @@ https://github.com/user-attachments/assets/d31faa75-6353-45ea-8488-8ce5f15ccc9e
 
 ## Download
 
-**[Ver 1.0.2: all files](https://github.com/OfficialNilabh/the_racemod/releases/tag/v1.0)**
+**[Ver 1.0.3: all files](https://github.com/OfficialNilabh/the_racemod/releases/tag/v1.0)**
 
 | | What it is |
 |---|---|
@@ -81,6 +81,10 @@ You need [The Zone FPV on Steam](https://store.steampowered.com/app/3491280/) an
 ### Updates
 
 You have the mod already? Close the game, unpack **[The_Zone_Race_Mod_Update.zip](https://github.com/OfficialNilabh/the_racemod/releases/download/v1.0/The_Zone_Race_Mod_Update.zip)** (under 1 MB) into the same folder and say yes to replace the files. It has everything since Ver 1.0. Your tracks and times stay.
+
+**Ver 1.0.3** (31 December 2026)
+- **1 lap online for the MultiGP tracks.** All 23 have an online leaderboard for 1 lap too, besides the one they had. Pick *1 lap* beside *Start race* and fly in Ranked. Every board starts with a placeholder of one minute.
+- You need this update for it: with an older version, your 1 lap times stay on your PC.
 
 **Ver 1.0.2** (30 December 2026)
 - **Replays show the whole race.** Gates and flags light up again as you pass them, with the timer, laps, splits, your ghost and the gate sounds. Exported videos have all of it, and a saved replay file keeps its race. *Race times* and *Racing line* in the replay's side bar switch them off.
@@ -116,7 +120,7 @@ You have the mod already? Close the game, unpack **[The_Zone_Race_Mod_Update.zip
 
 > **Online:** The zip puts the map where the game keeps its online maps, so the online version of this map does not have to be downloaded again.
 
-> **Which version do I have?** The bottom of the Racing page says it: the newest is *Ver 1.0.2*. How to update: [Updates](#updates).
+> **Which version do I have?** The bottom of the Racing page says it: the newest is *Ver 1.0.3*. How to update: [Updates](#updates).
 
 > **You installed the mod before 27 December 2026?** Unpack the new zip, then delete the old map folder `custom_maps\the_racemod` in the game folder.
 

@@ -97,7 +97,8 @@ held off by walls, masts and trees while the player turns it.
 
 - A track raced over another number of laps than its own is a race of its own for times and ghost: `<id>~1lap`, `<id>~3laps`, after `~mirror` where both
   apply (`tracks.gd`: `lap_free`, `base_id`, `laps_now`, `raced`, `race_of`). The pref `race_laps` holds the switch (0 = as the track has it).
-  Only plain ids are races on the game's server (`online.gd`).
+  On the game's server the plain id is the race with the track's name; another number of laps is "<name> (1 lap)" where that race was put up (2026-12-31: the 23
+  MultiGP tracks, race ids 104-126). `online.gd` finds them by name, laps and gates, so more of them need no new version.
 - `laps.gd` keeps what was flown for as long as the game's recording reaches back: `loads` (a race stood ready from .. to, with a copy of an own track)
   and `runs` (every start, its passes, how it ended, the best time then), on the wall clock the game stamps on its samples. Nothing is written to disk.
 - `replay.gd` shows it again while the game's replay is open: gates of its own (`checkpoint.gd` `lights_only`; the live ones are held dark), flags

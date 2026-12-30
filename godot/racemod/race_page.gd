@@ -824,8 +824,16 @@ func _refresh_laps_pick(track: Dictionary) -> void:
 		elif n == int(track.get("laps", 3)):
 			b.tooltip_text = "%s: the race this track is known for, with The Zone's online leaderboard" % _laps_text(n)
 		else:
-			b.tooltip_text = "Race this track over %s: a leaderboard and a ghost of its own, kept on this PC" % _laps_text(n)
+			var other: Dictionary = track.duplicate()
+			main.tracks.set_laps(other, n)
+			b.tooltip_text = "Race this track over %s: times and a ghost of its own, %s" % [_laps_text(n), "with The Zone's online leaderboard" if not main.online.race_of(other).is_empty() else "kept on this PC"]
 	_fit_bar()
+
+
+# The game's server has answered.
+func online_changed() -> void:
+	refresh_board()
+	_refresh_laps_pick(main.tracks.get_track(main.track_id))
 
 
 # The number of laps was changed: the course and the list of tracks stay.
