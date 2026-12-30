@@ -85,6 +85,7 @@ You have the mod already? Close the game, unpack **[The_Zone_Race_Mod_Update.zip
 **Ver 1.0.2** (30 December 2026)
 - **Replays show the whole race.** Gates and flags light up again as you pass them, with the timer, laps, splits, your ghost and the gate sounds. Exported videos have all of it, and a saved replay file keeps its race. *Race times* and *Racing line* in the replay's side bar switch them off.
 - **1 lap or 3 laps on every track.** The switch is beside *Start race*. Each length has its own best times and ghost. Ranked times go online for the length the track is known for; the others stay on your PC.
+- **The 5 inch racing quad is lighter and stronger.** In Ranked it now weighs 463 g with 6945 g of thrust: a thrust to weight ratio of 15:1 (most tracks had 480 g and 12.5:1). It is the same on every 5 inch track. In Practice you fly your own drone: set these two numbers on the Drone page to train with the same quad. Times you have set stay.
 - **The racing line is white** on the small courts too. Only on light floors it keeps its colours, so you can see it.
 - The bar at the bottom of the Racing page fits small windows.
 - Fixed: after a restart, a finish is now compared with your newest best time.

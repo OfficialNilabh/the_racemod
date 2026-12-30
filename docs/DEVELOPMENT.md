@@ -103,6 +103,8 @@ held off by walls, masts and trees while the player turns it.
 - `replay.gd` shows it again while the game's replay is open: gates of its own (`checkpoint.gd` `lights_only`; the live ones are held dark), flags
   (`flags.gd` `replay_dark`, from the path that was flown), line, ghost, sounds, and the times (`race_osd.gd`, also laid into the frames of an exported
   video; the gate sounds are mixed into its sound file). A saved `.zonereplay` gets the races appended after the game's data, which the game ignores.
+- The racing quad: `tracks.gd` `RACE_SPECS` goes over the weight and thrust of the 5 inch racer on every shipped track. `layout_hash` leaves it out, so
+  times and ghosts stay when it changes (`test/probe_racequad.gd`).
 - The racing line's look is `guide.gdshader` alone. Leave `guide.gd` as it is for that: `map/lines.bin` only counts for the `guide.gd` it was made with.
 - Checks: `test/checkproj/tests/replay_logic.gd` (no game needed), `tools/clean_run.py --run replay --mode replay --script test/probe_replay.gd` (hundreds of
   moments against what the race showed, a replay file, a video), `--run laps1 --mode laps1 --script test/probe_lapswitch.gd` (every track over every number of laps).

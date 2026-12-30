@@ -743,7 +743,7 @@ func come_back(back: Dictionary) -> void:
 	# Another drone picked during the test flight is the track's from now on.
 	var flown: String = Game.vehicle_id()
 	if flown != "" and flown != str((track.get("drone", {}) as Dictionary).get("vehicle", "")):
-		track["drone"] = {"vehicle": flown, "specs": Game.vehicle_specs(flown)}
+		track["drone"] = {"vehicle": flown, "specs": main.tracks.race_specs(flown)}
 		_mark_dirty()
 		_refresh_drone()
 	main.overview.restore_view(back.get("view", {}))
@@ -804,7 +804,7 @@ func _refresh_drone() -> void:
 		if str(v.get("id")) == id:
 			pick.select(ids.size() - 1)
 	pick.item_selected.connect(func(index: int) -> void:
-		track["drone"] = {"vehicle": str(ids[index]), "specs": Game.vehicle_specs(str(ids[index]))}
+		track["drone"] = {"vehicle": str(ids[index]), "specs": main.tracks.race_specs(str(ids[index]))}
 		_mark_dirty()
 		_refresh_drone())
 	_drone_box.add_child(pick)
@@ -829,7 +829,7 @@ func _refresh_drone() -> void:
 		_drone_box.add_child(line)
 	var stock: Button = UI.button("Stock values", false, Vector2(0, 36))
 	stock.pressed.connect(func() -> void:
-		track["drone"] = {"vehicle": id, "specs": Game.vehicle_specs(id)}
+		track["drone"] = {"vehicle": id, "specs": main.tracks.race_specs(id)}
 		_mark_dirty()
 		_refresh_drone())
 	_drone_box.add_child(stock)

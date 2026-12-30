@@ -52,6 +52,10 @@ const MAX_RECORDS: int = 20
 # The fields of an exported file that only the game without the mod reads.
 const GAME_KEYS: Array = ["map_id", "vehicle_id", "author_time_ms", "data"]
 const OWN_SERIES: String = "My tracks"
+# The racing quad of every 5 inch race (owner 2026-12-30: "for the racing quad go with 463g for weight and up the thrust until the
+# T - W ratio is 15:1"): over the game's own numbers (480 g, 6000 g) and over those a shipped track was saved with. Everything else
+# of the drone stays the game's. Best times stay too: layout_hash looks at the drone without this.
+const RACE_SPECS: Dictionary = {"5in_racer": {"weight": 463.0, "thrust": 6945.0}}
 # The drone a new track of each class starts with.
 const CLASS_VEHICLE: Dictionary = {"5inch": "5in_racer", "micro": "2.5in_freestyle", "whoop": "65mm_freestyle"}
 
@@ -233,12 +237,20 @@ func default_drone(zone_id: String) -> Dictionary:
 	return default_drone_class(str(zone(zone_id).get("drone_class", "5inch")))
 
 
-func default_drone_class(cls: String) -> Dictionary:
+# The flight values a drone races with here.
+func race_specs(id: String) -> Dictionary:
+	var out: Dictionary = Game.vehicle_specs(id)
+	if not out.is_empty():
+		out.merge(RACE_SPECS.get(id, {}), true)
+	return out
+
+
+func default_drone_class(cls: String, plain: bool = false) -> Dictionary:
 	var id: String = str(CLASS_VEHICLE.get(cls, "5in_racer"))
 	if Game.vehicle(id).is_empty():
 		var list: Array = Game.vehicles()
 		id = str(list[0].get("id")) if not list.is_empty() else id
-	return {"vehicle": id, "specs": Game.vehicle_specs(id)}
+	return {"vehicle": id, "specs": Game.vehicle_specs(id) if plain else race_specs(id)}
 
 
 # The crown switch on the leaderboard (owner 2026-12-17: "turning it on toggles leaderboards on and you're in
@@ -261,17 +273,19 @@ func race_locked(track: Dictionary) -> bool:
 	return ranked(track)
 
 
-# A track's drone with every missing value filled from the game's stock drone.
-func drone_of(track: Dictionary) -> Dictionary:
+# A track's drone with every missing value filled in. `plain`: as the game and the track's file have it, without RACE_SPECS.
+func drone_of(track: Dictionary, plain: bool = false) -> Dictionary:
 	var d: Variant = track.get("drone")
 	if not (d is Dictionary) or Game.vehicle(str(d.get("vehicle", ""))).is_empty():
-		return default_drone_class(class_of(track))
-	var specs: Dictionary = Game.vehicle_specs(str(d["vehicle"]))
+		return default_drone_class(class_of(track), plain)
+	var specs: Dictionary = Game.vehicle_specs(str(d["vehicle"])) if plain else race_specs(str(d["vehicle"]))
 	var given: Variant = d.get("specs", {})
 	if given is Dictionary:
 		for key: String in specs:
 			if given.has(key) and (given[key] is float or given[key] is int):
 				specs[key] = float(given[key])
+	if not plain and bool(track.get("builtin", false)):
+		specs.merge(RACE_SPECS.get(str(d["vehicle"]), {}), true)
 	return {"vehicle": str(d["vehicle"]), "specs": specs}
 
 
@@ -665,7 +679,7 @@ func _clean(track: Dictionary) -> Dictionary:
 				views[k] = {}
 	if int(track.get("version", 1)) >= 2:
 		_shift(track, 1.0)
-	track["drone"] = drone_of(track)
+	track["drone"] = drone_of(track, true)
 	track["created"] = true
 	return track
 
@@ -932,7 +946,7 @@ func layout_hash(track: Dictionary) -> String:
 			route.append(e)
 		else:
 			route.append(entry)
-	var key: Dictionary = {"zone": form.get("zone"), "laps": form.get("laps"), "drone": form.get("drone"),
+	var key: Dictionary = {"zone": form.get("zone"), "laps": form.get("laps"), "drone": drone_of(track, true),
 			"items": form.get("items", []), "route": route, "run_up": form.get("run_up", [])}
 	if not bool(track.get("drone_lock", true)):
 		key["drone_lock"] = false   # older files only (see the file format above): they keep the hashes they had
