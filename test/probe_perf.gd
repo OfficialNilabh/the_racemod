@@ -179,6 +179,7 @@ func _finish() -> Array:
 	if not OS.get_user_data_dir().contains("clean_appdata"):
 		return ["not in the owner's data"]
 	mod.get("tracks").get("prefs")["leaderboards"] = true
+	mod.get("tracks").get("prefs")["race_laps"] = 0
 	var keep: float = _speed
 	for race: int in 2:
 		var laps: int = int(mod.get("course").get("track").get("laps", 3))
@@ -294,6 +295,7 @@ func _run() -> void:
 	player = ingame.get_node("%Player") as Node3D
 	mod.get("tracks").get("prefs")["leaderboards"] = false
 	mod.get("tracks").get("prefs")["ai_line"] = false
+	mod.get("tracks").get("prefs")["race_laps"] = 0
 	var sv: SubViewport = ingame.get_node("%SubViewport") as SubViewport
 	out["window"] = str(DisplayServer.window_get_size())
 	out["view"] = "%s x%.2f msaa %d" % [str(sv.size), sv.scaling_3d_scale, sv.msaa_3d]

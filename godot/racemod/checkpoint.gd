@@ -29,8 +29,10 @@ var both_ways: bool = false
 # found by position for a flag gate in TrackHandler's race).
 var outline: Node3D = null
 var flag_gate: bool = false
-# Held dark while the game's replay plays (laps.gd lights its own copy of the gates then); the race state is kept.
+# Held dark while the game's replay plays (replay.gd lights gates of its own then); the race state is kept.
 var hold: bool = false
+# One of the replay's: a light, no drone is counted. Set before it is added.
+var lights_only: bool = false
 
 var _entered_at: int = 0
 var _end_at: int = 0
@@ -97,6 +99,7 @@ func _make_area(node_name: String, z: float, face: Vector2, xf: Transform3D) -> 
 	area.name = node_name
 	area.transform = xf * Transform3D(Basis.IDENTITY, Vector3(0, 0, z))
 	area.monitorable = false
+	area.monitoring = not lights_only
 	var cs: CollisionShape3D = CollisionShape3D.new()
 	var box: BoxShape3D = BoxShape3D.new()
 	box.size = Vector3(face.x, face.y, THICKNESS)
@@ -154,6 +157,8 @@ func _find_outline() -> Node3D:
 	var best: Node3D = null
 	var best_d: float = 0.1
 	for node: Node in get_tree().get_nodes_in_group("zr_flag_outline"):
+		if node.is_queued_for_deletion():
+			continue                       # of the course that stood here until now
 		for c: Variant in (node as Node3D).get_meta("openings", []):
 			var d: float = (c as Vector3).distance_to(global_position)
 			if d < best_d:
@@ -170,6 +175,8 @@ func set_hold(on: bool) -> void:
 				mi.visible = false
 		if _light != null:
 			_light.visible = false
+		if outline != null and is_instance_valid(outline):
+			outline.visible = false
 	else:
 		_show(_on_passed.is_valid(), _finish)
 
@@ -178,7 +185,7 @@ func _show(active: bool, finish: bool) -> void:
 	if hold:
 		return
 	# The course rebuilt its flags (a track shown for a replay and back): find this flag's outline again.
-	if flag_gate and (outline == null or not is_instance_valid(outline)):
+	if flag_gate and (outline == null or not is_instance_valid(outline) or outline.is_queued_for_deletion()):
 		outline = _find_outline()
 	if outline != null and is_instance_valid(outline):
 		outline.visible = active

@@ -761,7 +761,7 @@ func refresh_route(whole: bool = false) -> void:
 	if cps.size() >= 2 or (cps.size() == 1 and path_nodes().size() >= 2):
 		var ceiling: float = tracks.zone_ceiling(zone_id())
 		var lay: Callable = guide.build_kept if whole else guide.build
-		guide.line_of = str(track.get("id", "")) if bool(track.get("builtin", false)) else ""
+		guide.line_of = tracks.lap_free(str(track.get("id", ""))) if bool(track.get("builtin", false)) else ""
 		lay.call(spawn.origin, -spawn.basis.z, path_nodes(), hint, ground_at(spawn.origin, spawn.origin.y + 0.5), ceiling, structure_tops(), structure_frames(), run_up_nodes())
 	else:
 		guide.clear()

@@ -211,6 +211,19 @@ static func pilot_name() -> String:
 	return pilot if pilot.strip_edges() != "" else "Pilot"
 
 
+# One of the race's own sounds ("GatePassed", "FinishPassed", "NewPB"), played the way the game's TrackHandler plays it.
+static func race_sound(kind: String, pitch: float) -> void:
+	var handler: Node = track_handler()
+	var sound: AudioStreamPlayer = handler.get_node_or_null(kind) as AudioStreamPlayer if handler != null else null
+	if sound == null:
+		return
+	var all: Node = settings()
+	var volume: float = float(all.get("AUDIO_VOLUME")) if all != null and all.get("AUDIO_VOLUME") != null else 0.5
+	sound.pitch_scale = pitch
+	sound.volume_db = linear_to_db(maxf(volume * 2.0, 0.0001))
+	sound.play()
+
+
 static func osd(key: String, value: String) -> void:
 	var gs: Node = gamestate()
 	if gs == null:

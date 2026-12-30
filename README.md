@@ -10,6 +10,7 @@
 
 <p align="center">
   <a href="#download"><b>Download</b></a> &nbsp;·&nbsp;
+  <a href="#updates">Updates</a> &nbsp;·&nbsp;
   <a href="#install">Install</a> &nbsp;·&nbsp;
   <a href="#features">Features</a> &nbsp;·&nbsp;
   <a href="#build-your-own-track">Track builder</a> &nbsp;·&nbsp;
@@ -46,10 +47,12 @@ https://github.com/user-attachments/assets/d31faa75-6353-45ea-8488-8ce5f15ccc9e
 **Racing**
 - **Ranked:** everyone flies the track's own drone. Your time goes on The Zone's online leaderboard, under your Steam name.
 - **Practice:** any drone on any track. Nothing goes online.
+- **1 lap or 3:** a switch beside Start race. Every length keeps its own best times and ghost; the length a track is known for has the online leaderboard.
 - Splits at every gate against your best run.
 - Racing line, path cones, a ghost of your best run and mirrored tracks, each with its own switch.
 - Fly only a section of a track, or press <kbd>G</kbd> to go back to the last gate.
-- Best lap, best three laps in a row, and replays.
+- Best lap and best three laps in a row.
+- **Replays with the whole race:** gates and flags light up again, with the timer, laps, splits, ghost and gate sounds. Exported videos have them too, and a saved replay file brings its race along.
 
 **The map**
 - Kowloon Tsai Park in Hong Kong, with 17 courts from the big football field down to the table tennis tables.
@@ -62,7 +65,7 @@ https://github.com/user-attachments/assets/d31faa75-6353-45ea-8488-8ce5f15ccc9e
 
 ## Download
 
-**[Ver 1.0: all files](https://github.com/OfficialNilabh/the_racemod/releases/tag/v1.0)**
+**[Ver 1.0.2: all files](https://github.com/OfficialNilabh/the_racemod/releases/tag/v1.0)**
 
 | | What it is |
 |---|---|
@@ -75,6 +78,32 @@ https://github.com/user-attachments/assets/d31faa75-6353-45ea-8488-8ce5f15ccc9e
 
 You need [The Zone FPV on Steam](https://store.steampowered.com/app/3491280/) and Windows.
 
+### Updates
+
+You have the mod already? Close the game, unpack **[The_Zone_Race_Mod_Update.zip](https://github.com/OfficialNilabh/the_racemod/releases/download/v1.0/The_Zone_Race_Mod_Update.zip)** (under 1 MB) into the same folder and say yes to replace the files. It has everything since Ver 1.0. Your tracks and times stay.
+
+**Ver 1.0.2** (30 December 2026)
+- **Replays show the whole race.** Gates and flags light up again as you pass them, with the timer, laps, splits, your ghost and the gate sounds. Exported videos have all of it, and a saved replay file keeps its race. *Race times* and *Racing line* in the replay's side bar switch them off.
+- **1 lap or 3 laps on every track.** The switch is beside *Start race*. Each length has its own best times and ghost. Ranked times go online for the length the track is known for; the others stay on your PC.
+- **The racing line is white** on the small courts too. Only on light floors it keeps its colours, so you can see it.
+- The bar at the bottom of the Racing page fits small windows.
+- Fixed: after a restart, a finish is now compared with your newest best time.
+
+<table>
+  <tr>
+    <td width="50%"><img src="docs/img/replay.jpg" alt="A replay with the next gate lit, the timer, the lap and the splits"></td>
+    <td width="50%"><img src="docs/img/laps_switch.jpg" alt="The switch for 1, 3 or 5 laps beside Start race"></td>
+  </tr>
+  <tr>
+    <td valign="top">The race plays along with the replay</td>
+    <td valign="top">The laps switch beside Start race</td>
+  </tr>
+</table>
+
+**Ver 1.0.1** (29 December 2026)
+- RaceGOW 5 Track 4 and Track 5 have the official gate order and the racing line of the official diagrams.
+- A gate you pass slowly, or turn through right behind the last one, now always counts. This mattered most on the RaceGOW pipe frames.
+
 ## Install
 
 1. Close the game.
@@ -86,7 +115,7 @@ You need [The Zone FPV on Steam](https://store.steampowered.com/app/3491280/) an
 
 > **Online:** The zip puts the map where the game keeps its online maps, so the online version of this map does not have to be downloaded again.
 
-> **Update:** Close the game and unpack [The_Zone_Race_Mod_Update.zip](https://github.com/OfficialNilabh/the_racemod/releases/download/v1.0/The_Zone_Race_Mod_Update.zip) into the same folder. Say yes to replace the files. The bottom of the Racing page then says *Ver 1.0.1*. The newest update always has everything since Ver 1.0.
+> **Which version do I have?** The bottom of the Racing page says it: the newest is *Ver 1.0.2*. How to update: [Updates](#updates).
 
 > **You installed the mod before 27 December 2026?** Unpack the new zip, then delete the old map folder `custom_maps\the_racemod` in the game folder.
 

@@ -6,21 +6,18 @@ extends Node
 #   7 - practice tools: G puts the drone back in the last gate passed (that run is no longer timed), and section
 #       practice flies gates A..B over and over with its own timer (race page, Laps panel); B ends a test flight
 #       started in the builder and goes back there (main.back_to_builder),
-#   8 - the game's replay (Space): every race run is logged with the wall clock the game's replay recorder stamps
-#       on its samples (user://racemod/data/race_log.json), so a replay - live or opened from a saved file - shows the
-#       track it was flown on, the gate that was next, the racing line ahead, the timer, splits, laps and ghost of
-#       that moment. The live race is never touched: the replay lights its own copy of the gates.
+#   8 - the game's replay (Space): every race that stood ready and every run flown is kept here with the wall clock the
+#       game's replay recorder stamps on its samples; replay.gd shows it all again.
 # Follows the game's TrackHandler by reading it (no game file is changed). The last pass of a run is taken from the
 # run the handler posts to our LocalApi (main.gd), because the handler clears its timings in the same call.
 
 const Game = preload("res://racemod/game.gd")
 const Checkpoint = preload("res://racemod/checkpoint.gd")
 const Guide = preload("res://racemod/guide.gd")
+const Replay = preload("res://racemod/replay.gd")
 
 const LAPS_PATH: String = "user://racemod/data/laps.json"
-const LOG_PATH: String = "user://racemod/data/race_log.json"
-const LOG_KEEP_S: float = 14.0 * 86400.0     # runs older than this leave the log
-const LOG_MAX: int = 600
+const RUNS_KEEP_S: float = 900.0             # the game's replay reaches ten minutes back
 const SESSION_MAX: int = 200
 const SECTION_SUFFIX: String = "#section"
 const SECTION_RESET_MS: int = 700            # pause on the section's last gate before flying it again
@@ -38,7 +35,7 @@ var _lap_start: int = -1           # ticks of the last start / finish line pass
 var _last_pass: int = -1
 var _streak: int = 0               # laps flown without a break (reset, track change) share a streak number
 var _assisted: bool = false        # this run used "back to last gate": not timed
-var _run: Dictionary = {}          # race log entry of the run being flown
+var _run: Dictionary = {}          # the run being flown, see `runs`
 var session: Array = []            # this track's laps this session: {ms, unix, streak, assisted}
 var session_track: String = ""
 
@@ -47,17 +44,15 @@ var section: Dictionary = {}       # {track, from, to, n, best, last} while flyi
 var _section_done_at: int = -1
 
 # --- stores ---
-var _stats: Dictionary = {}        # track id -> {layout, best_lap {ms, date, vehicle}, best3 {ms, date, vehicle, laps}, sections {}}
-var _log: Array = []
+var _stats: Dictionary = {}        # track id (without its number of laps: a lap is a lap) -> {layout, best_lap {ms, date, vehicle}, best3 {ms, date, vehicle, laps}, sections {}}
 
-# --- replay ---
-var replay_on: bool = false
-var replay_state: Dictionary = {}  # see _replay_tick
-var _replay_gates: Array = []
-var _replay_root: Node3D
-var _replay_track: String = ""     # track shown for the replay
-var _replay_restore: Dictionary = {}   # course track to put back when the replay closes ({} = unchanged)
-var _held: Array = []              # live checkpoints held dark during the replay
+# --- for the replay (replay.gd). Times are the wall clock; "passes" are ms after "start", the first gate's included ---
+var runs: Array = []               # {track, name, gates, laps, from, start, stop, passes, carry, vehicle, ranked, best, pb, end, ms, assisted, practice_from}
+var loads: Array = []              # {track, start, stop, course}: a race stood ready, flown or not; course: an own track as it was
+var replay: Node
+var replay_state: Dictionary:
+	get:
+		return replay.state if replay != null else {}
 
 
 func _init() -> void:
@@ -70,9 +65,9 @@ func setup(p_main: Node) -> void:
 	var s: Variant = Game.read_json(LAPS_PATH)
 	if s is Dictionary:
 		_stats = s
-	var l: Variant = Game.read_json(LOG_PATH)
-	if l is Array:
-		_log = l
+	replay = Replay.new()
+	replay.setup(main, self)
+	add_child(replay)
 
 
 static func unix_of(ticks: int) -> float:
@@ -93,6 +88,7 @@ func _physics_process(_delta: float) -> void:
 	var id: String = str(handler.call("loaded_track_id")) if has else ""
 	if id != _track:
 		_end_run("cleared", -1)
+		_race_ready(id)
 		_track = id
 		_started = -1
 		_seen = 0
@@ -104,8 +100,9 @@ func _physics_process(_delta: float) -> void:
 		_gates = (active.gates as Array).size() if active is Dictionary else 0
 		var dyn: Variant = handler.call("loaded_race_track")
 		_laps = int(dyn.get("laps", 1)) if dyn is Dictionary else 1
-		if not id.ends_with(SECTION_SUFFIX) and id != "" and id != session_track:
-			session_track = id
+		var course_id: String = main.tracks.lap_free(id)       # 1 or 3 laps, it is the same course: the laps go on
+		if not id.ends_with(SECTION_SUFFIX) and id != "" and course_id != session_track:
+			session_track = course_id
 			session.clear()
 		if not id.ends_with(SECTION_SUFFIX):
 			section = {}
@@ -161,13 +158,15 @@ func _pass(k: int, at: int) -> void:
 # from it. Returns whether the run used a practice tool (then it is not a record).
 func on_run_end(track_id: String, data: Dictionary) -> bool:
 	var assisted: bool = _assisted
-	if track_id != _track or _started < 0:
+	if track_id != _track or _started < 0 or track_id.ends_with(SECTION_SUFFIX):      # sections: _section_tick
 		return assisted
 	var times: Variant = data.get("gate_times_ms", [])
 	if times is Array:
 		_read(times as Array)
 	var dnf: bool = bool(data.get("is_dnf", false))
-	_end_run("reset" if dnf else "finish", _last_pass)
+	if not dnf and not _run.is_empty():
+		_run["ms"] = int(data.get("time_ms", 0))      # the time that counts: the handler reads the clock once more for it
+	_end_run("reset" if dnf else "finish", -1 if dnf else _last_pass)
 	if dnf:
 		_started = -1
 		_seen = 0
@@ -177,29 +176,62 @@ func on_run_end(track_id: String, data: Dictionary) -> bool:
 
 
 func _begin_run(id: String, carry: bool) -> void:
-	var t: Dictionary = main.tracks.get_track(main.tracks.base_id(id))
-	_run = {"track": id, "name": str(t.get("name", id)), "gates": _gates, "laps": _laps, "t0": _started,
-			"start": snappedf(unix_of(_started), 0.001), "passes": [0] if carry else [], "carry": carry,
-			"vehicle": Game.vehicle_id(), "ranked": main.tracks.ranked(t)}
+	var t: Dictionary = main.tracks.get_track(main.tracks.base_id(id.trim_suffix(SECTION_SUFFIX)))
+	var handler: Node = Game.track_handler()
+	var pb: Variant = handler.get("_session_pb") if handler != null else null
+	var records: Array = main.tracks.records(id) if main.tracks.race_locked(t) else []
+	_run = {"track": id, "name": str(t.get("name", id)), "gates": _gates, "laps": _laps, "t0": _started, "from": 0,
+			"start": unix_of(_started), "passes": [0] if carry else [], "carry": carry, "vehicle": Game.vehicle_id(),
+			"ranked": main.tracks.ranked(t), "best": records[0].get("splits", []) if not records.is_empty() else [], "pb": int(pb) if pb != null else 0}
+	if carry and not runs.is_empty():
+		_run["start"] = runs[-1]["stop"]          # the finish line of the one is the start line of the other
 
 
 func _end_run(how: String, at: int) -> void:
 	if _run.is_empty():
 		return
-	var run: Dictionary = _run
+	_run.erase("t0")
+	_run["end"] = how
+	_run["stop"] = float(_run["start"]) + float(at - _started) / 1000.0 if at >= 0 else Time.get_unix_time_from_system()
+	_run["assisted"] = _assisted
+	runs.append(_run)
 	_run = {}
-	# Nothing flown (a carried-on run holds only the finish pass it started on).
-	if (run["passes"] as Array).size() <= (1 if bool(run.get("carry", false)) else 0):
-		return
-	run.erase("t0")
-	run["end"] = how
-	run["stop"] = snappedf(unix_of(at) if at >= 0 else Time.get_unix_time_from_system(), 0.001)
-	run["assisted"] = _assisted
-	_log.append(run)
+	_forget(runs)
+
+
+# A race stands ready from now on (its first gate lit), or none does (""): the one before is over.
+func _race_ready(id: String) -> void:
 	var now: float = Time.get_unix_time_from_system()
-	while not _log.is_empty() and (_log.size() > LOG_MAX or float((_log[0] as Dictionary).get("stop", 0.0)) < now - LOG_KEEP_S):
-		_log.pop_front()
-	Game.write_json(LOG_PATH, _log)
+	if not loads.is_empty():
+		loads[-1]["stop"] = minf(float(loads[-1]["stop"]), now)
+	if id != "":
+		var load_: Dictionary = {"track": id, "start": now, "stop": INF}
+		var t: Dictionary = main.course.track
+		if not bool(t.get("builtin", false)) and not t.is_empty():
+			load_["course"] = t.duplicate(true)       # an own track may be changed or deleted before it is watched
+		if id.ends_with(SECTION_SUFFIX) and not section.is_empty():
+			load_["from"] = int(section["from"])
+			load_["to"] = int(section["to"])
+		loads.append(load_)
+	_forget(loads)
+
+
+# What is too old for the game's replay goes.
+static func _forget(list: Array) -> void:
+	var old: float = Time.get_unix_time_from_system() - RUNS_KEEP_S
+	while not list.is_empty() and float((list[0] as Dictionary)["stop"]) < old:
+		list.pop_front()
+
+
+# All of it as it stands now, the run being flown and the race that is loaded included.
+func flown() -> Dictionary:
+	var out: Dictionary = {"runs": runs.duplicate(), "loads": loads.duplicate()}
+	if not _run.is_empty():
+		var now: Dictionary = _run.duplicate()
+		now["stop"] = INF
+		now["assisted"] = _assisted
+		out["runs"].append(now)
+	return out
 
 
 func _lap_done(ms: int, unix: float) -> void:
@@ -273,13 +305,14 @@ func stats(id: String) -> Dictionary:
 	if t.is_empty():
 		return {}
 	var layout: String = main.tracks.layout_hash(t)
-	var st: Variant = _stats.get(id, {})
+	var st: Variant = _stats.get(main.tracks.lap_free(id), {})
 	if not (st is Dictionary) or str((st as Dictionary).get("layout", "")) != layout:
 		return {"layout": layout}
 	return (st as Dictionary).duplicate(true)
 
 
-func _save_stats(id: String, st: Dictionary) -> void:
+func _save_stats(race: String, st: Dictionary) -> void:
+	var id: String = main.tracks.lap_free(race)
 	var old: Variant = _stats.get(id, {})
 	if old is Dictionary and str((old as Dictionary).get("layout", "")) != str(st.get("layout", "")) and not (old as Dictionary).is_empty():
 		_stats["%s@%s" % [id, str((old as Dictionary).get("layout", "")).left(8)]] = old
@@ -338,6 +371,8 @@ func back_to_last_gate() -> void:
 	if not str(handler.call("loaded_track_id")).ends_with(SECTION_SUFFIX):
 		_assisted = true
 		if not _run.is_empty():
+			if not _run.has("practice_from"):
+				_run["practice_from"] = Time.get_ticks_msec() - int(_run["t0"])
 			_run["assisted"] = true
 
 
@@ -698,6 +733,7 @@ func start_section(from: int, to: int) -> bool:
 	Game.set_respawn(spawn)
 	handler.call("load_dynamic_track", sec)
 	_section_done_at = -1
+	_track = ""                           # another part of the same track is another race for the replay
 	Game.set_paused(false)
 	return true
 
@@ -732,6 +768,7 @@ func _section_tick(handler: Node) -> void:
 		return
 	var started: Variant = handler.get("_race_started_at")
 	var timings: Variant = handler.get("_gate_timings")
+	_section_run(started, timings)
 	if _section_done_at >= 0:
 		if Time.get_ticks_msec() - _section_done_at >= SECTION_RESET_MS:
 			_section_done_at = -1
@@ -755,6 +792,21 @@ func _section_tick(handler: Node) -> void:
 	_section_done_at = Time.get_ticks_msec()
 
 
+# A flight through the section, for the replay: over when it is started again, a moment after its last gate.
+func _section_run(started: Variant, timings: Variant) -> void:
+	if not _run.is_empty() and (started == null or int(started) != _started):
+		_end_run("finish" if (_run["passes"] as Array).size() >= int(section["n"]) else "reset", -1)
+	if started == null or not (timings is Array) or _section_done_at >= 0:
+		return
+	if _run.is_empty():
+		_started = int(started)
+		_begin_run(_track, false)
+		_run["from"] = int(section["from"])
+	var passes: Array = _run["passes"]
+	while passes.size() < (timings as Array).size():
+		passes.append(int((timings as Array)[passes.size()]))
+
+
 # ---------------------------------------------------------------------------------------------------- replay
 
 func _replay_node() -> Node:
@@ -765,220 +817,5 @@ func _replay_node() -> Node:
 	return r as Node if r is Node and is_instance_valid(r) else null
 
 
-func _process(_delta: float) -> void:
-	if main == null or main.course == null or not is_instance_valid(main.course):
-		return
-	var replay: Node = _replay_node()
-	if replay == null:
-		if replay_on:
-			_replay_close()
-		return
-	var rt: Variant = replay.get("_track")
-	if rt == null or int(rt.get("count")) < 1:
-		return
-	if not replay_on:
-		replay_on = true
-		_hold_live(true)
-	_replay_tick(replay, rt)
-
-
-# Wall clock of the replay's playhead (the recorder stamps every sample with it).
-static func _replay_unix(replay: Node, rt: Object) -> float:
-	var t: float = float(replay.call("replay_time"))
-	var i: int = int(rt.call("index_at", t))
-	var times: PackedFloat64Array = rt.get("times")
-	var unix: PackedFloat64Array = rt.get("unix")
-	if i < 0 or i >= unix.size():
-		return 0.0
-	return unix[i] + (t - times[i])
-
-
-# The logged run (or the one being flown) that the wall-clock moment falls in, else {}.
-func run_at(unix: float) -> Dictionary:
-	var cands: Array = []
-	if not _run.is_empty():
-		var live: Dictionary = _run.duplicate()
-		live["stop"] = Time.get_unix_time_from_system()
-		cands.append(live)
-	for i: int in range(_log.size() - 1, -1, -1):
-		var r: Dictionary = _log[i]
-		if float(r.get("stop", 0.0)) < unix - 2.0:
-			break
-		cands.append(r)
-	var best: Dictionary = {}
-	for r: Dictionary in cands:
-		var start: float = float(r.get("start", 0.0))
-		# A run is shown from a little before its start gate (the run-up) until its end.
-		if unix >= start - 8.0 and unix <= float(r.get("stop", 0.0)) + 1.0:
-			if best.is_empty() or start > float(best.get("start", 0.0)):
-				best = r
-	return best
-
-
-func _replay_tick(replay: Node, rt: Object) -> void:
-	var unix: float = _replay_unix(replay, rt)
-	var run: Dictionary = run_at(unix)
-	var state: Dictionary = {"unix": unix, "run": run}
-	if run.is_empty():
-		_show_replay_gates("", -1, false)
-		replay_state = state
-		return
-	var id: String = str(run["track"])
-	_show_track_for_replay(id)
-	var g: int = maxi(int(run.get("gates", 1)), 1)
-	var laps: int = maxi(int(run.get("laps", 1)), 1)
-	var elapsed: int = int(round((unix - float(run["start"])) * 1000.0))
-	var passes: Array = run.get("passes", [])
-	var p: int = 0
-	while p < passes.size() and int(passes[p]) <= elapsed:
-		p += 1
-	# Handler semantics: after p passes the next opening is p % g (a carried-on run's first pass, at 0, is the finish
-	# line the run before ended on).
-	var next: int = p % g
-	var lap: int = 0 if p == 0 else (p - 1) / g + 1
-	var finish: bool = next == 0 and lap >= laps
-	state["track"] = id
-	state["elapsed"] = elapsed
-	state["passed"] = p
-	state["next"] = next
-	state["lap"] = lap
-	state["started"] = p > 0
-	state["splits"] = passes.slice(0, p).map(func(v: Variant) -> int: return int(v) - int(passes[0]))
-	state["drone"] = (replay.call("quad_transform_at", float(replay.call("replay_time"))) as Transform3D).origin
-	replay_state = state
-	if id.ends_with(SECTION_SUFFIX):
-		_show_replay_gates("", -1, false)
-	else:
-		_show_replay_gates(id, next, finish)
-
-
-func replay_run_time_s() -> float:
-	if replay_state.get("run", {}).is_empty() or not bool(replay_state.get("started", false)):
-		return 0.0
-	var passes: Array = (replay_state["run"] as Dictionary).get("passes", [])
-	return maxf(0.0, float(int(replay_state.get("elapsed", 0)) - (int(passes[0]) if not passes.is_empty() else 0)) / 1000.0)
-
-
-# Laps finished in the replayed run up to the playhead (ms each).
-func replay_laps() -> Array:
-	var run: Dictionary = replay_state.get("run", {})
-	if run.is_empty():
-		return []
-	var g: int = maxi(int(run.get("gates", 1)), 1)
-	var passes: Array = run.get("passes", [])
-	var p: int = int(replay_state.get("passed", 0))
-	var out: Array = []
-	var k: int = g
-	while k < p:
-		out.append(int(passes[k]) - int(passes[k - g]))
-		k += g
-	return out
-
-
-func _show_track_for_replay(id: String) -> void:
-	var target: String = id.trim_suffix(SECTION_SUFFIX)
-	if target == _replay_track:
-		return
-	_replay_track = target
-	_free_replay_gates()
-	if target == main.shown_id():
-		return
-	# Back on the track that was shown before the replay?
-	if not _replay_restore.is_empty() and str(_replay_restore.get("id", "")) == target:
-		main.course.show_track(_replay_restore)
-		_replay_restore = {}
-		return
-	var t: Dictionary = main.tracks.get_track(main.tracks.base_id(target))
-	if t.is_empty():
-		return
-	if _replay_restore.is_empty():
-		_replay_restore = main.course.track.duplicate(true)
-	if main.tracks.is_mirror_id(target):
-		main.course.show_track(main.tracks.mirrored(t, main.catalog))
-	else:
-		main.course.show_track(t.duplicate(true))
-
-
-# The replay's own gate lights: built from the shown course, lit by the replayed run's state.
-func _show_replay_gates(id: String, next: int, finish: bool) -> void:
-	if id == "" or next < 0:
-		for g: Node in _replay_gates:
-			(g as Node).call("set_inactive")
-		return
-	if _replay_gates.is_empty():
-		_build_replay_gates()
-	for i: int in _replay_gates.size():
-		var g: Node = _replay_gates[i]
-		g.call("set_finish", finish and i == next)
-		if i == next:
-			g.call("set_active", Callable())
-		else:
-			g.call("set_inactive")
-
-
-func _build_replay_gates() -> void:
-	_free_replay_gates()
-	var map: Node3D = Game.map_node()
-	if map == null:
-		return
-	_replay_root = Node3D.new()
-	_replay_root.name = "ZRReplayGates"
-	map.add_child(_replay_root)
-	var dyn: Dictionary = main.course.dynamic_track()
-	for item: Dictionary in (dyn["data"] as Dictionary)["gates"]:
-		var v: Array = item["transform"]
-		var node: Node3D = Node3D.new()
-		node.set_script(Checkpoint)
-		node.position = Vector3(float(v[0]), float(v[1]), float(v[2]))
-		node.rotation = Vector3(float(v[3]), float(v[4]), float(v[5]))
-		node.scale = Vector3(float(v[6]), float(v[7]), float(v[8]))
-		_replay_root.add_child(node)
-		# Replay lights only: no trigger may fire.
-		for c: Node in node.get_children():
-			if c is Area3D:
-				(c as Area3D).monitoring = false
-		_replay_gates.append(node)
-
-
-func _free_replay_gates() -> void:
-	for g: Node in _replay_gates:
-		if is_instance_valid(g):
-			g.call("set_inactive")
-	_replay_gates.clear()
-	if _replay_root != null and is_instance_valid(_replay_root):
-		_replay_root.get_parent().remove_child(_replay_root)
-		_replay_root.free()
-	_replay_root = null
-
-
-# The live race's gate lights go dark while a replay plays (they keep their state and come back after).
-func _hold_live(on: bool) -> void:
-	if on:
-		_held.clear()
-		var handler: Node = Game.track_handler()
-		var active: Variant = handler.get("_active_track") if handler != null else null
-		if active is Dictionary:
-			for g: Variant in (active as Dictionary).get("gates", []):
-				if g is Node and is_instance_valid(g) and (g as Node).has_method("set_hold"):
-					(g as Node).call("set_hold", true)
-					_held.append(g)
-	else:
-		for g: Variant in _held:
-			if is_instance_valid(g):
-				(g as Node).call("set_hold", false)
-		_held.clear()
-
-
-func _replay_close() -> void:
-	replay_on = false
-	replay_state = {}
-	_free_replay_gates()
-	if not _replay_restore.is_empty():
-		main.course.show_track(_replay_restore)
-		_replay_restore = {}
-	_replay_track = ""
-	_hold_live(false)
-
-
 func in_replay() -> bool:
-	return replay_on
+	return replay != null and replay.on

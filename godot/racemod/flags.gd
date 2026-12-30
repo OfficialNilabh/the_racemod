@@ -25,6 +25,7 @@ var _cp_slots: Array = []          # route slots of the timed gates, in TrackHan
 var _key: int = 0
 var _stretch: Vector2i = Vector2i(-99, 0)
 var _pending: Dictionary = {}
+var _on_way: Array = []            # route slots of the stretch's flags
 
 
 func _init() -> void:
@@ -63,6 +64,7 @@ func _clear() -> void:
 	_panels.clear()
 	_cp_slots.clear()
 	_pending.clear()
+	_on_way.clear()
 	_key = 0
 	_stretch = Vector2i(-99, 0)
 
@@ -84,6 +86,7 @@ func _build() -> bool:
 		# Owner 2026-12-19: in a race the flag's cloth edge lights up instead of the rectangle (course.flag_outline);
 		# poles and flags without a cloth keep the panel's band.
 		panel.set("outline", course.call("flag_outline", int(sp["item"])))
+		panel.set("lights_only", main.laps != null and main.laps.in_replay())
 		add_child(panel)
 		_panels[int(sp["slot"])] = panel
 	return true
@@ -192,6 +195,7 @@ static func _closest_s(guide: Node3D, pole: Vector3, s_mark: float, hint: float 
 
 func _activate(next_gate: int, started: bool) -> void:
 	_pending.clear()
+	_on_way.clear()
 	for p: Variant in _panels.values():
 		(p as Node).call("set_inactive")
 	var n: int = _cp_slots.size()
@@ -205,6 +209,7 @@ func _activate(next_gate: int, started: bool) -> void:
 	while s != next and guard < route_n:
 		if _panels.has(s):
 			_pending[s] = true
+			_on_way.append(s)
 			(_panels[s] as Node).call("set_active", _on_flag.bind(s))
 		s = (s + 1) % route_n
 		guard += 1
@@ -216,17 +221,29 @@ func _on_flag(slot: int) -> void:
 	_pending.erase(slot)
 	if _panels.has(slot):
 		(_panels[slot] as Node).call("set_inactive")
-	_sound(randf_range(1.3, 1.4))
+	Game.race_sound("GatePassed", randf_range(1.3, 1.4))
 
 
-# The game's own gate sound, played the way TrackHandler plays it.
-func _sound(pitch: float) -> void:
-	var handler: Node = Game.track_handler()
-	var player: AudioStreamPlayer = handler.get_node_or_null("GatePassed") as AudioStreamPlayer if handler != null else null
-	if player == null:
-		return
-	var settings: Node = Game.settings()
-	var volume: float = float(settings.get("AUDIO_VOLUME")) if settings != null and settings.get("AUDIO_VOLUME") != null else 0.5
-	player.pitch_scale = pitch
-	player.volume_db = linear_to_db(maxf(volume * 2.0, 0.0001))
-	player.play()
+# The flags of the stretch in the game's replay (replay.gd): [[route slot, frame, width, height]].
+func replay_panels() -> Array:
+	var out: Array = []
+	for slot: int in _on_way:
+		var panel: Node3D = _panels[slot]
+		var size: Vector2 = panel.get("size")
+		out.append([slot, panel.global_transform, size.x, size.y])
+	return out
+
+
+# There a flag goes dark when the recording flies round it, and lights up again when it is wound back. flown: {route slot:
+# when that was}.
+func replay_dark(flown: Dictionary, now: float) -> void:
+	for slot: int in _on_way:
+		var lit: bool = not flown.has(slot) or float(flown[slot]) > now
+		if lit == _pending.has(slot):
+			continue
+		if lit:
+			_pending[slot] = true
+			(_panels[slot] as Node).call("set_active", _on_flag.bind(slot))
+		else:
+			_pending.erase(slot)
+			(_panels[slot] as Node).call("set_inactive")

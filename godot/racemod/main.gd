@@ -21,7 +21,7 @@ const Flags = preload("res://racemod/flags.gd")
 const Laps = preload("res://racemod/laps.gd")
 const MapLoad = preload("res://racemod/map_load.gd")
 
-const VERSION: String = "1.0.1"
+const VERSION: String = "1.0.2"
 
 
 # Stands in for a PackedScene in TrackHandler.GateTypes.
@@ -438,6 +438,10 @@ func _update() -> void:
 				page.call("_show_toast", tracks.news, tracks.news_good)
 	if on_page and not editing:
 		_warm_up()
+	# In the game's replay the line, the flags and the gate lights are replay.gd's, and the course may be another one.
+	if laps != null and laps.in_replay():
+		_was_paused = paused
+		return
 	_enforce_drone(paused)
 
 	# Leaving the menu any way other than Fly (Escape, Resume) with another track selected: start there too.
@@ -452,16 +456,6 @@ func _update() -> void:
 	var handler: Node = Game.track_handler()
 	var racing: bool = handler != null and bool(handler.call("has_track"))
 	var line_on: bool = bool(tracks.prefs.get("line", true))
-	# The game's replay (laps.gd): the line, flags and gate lights follow the replayed run, not the live race.
-	if laps != null and laps.in_replay():
-		var st: Dictionary = laps.replay_state
-		var replaying: bool = not (st.get("run", {}) as Dictionary).is_empty() and not str(st.get("track", "")).ends_with(Laps.SECTION_SUFFIX)
-		course.set_line_visible(line_on and replaying and not course.track.is_empty())
-		flags.update_race(false, 0, false)
-		if replaying:
-			course.guide.set_preview(false)
-			course.guide.set_progress(int(st.get("next", 0)), bool(st.get("started", false)), st.get("drone", null))
-		return
 	var in_race: bool = racing and not view and line_on
 	ghost.enabled = bool(tracks.prefs.get("ghost", true))
 	# The racing line follows the player's switch in a race AND in the menu preview (owner 2026-12-17: "the raceline
@@ -675,7 +669,7 @@ func select_track(id: String) -> void:
 func _show(t: Dictionary) -> void:
 	# Changing the track ends a race in progress on the old one.
 	var handler: Node = Game.track_handler()
-	if handler != null and bool(handler.call("has_track")) and race_id(str(handler.call("loaded_track_id"))) != str(t.get("id", "")):
+	if handler != null and bool(handler.call("has_track")) and race_id(str(handler.call("loaded_track_id"))) != str(tracks.label_of(t).get("id", "")):
 		handler.call("clear_current_track")
 	track_id = str(t.get("id", ""))
 	_selected_by_zone[zone_id] = track_id
@@ -685,10 +679,8 @@ func _show(t: Dictionary) -> void:
 	course.set_cones_visible(bool(tracks.prefs.get("cones", true)))
 	if t.is_empty():
 		course.clear()
-	elif bool(tracks.prefs.get("mirror", false)):
-		course.show_track(tracks.mirrored(t, catalog))
 	else:
-		course.show_track(t.duplicate(true))
+		course.show_track(tracks.raced(t, catalog))
 	ghost.set_track(shown_id())
 	_place_board()
 	# The active track's start pad is the respawn point from now on, whichever way the menu is left.
@@ -712,6 +704,17 @@ func set_pref(key: String, value: Variant) -> void:
 			_show(t)
 			_placed_key = ""
 		page.refresh()
+	elif key == "race_laps":
+		# Another number of laps is a race of its own too, on the same course: nothing is built again.
+		var handler3: Node = Game.track_handler()
+		if handler3 != null and bool(handler3.call("has_track")):
+			handler3.call("clear_current_track")
+		var base: Dictionary = tracks.get_track(track_id)
+		if not base.is_empty() and not course.track.is_empty():
+			tracks.set_laps(course.track, tracks.laps_now(base))
+			ghost.set_track(shown_id())
+			_place_board()
+		page.refresh_laps()
 	elif key == "leaderboards":
 		# Ranked changes the drone and whether times count: a run in progress ends, so no time flown with another drone
 		# can be saved as a ranked one.
@@ -818,7 +821,7 @@ func _sky_sun(id: String, tex: Texture2D) -> Variant:
 	return result
 
 
-# The id the shown track's times and ghost are kept under (a mirrored track has its own).
+# The id the shown track's times and ghost are kept under (a mirrored track and another number of laps have their own).
 # The track a loaded race belongs to (a practice section flies "<id>#section").
 static func race_id(loaded: String) -> String:
 	return loaded.trim_suffix(Laps.SECTION_SUFFIX)
@@ -930,13 +933,20 @@ func back_to_builder() -> void:
 func race_finished(id: String, time_ms: int, splits: Array = []) -> void:
 	if time_ms <= 0:
 		return
-	var laps: int = int(course.track.get("laps", 0)) if shown_id() == id else int(tracks.get_track(id).get("laps", 0))
+	var laps: int = tracks.laps_of(id)
 	# Practice (leaderboards off, and every own or edited track) keeps no times or ghost.
 	if not tracks.ranked(tracks.get_track(tracks.base_id(id))):
 		_page_changed()
 		return
 	ghost.run_finished(id, time_ms, tracks.best_ms(id))
 	tracks.add_record(id, time_ms, laps, splits)
+	# A respawn loads the race again from this record: the next finish is measured against the time just flown.
+	var handler: Node = Game.track_handler()
+	var race: Variant = handler.get("_dynamic_track") if handler != null else null
+	if race is Dictionary and str(race.get("id", "")) == id:
+		var pb: Variant = race.get("personal_best")
+		if not (pb is Dictionary) or time_ms < int(pb.get("time_ms", 0)):
+			race["personal_best"] = {"time_ms": time_ms}
 	_page_changed()
 
 
@@ -946,8 +956,9 @@ func board_records(track: Dictionary) -> Array:
 	return rows if rows is Array else tracks.records(str(track.get("id", "")))
 
 
-# The pilot's best time on a track, here or online; 0 for none.
-func best_of(track: Dictionary) -> int:
+# The pilot's best time on a track as it is raced now (mirrored, 1 or 3 laps), here or online; 0 for none.
+func best_of(shipped: Dictionary) -> int:
+	var track: Dictionary = tracks.label_of(shipped)
 	var here: int = tracks.best_ms(str(track.get("id", "")))
 	var there: int = online.best_ms(track) if online != null else 0
 	return mini(here, there) if here > 0 and there > 0 else maxi(here, there)

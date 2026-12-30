@@ -8,7 +8,7 @@ extends CanvasLayer
 const Game = preload("res://racemod/game.gd")
 const UI = preload("res://racemod/ui.gd")
 const Icons = preload("res://racemod/icons.gd")
-const GOLD: Color = Color(1.0, 0.84, 0.2)
+const GOLD: Color = UI.GOLD
 
 const ROWS: int = 6
 const GOOD: Color = Color(0.35, 1.0, 0.5)
@@ -137,19 +137,11 @@ func _process(_delta: float) -> void:
 		visible = false
 		return
 	var laps: Node = main.laps if main.laps != null and is_instance_valid(main.laps) else null
-	# The game's replay (laps.gd): the panel shows the replayed run at the playhead.
-	if laps != null and laps.in_replay():
-		var st: Dictionary = laps.replay_state
-		visible = not (st.get("run", {}) as Dictionary).is_empty()
-		_drone_panel.visible = false
-		_keys.visible = false
+	if laps != null and laps.in_replay():          # replay.gd writes on the replay's own picture
+		visible = false
+		_key = ""
 		_drone_key = ""
-		_place_panel(true)
-		if visible:
-			_panel.visible = true
-			_replay_rows(laps, st)
 		return
-	_place_panel(false)
 	_drone_panel.visible = true
 	var handler: Node = Game.track_handler()
 	var id: String = main.shown_id()
@@ -184,7 +176,7 @@ func _process(_delta: float) -> void:
 		return
 	_key = key
 	_rebuild(timings, records)
-	if laps != null and laps.session_track == id:
+	if laps != null and laps.session_track == main.tracks.lap_free(id):
 		_lap_rows(laps, id)
 
 
@@ -221,24 +213,6 @@ func _rebuild(timings: Array, records: Array) -> void:
 			delta_label.add_theme_color_override("font_color", BAD if delta > 0 else GOOD)
 		line.add_child(delta_label)
 		_rows.add_child(line)
-
-
-# In the game's replay its side bar covers the top right: the panel moves to the top left (the drone panel is hidden
-# there).
-var _left: bool = false
-
-
-func _place_panel(left: bool) -> void:
-	if left == _left:
-		return
-	_left = left
-	_key = ""
-	_panel.set_anchors_preset(Control.PRESET_TOP_LEFT if left else Control.PRESET_TOP_RIGHT)
-	_panel.grow_horizontal = Control.GROW_DIRECTION_END if left else Control.GROW_DIRECTION_BEGIN
-	_panel.offset_left = 24.0 if left else -24.0
-	_panel.offset_right = 24.0 if left else -24.0
-	_panel.offset_top = 24
-	_panel.offset_bottom = 24
 
 
 # ---- laps (owner 2026-12-19, sims' "lap history" and "best 3 consecutive laps")
@@ -297,50 +271,6 @@ func _section_rows(sec: Dictionary) -> void:
 		runs.add_child(_cell("Runs", 14, DIM, 120, false))
 		runs.add_child(_cell(str(int(sec.get("count", 0))), 14, Color(1, 1, 1), 0, true))
 		_rows.add_child(runs)
-
-
-func _replay_rows(laps: Node, st: Dictionary) -> void:
-	var run: Dictionary = st.get("run", {})
-	var p: int = int(st.get("passed", 0))
-	var key: String = "rp|%s|%s|%d|%d" % [str(run.get("track", "")), str(run.get("start", 0.0)), p, int(laps.replay_run_time_s() * 10.0)]
-	if key == _key:
-		return
-	_key = key
-	UI.clear(_rows)
-	var g: int = maxi(int(run.get("gates", 1)), 1)
-	var total: int = maxi(int(run.get("laps", 1)), 1)
-	var section: bool = str(run.get("track", "")).ends_with("#section")
-	_title.text = "REPLAY   %s" % str(run.get("name", ""))
-	var line: HBoxContainer = _row_box()
-	line.add_child(_cell("Lap %d / %d" % [clampi(int(st.get("lap", 0)), 1, total), total] if not section else "Section", 15, DIM, 90, false))
-	line.add_child(_cell("%.2f s" % laps.replay_run_time_s(), 18, Color(1, 1, 1), 0, true))
-	_rows.add_child(line)
-	if bool(run.get("assisted", false)):
-		_rows.add_child(UI.label("practice run (back to gate used)", &"", 13, DIM))
-	var splits: Array = st.get("splits", [])
-	var records: Array = main.tracks.records(str(run.get("track", "")))
-	var best: Array = records[0].get("splits", []) if not records.is_empty() else []
-	for k: int in range(maxi(1, splits.size() - ROWS + 2), splits.size()):
-		var row: HBoxContainer = _row_box()
-		var gate: int = k % g
-		row.add_child(_cell("Lap %d" % (k / g) if gate == 0 else "Gate %d" % (gate + 1), 15, DIM, 70, false))
-		row.add_child(_cell(UI.time_text(int(splits[k]) - int(splits[k - 1])), 15, Color(1, 1, 1), 0, true))
-		var dt: String = ""
-		var col: Color = DIM
-		if k < best.size():
-			var delta: int = int(splits[k]) - int(best[k])
-			dt = ("+" if delta > 0 else "-") + ("%.2f" % (absf(float(delta)) / 1000.0))
-			col = BAD if delta > 0 else GOOD
-		row.add_child(_cell(dt, 15, col, 62, true))
-		_rows.add_child(row)
-	var done: Array = laps.replay_laps()
-	if not done.is_empty():
-		_rows.add_child(HSeparator.new())
-		for i: int in done.size():
-			var lr: HBoxContainer = _row_box()
-			lr.add_child(_cell("Lap %d" % (i + 1), 15, DIM, 70, false))
-			lr.add_child(_cell(UI.time_text(int(done[i])), 15, Color(1, 1, 1), 0, true))
-			_rows.add_child(lr)
 
 
 func _row_box() -> HBoxContainer:

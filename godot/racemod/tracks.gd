@@ -57,7 +57,7 @@ const CLASS_VEHICLE: Dictionary = {"5inch": "5in_racer", "micro": "2.5in_freesty
 
 var zones: Dictionary = {}
 var map_bounds: Dictionary = {}
-var prefs: Dictionary = {"line": true, "cones": true, "ghost": true, "mirror": false, "leaderboards": true, "zone": "large", "snap": 0}
+var prefs: Dictionary = {"line": true, "cones": true, "ghost": true, "mirror": false, "race_laps": 0, "leaderboards": true, "zone": "large", "snap": 0}
 
 var _catalog: RefCounted
 var _builtin: Dictionary = {}
@@ -754,11 +754,11 @@ func scan_user() -> bool:
 	return true
 
 
-# A track from a file is never taken for a shipped one: not by its id, nor by the id of a shipped track's mirrored twin or
-# its older layouts ("<id>~mirror", "<id>@<layout>"), which have times of their own (owner 2026-12-25: "the player might try to
+# A track from a file is never taken for a shipped one: not by its id, nor by the id of a shipped track's mirrored twin, its
+# 1 and 3 lap races or its older layouts ("<id>~mirror", "<id>~1lap", "<id>@<layout>"), which have times of their own (owner 2026-12-25: "the player might try to
 # replace official tracks to get their map into the leader board").
 static func _own_id(id: String) -> String:
-	if id.begins_with("builtin_") or id.contains(MIRROR_SUFFIX) or id.contains("@") or id.contains("|"):
+	if id.begins_with("builtin_") or id != base_id(id) or id.contains(MIRROR_SUFFIX) or id.contains("@") or id.contains("|"):
 		return "file_" + id.md5_text().left(12)
 	return id
 
@@ -954,8 +954,11 @@ func check_layouts() -> void:
 	var hashes: Dictionary = {}
 	for track: Dictionary in all_tracks():
 		hashes[str(track.get("id"))] = layout_hash(track)
+	var ghosts: Dictionary = {}
+	for file: String in DirAccess.get_files_at(GHOST_DIR) if DirAccess.dir_exists_absolute(GHOST_DIR) else PackedStringArray():
+		ghosts[GHOST_DIR.path_join(file)] = true
 	for base: String in hashes:
-		for id: String in [base, base + MIRROR_SUFFIX]:
+		for id: String in variant_ids(base):
 			var now: String = str(hashes[base])
 			# A track put back to an earlier layout gets that layout's times and ghost back.
 			var back: String = "%s@%s" % [id, now.left(8)]
@@ -963,11 +966,13 @@ func check_layouts() -> void:
 				_times[id] = _times[back]
 				_times.erase(back)
 				var old_ghost: String = _ghost_path(back)
-				if FileAccess.file_exists(old_ghost) and not FileAccess.file_exists(_ghost_path(id)):
+				if ghosts.has(old_ghost) and not ghosts.has(_ghost_path(id)):
 					DirAccess.rename_absolute(ProjectSettings.globalize_path(old_ghost), ProjectSettings.globalize_path(_ghost_path(id)))
+					ghosts.erase(old_ghost)
+					ghosts[_ghost_path(id)] = true
 				_layouts.erase(id)
 				moved = true
-			var has_data: bool = _times.has(id) or FileAccess.file_exists(_ghost_path(id))
+			var has_data: bool = _times.has(id) or ghosts.has(_ghost_path(id))
 			if not has_data:
 				continue
 			var was: String = str(_layouts.get(id, ""))
@@ -980,7 +985,7 @@ func check_layouts() -> void:
 					_times.erase(id)
 					moved = true
 				var ghost: String = _ghost_path(id)
-				if FileAccess.file_exists(ghost):
+				if ghosts.has(ghost):
 					DirAccess.rename_absolute(ProjectSettings.globalize_path(ghost), ProjectSettings.globalize_path(_ghost_path(old)))
 				last_run.erase(id)
 				push_warning("[racemod] %s changed since its times were set: kept them as %s" % [id, old])
@@ -998,11 +1003,97 @@ const MIRROR_SUFFIX: String = "~mirror"
 
 
 static func is_mirror_id(id: String) -> bool:
-	return id.ends_with(MIRROR_SUFFIX)
+	return lap_free(id).ends_with(MIRROR_SUFFIX)
 
 
 static func base_id(id: String) -> String:
-	return id.trim_suffix(MIRROR_SUFFIX)
+	return lap_free(id).trim_suffix(MIRROR_SUFFIX)
+
+
+# ---------------------------------------------------------------------------------------------------- 1 lap, 3 laps
+# Every track can be raced over 1 or 3 laps too (owner 2026-12-30: "a 1 lap version for each track and a way to switch between
+# 1 and 3 laps"). The number of laps the track itself has stays its race: the one with the online leaderboard, under the plain
+# id. Another number is a race of its own for times and ghost, "<id>~1lap" / "<id>~3laps", after "~mirror" where both apply.
+# The player's choice is the pref "race_laps": 0 = as the track has it.
+const LAP_SUFFIX: Dictionary = {1: "~1lap", 3: "~3laps"}
+
+
+# The id without its number of laps: the course that is flown.
+static func lap_free(id: String) -> String:
+	for n: int in LAP_SUFFIX:
+		if id.ends_with(LAP_SUFFIX[n]):
+			return id.trim_suffix(LAP_SUFFIX[n])
+	return id
+
+
+# The numbers of laps a track can be raced over, fewest first.
+static func lap_choices(track: Dictionary) -> Array:
+	var out: Array = LAP_SUFFIX.keys()
+	var own: int = int(track.get("laps", 3))
+	if not out.has(own):
+		out.append(own)
+		out.sort()
+	return out
+
+
+# The number of laps a track is raced over now.
+func laps_now(track: Dictionary) -> int:
+	var want: int = int(prefs.get("race_laps", 0))
+	return want if LAP_SUFFIX.has(want) else int(track.get("laps", 3))
+
+
+# The laps of the race with this id.
+func laps_of(id: String) -> int:
+	for n: int in LAP_SUFFIX:
+		if id.ends_with(LAP_SUFFIX[n]):
+			return n
+	return int(get_track(base_id(id)).get("laps", 0))
+
+
+static func variant_ids(base: String) -> Array:
+	var out: Array = []
+	for side: String in [base, base + MIRROR_SUFFIX]:
+		out.append(side)
+		for n: int in LAP_SUFFIX:
+			out.append(side + str(LAP_SUFFIX[n]))
+	return out
+
+
+# Gives a track (mirrored or not) this number of laps; only its label changes, never the course.
+static func set_laps(track: Dictionary, laps: int) -> void:
+	var own: int = int(track.get("own_laps", track.get("laps", 3)))
+	track["own_laps"] = own
+	track["laps"] = laps
+	track["id"] = lap_free(str(track.get("id", ""))) + (str(LAP_SUFFIX.get(laps, "")) if laps != own else "")
+
+
+# What the times, the ghost and the texts of a track go by, with the player's switches: its id, its laps. Without the
+# mirrored gates (raced() has them).
+func label_of(track: Dictionary) -> Dictionary:
+	if track.is_empty():
+		return track
+	var out: Dictionary = track.duplicate()
+	if bool(prefs.get("mirror", false)):
+		out["id"] = str(track.get("id")) + MIRROR_SUFFIX
+	set_laps(out, laps_now(track))
+	return out
+
+
+# The track as it is raced with the player's switches: mirrored or not, over the chosen number of laps.
+func raced(track: Dictionary, catalog: RefCounted) -> Dictionary:
+	var out: Dictionary = mirrored(track, catalog) if bool(prefs.get("mirror", false)) else track.duplicate(true)
+	set_laps(out, laps_now(track))
+	return out
+
+
+# The race with this id, whatever the switches say; {} when its track is gone.
+func race_of(id: String, catalog: RefCounted) -> Dictionary:
+	var track: Dictionary = get_track(base_id(id))
+	if track.is_empty():
+		return {}
+	var out: Dictionary = mirrored(track, catalog) if is_mirror_id(id) else track.duplicate(true)
+	set_laps(out, laps_of(id))
+	return out
 
 
 # The track mirrored left-right as seen from its first gate. The mirror line runs along whichever side of the court

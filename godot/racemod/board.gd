@@ -409,7 +409,8 @@ func _draw_print(zone: String) -> void:
 	var stand: Stand = _stands[zone]
 	var track: Dictionary = _track_of(zone)
 	var label: String = _label(zone, track)
-	_job = {"zone": zone, "kind": stand.kind, "name": str(track.get("name", "")), "label": label, "lines": _rows(track) if label != "" else [], "full": zone == _active}
+	_job = {"zone": zone, "kind": stand.kind, "name": str(track.get("name", "")), "label": label, "lines": _rows(track) if label != "" else [], "full": zone == _active,
+			"laps": int(track.get("laps", 3)) if int(track.get("laps", 3)) != int(track.get("own_laps", track.get("laps", 3))) else 0}
 	var px: Vector2i = KINDS[stand.kind].pixels
 	_viewport.size = px
 	_sheet.queue_redraw()
@@ -485,6 +486,8 @@ func _draw_sheet() -> void:
 	var mid: float = (float(k.head) + float(k.band)) * 0.5
 	var big: float = (float(k.band) - float(k.head)) * 0.66
 	var right: String = "LEADERBOARD" if str(_job["label"]) == "LEADERBOARD" else "PRACTICE"
+	if int(_job["laps"]) > 0:                    # raced over another number of laps than the track has
+		right = "%d-LAP %s" % [int(_job["laps"]), right]
 	var w: float = _font.get_string_size(right, HORIZONTAL_ALIGNMENT_LEFT, -1, int(big)).x
 	_write(right, 1280.0 - 36.0 - w, mid, big, YELLOW, w + 10.0)
 	var room: float = 1280.0 - 36.0 * 2 - 60.0 - w
@@ -555,17 +558,22 @@ func _clock(stand: Stand, id: String, now: int) -> void:
 	var racing: bool = handler != null and bool(handler.call("has_track")) and str(handler.call("loaded_track_id")) == id
 	var started: Variant = handler.get("_race_started_at") if racing else null
 	var records: Array = main.tracks.records(id)
+	var best: Array = records[0].get("splits", []) if not records.is_empty() else []
+	var replay: Dictionary = {}
+	if main.laps.in_replay():                 # the race that is replayed, at that moment
+		replay = main.laps.replay.clock()
+		started = now - int(replay["ms"]) if not replay.is_empty() else null
+		best = replay.get("best", [])
 	if started == null:
 		_lamps(stand, _best(main.board_records(main.course.track)))
 		return
 	var ms: int = now - int(started)
 	var out: Array = [["%d:%04.1f" % [ms / 60000, floorf(float(ms % 60000) / 100.0) / 10.0], LAMP, 0]]
-	var timings: Array = handler.get("_gate_timings") as Array
+	var timings: Array = replay["timings"] if not replay.is_empty() else handler.get("_gate_timings")
 	if timings.size() > 1:
 		var gates: int = maxi(main.course.checkpoints().size(), 1)
 		var i: int = timings.size() - 1
 		var text: String = "L%d G%d" % [i / gates + 1, i % gates + 1]
-		var best: Array = records[0].get("splits", []) if not records.is_empty() else []
 		if i < best.size():
 			var gap: int = int(timings[i]) - int(best[i])
 			out.append([text + " %s%.2f" % ["+" if gap > 0 else "-", absf(float(gap)) / 1000.0], LAMP_BAD if gap > 0 else LAMP_GOOD, -1])

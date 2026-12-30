@@ -80,7 +80,7 @@ Order, all in `map_kowloon/` with `.venv/Scripts/python.exe` (`PYTHONIOENCODING=
 1. `make_map.py` map without nets -> `out/the_racemod/`; `cells.py` cuts it into smaller pieces (same triangles, 583 -> 1453 pieces, so what is
    behind the camera is not drawn; the uncut file stays as `out/the_racemod_uncut.glb`); copy the GLB to `dist/custom_maps/the_racemod/`; `wide.py`, `areas.py` free space over every court; `nav.py` room for the menu camera -> `godot/racemod/map/nav.bin`
 2. `place.py` / `assign.py` which track stands on which court, and where -> `placements.json` (`FIX` = chosen by hand)
-3. `zones.py` courts, grids, cameras, scoreboards (`PALE`: courts with a light floor, where the racing line gets a dark outline) -> `racemod_zones.json`; copy it to `dist/custom_maps/the_racemod/` and as `zones.json` to `godot/racemod/map/`
+3. `zones.py` courts, grids, cameras, scoreboards (`PALE`: courts with a light floor, where the racing line keeps its colours and gets a dark outline) -> `racemod_zones.json`; copy it to `dist/custom_maps/the_racemod/` and as `zones.json` to `godot/racemod/map/`
 4. `place_tracks.py --write` moves the tracks there. It reads the tracks of the old map from `backups/2026-12-25_before_hillside/builtin_tracks`:
    `make_tracks.py` / `add_tracks.py` still write old-map coordinates, so run it after them (new tracks have to be put into that folder first)
 5. `tools/go.sh` compile check, pack, install. `tools/offline.sh camera_test.gd`, `orbit_test.gd` and `hasty_test.gd` (turning in mid-flight): menu camera without the game
@@ -92,6 +92,20 @@ The map of 2026-12-15 and its tracks: `backups/2026-12-25_before_hillside/`.
 
 The menu camera (`camera_nav.gd`, `overview.gd`) looks for a free place that shows the whole track, flies there round everything solid, and is
 held off by walls, masts and trees while the player turns it.
+
+## 1 lap, 3 laps, and the replay (Ver 1.0.2, 2026-12-30)
+
+- A track raced over another number of laps than its own is a race of its own for times and ghost: `<id>~1lap`, `<id>~3laps`, after `~mirror` where both
+  apply (`tracks.gd`: `lap_free`, `base_id`, `laps_now`, `raced`, `race_of`). The pref `race_laps` holds the switch (0 = as the track has it).
+  Only plain ids are races on the game's server (`online.gd`).
+- `laps.gd` keeps what was flown for as long as the game's recording reaches back: `loads` (a race stood ready from .. to, with a copy of an own track)
+  and `runs` (every start, its passes, how it ended, the best time then), on the wall clock the game stamps on its samples. Nothing is written to disk.
+- `replay.gd` shows it again while the game's replay is open: gates of its own (`checkpoint.gd` `lights_only`; the live ones are held dark), flags
+  (`flags.gd` `replay_dark`, from the path that was flown), line, ghost, sounds, and the times (`race_osd.gd`, also laid into the frames of an exported
+  video; the gate sounds are mixed into its sound file). A saved `.zonereplay` gets the races appended after the game's data, which the game ignores.
+- The racing line's look is `guide.gdshader` alone. Leave `guide.gd` as it is for that: `map/lines.bin` only counts for the `guide.gd` it was made with.
+- Checks: `test/checkproj/tests/replay_logic.gd` (no game needed), `tools/clean_run.py --run replay --mode replay --script test/probe_replay.gd` (hundreds of
+  moments against what the race showed, a replay file, a video), `--run laps1 --mode laps1 --script test/probe_lapswitch.gd` (every track over every number of laps).
 
 ## Speed
 

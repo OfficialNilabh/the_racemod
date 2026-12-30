@@ -12,6 +12,7 @@ var main: Node
 var enabled: bool = true
 
 var _track_id: String = ""
+var _loaded: String = ""             # whose ghost is in the air: the same, or that of the race a replay shows
 var _samples: PackedFloat32Array = PackedFloat32Array()
 var _run_started: int = -1
 var _last_t: float = -1.0
@@ -37,12 +38,13 @@ func set_track(id: String) -> void:
 	_track_id = id
 	_samples = PackedFloat32Array()
 	_run_started = -1
-	_load()
+	_load(id)
 
 
-func _load() -> void:
+func _load(id: String) -> void:
+	_loaded = id
 	_play = PackedFloat32Array()
-	var data: Dictionary = main.tracks.load_ghost(_track_id) if _track_id != "" else {}
+	var data: Dictionary = main.tracks.load_ghost(id) if id != "" else {}
 	if not data.is_empty():
 		_play = data["samples"]
 		_set_model(str(data.get("vehicle", "")))
@@ -105,14 +107,7 @@ func run_finished(id: String, time_ms: int, previous_best_ms: int) -> void:
 
 
 func _physics_process(_delta: float) -> void:
-	# The game's replay: the best run flies beside the replayed run, on its clock (laps.gd).
-	var laps: Node = main.laps if main != null else null
-	if laps != null and is_instance_valid(laps) and laps.in_replay():
-		var st: Dictionary = laps.replay_state
-		if str(st.get("track", "")) == _track_id and _track_id != "" and bool(st.get("started", false)):
-			_show_at(laps.replay_run_time_s())
-		elif _model != null:
-			_model.visible = false
+	if main != null and main.laps != null and is_instance_valid(main.laps) and main.laps.in_replay():
 		return
 	var handler: Node = Game.track_handler()
 	var racing: bool = handler != null and bool(handler.call("has_track")) and _track_id != "" \
@@ -142,6 +137,32 @@ func _physics_process(_delta: float) -> void:
 		var q: Quaternion = xf.basis.get_rotation_quaternion()
 		_samples.append_array(PackedFloat32Array([t, xf.origin.x, xf.origin.y, xf.origin.z, q.x, q.y, q.z, q.w]))
 	_show_at(t)
+
+
+# The game's replay (replay.gd): the best run of the race shown there flies beside it, on its clock. The run being recorded
+# here stays as it is.
+func replay_start() -> void:
+	physics_interpolation_mode = Node.PHYSICS_INTERPOLATION_MODE_OFF
+	if _model != null:
+		_model.visible = false
+
+
+# t < 0: none now.
+func replay_pose(id: String, t: float) -> void:
+	if t >= 0.0:
+		if id != _loaded:
+			_load(id)
+		_show_at(t)
+	elif _model != null:
+		_model.visible = false
+
+
+func replay_end() -> void:
+	if _loaded != _track_id:
+		_load(_track_id)
+	if _model != null:
+		_model.visible = false
+	physics_interpolation_mode = Node.PHYSICS_INTERPOLATION_MODE_INHERIT
 
 
 func _show_at(t: float) -> void:

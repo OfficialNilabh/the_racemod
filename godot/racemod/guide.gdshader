@@ -1,10 +1,11 @@
 shader_type spatial;
-// Racing line: a thin, sharp camera-facing ribbon along the path through the gates. White-hot centre with a
-// narrow coloured edge (cyan at the start of the lap to magenta at its end) and small chevrons running in the
-// direction of flight. No wide glow: it is a line, not a tube.
+// Racing line: a thin, sharp camera-facing ribbon along the path through the gates, with small chevrons running in
+// the direction of flight. No wide glow: it is a line, not a tube. White (owner 2026-12-30: "on smaller tracks the race line is
+// a different color keep it consistent white"), but on a light floor it keeps the lap gradient in a dark outline (same day: "lets
+// just keep the old line when over light background").
 // Mesh (guide.gd): two vertices per sample, both ON the path. NORMAL = path direction, UV.x = metres along the
 // lap (0 at the first gate, negative on the run-up from the start pad), UV.y = -1 / +1 for the two sides,
-// COLOR = lap gradient.
+// COLOR = lap gradient (drawn on light floors), its alpha the cover.
 render_mode unshaded, blend_premul_alpha, depth_draw_never, cull_disabled, shadows_disabled, fog_disabled, world_vertex_coords;
 
 uniform float half_width = 0.045;
@@ -27,6 +28,8 @@ uniform float fade_length = 2.0;
 // 1 on a court with a light floor (zones "pale"): the line gets a dark outline, the coloured core keeps its width.
 uniform float pale = 0.0;
 const float OUTLINE = 2.2;
+// Seconds the chevrons go by; below 0 the time of the game (a replay runs them on its own).
+uniform float clock = -1.0;
 
 varying float v_dist;
 varying float v_thin;
@@ -91,14 +94,14 @@ void fragment() {
 	float current = preview > 0.5 ? 1.0 : 1.0 - smoothstep(leg_length, leg_length + fade_length, rel);
 
 	// Chevrons: the centre leads the edges, so they point along the direction of flight.
-	float phase = (UV.x + across * dash_period * 0.18 - TIME * dash_speed) / dash_period;
+	float phase = (UV.x + across * dash_period * 0.18 - (clock >= 0.0 ? clock : TIME) * dash_speed) / dash_period;
 	float fw = fwidth(phase);
 	float band = fract(phase);
 	float chevron = smoothstep(0.0, 0.5, band) * (1.0 - smoothstep(0.5, 0.54 + fw, band));
 	float dash_visible = 1.0 - smoothstep(0.2, 0.45, fw);
 	float flow = mix(1.0, 0.45 + 0.55 * chevron, dash_visible * mix(0.35, 0.8, current));
 
-	vec3 color = mix(COLOR.rgb, vec3(1.0), core * 0.9);
+	vec3 color = vec3(mix(0.5, 1.0, core));
 	float level = mix(0.5, 1.0, current);
 	float fade = smoothstep(near_fade_begin, near_fade_end, v_dist);
 	float cover = body * w * fade * mix(sqrt(v_thin), 1.0, preview) * COLOR.a;

@@ -63,6 +63,7 @@ func _run() -> void:
 	var set_: Dictionary = cfg["set"]
 	(tracks.get("prefs") as Dictionary)["ai_line"] = false
 	mod.call("set_pref", "ghost", false)
+	mod.call("set_pref", "race_laps", 0)
 	mod.call("set_pref", "mirror", str(set_.get("mirror", "0")) == "1")
 	var bad: int = 0
 	var n: int = 0

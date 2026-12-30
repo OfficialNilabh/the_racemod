@@ -2,8 +2,9 @@ extends Control
 # The mod's Racing page, laid over the pause menu to the right of its side bar. The screen is the live view of
 # the level with the selected track standing in it; the controls keep to the edges:
 #   bottom left   Sort (by size, or by series such as "MultiGP 2025") and, apart from it, the track selector
-#                 between its previous / next buttons, then Start race. Sort and the selector each open a small
-#                 list right above themselves, so the view stays free;
+#                 between its previous / next buttons, the number of laps (owner 2026-12-30: "a 1 lap version for each
+#                 track and a way to switch between 1 and 3 laps"), then Start race. Sort and the selector each open a
+#                 small list right above themselves, so the view stays free;
 #   top right     Leader Boards (always shown, crown on the leader) and under it the split stack: time at every
 #                 gate of the best run against the latest one;
 #   bottom right  the player's switches (racing line, path cones, ghost, mirror track) and Track Editor, which opens
@@ -23,6 +24,7 @@ const EDGE: float = 24.0
 const TOP_EDGE: float = 48.0
 const EDITOR_BUTTON_WIDTH: float = 300.0
 const SORT_WIDTH: float = 250.0
+const SELECTOR_MIN: float = 190.0       # below this, parts of the bar move into a row of their own above it
 const SORT_POPUP_WIDTH: float = 300.0
 const OWN_SERIES: String = "My tracks"  # = tracks.gd OWN_SERIES
 # Owner 2026-12-18: "add a Mambo Category with 0 tracks ill add them myself"; 2026-12-25: "put all tracks > favorites >
@@ -38,7 +40,7 @@ const CATEGORY: String = "@"
 const POPUP_GAP: float = 8.0
 const RANKED_TIP: String = "On: Ranked. Every track is raced locked to its drone and values, and times go on The Zone's online leaderboard under your Steam name.\nOff: practice. Any drone with your own tuning on every track; no times are kept."
 const OWN_NOTE: String = "Your own and edited tracks are practice only: any drone, no leaderboard."
-const GOLD: Color = Color(1.0, 0.84, 0.2)
+const GOLD: Color = UI.GOLD
 const GOOD: Color = Color(0.35, 1.0, 0.5)
 const BAD: Color = Color(1.0, 0.38, 0.32)
 const ZONE_SUB: Dictionary = {"5inch": "5 inch", "micro": "2.5 - 3 inch", "whoop": "Tiny whoop", "diy": "Any"}
@@ -61,6 +63,13 @@ var _track_popup: PanelContainer
 var _list: VBoxContainer
 var _scroll: ScrollContainer
 var _rows: Dictionary = {}
+var _laps_pick: PanelContainer
+var _bar: HBoxContainer
+var _upper: HBoxContainer                 # in a small window: what the bar has no room for
+var _bar_gap: Control
+var _next: Button
+var _has_laps: bool = false
+var _laps_buttons: Array = []       # one per number of laps, fewest first; meta "laps"
 var _builder_back: Button
 var _cat_menu: PopupMenu            # the categories a track is in / rename and delete of a category
 var _cat_menu_for: Array = []       # ["track", id] or ["category", name]
@@ -120,6 +129,17 @@ func build(p_main: Node) -> void:
 	bar.offset_top = -(EDGE + BAR_HEIGHT)
 	bar.add_theme_constant_override("separation", 10)
 	add_child(bar)
+	_bar = bar
+	_upper = HBoxContainer.new()
+	_upper.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	_upper.set_anchors_preset(Control.PRESET_BOTTOM_LEFT)
+	_upper.offset_left = bar.offset_left
+	_upper.offset_right = bar.offset_left
+	_upper.offset_bottom = bar.offset_top - 10.0
+	_upper.offset_top = _upper.offset_bottom - BAR_HEIGHT
+	_upper.add_theme_constant_override("separation", 10)
+	add_child(_upper)
+	resized.connect(_fit_bar)
 
 	_sort_button = _bar_button()
 	_sort_button.custom_minimum_size = Vector2(SORT_WIDTH, BAR_HEIGHT)
@@ -160,6 +180,7 @@ func build(p_main: Node) -> void:
 	spacer.custom_minimum_size = Vector2(14, 0)
 	spacer.mouse_filter = Control.MOUSE_FILTER_IGNORE
 	bar.add_child(spacer)
+	_bar_gap = spacer
 
 	var prev: Button = _step_button("<", "Previous track")
 	prev.pressed.connect(func() -> void: main.step_track(-1))
@@ -206,7 +227,29 @@ func build(p_main: Node) -> void:
 	var next: Button = _step_button(">", "Next track")
 	next.pressed.connect(func() -> void: main.step_track(1))
 	bar.add_child(next)
+	_next = next
 	_solid.append(next)
+
+	# How many laps: 1, 3 and, where it is neither, the number the track itself has.
+	_laps_pick = PanelContainer.new()
+	_laps_pick.add_theme_stylebox_override("panel", UI.flat(UI.PANEL_BG, 10, Color(1, 1, 1, 0.1), 1, 5))
+	bar.add_child(_laps_pick)
+	_solid.append(_laps_pick)
+	var laps_row: HBoxContainer = HBoxContainer.new()
+	laps_row.add_theme_constant_override("separation", 4)
+	laps_row.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	_laps_pick.add_child(laps_row)
+	for i: int in 3:
+		var pick: Button = _bar_button()
+		pick.custom_minimum_size = Vector2(72, BAR_HEIGHT - 10.0)
+		pick.add_theme_font_size_override("font_size", 17)
+		pick.add_theme_stylebox_override("normal", UI.flat(Color(1, 1, 1, 0.03), 7, Color(0, 0, 0, 0), 0, 4))
+		pick.add_theme_stylebox_override("hover", UI.flat(UI.ROW_HOVER, 7, Color(0, 0, 0, 0), 0, 4))
+		pick.add_theme_stylebox_override("pressed", UI.flat(UI.ROW_ON, 7, UI.ACCENT, 2, 4))
+		pick.add_theme_stylebox_override("hover_pressed", UI.flat(UI.ROW_ON, 7, UI.ACCENT, 2, 4))
+		pick.pressed.connect(_laps_pressed.bind(pick))
+		laps_row.add_child(pick)
+		_laps_buttons.append(pick)
 
 	# While a test flight started in the builder is paused (B in flight does the same).
 	_builder_back = UI.icon_text_button("edit", "Back to the builder", false, Vector2(230, BAR_HEIGHT), 22)
@@ -577,8 +620,10 @@ func _open_popup(which: PanelContainer) -> void:
 		p.visible = p == which
 	_sort_button.set_pressed_no_signal(which == _track_popup)
 	_selector.set_pressed_no_signal(which == _track_popup)
+	_upper.visible = which != _track_popup           # the list opens right there
 	if which == null:
 		return
+	which.move_to_front()               # in a small window it lies over the panels on the right
 	_status.text = ""
 	refresh()
 	if which == _editor_popup:
@@ -708,6 +753,87 @@ func _edit_row(track: Dictionary, highlight: bool) -> Button:
 func _process(_delta: float) -> void:
 	if _builder_back != null and main != null and _builder_back.visible != main.testing():
 		_builder_back.visible = not _builder_back.visible
+		_fit_bar()
+
+
+# The number of laps to race over, for every track until it is changed again. The number a track has itself is no choice of
+# its own: it goes back to "as the track has it", so the next track is raced over what it has.
+func _laps_pressed(pick: Button) -> void:
+	var n: int = int(pick.get_meta("laps", 3))
+	var track: Dictionary = main.tracks.get_track(main.track_id)
+	if track.is_empty():
+		return
+	if n == main.tracks.laps_now(track):
+		pick.set_pressed_no_signal(true)
+		return
+	var own: bool = n == int(track.get("laps", 3))
+	main.set_pref("race_laps", 0 if own else n)
+	_show_toast(_laps_text(n) if own or not bool(track.get("builtin", false)) else "%s: times and ghost of its own" % _laps_text(n), true)
+
+
+# Keeps the track selector wide enough to read: in a small window the way back to the builder, the laps and the Sort button
+# (in this order) move from the bar into the row above it.
+func _fit_bar() -> void:
+	if _start == null:
+		return
+	var gap: float = _bar.get_theme_constant("separation")
+	var free: float = size.x - _bar.offset_left + _bar.offset_right - SELECTOR_MIN - (2.0 * (BAR_HEIGHT + gap) + _start.get_combined_minimum_size().x + gap)
+	var back: bool = _builder_back.visible
+	var full: bool = false
+	for part: Control in [_sort_button, _laps_pick, _builder_back]:
+		var shown: bool = back if part == _builder_back else (_has_laps if part == _laps_pick else true)
+		if not shown:
+			part.visible = false
+			continue
+		free -= part.get_combined_minimum_size().x + gap + (_bar_gap.custom_minimum_size.x + gap if part == _sort_button else 0.0)
+		full = full or free < 0.0
+		var home: HBoxContainer = _upper if full else _bar
+		if part.get_parent() != home:
+			part.reparent(home, false)
+		# The row above ends at the switches: there the way back to the builder takes the place of the laps.
+		part.visible = not (full and back and part == _laps_pick)
+	_bar_gap.visible = _sort_button.get_parent() == _bar
+	if _bar_gap.visible:
+		_bar.move_child(_sort_button, 0)
+	for part: Control in [_builder_back, _laps_pick]:
+		if part.get_parent() == _bar:
+			_bar.move_child(part, _next.get_index() + (0 if part.get_index() < _next.get_index() else 1))
+	for part: Control in [_sort_button, _laps_pick, _builder_back]:
+		if part.get_parent() == _upper:
+			_upper.move_child(part, -1)
+
+
+func _refresh_laps_pick(track: Dictionary) -> void:
+	_has_laps = not track.is_empty()
+	if track.is_empty():
+		_fit_bar()
+		return
+	var choices: Array = main.tracks.lap_choices(track)
+	var now: int = main.tracks.laps_now(track)
+	for i: int in _laps_buttons.size():
+		var b: Button = _laps_buttons[i]
+		b.visible = i < choices.size()
+		if not b.visible:
+			continue
+		var n: int = choices[i]
+		b.set_meta("laps", n)
+		b.text = _laps_text(n)
+		b.set_pressed_no_signal(n == now)
+		if not bool(track.get("builtin", false)):
+			b.tooltip_text = "Race this track over %s" % _laps_text(n)
+		elif n == int(track.get("laps", 3)):
+			b.tooltip_text = "%s: the race this track is known for, with The Zone's online leaderboard" % _laps_text(n)
+		else:
+			b.tooltip_text = "Race this track over %s: a leaderboard and a ghost of its own, kept on this PC" % _laps_text(n)
+	_fit_bar()
+
+
+# The number of laps was changed: the course and the list of tracks stay.
+func refresh_laps() -> void:
+	if _track_popup.visible:
+		refresh()
+	else:
+		refresh_selection()
 
 
 func show_status(text: String) -> void:
@@ -1104,7 +1230,7 @@ func refresh() -> void:
 	for track: Dictionary in list:
 		var id: String = str(track.get("id"))
 		var best: int = main.best_of(track)
-		var hint: String = _describe(track, tracks)
+		var hint: String = _describe(tracks.label_of(track), tracks)
 		hint = "%s  ·  %s" % [tracks.series_of(track), hint]
 		var row: Button = UI.row(str(track.get("name", "Track")), hint, UI.time_text(best) if best > 0 else "", 54.0)
 		row.tooltip_text = str(track.get("name", "Track"))
@@ -1185,7 +1311,7 @@ func refresh_selection() -> void:
 	if has:
 		var mirrored: bool = bool(tracks.prefs.get("mirror", false))
 		_sel_title.text = str(track.get("name", "Track")) + ("  (mirrored)" if mirrored else "")
-		_sel_hint.text = "%s  ·  %s" % [tracks.series_of(track), _describe(track, tracks)]
+		_sel_hint.text = "%s  ·  %s" % [tracks.series_of(track), _describe(tracks.label_of(track), tracks)]
 		_selector.tooltip_text = "%s\n%s\nClick to choose another track" % [_sel_title.text, _sel_hint.text]
 		var best: int = main.best_of(track)
 		_sel_note.text = ("Best  " + UI.time_text(best)) if best > 0 else "No time yet"
@@ -1193,6 +1319,7 @@ func refresh_selection() -> void:
 		_sel_title.text = "No track"
 		_sel_hint.text = "Open the list and make one with New track"
 		_sel_note.text = ""
+	_refresh_laps_pick(track)
 	_start.disabled = not has or not main.course.can_race()
 	# In a race the game's own side bar has Resume race / End race; this button then starts the race over.
 	var handler: Node = Game.track_handler()
@@ -1341,7 +1468,7 @@ func _refresh_laps(id: String, track: Dictionary) -> void:
 	var ranked: bool = _ranked_now()
 	_laps_best.text = "Best lap   " + ((UI.time_text(int(bl["ms"])) + "   " + str(bl.get("date", "")).replace("T", " ").left(10)) if not bl.is_empty() else ("-" if ranked else "-   (kept in Ranked)"))
 	_laps_b3.text = "Best 3 laps in a row   " + ((UI.time_text(int(b3["ms"])) + "   " + str(b3.get("date", "")).replace("T", " ").left(10)) if not b3.is_empty() else "-")
-	var sess: Array = laps.session if laps.session_track == id else []
+	var sess: Array = laps.session if laps.session_track == main.tracks.lap_free(id) else []
 	if sess.is_empty():
 		_laps_session.text = "This session: no laps yet"
 	else:
