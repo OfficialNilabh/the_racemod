@@ -6,7 +6,7 @@ extends Node
 # and the record come back from there. Practice, own and edited tracks, mirrored tracks and runs flown with a practice tool
 # are never sent. No connection, no Steam or a track the server doesn't have: the times kept on this PC are shown.
 # Another number of laps than the track's own is a race of its own there, "<name> (1 lap)", where it has been put up (owner
-# 2026-12-31: the MultiGP tracks first); more of them need no change here.
+# 2026-12-31: every track); more of them need no change here.
 
 const Game = preload("res://racemod/game.gd")
 # The map as it was uploaded to the game's map list.
@@ -86,7 +86,10 @@ func _got_list(err: Variant, list: Variant) -> void:
 	_races.clear()
 	for race: Variant in list:
 		if race is Dictionary and (race.get("id") is float or race.get("id") is int):
-			_races[str(race.get("name"))] = race
+			# An old race taken out of the list is hidden, but its owner still gets it: the one on show under that name counts.
+			var known: Variant = _races.get(str(race.get("name")))
+			if known == null or not bool(race.get("hidden", false)):
+				_races[str(race.get("name"))] = race
 	main.online_changed()
 
 

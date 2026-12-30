@@ -75,8 +75,6 @@ func _run() -> void:
 	var all: Array = (tracks.call("all_tracks") as Array).filter(func(t: Dictionary) -> bool: return bool(t.get("builtin", false)))
 	var t0: int = Time.get_ticks_usec()
 	var missing: Array = all.filter(func(t: Dictionary) -> bool: return (online.call("race_of", t) as Dictionary).is_empty()).map(func(t: Dictionary) -> String: return t["name"])
-	# RaceGOW 5 Track 4 and 5 stand there with their gates of before 2026-12-29.
-	missing = missing.filter(func(n: String) -> bool: return not n in ["RaceGOW 5 Track 4", "RaceGOW 5 Track 5"])
 	_check(online.get("_list_state") == "ok" and missing.is_empty(), "%d of %d tracks stand on the server with the same gates, %.1f ms to compare; without: %s" % [all.size() - missing.size(), all.size(), float(Time.get_ticks_usec() - t0) / 1000.0, missing])
 	_log("boards read: %d" % (online.get("_boards") as Dictionary).size())
 	var rows: Variant = online.call("rows", course.get("track"))
@@ -104,9 +102,13 @@ func _run() -> void:
 	api.call("post_race_run", id, data.duplicate(true), Callable())
 	_check(spy.runs.size() == 2, "a practice run does not")
 	mod.call("set_pref", "leaderboards", true)
-	# One lap: a race of its own on the server, of the MultiGP tracks (owner 2026-12-31).
+	# One lap: a race of its own on the server, of every track that isn't one lap long anyway (owner 2026-12-31).
 	var one: Array = all.filter(func(t: Dictionary) -> bool: return int(t["laps"]) != 1 and not (online.call("race_of", online.call("_track", str(t["id"]) + "~1lap")) as Dictionary).is_empty()).map(func(t: Dictionary) -> String: return t["id"])
-	_check(one.size() == 23 and one.all(func(i: String) -> bool: return i.begins_with("builtin_multigp_")), "1 lap online: %d tracks, all MultiGP" % one.size())
+	_check(one.size() == all.filter(func(t: Dictionary) -> bool: return int(t["laps"]) != 1).size(), "1 lap online: %d tracks" % one.size())
+	# The old races of RaceGOW 5 Track 4 and 5 (95, 96: gates in the wrong order) are hidden; their owner still gets them in the list.
+	for t: Dictionary in all:
+		if str(t["name"]) in ["RaceGOW 5 Track 4", "RaceGOW 5 Track 5"]:
+			_check(int((online.call("race_of", t) as Dictionary).get("id", 0)) in [171, 172], "%s is race %s" % [t["name"], (online.call("race_of", t) as Dictionary).get("id")])
 	var three: int = spy.runs[0][0]
 	gs.call("set_paused", true)
 	get_tree().root.get_node("IngameMain").get_node("%PauseMenu").call("open_page", "Racing")
@@ -122,10 +124,11 @@ func _run() -> void:
 	api.call("post_race_run", str(mod.call("shown_id")), data.duplicate(true), Callable())
 	_check(spy.runs.size() == 3 and spy.runs[2][0] == int(race1["id"]), "its run goes to that race")
 	gs.call("set_paused", true)
-	mod.call("select_track", "builtin_fai_twg_2025_chengdu")
+	mod.call("select_track", "builtin_racegow_2025_s5t4")
 	await _wait(0.5)
 	api.call("post_race_run", str(mod.call("shown_id")), data.duplicate(true), Callable())
-	_check(spy.runs.size() == 3 and str(mod.call("shown_id")).ends_with("~1lap") and online.call("rows", course.get("track")) == null, "one lap of a track without such a race stays on this PC")
+	_check(spy.runs.size() == 4 and spy.runs[3][0] == 160, "one lap of RaceGOW 5 Track 4 goes to race %s" % spy.runs[-1][0])
+	spy.runs.pop_back()
 	mod.call("set_pref", "mirror", true)
 	mod.call("select_track", id)
 	await _wait(0.5)
